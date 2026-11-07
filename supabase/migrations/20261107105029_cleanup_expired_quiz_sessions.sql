@@ -1,3 +1,4 @@
+-- Applied to production on 2026-11-07 (recorded as version 20261107105029).
 -- Quiz sessions expire two hours after creation. Keep them for 30 more days
 -- (support and debugging), then delete them; their items cascade. Submitted
 -- results live in public.quiz_attempts and are not affected.
