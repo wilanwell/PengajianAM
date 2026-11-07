@@ -1,5 +1,12 @@
 # Google Play release preparation
 
+## Production submission — 1.4.4 (11), 7 November 2026
+
+1.4.4 (11) was approved for Closed testing (available 7 Nov 22:13). Production
+countries set to Malaysia only; the closed testing release was promoted to
+Production (full rollout, same ms-MY notes) and sent for Google review together
+with the country change. Status: "Changes in review". Not yet live on Play.
+
 ## Label build — 1.4.4 (11), 7 November 2026
 
 Adds clearer Ringkasan Latihan labels ("Jawapan betul: ..." for wrong answers,
