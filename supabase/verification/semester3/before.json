@@ -1,0 +1,219 @@
+{
+  "topics": [
+    {
+      "id": "topic-s1-01",
+      "code": "S1-01",
+      "title": "Kemahiran Insaniah",
+      "semester": 1,
+      "is_active": true,
+      "sort_order": 1,
+      "question_count": 20,
+      "actual_questions": 20
+    },
+    {
+      "id": "topic-s1-02",
+      "code": "S1-02",
+      "title": "Negara Berdaulat",
+      "semester": 1,
+      "is_active": true,
+      "sort_order": 2,
+      "question_count": 20,
+      "actual_questions": 20
+    },
+    {
+      "id": "topic-s1-03",
+      "code": "S1-03",
+      "title": "Perlembagaan Persekutuan",
+      "semester": 1,
+      "is_active": true,
+      "sort_order": 3,
+      "question_count": 20,
+      "actual_questions": 20
+    },
+    {
+      "id": "topic-s1-04",
+      "code": "S1-04",
+      "title": "Perjanjian Malaysia 1963",
+      "semester": 1,
+      "is_active": true,
+      "sort_order": 4,
+      "question_count": 20,
+      "actual_questions": 20
+    },
+    {
+      "id": "topic-s1-05",
+      "code": "S1-05",
+      "title": "Tadbir Urus Baik",
+      "semester": 1,
+      "is_active": true,
+      "sort_order": 5,
+      "question_count": 20,
+      "actual_questions": 20
+    },
+    {
+      "id": "topic-s1-06",
+      "code": "S1-06",
+      "title": "Sistem dan Struktur Pemerintahan",
+      "semester": 1,
+      "is_active": true,
+      "sort_order": 6,
+      "question_count": 20,
+      "actual_questions": 20
+    },
+    {
+      "id": "topic-s1-07",
+      "code": "S1-07",
+      "title": "Kedaulatan Malaysia",
+      "semester": 1,
+      "is_active": true,
+      "sort_order": 7,
+      "question_count": 20,
+      "actual_questions": 20
+    }
+  ],
+  "columns": [
+    {
+      "data_type": "text",
+      "table_name": "question_answers",
+      "column_name": "question_id",
+      "table_schema": "private",
+      "column_default": null
+    },
+    {
+      "data_type": "integer",
+      "table_name": "question_answers",
+      "column_name": "correct_option_index",
+      "table_schema": "private",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "question_answers",
+      "column_name": "explanation",
+      "table_schema": "private",
+      "column_default": "''::text"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "question_answers",
+      "column_name": "created_at",
+      "table_schema": "private",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "question_answers",
+      "column_name": "updated_at",
+      "table_schema": "private",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "text",
+      "table_name": "topics",
+      "column_name": "id",
+      "table_schema": "public",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "topics",
+      "column_name": "code",
+      "table_schema": "public",
+      "column_default": null
+    },
+    {
+      "data_type": "smallint",
+      "table_name": "topics",
+      "column_name": "semester",
+      "table_schema": "public",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "topics",
+      "column_name": "title",
+      "table_schema": "public",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "topics",
+      "column_name": "description",
+      "table_schema": "public",
+      "column_default": "''::text"
+    },
+    {
+      "data_type": "integer",
+      "table_name": "topics",
+      "column_name": "question_count",
+      "table_schema": "public",
+      "column_default": "0"
+    },
+    {
+      "data_type": "integer",
+      "table_name": "topics",
+      "column_name": "sort_order",
+      "table_schema": "public",
+      "column_default": "0"
+    },
+    {
+      "data_type": "boolean",
+      "table_name": "topics",
+      "column_name": "is_active",
+      "table_schema": "public",
+      "column_default": "true"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "topics",
+      "column_name": "created_at",
+      "table_schema": "public",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "topics",
+      "column_name": "updated_at",
+      "table_schema": "public",
+      "column_default": "now()"
+    }
+  ],
+  "baseline": {
+    "items": 270,
+    "attempts": 28,
+    "profiles": 10,
+    "questions": 140
+  },
+  "triggers": [
+    {
+      "trigger_name": "topics_set_updated_at",
+      "action_statement": "EXECUTE FUNCTION private.set_updated_at()",
+      "event_object_table": "topics",
+      "event_object_schema": "public"
+    },
+    {
+      "trigger_name": "questions_refresh_count_delete",
+      "action_statement": "EXECUTE FUNCTION private.refresh_topic_question_count()",
+      "event_object_table": "questions",
+      "event_object_schema": "public"
+    },
+    {
+      "trigger_name": "questions_refresh_count_insert",
+      "action_statement": "EXECUTE FUNCTION private.refresh_topic_question_count()",
+      "event_object_table": "questions",
+      "event_object_schema": "public"
+    },
+    {
+      "trigger_name": "questions_refresh_count_update",
+      "action_statement": "EXECUTE FUNCTION private.refresh_topic_question_count()",
+      "event_object_table": "questions",
+      "event_object_schema": "public"
+    },
+    {
+      "trigger_name": "questions_set_updated_at",
+      "action_statement": "EXECUTE FUNCTION private.set_updated_at()",
+      "event_object_table": "questions",
+      "event_object_schema": "public"
+    }
+  ]
+}

@@ -131,45 +131,55 @@ class _HomePageState extends ConsumerState<HomePage> {
         ],
       ),
       body: SafeArea(
-        child: switch (homeState.status) {
-          HomeStatus.initial || HomeStatus.loading => const HomeLoadingView(),
+        child: homeState.hasData
+            ? _dashboard(homeState)
+            : switch (homeState.status) {
+                HomeStatus.initial ||
+                HomeStatus.loading => const HomeLoadingView(),
 
-          HomeStatus.failure => HomeErrorView(
-            message:
-                homeState.errorMessage ??
-                'Dashboard tidak dapat '
-                    'dimuatkan.',
-            onRetry: _retryLoadingDashboard,
-          ),
+                HomeStatus.failure => HomeErrorView(
+                  message:
+                      homeState.errorMessage ??
+                      'Dashboard tidak dapat '
+                          'dimuatkan.',
+                  onRetry: _retryLoadingDashboard,
+                ),
 
-          HomeStatus.success =>
-            homeState.summary == null
-                ? HomeErrorView(
-                    message:
-                        'Maklumat dashboard '
-                        'tidak tersedia.',
-                    onRetry: _retryLoadingDashboard,
-                  )
-                : HomePageContent(
-                    summary: homeState.summary!,
-                    onRefresh: ref
-                        .read(homeLoadCoordinatorProvider)
-                        .refreshDashboard,
-                    onOpenTopics: () {
-                      context.goNamed(RouteNames.topics);
-                    },
-                    onStartQuiz: () {
-                      context.goNamed(RouteNames.quiz);
-                    },
-                    onOpenLeaderboard: () {
-                      context.goNamed(RouteNames.leaderboard);
-                    },
-                    onOpenMistakeBook: () {
-                      context.pushNamed(RouteNames.mistakeBook);
-                    },
-                  ),
-        },
+                HomeStatus.success =>
+                  homeState.summary == null
+                      ? HomeErrorView(
+                          message:
+                              'Maklumat dashboard '
+                              'tidak tersedia.',
+                          onRetry: _retryLoadingDashboard,
+                        )
+                      : _dashboard(homeState),
+              },
       ),
     );
   }
+
+  Widget _dashboard(HomeState homeState) => HomePageContent(
+    summary: homeState.summary!.withProfile(
+      ref.watch(userProgressControllerProvider).profileDetails,
+    ),
+    rankingStatus: homeState.rankingStatus,
+    refreshError: homeState.status == HomeStatus.failure
+        ? homeState.errorMessage
+        : null,
+    onRetry: _retryLoadingDashboard,
+    onRefresh: ref.read(homeLoadCoordinatorProvider).refreshDashboard,
+    onOpenTopics: () {
+      context.goNamed(RouteNames.topics);
+    },
+    onStartQuiz: () {
+      context.goNamed(RouteNames.quiz);
+    },
+    onOpenLeaderboard: () {
+      context.goNamed(RouteNames.leaderboard);
+    },
+    onOpenMistakeBook: () {
+      context.pushNamed(RouteNames.mistakeBook);
+    },
+  );
 }

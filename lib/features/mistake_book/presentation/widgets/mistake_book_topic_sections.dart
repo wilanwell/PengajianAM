@@ -111,11 +111,13 @@ class MistakeBookTopicOverviewCard extends StatelessWidget {
           const SizedBox(height: AppSpacing.md),
           Row(
             children: [
-              Text(
-                'Penguasaan',
-                style: textTheme.labelMedium?.copyWith(color: Colors.white70),
+              Expanded(
+                child: Text(
+                  'Penguasaan',
+                  style: textTheme.labelMedium?.copyWith(color: Colors.white70),
+                ),
               ),
-              const Spacer(),
+              const SizedBox(width: AppSpacing.sm),
               Text(
                 '${(detail.masteryProgress * 100).round()}%',
                 style: textTheme.labelLarge?.copyWith(

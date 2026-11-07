@@ -1,0 +1,179 @@
+{
+  "topics": [
+    {"id":"topic-s3-04","code":"S3-04","semester":3,"title":"Ekonomi dan Daya Saing Antarabangsa","description":"Perdagangan, pelaburan, rantaian bekalan dan daya saing Malaysia dalam hubungan ekonomi antarabangsa.","sortOrder":4},
+    {"id":"topic-s3-05","code":"S3-05","semester":3,"title":"Sosial, Budaya, Sains dan Teknologi","description":"Kerjasama pendidikan, pertukaran budaya, penyelidikan dan teknologi antara Malaysia dengan negara lain.","sortOrder":5},
+    {"id":"topic-s3-06","code":"S3-06","semester":3,"title":"Alam Sekitar dan Keselamatan Rentas Sempadan","description":"Kerjasama Malaysia menangani pencemaran rentas sempadan, perubahan iklim, bencana dan keselamatan pelayaran serta digital.","sortOrder":6}
+  ],
+  "questions": [
+    {
+      "id":"s3-04-q01","topicId":"topic-s3-04","questionText":"Apakah manfaat langsung pengurangan tarif melalui perjanjian perdagangan bebas kepada pengeksport Malaysia yang memenuhi syarat perjanjian?",
+      "options":["Pengurangan kos pengangkutan bagi setiap penghantaran","Pengurangan duti import di pasaran negara rakan","Penetapan harga jualan oleh kerajaan negara rakan","Pengecualian daripada pemeriksaan mutu produk"],
+      "correctOptionIndex":1,"explanation":"Tarif ialah duti terhadap barangan yang diimport. Konsesi tarif boleh mengurangkan duti di negara rakan bagi barangan yang layak; kos pengangkutan pula bergantung pada faktor logistik dan tidak semestinya turun.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["miti_fta"]
+    },
+    {
+      "id":"s3-04-q02","topicId":"topic-s3-04","questionText":"Yang manakah contoh pelaburan langsung asing ke Malaysia?",
+      "options":["Syarikat asing membina dan mengendalikan kilang di Malaysia","Syarikat asing membeli barangan siap daripada pengeksport Malaysia","Pelancong asing menukar wang untuk membayar penginapan","Pengimport Malaysia mendapatkan pinjaman perdagangan jangka pendek"],
+      "correctOptionIndex":0,"explanation":"Pembinaan dan pengendalian kilang menunjukkan penglibatan pelabur asing secara berterusan dalam kegiatan pengeluaran. Pembelian barangan siap ialah urus niaga perdagangan, bukan dengan sendirinya pelaburan langsung.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["mida_facilitation"]
+    },
+    {
+      "id":"s3-04-q03","topicId":"topic-s3-04","questionText":"Sebuah pengilang Malaysia menerima komponen daripada satu pembekal luar negara sahaja. Apakah langkah yang paling langsung mengurangkan risiko gangguan bekalan dari negara tersebut?",
+      "options":["Menumpukan promosi produk kepada pelanggan lama","Memanjangkan tempoh kredit kepada pembeli asing","Menyeragamkan pembungkusan untuk pasaran eksport","Melayakkan pembekal alternatif di beberapa lokasi"],
+      "correctOptionIndex":3,"explanation":"Pembekal alternatif mengurangkan pergantungan pada satu sumber apabila bekalan terganggu. Penyeragaman pembungkusan boleh membantu operasi, tetapi tidak menyediakan sumber komponen pengganti.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["mida_supply_resilience"]
+    },
+    {
+      "id":"s3-04-q04","topicId":"topic-s3-04","questionText":"Yang manakah membantu perusahaan Malaysia menembusi pasaran eksport secara berterusan?\n\nI Memenuhi piawaian produk negara pengimport\nII Mengkaji permintaan pengguna di pasaran sasaran\nIII Menganggap semua produk layak mendapat tarif keutamaan\nIV Meningkatkan kemahiran pengeluaran dan pengurusan mutu",
+      "options":["I dan III","II dan III","I, II dan IV","II, III dan IV"],
+      "correctOptionIndex":2,"explanation":"Piawaian, pengetahuan pasaran dan keupayaan pengeluaran menyokong daya saing eksport. Pernyataan III tidak tepat kerana kelayakan tarif bergantung pada produk serta syarat perjanjian, termasuk peraturan asal.","difficulty":"medium","shuffleOptions":false,"sourceKeys":["miti_fta","matrade_fta"]
+    },
+    {
+      "id":"s3-04-q05","topicId":"topic-s3-04","questionText":"Produk makanan Malaysia menikmati konsesi tarif di negara rakan tetapi ditolak kerana tidak memenuhi syarat keselamatan makanan negara itu. Apakah kesimpulan yang tepat?",
+      "options":["Konsesi tarif hanya terpakai kepada perdagangan perkhidmatan","Akses tarif tidak menggantikan pematuhan syarat produk","Peraturan asal menentukan keselamatan makanan eksport","Persetujuan perdagangan menetapkan satu piawaian makanan dunia"],
+      "correctOptionIndex":1,"explanation":"Pengurangan tarif dan syarat keselamatan produk ialah dua perkara berbeza. Pengeksport tetap perlu mematuhi keperluan negara pengimport; peraturan asal menentukan asal barangan, bukan mutu keselamatan makanan.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["miti_fta"]
+    },
+    {
+      "id":"s3-04-q06","topicId":"topic-s3-04","questionText":"Malaysia mahu manfaat pelaburan teknologi asing turut dinikmati oleh perusahaan tempatan. Langkah manakah paling sesuai?",
+      "options":["Mengutamakan majlis promosi pelaburan di ibu negara","Mengehadkan penilaian projek kepada jumlah modal diumumkan","Menyerahkan semua latihan pekerja kepada pembekal luar","Menghubungkan pelabur dengan vendor tempatan dan latihan teknikal"],
+      "correctOptionIndex":3,"explanation":"Hubungan vendor dan latihan membantu firma tempatan memperoleh kemahiran, memenuhi kehendak pembeli serta menyertai rantaian bekalan. Jumlah modal diumumkan sahaja tidak menunjukkan sejauh mana limpahan pengetahuan berlaku.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["mida_facilitation","bnm_linkages"]
+    },
+    {
+      "id":"s3-04-q07","topicId":"topic-s3-04","questionText":"Pengeluar Malaysia kehilangan pesanan asing kerana kadar kecacatan produknya lebih tinggi daripada pesaing. Apakah tindak balas yang paling menepati punca masalah?",
+      "options":["Bekerjasama dengan rakan teknologi untuk memperbaik proses dan kemahiran","Menambah ruang pameran produk di negara pelanggan sedia ada","Memanjangkan tempoh bayaran tanpa mengubah proses pengeluaran","Meluaskan senarai negara sasaran menggunakan produk yang sama"],
+      "correctOptionIndex":0,"explanation":"Punca kehilangan pesanan ialah mutu pengeluaran. Kerjasama teknologi dan peningkatan kemahiran menangani kadar kecacatan; promosi tambahan mungkin menambah pertanyaan tetapi tidak membaiki kelemahan produk.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["mida_facilitation"]
+    },
+    {
+      "id":"s3-04-q08","topicId":"topic-s3-04","questionText":"Malaysia menilai limpahan sebenar projek pelaburan asing selepas kilangnya mula beroperasi. Yang manakah petunjuk paling relevan?\n\nI Peningkatan pembelian daripada vendor tempatan yang memenuhi piawaian\nII Pertambahan pekerja tempatan yang menguasai kemahiran teknikal baharu\nIII Pertambahan liputan media semasa majlis pelancaran\nIV Peningkatan jumlah jemputan kepada majlis promosi projek",
+      "options":["I dan III","II dan IV","I dan II","III dan IV"],
+      "correctOptionIndex":2,"explanation":"Pembelian tempatan dan penguasaan kemahiran menunjukkan hubungan ekonomi serta pemindahan keupayaan yang telah berlaku. Liputan media dan jemputan promosi mengukur publisiti, bukannya limpahan operasi kepada ekonomi tempatan.","difficulty":"hard","shuffleOptions":false,"sourceKeys":["bnm_linkages","mida_facilitation"]
+    },
+    {
+      "id":"s3-04-q09","topicId":"topic-s3-04","questionText":"Tarif antara Malaysia dengan negara rakan sudah rendah, tetapi penghantaran eksport masih lewat kerana maklumat dokumen tidak seragam. Kerjasama manakah paling tepat menyelesaikan masalah itu?",
+      "options":["Rundingan untuk mengurangkan lagi tarif semua produk","Penyelarasan prosedur kastam dan pertukaran dokumen perdagangan","Kempen meningkatkan penggunaan barangan import oleh pengguna","Penyelarasan harga runcit antara pasar raya kedua-dua negara"],
+      "correctOptionIndex":1,"explanation":"Masalah berpunca daripada urusan dokumen dan pelepasan barangan, maka pemudahan perdagangan melalui prosedur kastam yang selaras lebih tepat. Pengurangan tarif tambahan tidak menyelesaikan ketidakseragaman dokumen.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["miti_fta","matrade_fta"]
+    },
+    {
+      "id":"s3-04-q10","topicId":"topic-s3-04","questionText":"Sebuah syarikat membawa masuk barangan siap dari negara bukan rakan FTA, menukar label di Malaysia lalu mengeksportnya ke negara rakan. Mengapakah syarikat itu tidak boleh menganggap barangan tersebut terus layak mendapat tarif keutamaan?",
+      "options":["Kelayakan tertakluk kepada peraturan asal, bukan lokasi penghantaran semata-mata","Keutamaan tarif hanya boleh dipohon oleh syarikat milik kerajaan","Syarat asal ditentukan melalui mata wang yang digunakan dalam invois","Penggunaan pelabuhan Malaysia menjadikan tarif barangan lebih tinggi"],
+      "correctOptionIndex":0,"explanation":"Peraturan asal menilai asal atau tahap pemprosesan yang memenuhi syarat perjanjian. Pertukaran label dan penghantaran melalui Malaysia tidak dengan sendirinya membuktikan asal Malaysia; mata wang invois juga bukan penentu asal barangan.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["customs_roo","miti_fta"]
+    },
+    {
+      "id":"s3-05-q01","topicId":"topic-s3-05","questionText":"Apakah manfaat utama program mobiliti pelajar antara universiti Malaysia dengan universiti luar negara?",
+      "options":["Menyamakan bahasa pengantar setiap universiti peserta","Menjadikan setiap kelayakan akademik diiktiraf secara automatik","Meluaskan pengalaman akademik dan kefahaman antara budaya","Menggantikan penilaian kursus dengan penyertaan aktiviti sosial"],
+      "correctOptionIndex":2,"explanation":"Mobiliti memberi pendedahan kepada pembelajaran dan masyarakat yang berbeza. Penyertaan dalam mobiliti tidak dengan sendirinya menghasilkan pengiktirafan automatik bagi setiap kelayakan akademik.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["mohe_internationalisation","unesco_dialogue"]
+    },
+    {
+      "id":"s3-05-q02","topicId":"topic-s3-05","questionText":"Malaysia menganjurkan pertukaran belia dengan negara jiran untuk mengurangkan salah faham budaya. Aktiviti manakah paling menepati tujuan itu?",
+      "options":["Pertandingan menghafal jadual penerbangan antara kedua-dua negara","Pameran produk tanpa interaksi antara peserta kedua-dua negara","Taklimat sepihak tentang kelebihan satu budaya berbanding budaya lain","Dialog dua hala tentang amalan budaya dengan sikap saling menghormati"],
+      "correctOptionIndex":3,"explanation":"Dialog membolehkan peserta mendengar, bertanya dan memahami perspektif budaya lain. Pameran tanpa interaksi boleh memberi maklumat, tetapi kurang menepati tujuan memahami salah faham melalui pertukaran pandangan.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["unesco_dialogue"]
+    },
+    {
+      "id":"s3-05-q03","topicId":"topic-s3-05","questionText":"Apakah kelebihan penyelidikan bersama antara institusi Malaysia dengan institusi asing?",
+      "options":["Keperluan semakan mutu digantikan dengan reputasi rakan asing","Kepakaran dan kemudahan yang saling melengkapi dapat digabungkan","Hasil penyelidikan boleh digunakan tanpa persetujuan pemiliknya","Semua keputusan projek ditentukan oleh negara pembiaya terbesar"],
+      "correctOptionIndex":1,"explanation":"Penyelidikan bersama dapat memanfaatkan kemahiran dan sumber berbeza untuk tujuan yang dipersetujui. Reputasi rakan tidak menggantikan kaedah saintifik atau semakan mutu, dan hak terhadap hasil tetap perlu diurus.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["unesco_open_science","wipo_agreements"]
+    },
+    {
+      "id":"s3-05-q04","topicId":"topic-s3-05","questionText":"Yang manakah wajar dipersetujui oleh universiti Malaysia dan rakan asing sebelum memulakan penyelidikan bersama?\n\nI Pembahagian tugas dan sumbangan penyelidik\nII Hak penggunaan serta pemilikan hasil penyelidikan\nIII Penggunaan bebas hasil projek oleh pihak luar tanpa syarat\nIV Hak rakan pembiaya mengubah data untuk meningkatkan prestasi projek",
+      "options":["I dan II","I dan III","II dan IV","III dan IV"],
+      "correctOptionIndex":0,"explanation":"Tanggungjawab dan hak terhadap hasil perlu jelas supaya kerjasama dapat dilaksanakan secara adil. Pembiayaan tidak memberi hak untuk mengubah data; akses pihak luar juga bergantung pada lesen dan persetujuan yang berkenaan.","difficulty":"medium","shuffleOptions":false,"sourceKeys":["wipo_agreements","unesco_researchers"]
+    },
+    {
+      "id":"s3-05-q05","topicId":"topic-s3-05","questionText":"Malaysia mahu meningkatkan daya tarikan sebagai destinasi pendidikan antarabangsa. Langkah manakah paling seimbang antara tarikan pelajar dengan mutu pengalaman pembelajaran?",
+      "options":["Mengurangkan masa kuliah supaya lawatan pelancongan dapat ditambah","Menilai kejayaan berdasarkan bilangan iklan universiti di luar negara","Mengukuhkan mutu program serta sokongan akademik dan kebajikan pelajar","Menyamakan semua program dengan kursus universiti rakan di luar negara"],
+      "correctOptionIndex":2,"explanation":"Mutu program dan sokongan kepada pelajar membantu pembelajaran serta reputasi jangka panjang. Bilangan iklan hanya menunjukkan usaha promosi, bukannya mutu pengalaman pendidikan yang diterima pelajar antarabangsa.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["mohe_internationalisation"]
+    },
+    {
+      "id":"s3-05-q06","topicId":"topic-s3-05","questionText":"Malaysia dan sebuah negara rakan membangunkan platform pembelajaran bersama. Sebahagian peserta luar bandar sukar menggunakannya kerana capaian internet dan kemahiran digital terhad. Apakah keutamaan kerjasama susulan?",
+      "options":["Menambah ciri video beresolusi tinggi sebagai syarat penyertaan","Memperluas capaian dan latihan penggunaan yang sesuai dengan peserta","Memindahkan semua sesi kepada waktu pejabat negara rakan","Mengukur kejayaan melalui bilangan akaun yang diwujudkan sahaja"],
+      "correctOptionIndex":1,"explanation":"Capaian dan kemahiran ialah halangan yang dikenal pasti, maka kedua-duanya perlu ditangani. Penambahan ciri video berat boleh memburukkan kesukaran capaian walaupun platform kelihatan lebih canggih.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["unesco_open_science"]
+    },
+    {
+      "id":"s3-05-q07","topicId":"topic-s3-05","questionText":"Malaysia bekerjasama dengan institusi asing untuk mendigitalkan pengetahuan budaya komuniti tempatan. Apakah pendekatan paling wajar?",
+      "options":["Menyerahkan penentuan makna budaya sepenuhnya kepada penyelidik luar","Mengutamakan jumlah bahan dimuat naik berbanding ketepatan maklumat","Menganggap akses awam membatalkan semua kepentingan komuniti asal","Melibatkan komuniti dalam persetujuan, tafsiran dan aturan penggunaan bahan"],
+      "correctOptionIndex":3,"explanation":"Penglibatan komuniti membantu ketepatan tafsiran dan menghormati kepentingan pemegang pengetahuan. Akses awam tidak bermakna hak atau kepentingan komuniti terhadap pengetahuan mereka tidak lagi perlu dipertimbangkan.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["unesco_researchers","unesco_culture_education"]
+    },
+    {
+      "id":"s3-05-q08","topicId":"topic-s3-05","questionText":"Penyelidik Malaysia dan rakan antarabangsa mahu mengamalkan sains terbuka secara bertanggungjawab. Yang manakah selaras dengan tujuan tersebut?\n\nI Menyediakan data yang sesuai dikongsi dengan dokumentasi yang jelas\nII Menentukan lesen dan syarat penggunaan hasil\nIII Membuka maklumat peribadi peserta tanpa menilai hak mereka\nIV Mengiktiraf sumbangan penyelidik dan sumber pengetahuan",
+      "options":["I, II dan IV","I dan III","II dan III","II, III dan IV"],
+      "correctOptionIndex":0,"explanation":"Sains terbuka menyokong akses dan penggunaan semula pengetahuan dengan menghormati hak yang berkaitan. Pernyataan III tidak memenuhi syarat itu; keterbukaan tidak menghapuskan tanggungjawab terhadap maklumat peribadi peserta.","difficulty":"hard","shuffleOptions":false,"sourceKeys":["unesco_open_science","unesco_researchers"]
+    },
+    {
+      "id":"s3-05-q09","topicId":"topic-s3-05","questionText":"Dalam projek Malaysia dengan negara rakan, syarikat tempatan menerima mesin baharu tetapi masih bergantung pada pakar luar untuk setiap pelarasan. Apakah bukti paling kuat bahawa pemindahan pengetahuan benar-benar berlaku selepas latihan susulan?",
+      "options":["Nilai pembelian mesin meningkat berbanding tahun sebelumnya","Bilangan gambar mesin dalam laporan projek bertambah","Jurutera tempatan dapat menyesuaikan proses dan menyelesaikan masalah teknikal","Majlis penyerahan mesin mendapat liputan media antarabangsa"],
+      "correctOptionIndex":2,"explanation":"Keupayaan jurutera menggunakan dan menyesuaikan pengetahuan menunjukkan pembinaan kapasiti tempatan. Pemilikan mesin atau peningkatan nilai pembelian sahaja membuktikan pemindahan peralatan, bukan semestinya penguasaan pengetahuan.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["wipo_agreements","mida_facilitation"]
+    },
+    {
+      "id":"s3-05-q10","topicId":"topic-s3-05","questionText":"Malaysia menilai program pertukaran budaya dengan negara rakan. Penilaian manakah paling sesuai untuk menguji sama ada program itu meningkatkan kefahaman antara peserta?",
+      "options":["Mengira jumlah cenderamata yang diedarkan semasa program","Membandingkan bilangan poster promosi dengan program terdahulu","Merekod kapasiti dewan serta jumlah acara yang dijadualkan","Menilai perubahan kefahaman budaya sebelum dan selepas interaksi"],
+      "correctOptionIndex":3,"explanation":"Perubahan kefahaman mengukur hasil yang sepadan dengan objektif pertukaran budaya. Jumlah acara, poster atau cenderamata mengukur aktiviti dan sumber, tetapi tidak menunjukkan sama ada persepsi peserta benar-benar berubah.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["unesco_dialogue_framework"]
+    },
+    {
+      "id":"s3-06-q01","topicId":"topic-s3-06","questionText":"Mengapakah Malaysia perlu bekerjasama dengan negara jiran untuk menangani jerebu rentas sempadan?",
+      "options":["Punca pencemaran dan kesannya boleh melibatkan negara yang berbeza","Pencemaran udara hanya boleh diukur melalui badan antarabangsa","Undang-undang alam sekitar negara tidak lagi relevan apabila jerebu berlaku","Setiap negara mengalami paras pencemaran yang sama pada setiap masa"],
+      "correctOptionIndex":0,"explanation":"Udara membawa bahan pencemar melintasi sempadan, maka tindakan terhadap punca dan kesan memerlukan penyelarasan. Kerjasama tidak menggantikan undang-undang negara; pelaksanaannya tetap penting untuk mengawal punca pencemaran.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["asean_haze"]
+    },
+    {
+      "id":"s3-06-q02","topicId":"topic-s3-06","questionText":"Yang manakah contoh langkah adaptasi perubahan iklim melalui kerjasama Malaysia dengan negara lain?",
+      "options":["Pemasangan peralatan untuk mengurangkan pelepasan gas rumah hijau kilang","Pembangunan sistem amaran banjir untuk menghadapi perubahan corak hujan","Penggantian bahan api berkarbon tinggi dalam pengangkutan antarabangsa","Perkongsian teknologi untuk meningkatkan penyerapan karbon oleh hutan"],
+      "correctOptionIndex":1,"explanation":"Adaptasi mengurangkan kerentanan terhadap kesan perubahan iklim, seperti risiko banjir. Pengurangan pelepasan dan peningkatan penyerapan karbon pula terutama tergolong sebagai mitigasi.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["unfccc_paris"]
+    },
+    {
+      "id":"s3-06-q03","topicId":"topic-s3-06","questionText":"Apakah tujuan kerjasama Malaysia dengan negara pantai serta pengguna Selat Melaka dan Singapura dalam penyelenggaraan alat bantuan pelayaran?",
+      "options":["Menentukan harga seragam bagi semua barangan yang melalui selat","Memindahkan kuasa pentadbiran pelabuhan kepada negara pengguna","Meningkatkan keselamatan navigasi dan melindungi persekitaran marin","Menggantikan keperluan latihan pengendalian kapal dagang"],
+      "correctOptionIndex":2,"explanation":"Alat bantuan pelayaran menyokong pergerakan kapal yang selamat dan mengurangkan risiko kejadian yang menjejaskan alam sekitar. Kerjasama tersebut tidak bermaksud negara pengguna mengambil alih pentadbiran pelabuhan.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["imo_straits"]
+    },
+    {
+      "id":"s3-06-q04","topicId":"topic-s3-06","questionText":"Yang manakah langkah kerjasama serantau yang membantu Malaysia menangani jerebu secara berkesan?\n\nI Perkongsian data pemantauan titik panas\nII Penyelarasan usaha mencegah dan mengawal punca pencemaran\nIII Penangguhan pertukaran maklumat sehingga semua negara terjejas\nIV Pembangunan keupayaan teknikal untuk pengurusan kawasan berisiko",
+      "options":["I dan III","II dan III","II, III dan IV","I, II dan IV"],
+      "correctOptionIndex":3,"explanation":"Pemantauan, pencegahan dan keupayaan teknikal membolehkan tindakan lebih awal serta terselaras. Menunggu semua negara terjejas melambatkan pengurusan masalah dan tidak menyokong pencegahan.","difficulty":"medium","shuffleOptions":false,"sourceKeys":["asean_haze"]
+    },
+    {
+      "id":"s3-06-q05","topicId":"topic-s3-06","questionText":"Malaysia menawarkan bantuan teknikal selepas bencana di sebuah negara ASEAN. Bagaimanakah bantuan itu patut diselaraskan?",
+      "options":["Mengikut keperluan, persetujuan dan penyelarasan negara penerima","Berdasarkan keutamaan liputan media yang ditentukan negara pembantu","Melalui pengambilalihan urusan pentadbiran daerah yang terjejas","Mengikut jadual negara pembantu tanpa penilaian keperluan setempat"],
+      "correctOptionIndex":0,"explanation":"Bantuan perlu menepati keperluan serta menghormati peranan dan kedaulatan negara penerima. Keupayaan negara pembantu penting, tetapi tidak menggantikan persetujuan dan penyelarasan pihak yang terjejas.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["asean_disaster_cooperation"]
+    },
+    {
+      "id":"s3-06-q06","topicId":"topic-s3-06","questionText":"Satu penipuan dalam talian melibatkan mangsa di Malaysia dan infrastruktur digital di luar negara. Mengapakah penyelarasan pasukan tindak balas insiden antara negara diperlukan?",
+      "options":["Supaya laporan kepada pihak tempatan tidak lagi diperlukan","Supaya semua maklumat peribadi mangsa boleh diterbitkan segera","Supaya petunjuk teknikal dapat dikongsi dan tindakan berkaitan diselaraskan","Supaya bidang kuasa negara asing berpindah kepada pasukan Malaysia"],
+      "correctOptionIndex":2,"explanation":"Insiden digital boleh melibatkan sistem di beberapa negara. Pertukaran petunjuk teknikal dan penyelarasan membantu tindak balas, tetapi tidak memindahkan bidang kuasa atau menghapuskan kewajipan melindungi maklumat mangsa.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["jpcert_cooperation"]
+    },
+    {
+      "id":"s3-06-q07","topicId":"topic-s3-06","questionText":"Malaysia dan negara rakan membiayai sistem ramalan cuaca bersama. Manfaat manakah paling langsung kepada kesiapsiagaan bencana?",
+      "options":["Penghapusan keperluan pemantauan oleh agensi kebangsaan","Amaran lebih awal melalui gabungan data dan kepakaran","Penyamaan keadaan cuaca antara semua negara peserta","Pemindahan tugas pengurusan bencana kepada syarikat penerbangan"],
+      "correctOptionIndex":1,"explanation":"Gabungan maklumat dan kepakaran boleh membantu mengesan risiko serta mengeluarkan amaran awal. Sistem bersama menyokong, bukannya menghapuskan, peranan agensi kebangsaan dalam pemantauan dan tindak balas.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["asean_disaster_cooperation","unfccc_paris"]
+    },
+    {
+      "id":"s3-06-q08","topicId":"topic-s3-06","questionText":"Malaysia mahu menilai keberkesanan kerjasama antarabangsa dalam pengurusan bencana. Yang manakah petunjuk hasil paling sesuai?\n\nI Amaran sampai kepada komuniti berisiko sebelum kejadian\nII Bantuan dipadankan dengan keperluan yang disahkan negara penerima\nIII Lebih banyak logo penaja dicetak pada bahan promosi\nIV Lebih banyak ucapan disampaikan tanpa perubahan prosedur",
+      "options":["I dan III","II dan IV","III dan IV","I dan II"],
+      "correctOptionIndex":3,"explanation":"Amaran yang berguna dan bantuan yang menepati keperluan menunjukkan hasil operasi. Bahan promosi dan ucapan boleh merekod aktiviti, tetapi tidak membuktikan kesiapsiagaan atau penyampaian bantuan bertambah baik.","difficulty":"hard","shuffleOptions":false,"sourceKeys":["asean_disaster_cooperation"]
+    },
+    {
+      "id":"s3-06-q09","topicId":"topic-s3-06","questionText":"Negara pengguna menawarkan dana penyelenggaraan alat bantuan pelayaran di Selat Melaka. Malaysia mahu kerjasama itu berjalan tanpa menjejaskan hak negara pantai. Aturan manakah paling sesuai?",
+      "options":["Sumbangan dan projek dipersetujui melalui mekanisme kerjasama dengan tanggungjawab utama negara pantai","Pemberi dana menentukan undang-undang pelayaran kebangsaan sebagai syarat sumbangannya","Negara pantai menghentikan pemantauan kerana penyelenggaraan telah dibiayai pihak luar","Pemilikan wilayah perairan ditentukan mengikut nisbah dana yang disumbangkan"],
+      "correctOptionIndex":0,"explanation":"Mekanisme kerjasama membolehkan negara pengguna menyumbang sambil menghormati kedaulatan serta tanggungjawab utama negara pantai. Sumbangan kewangan tidak memberikan kuasa menentukan wilayah atau mengambil alih undang-undang kebangsaan.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["imo_straits"]
+    },
+    {
+      "id":"s3-06-q10","topicId":"topic-s3-06","questionText":"Malaysia dan rakan antarabangsa menjalankan dua projek: latihan komuniti menghadapi banjir serta teknologi pengeluaran rendah pelepasan. Apakah tafsiran yang paling tepat?",
+      "options":["Kedua-duanya adaptasi kerana melibatkan latihan dan teknologi","Projek pertama menyokong adaptasi dan projek kedua menyokong mitigasi","Projek pertama menyokong mitigasi dan projek kedua menyokong adaptasi","Kedua-duanya mitigasi kerana dijalankan melalui kerjasama antarabangsa"],
+      "correctOptionIndex":1,"explanation":"Latihan menghadapi banjir meningkatkan keupayaan menghadapi kesan iklim, iaitu adaptasi. Pengeluaran rendah pelepasan mengurangkan sumbangan kepada perubahan iklim, iaitu mitigasi; sifat antarabangsa projek tidak mengubah perbezaan fungsi itu.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["unfccc_paris"]
+    }
+  ],
+  "sources": {
+    "miti_fta":"https://www.miti.gov.my/index.php/pages/view/2178",
+    "matrade_fta":"https://www.matrade.gov.my/documents/ebook/fta-2023-eng/",
+    "customs_roo":"https://www.customs.gov.my/en/business/facilitation/rules-of-origin-roo/faq-rules-of-origin?highlight=WyJhZG1pbiJd",
+    "mida_facilitation":"https://www.mida.gov.my/invest-in-malaysia/business-facilitation/",
+    "mida_supply_resilience":"https://www.mida.gov.my/forms-and-guidelines/",
+    "bnm_linkages":"https://www.bnm.gov.my/publications/emr2024/box4",
+    "mohe_internationalisation":"https://jpt.mohe.gov.my/index.php/en/22-e-services/324-internationalisation-of-higher-education",
+    "unesco_dialogue":"https://www.unesco.org/interculturaldialogue/en/what-intercultural-dialogue",
+    "unesco_dialogue_framework":"https://www.unesco.org/en/articles/measuring-intercultural-dialogue-conceptual-and-technical-framework",
+    "unesco_culture_education":"https://www.unesco.org/en/culture-education?hub=70235",
+    "unesco_open_science":"https://www.unesco.org/en/open-science",
+    "unesco_researchers":"https://www.unesco.org/en/legal-affairs/recommendation-science-and-scientific-researchers?hub=66535",
+    "wipo_agreements":"https://www.wipo.int/en/web/technology-transfer/agreements",
+    "asean_haze":"https://www.asean.org/wp-content/uploads/2021/01/ASEANAgreementonTransboundaryHazePollution-1.pdf",
+    "asean_disaster_cooperation":"https://asean.org/wp-content/uploads/2017/04/59.-December-2016-East-Asia-Summit-Document-Series-2005-2016.pdf",
+    "unfccc_paris":"https://unfccc.int/most-requested/key-aspects-of-the-paris-agreement",
+    "imo_straits":"https://www.imo.org/en/mediacentre/hottopics/pages/faq-safety-of-straits-used-for-international-navigation-.aspx",
+    "jpcert_cooperation":"https://www.jpcert.or.jp/english/ir/"
+  }
+}

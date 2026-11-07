@@ -19,6 +19,9 @@ void main() {
         resetTopicAnalytics: () {
           calls.add('resetTopicAnalytics');
         },
+        resetMistakeBook: () {
+          calls.add('resetMistakeBook');
+        },
         resetQuizSetup: () {
           calls.add('resetQuizSetup');
         },
@@ -55,6 +58,7 @@ void main() {
         'discardQuizDraft',
         'resetQuizHistory',
         'resetTopicAnalytics',
+        'resetMistakeBook',
         'resetQuizSetup',
         'resetHome',
         'resetProfile',
@@ -74,6 +78,7 @@ void main() {
         discardQuizDraft: () async {},
         resetQuizHistory: () {},
         resetTopicAnalytics: () {},
+        resetMistakeBook: () {},
         resetQuizSetup: () {},
         resetHome: () {},
         resetProfile: () {},
@@ -123,6 +128,9 @@ void main() {
         },
         resetTopicAnalytics: () {
           calls.add('resetTopicAnalytics');
+        },
+        resetMistakeBook: () {
+          calls.add('resetMistakeBook');
         },
         resetQuizSetup: () {
           calls.add('resetQuizSetup');

@@ -57,18 +57,18 @@ void main() {
       expect(calls, ['readHomeStatus']);
     });
 
-    test('synchronization reset dan memuatkan semula dashboard', () async {
-      final calls = <String>[];
+    test(
+      'synchronization refreshes without resetting visible dashboard',
+      () async {
+        final calls = <String>[];
 
-      final coordinator = _createCoordinator(
-        calls: calls,
-        homeStatus: HomeStatus.success,
-      );
+        final coordinator = _createCoordinator(calls: calls);
 
-      await coordinator.synchronizeAfterProgressChange(isLoggingOut: false);
+        await coordinator.synchronizeAfterProgressChange(isLoggingOut: false);
 
-      expect(calls, ['readHomeStatus', 'resetHome', 'loadDashboard:false']);
-    });
+        expect(calls, ['readHomeStatus', 'loadDashboard:true']);
+      },
+    );
 
     test('reload selepas invalidation diabaikan ketika log keluar', () async {
       final calls = <String>[];
@@ -88,10 +88,7 @@ void main() {
       () async {
         final calls = <String>[];
 
-        final coordinator = _createCoordinator(
-          calls: calls,
-          homeStatus: HomeStatus.success,
-        );
+        final coordinator = _createCoordinator(calls: calls);
 
         await coordinator.ensureLoadedAfterInvalidation(isLoggingOut: false);
 
@@ -126,9 +123,6 @@ HomeLoadCoordinator _createCoordinator({
       calls.add('readHomeStatus');
 
       return homeStatus;
-    },
-    resetHome: () {
-      calls.add('resetHome');
     },
   );
 }

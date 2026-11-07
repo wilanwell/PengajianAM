@@ -6,6 +6,8 @@ class LeaderboardEntry {
     required this.xp,
     this.previousRank,
     this.isCurrentUser = false,
+    this.avatarId = 'initials',
+    this.photoPath,
   }) : assert(rank > 0),
        assert(xp >= 0),
        assert(previousRank == null || previousRank > 0);
@@ -16,6 +18,8 @@ class LeaderboardEntry {
   final int xp;
   final int? previousRank;
   final bool isCurrentUser;
+  final String avatarId;
+  final String? photoPath;
 
   String get initials {
     final words = nickname

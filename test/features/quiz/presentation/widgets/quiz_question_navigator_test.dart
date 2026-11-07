@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:pengajian_am_stpm_objektif/features/quiz/domain/entities/quiz_mode.dart';
 import 'package:pengajian_am_stpm_objektif/features/quiz/domain/entities/quiz_session_question.dart';
 import 'package:pengajian_am_stpm_objektif/features/quiz/presentation/controllers/quiz_session_state.dart';
 import 'package:pengajian_am_stpm_objektif/features/quiz/presentation/widgets/quiz_question_navigator.dart';
@@ -35,7 +34,6 @@ void main() {
       status: QuizSessionStatus.ready,
       sessionId: '00000000-0000-0000-0000-000000000001',
       topicId: 'topic-1',
-      mode: QuizMode.practice,
       requestedQuestionCount: 3,
       questions: questions,
       currentQuestionIndex: 1,

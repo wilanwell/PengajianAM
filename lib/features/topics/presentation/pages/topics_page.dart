@@ -82,6 +82,7 @@ class _TopicsPageState extends ConsumerState<TopicsPage> {
             searchController: _searchController,
             onSearchChanged: queryCoordinator.updateSearch,
             onClearSearch: _clearSearch,
+            onSemesterSelected: queryCoordinator.selectSemester,
             onFilterSelected: queryCoordinator.selectFilter,
             onRefresh: ref.read(topicsLoadCoordinatorProvider).refreshTopics,
             onTopicSelected: _openTopic,

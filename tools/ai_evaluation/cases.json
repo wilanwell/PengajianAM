@@ -1,0 +1,122 @@
+[
+  {
+    "id": "abk-eval-01",
+    "questionId": "s2-01-q007",
+    "selectedAnswer": "Graf bar kompaun",
+    "reviewFocus": "Satu siri bagi kategori diskret; jangan menganggap beberapa kategori sebagai beberapa siri."
+  },
+  {
+    "id": "abk-eval-02",
+    "questionId": "s2-01-q025",
+    "selectedAnswer": "Carta pai berbanding",
+    "reviewFocus": "Kadar negeri mempunyai penyebut berasingan; bukan komposisi satu keseluruhan."
+  },
+  {
+    "id": "abk-eval-03",
+    "questionId": "s2-01-q002",
+    "selectedAnswer": "Graf garis kompaun",
+    "reviewFocus": "Bezakan siri berasingan dengan bahagian yang membina jumlah."
+  },
+  {
+    "id": "abk-eval-04",
+    "questionId": "s2-01-q091",
+    "selectedAnswer": "Graf bar kompaun",
+    "reviewFocus": "Jumlah dan pecahan RM juta; kekalkan nilai mutlak."
+  },
+  {
+    "id": "abk-eval-05",
+    "questionId": "s2-01-q010",
+    "selectedAnswer": "Graf gabungan bar komponen dan garis",
+    "reviewFocus": "Bar dibandingkan berasingan dan ukuran kedua berlainan unit."
+  },
+  {
+    "id": "abk-eval-06",
+    "questionId": "s2-01-q077",
+    "selectedAnswer": "Graf bar mudah (tunggal)",
+    "reviewFocus": "Dua mod penghantaran dan kos seunit; satu bar sahaja tidak mencukupi."
+  },
+  {
+    "id": "abk-eval-07",
+    "questionId": "s2-01-q001",
+    "selectedAnswer": "Graf bar piramid kompaun",
+    "reviewFocus": "Dua kumpulan berpasangan dengan jumlah serta pecahan."
+  },
+  {
+    "id": "abk-eval-08",
+    "questionId": "s2-01-q018",
+    "selectedAnswer": "Graf bar piramid komponen",
+    "reviewFocus": "Siri kursus dibandingkan berasingan, bukan ditindankan."
+  },
+  {
+    "id": "abk-eval-09",
+    "questionId": "s2-01-q013",
+    "selectedAnswer": "Graf bar piramid komponen",
+    "reviewFocus": "Kelas umur berurutan sama lebar; bezakan kategori diskret."
+  },
+  {
+    "id": "abk-eval-10",
+    "questionId": "s2-01-q031",
+    "selectedAnswer": "Graf bar piramid komponen",
+    "reviewFocus": "Petunjuk selang umur, bukan perkataan jantina sahaja."
+  },
+  {
+    "id": "abk-eval-11",
+    "questionId": "s2-01-q004",
+    "selectedAnswer": "Graf bar kompaun",
+    "reviewFocus": "Perubahan positif/negatif memerlukan aras sifar yang bermakna."
+  },
+  {
+    "id": "abk-eval-12",
+    "questionId": "s2-01-q034",
+    "selectedAnswer": "Graf garis kompaun",
+    "reviewFocus": "Siri masa melintasi sifar; bukan garis kompaun kadar biasa."
+  },
+  {
+    "id": "abk-eval-13",
+    "questionId": "s2-01-q003",
+    "selectedAnswer": "Carta pai bertingkat (tong/silinder)",
+    "reviewFocus": "Dua keseluruhan berbeza masa, bukan dua pengelasan keseluruhan sama."
+  },
+  {
+    "id": "abk-eval-14",
+    "questionId": "s2-01-q014",
+    "selectedAnswer": "Carta pai berbanding",
+    "reviewFocus": "Dua pengelasan terhadap populasi dan masa yang sama."
+  },
+  {
+    "id": "abk-eval-15",
+    "questionId": "s2-01-q005",
+    "selectedAnswer": "Graf bar kompaun",
+    "reviewFocus": "Setiap bahagian melengkapi jumlah keseluruhan."
+  },
+  {
+    "id": "abk-eval-16",
+    "questionId": "s2-01-q011",
+    "selectedAnswer": "Graf gabungan bar kompaun dan garis",
+    "reviewFocus": "Bar mengekalkan jumlah serta bahagian; ukuran kedua berbeza unit."
+  },
+  {
+    "id": "abk-eval-17",
+    "questionId": "s2-01-q009",
+    "selectedAnswer": "Graf bar piramid komponen",
+    "reviewFocus": "Perbandingan berasingan bagi dua kumpulan pada siri kategori/tempoh."
+  },
+  {
+    "id": "abk-eval-18",
+    "questionId": "s2-01-q041",
+    "selectedAnswer": "Graf bar piramid komponen",
+    "reviewFocus": "Bezakan selang umur daripada pecahan kategori biasa."
+  },
+  {
+    "id": "abk-eval-19",
+    "questionId": "s2-01-q022",
+    "selectedAnswer": "Graf bar komponen",
+    "reviewFocus": "Perubahan bertanda tidak boleh ditambah sebagai komposisi positif."
+  },
+  {
+    "id": "abk-eval-20",
+    "questionId": "s2-01-q019",
+    "selectedAnswer": "Carta pai berbanding",
+    "reviewFocus": "Satu keseluruhan lengkap bagi satu masa, bukannya dua keseluruhan."
+  }
+]

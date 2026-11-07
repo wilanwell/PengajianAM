@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
-Future<bool> showLogoutConfirmationDialog(BuildContext context) async {
+Future<bool> showLogoutConfirmationDialog(
+  BuildContext context, {
+  bool isGuest = false,
+}) async {
   final shouldLogout = await showDialog<bool>(
     context: context,
     barrierDismissible: false,
@@ -8,10 +11,11 @@ Future<bool> showLogoutConfirmationDialog(BuildContext context) async {
       return AlertDialog(
         key: const Key('profile-logout-confirmation-dialog'),
         icon: const Icon(Icons.logout_rounded, size: 44),
-        title: const Text('Log Keluar?'),
-        content: const Text(
-          'Anda perlu log masuk semula '
-          'untuk menggunakan aplikasi.',
+        title: Text(isGuest ? 'Kembali ke Log Masuk?' : 'Log Keluar?'),
+        content: Text(
+          isGuest
+              ? 'Pembelajaran anda kekal pada telefon ini. Pilih Cuba tanpa akaun untuk menyambungnya kemudian.'
+              : 'Anda boleh log masuk semula atau terus mencuba tanpa akaun.',
         ),
         actions: [
           TextButton(
@@ -27,7 +31,7 @@ Future<bool> showLogoutConfirmationDialog(BuildContext context) async {
               Navigator.of(dialogContext).pop(true);
             },
             icon: const Icon(Icons.logout_rounded),
-            label: const Text('Log Keluar'),
+            label: Text(isGuest ? 'Teruskan' : 'Log Keluar'),
           ),
         ],
       );

@@ -198,7 +198,6 @@ QuizResult _mistakeReviewResult() {
     selectedAnswers: const {'question-1': 1},
     correctAnswers: 1,
     answeredQuestions: 1,
-    earnedXp: 0,
     elapsedTime: const Duration(seconds: 25),
     autoSubmitted: false,
   );
@@ -214,7 +213,6 @@ QuizResult _autoSubmittedResult() {
     selectedAnswers: const {},
     correctAnswers: 0,
     answeredQuestions: 0,
-    earnedXp: 0,
     elapsedTime: const Duration(minutes: 3),
     autoSubmitted: true,
   );

@@ -1,7 +1,9 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
+import '../../domain/entities/user_profile_details.dart';
 import '../../domain/entities/user_progress.dart';
 import '../../domain/exceptions/user_progress_failure.dart';
 import '../../domain/repositories/user_progress_repository.dart';
@@ -37,7 +39,7 @@ class SupabaseUserProgressRepository implements UserProgressRepository {
               .from('profiles')
               .select(
                 'id, display_name, '
-                'semester_label, created_at',
+                'semester_label, created_at, avatar_id, photo_path, school, stpm_year',
               )
               .eq('id', requestedUserId)
               .single();
@@ -132,6 +134,10 @@ class SupabaseUserProgressRepository implements UserProgressRepository {
         displayName: _readRequiredString(profile, 'display_name'),
         email: _client.auth.currentUser?.email ?? user.email ?? '',
         semesterLabel: _readRequiredString(profile, 'semester_label'),
+        avatarId: profile['avatar_id'] as String? ?? 'initials',
+        photoPath: profile['photo_path'] as String?,
+        school: profile['school'] as String?,
+        stpmYear: (profile['stpm_year'] as num?)?.toInt(),
         joinedAt: _readDateTime(profile, 'created_at'),
         totalXp: _readInteger(progress, 'total_xp'),
 
@@ -161,7 +167,8 @@ class SupabaseUserProgressRepository implements UserProgressRepository {
       throw UserProgressFailure(error.message);
     } on PostgrestException catch (error) {
       throw UserProgressFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const UserProgressFailure(
         'Progress pengguna tidak dapat '
         'dimuatkan. Semak sambungan '
@@ -206,11 +213,50 @@ class SupabaseUserProgressRepository implements UserProgressRepository {
       throw UserProgressFailure(error.message);
     } on PostgrestException catch (error) {
       throw UserProgressFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const UserProgressFailure(
         'Nama paparan tidak dapat '
         'dikemas kini. Semak sambungan '
         'Internet anda.',
+      );
+    }
+  }
+
+  @override
+  Future<void> updateProfile({
+    required String userId,
+    required UserProfileDetails details,
+  }) async {
+    _ensureSameAuthenticatedUser(userId);
+    final normalized = details.normalized;
+    final validationMessage = normalized.validationMessage;
+    if (validationMessage != null) throw UserProgressFailure(validationMessage);
+
+    try {
+      await _requestExecutor.run<Map<String, dynamic>>(
+        request: () async {
+          _ensureSameAuthenticatedUser(userId);
+          final response = await _client
+              .from('profiles')
+              .update(normalized.toDatabaseJson())
+              .eq('id', userId)
+              .select('id')
+              .single();
+          return Map<String, dynamic>.from(response);
+        },
+      );
+      _ensureSameAuthenticatedUser(userId);
+    } on UserProgressFailure {
+      rethrow;
+    } on NetworkRequestTimeoutFailure catch (error) {
+      throw UserProgressFailure(error.message);
+    } on PostgrestException catch (error) {
+      throw UserProgressFailure(_mapPostgrestMessage(error.message));
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
+      throw const UserProgressFailure(
+        'Profil tidak dapat disimpan. Semak sambungan Internet dan cuba semula.',
       );
     }
   }
@@ -228,7 +274,8 @@ class SupabaseUserProgressRepository implements UserProgressRepository {
       throw UserProgressFailure(error.message);
     } on PostgrestException catch (error) {
       throw UserProgressFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const UserProgressFailure(
         'Data pembelajaran tidak dapat '
         'direset. Semak sambungan '

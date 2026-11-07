@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../app/router/route_names.dart';
+import '../../../../core/errors/error_reporter.dart';
 import '../../../topics/domain/entities/study_topic.dart';
 import '../../../topics/presentation/controllers/topics_controller.dart';
 import '../../domain/entities/quiz_draft.dart';
@@ -69,7 +70,8 @@ class _QuizInstructionPageState extends ConsumerState<QuizInstructionPage> {
       );
 
       return;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       if (!mounted) {
         return;
       }

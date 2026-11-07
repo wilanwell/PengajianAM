@@ -1,3 +1,7 @@
+import 'dart:convert';
+
+import 'package:flutter/services.dart';
+
 class SupabaseConfig {
   const SupabaseConfig({required this.url, required this.publishableKey});
 
@@ -7,6 +11,47 @@ class SupabaseConfig {
 
   final String url;
   final String publishableKey;
+
+  /// Standard builds use the bundled public config; complete environment
+  /// overrides can target another project without changing the bundled file.
+  static Future<SupabaseConfig> load({
+    SupabaseConfig environment = const SupabaseConfig.fromEnvironment(),
+    AssetBundle? bundle,
+  }) async {
+    final environmentUrl = environment.url.trim();
+    final environmentKey = environment.publishableKey.trim();
+    if (environmentUrl.isNotEmpty && environmentKey.isNotEmpty) {
+      final config = SupabaseConfig(
+        url: environmentUrl,
+        publishableKey: environmentKey,
+      );
+      config.validate();
+      return config;
+    }
+
+    final values =
+        jsonDecode(
+              await (bundle ?? rootBundle).loadString('config/supabase.json'),
+            )
+            as Map<String, dynamic>;
+    final bundled = SupabaseConfig(
+      url: (values['SUPABASE_URL'] as String).trim(),
+      publishableKey: (values['SUPABASE_PUBLISHABLE_KEY'] as String).trim(),
+    );
+    bundled.validate();
+
+    // A partial override matching the bundled project is harmless. Reject
+    // mismatched partial overrides rather than mixing two projects' values.
+    if ((environmentUrl.isNotEmpty && environmentUrl != bundled.url) ||
+        (environmentKey.isNotEmpty &&
+            environmentKey != bundled.publishableKey)) {
+      throw StateError(
+        'Untuk projek lain, tetapkan kedua-dua SUPABASE_URL dan '
+        'SUPABASE_PUBLISHABLE_KEY.',
+      );
+    }
+    return bundled;
+  }
 
   void validate() {
     final normalizedUrl = url.trim();

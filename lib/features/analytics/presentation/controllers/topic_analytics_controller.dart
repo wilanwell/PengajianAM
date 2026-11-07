@@ -1,7 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
 import '../../../../core/services/supabase_client_provider.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../data/repositories/supabase_topic_analytics_repository.dart';
 import '../../domain/exceptions/topic_analytics_failure.dart';
 import '../../domain/repositories/topic_analytics_repository.dart';
@@ -10,6 +12,9 @@ import 'topic_analytics_state.dart';
 final topicAnalyticsRepositoryProvider = Provider<TopicAnalyticsRepository>((
   ref,
 ) {
+  if (ref.watch(guestModeProvider)) {
+    return ref.read(guestLearningRepositoryProvider);
+  }
   return SupabaseTopicAnalyticsRepository(
     ref.read(supabaseClientProvider),
     ref.read(networkRequestExecutorProvider),
@@ -71,10 +76,9 @@ class TopicAnalyticsController extends Notifier<TopicAnalyticsState> {
 
     final existingLastUpdated = state.lastUpdated;
 
-    state = TopicAnalyticsState(
+    state = state.copyWith(
       status: TopicAnalyticsStatus.loading,
-      performances: existingPerformances,
-      lastUpdated: existingLastUpdated,
+      clearErrorMessage: true,
     );
 
     late final TopicAnalyticsState resultState;
@@ -85,19 +89,23 @@ class TopicAnalyticsController extends Notifier<TopicAnalyticsState> {
       resultState = TopicAnalyticsState(
         status: TopicAnalyticsStatus.success,
         performances: snapshot.performances,
+        selectedSemester: state.selectedSemester,
         lastUpdated: snapshot.generatedAt,
       );
     } on TopicAnalyticsFailure catch (error) {
       resultState = TopicAnalyticsState(
         status: TopicAnalyticsStatus.failure,
         performances: existingPerformances,
+        selectedSemester: state.selectedSemester,
         lastUpdated: existingLastUpdated,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       resultState = TopicAnalyticsState(
         status: TopicAnalyticsStatus.failure,
         performances: existingPerformances,
+        selectedSemester: state.selectedSemester,
         lastUpdated: existingLastUpdated,
         errorMessage:
             'Analitik prestasi tidak dapat '
@@ -108,6 +116,22 @@ class TopicAnalyticsController extends Notifier<TopicAnalyticsState> {
     if (requestGeneration == _requestGeneration) {
       state = resultState;
     }
+  }
+
+  void semesterChanged(int semester) {
+    if (!TopicAnalyticsState.supportedSemesters.contains(semester)) {
+      throw ArgumentError.value(
+        semester,
+        'semester',
+        'Semester mesti antara 1 hingga 3.',
+      );
+    }
+
+    if (state.selectedSemester == semester) {
+      return;
+    }
+
+    state = state.copyWith(selectedSemester: semester);
   }
 
   Future<void> refreshAnalytics() {

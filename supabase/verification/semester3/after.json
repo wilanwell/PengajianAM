@@ -1,0 +1,15 @@
+{
+  "items": 270,
+  "attempts": 28,
+  "profiles": 10,
+  "s3Topics": 5,
+  "s3Answers": 100,
+  "topicHash": "61ae1d78af0d93956a7354cdf2e46e46",
+  "answerHash": "4da8c331835bda3059e4a8f1464cea59",
+  "s3Questions": 100,
+  "questionHash": "1226482eb2b33b9563416d8cb6a10a5b",
+  "totalQuestions": 240,
+  "syntheticAttempts": 0,
+  "syntheticAuthRows": 0,
+  "syntheticSessions": 0
+}

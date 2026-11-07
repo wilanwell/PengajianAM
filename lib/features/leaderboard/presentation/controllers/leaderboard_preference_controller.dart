@@ -1,7 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
 import '../../../../core/services/supabase_client_provider.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../data/repositories/supabase_leaderboard_preference_repository.dart';
 import '../../domain/entities/leaderboard_preference.dart';
 import '../../domain/exceptions/leaderboard_preference_failure.dart';
@@ -10,6 +12,9 @@ import 'leaderboard_preference_state.dart';
 
 final leaderboardPreferenceRepositoryProvider =
     Provider<LeaderboardPreferenceRepository>((ref) {
+      if (ref.watch(guestModeProvider)) {
+        return ref.read(guestLearningRepositoryProvider);
+      }
       return SupabaseLeaderboardPreferenceRepository(
         ref.read(supabaseClientProvider),
         ref.read(networkRequestExecutorProvider),
@@ -90,7 +95,8 @@ class LeaderboardPreferenceController
         status: LeaderboardPreferenceStatus.failure,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       resultState = const LeaderboardPreferenceState(
         status: LeaderboardPreferenceStatus.failure,
         errorMessage:
@@ -172,7 +178,8 @@ class LeaderboardPreferenceController
       }
 
       return error.message;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       const errorMessage =
           'Tetapan leaderboard tidak dapat '
           'dikemas kini. Sila cuba semula.';

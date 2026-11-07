@@ -42,9 +42,14 @@ void main() {
 
       expect(
         find.textContaining(
-          'Pengguna lain hanya akan '
+          'Pengguna lain yang log masuk akan '
           'melihat nama samaran',
         ),
+        findsOneWidget,
+      );
+
+      expect(
+        find.textContaining('Foto boleh mengenal pasti anda.'),
         findsOneWidget,
       );
 

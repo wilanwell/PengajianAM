@@ -413,4 +413,15 @@ enabled = true
 # JSON string passed through to pg-delta SQL formatting.
 # format_options = "{\"keywordCase\":\"upper\",\"indent\":2,\"maxWidth\":80,\"commaStyle\":\"trailing\"}"
 [functions.delete-account]
-verify_jwt = true
+# Each handler verifies its caller with Auth.getUser (supports ES256).
+verify_jwt = false
+
+[functions.profile-photo-cleanup]
+verify_jwt = false
+
+[functions.profile-photo-upload]
+verify_jwt = false
+
+[functions.practice-ai]
+# Handler validates Auth.getUser before any quota reservation or provider call.
+verify_jwt = false

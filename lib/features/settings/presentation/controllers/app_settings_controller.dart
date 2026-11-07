@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../quiz/domain/entities/quiz_mode.dart';
 import '../../data/repositories/shared_preferences_app_settings_repository.dart';
 import '../../domain/entities/app_settings.dart';
@@ -44,10 +45,10 @@ class AppSettingsController extends Notifier<AppSettingsState> {
         status: AppSettingsStatus.success,
         settings: storedSettings ?? AppSettings.defaults,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = const AppSettingsState(
         status: AppSettingsStatus.failure,
-        settings: AppSettings.defaults,
         errorMessage: 'Tetapan aplikasi tidak dapat dimuatkan.',
       );
     }
@@ -69,7 +70,8 @@ class AppSettingsController extends Notifier<AppSettingsState> {
       await _repository.saveSettings(updatedSettings);
 
       return null;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = AppSettingsState(
         status: AppSettingsStatus.success,
         settings: previousSettings,
@@ -101,7 +103,8 @@ class AppSettingsController extends Notifier<AppSettingsState> {
       await _repository.saveSettings(updatedSettings);
 
       return null;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = AppSettingsState(
         status: AppSettingsStatus.success,
         settings: previousSettings,
@@ -114,10 +117,7 @@ class AppSettingsController extends Notifier<AppSettingsState> {
   Future<String?> resetToDefaults() async {
     final previousSettings = state.settings;
 
-    state = const AppSettingsState(
-      status: AppSettingsStatus.success,
-      settings: AppSettings.defaults,
-    );
+    state = const AppSettingsState(status: AppSettingsStatus.success);
 
     try {
       await _repository.clearSettings();
@@ -125,7 +125,8 @@ class AppSettingsController extends Notifier<AppSettingsState> {
       await _repository.saveSettings(AppSettings.defaults);
 
       return null;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = AppSettingsState(
         status: AppSettingsStatus.success,
         settings: previousSettings,

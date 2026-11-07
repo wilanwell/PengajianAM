@@ -1,0 +1,40 @@
+{
+  "preparedOn": "2026-10-26",
+  "questionCount": 100,
+  "topicCount": 5,
+  "independentAnswerReview": "All 100 questions reviewed; all 20 combination keys checked; no answer blockers. Source specificity and wording fixes applied.",
+  "combinationKeysIndependentlyChecked": 20,
+  "curriculumSource": "https://www.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2",
+  "sourceNotes": "Sources support facts/principles; scenarios and questions are original. App groupings are editorial. Difficulty is uncalibrated.",
+  "databaseStatus": "APPLIED_AND_VERIFIED",
+  "guestMode": "Current Play 1.1.1 guest catalog contains Semester 1 only; this database update targets signed-in online sessions. No APK/AAB release requested.",
+  "requestedQuestionCount": 100,
+  "projectRef": "lsgthdkglziuzitkmcyn",
+  "appliedOn": "2026-10-26",
+  "appliedVia": "Supabase Dashboard SQL Editor (Wilan)",
+  "migrationFile": "supabase/migrations/20261026131450_seed_semester_3_original_question_bank.sql",
+  "migrationHistoryRegistered": false,
+  "questionBankSHA256": "e9aa192530d8c567bc0f1f4f051f11cd7dd03285543a4d0223446f55d60aa8cb",
+  "seedSHA256": "f6d7fb2ab05d6a0eb271e6e1a5d6c32a85eebebdf6e4338d7a50cdbc9e35defb",
+  "integrationChecks": {
+    "status": "PASS",
+    "sessions": 20,
+    "scoredResponses": 300,
+    "topicCount": 5,
+    "modes": [
+      "practice",
+      "exam"
+    ],
+    "questionCounts": [
+      10,
+      20
+    ],
+    "testDataRollbackVerified": true
+  },
+  "idempotentRetry": "PASS_REAPPLY_IN_ROLLBACK_TRANSACTION",
+  "existingContentHashesUnchanged": true,
+  "existingUserTableCountsUnchanged": true,
+  "syntheticRowsRemaining": 0,
+  "proof": "supabase/verification/semester3/import-success.png",
+  "phoneUiTested": false
+}

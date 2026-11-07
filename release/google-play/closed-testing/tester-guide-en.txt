@@ -1,0 +1,120 @@
+PENGAJIAN AM STPM OBJEKTIF — COMMUNITY TESTER GUIDE
+Version 1.3.0 (6) | Updated 27 October 2026
+
+GET ACCESS
+Version 1.3.0 (6) is available in Closed testing; update from Google Play.
+Join the Testers Community Google Group through the community's instructions,
+then open the opt-in link with the same Google account used in Play Store:
+https://play.google.com/apps/testing/com.welljoel.pengajian_am_stpm_objektif
+Accept the test invitation and install from Play Store. If you previously
+joined our Internal test, leave that test before joining the Closed test.
+An account being on the group/list is not the same as accepting the invitation.
+
+START WITHOUT REGISTERING
+On the login screen, tap "Cuba tanpa akaun" (Try without an account).
+No app email, password or email confirmation is needed for guest learning.
+Try topics, quizzes, results, Mistake Book, history and analytics. Guest progress
+is stored on this phone and should remain after closing/reopening the app.
+Do not clear app data or uninstall before transferring progress into an account.
+
+PERSONAL PRACTICE - NEW IN 1.3.0 (6)
+Open Utama > Buku Kesilapan > Latihan Peribadi. Finish the five questions and
+check the score and explanations. With no mistakes recorded, the app offers a
+varied starting set. After an incorrect answer it can suggest a relevant concept;
+a suggestion based on limited evidence should be labelled as an initial one.
+For draft checks, answer one question, leave and reopen the app, return to
+Latihan Peribadi and use Sambung latihan. Check your answer and position remain.
+Completed personal results can be reopened in Latihan terkini. These exercises
+use the existing Semester 2 ABK bank and do not award Ranking XP or count as
+ordinary quizzes. Personal practice records stay on this phone, including after
+registration; cross-device synchronization is not part of this update.
+
+OPTIONAL ACCOUNT TESTING
+Registration is optional for account features such as ranking and profile photos.
+Completed guest quizzes, results and Mistake Book can move into your account
+after registering/signing in. Guest XP contributes to private lifetime progress,
+while weekly/monthly ranking uses XP earned by quizzes in an account.
+For these checks, tap Daftar, enter your own test display name/email/password,
+confirm the email and continue into the app (sign in if prompted).
+Google Play test eligibility and the app account are separate.
+Never share your password or confirmation link in a bug report.
+Report registration/confirmation failures with the exact step.
+
+MALAY NAVIGATION GLOSSARY
+Cuba tanpa akaun = Try without an account
+Daftar Akaun = Register              Nama = Display name
+E-mel = Email                       Kata laluan = Password
+Sahkan kata laluan = Confirm password
+Sahkan E-mel Anda = Verify your email
+Log Masuk = Sign in                 Utama = Home
+Topik = Topics                      Kuiz = Quiz
+Keputusan = Results                 Buku Kesilapan = Mistake Book
+Analitik = Analytics                Profil = Profile
+Latihan Peribadi = Personal practice  Sambung latihan = Resume practice
+Edit Profil = Edit profile          Simpan = Save
+Semester semasa = Current semester  Cuba Semula = Retry
+
+SUGGESTED TEST SESSIONS
+Spread these checks across your participation. Repeat normal learning flows
+and retest any fixed issues, rather than just opening and closing the app.
+
+1. First use: tap Cuba tanpa akaun and open Home without registering. Report a
+   blank screen, stuck loading, confusing errors or inaccessible controls.
+   Account testers can additionally register, confirm email and verify transfer.
+2. Quiz: choose an available topic, answer a short quiz, submit and review
+   results. Reopen the app and check that progress persists.
+3. Review: open the Mistake Book after an incorrect answer and revisit the
+   question. Explore progress and analytics after completing quizzes.
+4. Optional account/profile test: register or sign in, change your name/avatar,
+   then reopen. Check that profile pictures are consistent across screens.
+5. Semester: change the profile's current semester and save. This is profile
+   information; it should not remove previous quiz history or break Home.
+6. Optional photo: try selecting, cancelling, replacing or removing a photo.
+   Use an appropriate non-sensitive image. Confirm changes after reopening.
+7. Connectivity: interrupt the connection during ordinary navigation or a quiz,
+   reconnect and report lost work, duplicate results or unclear retry actions.
+8. Layout: use larger system text. Look for clipped labels, hidden buttons,
+   poor contrast or unexpected scrolling on your phone.
+9. Privacy: inspect optional ranking participation. If testing report/block
+   controls, use an agreed test case and clearly identify any test report.
+10. Session: sign out, reopen and sign in again. Verify your own profile and
+    learning data; report any unexpected data from another user.
+
+Do not submit false abuse reports or upload offensive material to test
+moderation. Account deletion removes real data; use a separate disposable
+app account only if deliberately testing that function. Keep the main
+learning account for normal progress/persistence checks.
+
+REPORT A PROBLEM
+Contact: joelwelljoelwaltervia@gmail.com
+Subject: Closed test - [short issue title]
+App version:
+Phone model / Android version:
+Screen or feature:
+Steps to reproduce:
+Expected result:
+Actual result:
+Reproducible every time or occasionally:
+Screenshot (optional, hide personal information):
+
+Please give specific, honest feedback. No public star rating, positive review
+or promotion is requested. Stay opted in throughout the agreed test period.
+
+OWNER CHECKLIST FOR THE FREE COMMUNITY ROUTE
+The provider currently describes Quick Apps and Packs as its free route.
+Its guide lists 60 credits for a Quick Apps listing and 100 to enter a Pack;
+a Pack has 16 developers with a 16-day reciprocal testing cycle. Follow the
+actual in-app requirements if these change. This requires your own ongoing
+participation in testing other developers' apps; joining a group or uploading
+our listing does not earn credits or complete those tasks.
+Do not post our app until the Play closed release is live and accessible.
+Record real tester feedback and fixes in feedback-log.csv. The provider's
+cycle is distinct from Google's eligibility calculation. Check Play Console
+for at least 12 continuously opted-in testers over the preceding 14 days
+before applying for production access. Approval is not automatic.
+
+Sources checked 19 October 2026:
+https://www.testerscommunity.com/testers-community-app
+https://www.testerscommunity.com/google-play-setup-guide
+https://support.google.com/googleplay/android-developer/answer/9845334?hl=en
+https://support.google.com/googleplay/android-developer/answer/14151465?hl=en

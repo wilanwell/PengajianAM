@@ -1,0 +1,23 @@
+{
+  "status": "APPLIED_AND_VERIFIED",
+  "projectRef": "lsgthdkglziuzitkmcyn",
+  "topicCount": 1,
+  "questionCount": 100,
+  "answerKeyCount": 100,
+  "previousContentUnchanged": true,
+  "existingLearningCountsUnchanged": true,
+  "syntheticRowsRemaining": 0,
+  "idempotencyVerified": true,
+  "serverSessions": 4,
+  "serverScoredResponses": 60,
+  "migrationHistoryRegistered": false,
+  "seedFile": "20261026143421_seed_semester_2_abk_media_identification.sql",
+  "seedSha256": "58a5ec4400b1edb17e549b6f73f5d57c92eb527e194188e261309d21bc8b150d",
+  "guestTopics": 13,
+  "guestQuestions": 340,
+  "guestPreviousTopicsUnchanged": 12,
+  "guestPreviousQuestionsUnchanged": 240,
+  "flutterGuestTopicsTestsPassed": 55,
+  "newAabBuilt": false,
+  "newAabUploaded": false
+}

@@ -1,0 +1,1627 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "abk-reference-review-2026-11-07-v2",
+  "provenance": {
+    "method": "Bundled editorial definitions and question-specific reference notes; no AI at runtime",
+    "definitions": "tools/ai_evaluation/reference_materials/abk-grounding-draft.json",
+    "questionNotes": "content/semester2/question-bank.json",
+    "sourcesByMedia": {
+      "Graf bar mudah (tunggal)": [
+        {
+          "id": "source-05",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "Graf bar kompaun": [
+        {
+          "id": "source-05",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "Graf bar komponen": [
+        {
+          "id": "source-06",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            16
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "Graf garis tunggal": [
+        {
+          "id": "source-08",
+          "pages": [
+            50,
+            51
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "Graf garis kompaun": [
+        {
+          "id": "source-02",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "Graf garis komponen": [
+        {
+          "id": "source-04",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            16
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "Graf bar memesong": [
+        {
+          "id": "source-08",
+          "pages": [
+            17
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "Graf garis memesong": [
+        {
+          "id": "source-09",
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "Graf bar piramid kompaun": [
+        {
+          "id": "source-09",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            20,
+            57,
+            63
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "Graf bar piramid komponen": [
+        {
+          "id": "source-09",
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            60,
+            64
+          ]
+        }
+      ],
+      "Graf histogram piramid": [
+        {
+          "id": "source-09",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            61,
+            62
+          ]
+        },
+        {
+          "id": "source-21",
+          "pages": [
+            11,
+            13
+          ]
+        }
+      ],
+      "Graf gabungan bar kompaun dan garis": [
+        {
+          "id": "source-08",
+          "pages": [
+            18,
+            19,
+            50,
+            53
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            12
+          ]
+        },
+        {
+          "id": "source-21",
+          "pages": [
+            14
+          ]
+        }
+      ],
+      "Graf gabungan bar komponen dan garis": [
+        {
+          "id": "source-08",
+          "pages": [
+            55
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            11,
+            13
+          ]
+        },
+        {
+          "id": "mpm2021",
+          "locator": "Semester 2, soalan 5"
+        }
+      ],
+      "Carta pai mudah": [
+        {
+          "id": "source-20",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            21,
+            22
+          ]
+        }
+      ],
+      "Carta pai berbanding": [
+        {
+          "id": "source-20",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            10,
+            21
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "Carta pai bertingkat (tong/silinder)": [
+        {
+          "id": "source-20",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            22
+          ]
+        },
+        {
+          "id": "mpm2015",
+          "locator": "Bahagian B soalan 6"
+        }
+      ]
+    }
+  },
+  "definitions": {
+    "Graf bar mudah (tunggal)": "Satu siri nilai, dengan satu bar bagi setiap kategori.",
+    "Graf bar kompaun": "Beberapa siri dipaparkan sebagai bar berasingan yang dikelompokkan untuk perbandingan.",
+    "Graf bar komponen": "Bahagian yang membina keseluruhan ditindankan dalam satu bar; panjang atau ketinggian penuh menunjukkan jumlah.",
+    "Graf garis tunggal": "Satu siri nilai mengikut masa atau urutan yang bermakna ditunjukkan oleh satu garis.",
+    "Graf garis kompaun": "Setiap siri mempunyai garis nilai sendiri sepanjang masa; titik siri tidak ditokokkan kepada siri lain.",
+    "Graf garis komponen": "Bahagian kepada jumlah dipaparkan melalui sempadan kumulatif atau jalur bertindan; ketebalan setiap jalur menunjukkan nilai bahagian dan sempadan tertinggi menunjukkan jumlah.",
+    "Graf bar memesong": "Bar menunjukkan nilai bertanda positif dan negatif pada arah berlawanan daripada aras sifar yang sama.",
+    "Graf garis memesong": "Siri masa nilai bertanda ditunjukkan relatif kepada aras sifar, supaya perubahan positif dan negatif dapat dilihat.",
+    "Graf bar piramid kompaun": "Dua kumpulan dibandingkan pada dua sisi paksi tengah, dengan bar siri berasingan pada sisi yang berkenaan.",
+    "Graf bar piramid komponen": "Dua kumpulan berada pada dua sisi, dan bahagian pada setiap sisi ditindankan untuk menunjukkan jumlah kumpulan bersama pecahannya.",
+    "Graf histogram piramid": "Dua kumpulan dibandingkan mengikut selang umur. Bagi kelas umur berurutan sama lebar, bar kelas dirapatkan pada setiap sisi.",
+    "Graf gabungan bar kompaun dan garis": "Bar siri berasingan menunjukkan ukuran atau tugasan pertama, manakala garis menunjukkan ukuran atau tugasan kedua yang berkaitan.",
+    "Graf gabungan bar komponen dan garis": "Bar bertindan mengekalkan jumlah serta pecahan ukuran pertama; garis mewakili ukuran kedua mengikut struktur siri yang diminta.",
+    "Carta pai mudah": "Satu keseluruhan dibahagikan kepada bahagian yang saling melengkapi; keseluruhan sektor mewakili 100%.",
+    "Carta pai berbanding": "Pai berasingan membandingkan komposisi beberapa keseluruhan, misalnya pada dua tahun atau dua kumpulan.",
+    "Carta pai bertingkat (tong/silinder)": "Dua pengelasan merujuk kumpulan dan jumlah keseluruhan yang sama; permukaan pai dan bahagian menegak mewakili pengelasan itu."
+  },
+  "questions": {
+    "s2-01-q001-r2": {
+      "questionText": "Bandingkan tenaga kerja lelaki di sebelah kiri paksi tengah dengan tenaga kerja perempuan di sebelah kanannya pada tahun 2020 dan 2023. Bagi setiap jantina, paparkan jumlah pekerja dan sumbangan setiap sektor ekonomi kepada jumlah itu. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar piramid komponen",
+        "Graf bar kompaun",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf bar piramid komponen",
+      "explanation": "Dua sisi membandingkan jantina. Segmen yang ditindan pada setiap sisi menunjukkan pecahan sektor serta jumlah pekerjanya.",
+      "clue": "Dua jantina ialah dua sisi; sektor membentuk jumlah pada setiap sisi dan perlu ditindankan sebagai komponen.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q002-r2": {
+      "questionText": "Paparkan arah aliran jumlah perjalanan pengangkutan awam dari tahun 2017 hingga 2023 serta sumbangan bas, rel dan feri kepada jumlah setiap tahun. Setiap perjalanan dikira sekali di bawah satu mod. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Carta pai mudah",
+        "Graf bar kompaun",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Unitnya ialah perjalanan. Ketiga-tiga mod membentuk jumlah perjalanan setiap tahun. Antara pilihan diberi, graf garis komponen menunjukkan jumlah dan pecahannya sepanjang masa.",
+      "clue": "Jumlah perjalanan dan sumbangan mod membentuk komponen yang boleh dijumlahkan sepanjang masa.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q003": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan carta untuk membandingkan komposisi jumlah guna tenaga mengikut tiga sektor ekonomi pada tahun 2018 dan tahun 2023. Setiap tahun membentuk keseluruhan tersendiri.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf histogram piramid",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Carta pai berbanding",
+      "explanation": "Satu pengelasan sektor dibandingkan antara dua tahun, maka perlu dua pai bagi dua keseluruhan. Komposisi satu pengelasan dibandingkan antara dua masa atau dua kumpulan keseluruhan. Carta pai berbanding memerlukan pai berasingan, bukan dua pengelasan pada satu tong.",
+      "clue": "Satu pengelasan sektor dibandingkan antara dua tahun, maka perlu dua pai bagi dua keseluruhan.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q004-r2": {
+      "questionText": "Bandingkan satu nilai peratus perubahan pengeluaran bagi setiap komoditi antara 2020 dan 2021. Gunakan bar yang berpangkal pada aras sifar supaya arah kenaikan dan penurunan jelas. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar kompaun",
+        "Graf garis tunggal",
+        "Graf bar memesong"
+      ],
+      "correctAnswer": "Graf bar memesong",
+      "explanation": "Satu bar mewakili perubahan setiap komoditi. Nilai positif dan negatif berada pada sisi bertentangan garis sifar.",
+      "clue": "Satu kadar perubahan setiap komoditi boleh positif atau negatif; dua tahun asal digunakan untuk pengiraan, bukan dua bar nilai asal.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q005": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat dalam petikan, sediakan graf yang menunjukkan jumlah perbelanjaan pembangunan mengikut sektor pendidikan, kesihatan dan pengangkutan bagi tahun 2018, 2020 dan 2022. Ketiga-tiga sektor meliputi keseluruhan perbelanjaan dalam latihan ini.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar memesong",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Ketinggian jumlah serta sumbangan tiga sektor perlu kelihatan bersama bagi setiap tahun. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Ketinggian jumlah serta sumbangan tiga sektor perlu kelihatan bersama bagi setiap tahun.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q006": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan carta yang menunjukkan komposisi perbelanjaan sebuah program pendidikan pada tahun 2024 mengikut latihan, bahan, pengangkutan dan pentadbiran. Bahagian itu meliputi keseluruhan perbelanjaan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Carta pai mudah",
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Carta pai mudah",
+      "explanation": "Satu program, satu tahun dan satu pengelasan yang lengkap membentuk satu keseluruhan. Satu jumlah pada satu masa dibahagikan kepada bahagian yang saling melengkapi. Satu carta pai memaparkan komposisi itu.",
+      "clue": "Satu program, satu tahun dan satu pengelasan yang lengkap membentuk satu keseluruhan.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q007": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang sesuai untuk membandingkan kadar penyertaan kursus digital bagi tiga daerah pada tahun 2024. Kadar setiap daerah dikira daripada jumlah penduduk daerah masing-masing.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf bar komponen",
+        "Graf histogram piramid",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf bar mudah (tunggal)",
+      "explanation": "Hanya satu kadar bagi setiap daerah; kadar berlainan penyebut juga tidak membentuk satu jumlah 100%. Satu nilai dibandingkan bagi setiap kategori. Graf bar mudah mencukupi; graf kompaun memerlukan beberapa siri perbandingan.",
+      "clue": "Hanya satu kadar bagi setiap daerah; kadar berlainan penyebut juga tidak membentuk satu jumlah 100%.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q008": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat yang diberi, sediakan graf bagi menunjukkan arah aliran jumlah keseluruhan nilai simpanan semua koperasi dari tahun 2016 hingga tahun 2021. Hanya satu nilai keseluruhan bagi setiap tahun diminta, tanpa pecahan mengikut koperasi.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis memesong",
+        "Graf garis tunggal",
+        "Carta pai mudah",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis tunggal",
+      "explanation": "Jumlah yang diminta ialah satu siri tahunan; tiada pecahan koperasi untuk ditindankan atau dibandingkan sebagai beberapa garis. Hanya satu jumlah keseluruhan diplot pada setiap titik masa, tanpa pecahan. Oleh itu satu garis mencukupi; perkataan jumlah sahaja tidak mewajibkan graf komponen.",
+      "clue": "Jumlah yang diminta ialah satu siri tahunan; tiada pecahan koperasi untuk ditindankan atau dibandingkan sebagai beberapa garis.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q009-r2": {
+      "questionText": "Bandingkan pekerja lelaki dan perempuan mengikut sektor pada tahun 2018 dan 2022. Letakkan dua jantina pada sisi bertentangan paksi tengah dan bandingkan nilai setiap sektor secara berasingan tanpa menindan sektor. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar piramid kompaun",
+        "Graf bar piramid komponen",
+        "Graf bar mudah (tunggal)"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Sisi bertentangan membezakan jantina dan bar berasingan membandingkan sektor. Bar komponen pula akan menunjukkan pecahan yang ditindan.",
+      "clue": "Lelaki dan perempuan ialah pasangan utama, sektor ekonomi ialah kategori dan terdapat dua tahun; siri dibandingkan berasingan pada dua sisi.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q010": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bagi membandingkan kuantiti pengeluaran buah mengikut tiga jenis dalam unit tan metrik serta menunjukkan aliran jumlah nilai jualannya dalam RM juta dari tahun 2018 hingga tahun 2023. Kuantiti setiap jenis dibandingkan secara berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Carta pai mudah",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Kuantiti buah dan nilai wang berbeza unit; bar jenis buah berasingan dipadankan dengan garis jumlah nilai jualan. Dua ukuran berlainan unit perlu dipaparkan bersama. Siri bar dibandingkan secara berasingan, manakala ukuran lain diwakili garis dengan skala yang sesuai.",
+      "clue": "Kuantiti buah dan nilai wang berbeza unit; bar jenis buah berasingan dipadankan dengan garis jumlah nilai jualan.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q011-r2": {
+      "questionText": "Bagi setiap tahun dari 2018 hingga 2023, tunjukkan jumlah kuantiti eksport tiga jenis makanan dalam tan dan sumbangan setiap jenis kepada jumlah itu. Pada graf yang sama, tunjukkan aliran pendapatan eksport dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis komponen"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Bahagian jenis makanan membentuk jumlah tan tahunan. Pendapatan ialah siri wang berasingan yang menggunakan skala kedua.",
+      "clue": "Jumlah kuantiti dan pecahan jenis membentuk bar komponen; jumlah pendapatan ialah satu siri garis berlainan unit.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q012": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat dalam petikan, sediakan graf bagi membandingkan bilangan perpustakaan awam, perpustakaan desa dan perpustakaan bergerak di negeri-negeri terpilih pada tahun 2023. Setiap jenis perpustakaan hendaklah dibandingkan secara berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar mudah (tunggal)",
+        "Graf bar komponen",
+        "Carta pai mudah"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Tiga jenis perpustakaan ialah siri perbandingan mengikut negeri; jumlah gabungannya tidak diminta. Nilai beberapa siri dibandingkan secara berasingan; arahan tidak meminta pecahan bertindan yang membentuk satu jumlah. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Tiga jenis perpustakaan ialah siri perbandingan mengikut negeri; jumlah gabungannya tidak diminta.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q013": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bilangan penduduk lelaki dan perempuan pada tahun 2023 mengikut selang umur 20–24, 25–29, 30–34, 35–39 dan 40–44 tahun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar piramid komponen",
+        "Graf garis memesong",
+        "Graf histogram piramid"
+      ],
+      "correctAnswer": "Graf histogram piramid",
+      "explanation": "Umur ialah selang kelas lima tahun yang seragam dan berurutan, dengan jantina pada dua sisi. Dua kumpulan dibandingkan mengikut selang umur berurutan yang sama lebar. Selang kelas berangka itu membezakan histogram piramid daripada bar untuk kategori diskret.",
+      "clue": "Umur ialah selang kelas lima tahun yang seragam dan berurutan, dengan jantina pada dua sisi.",
+      "selfCheck": "Adakah kategori ialah kelas umur berurutan yang sama lebar? Apakah dua kumpulan yang dibandingkan dalam kelas tersebut?"
+    },
+    "s2-01-q014": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan carta yang menunjukkan semua peserta kursus pada tahun 2024 mengikut bidang latihan dan juga mengikut jantina. Kedua-dua pengelasan merujuk kumpulan peserta dan jumlah keseluruhan yang sama.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf garis kompaun",
+        "Carta pai bertingkat (tong/silinder)",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Carta pai bertingkat (tong/silinder)",
+      "explanation": "Bidang dan jantina ialah dua cara mengelaskan satu kumpulan pada satu masa, bukan perbandingan dua kumpulan keseluruhan. Satu populasi dan satu masa mempunyai dua pengelasan yang masing-masing merujuk jumlah keseluruhan sama. Carta pai bertingkat memaparkan kedua-dua pengelasan; ini bukan perbandingan dua tahun.",
+      "clue": "Bidang dan jantina ialah dua cara mengelaskan satu kumpulan pada satu masa, bukan perbandingan dua kumpulan keseluruhan.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q015": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang memperlihatkan arah aliran kadar pertumbuhan pengeluaran Malaysia bagi setiap tahun dari 2018 hingga 2024. Kadar bergerak antara nilai positif dengan nilai negatif.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf histogram piramid",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Graf garis memesong",
+      "explanation": "Siri tahunan berkala melintasi sifar; garis memesong mengekalkan kesinambungan masa serta arah pertumbuhan. Siri masa berkala mengandungi nilai positif dan negatif. Garis memesong menunjukkan laluan siri yang melintasi aras sifar; ini bukan peratus bahagian daripada jumlah.",
+      "clue": "Siri tahunan berkala melintasi sifar; garis memesong mengekalkan kesinambungan masa serta arah pertumbuhan.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q016": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat dalam petikan, sediakan graf yang menunjukkan pola bilangan penumpang feri bagi tiga laluan di Malaysia dari tahun 2018 hingga tahun 2023.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis tunggal",
+        "Graf bar komponen",
+        "Graf garis komponen",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Setiap laluan ialah siri masa berasingan; arahan tidak meminta jumlah penumpang semua laluan. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Setiap laluan ialah siri masa berasingan; arahan tidak meminta jumlah penumpang semua laluan.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q017": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan carta bagi menunjukkan semua graduan sebuah kolej pada tahun 2023 mengikut status selepas tamat pengajian dan mengikut jantina. Jumlah semua status sama dengan jumlah kedua-dua jantina.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Graf garis komponen",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Carta pai bertingkat (tong/silinder)",
+      "explanation": "Dua pengelasan bebas merujuk populasi graduan sama; carta bertingkat mengekalkan kedua-duanya. Satu populasi dan satu masa mempunyai dua pengelasan yang masing-masing merujuk jumlah keseluruhan sama. Carta pai bertingkat memaparkan kedua-dua pengelasan; ini bukan perbandingan dua tahun.",
+      "clue": "Dua pengelasan bebas merujuk populasi graduan sama; carta bertingkat mengekalkan kedua-duanya.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q018": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan bilangan peserta latihan bandar dan luar bandar mengikut jenis kursus di Malaysia pada tahun 2020 dan tahun 2023. Bilangan setiap jenis kursus hendaklah dibandingkan secara berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf garis tunggal",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar piramid kompaun"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Bandar dan luar bandar menjadi dua sisi, manakala kursus dan tahun menjadi siri perbandingan. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Bandar dan luar bandar menjadi dua sisi, manakala kursus dan tahun menjadi siri perbandingan.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q019": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan carta yang menunjukkan bahagian sumbangan empat sumber kepada keseluruhan dana perpustakaan pada tahun 2023. Jumlah peratus sumbangan keempat-empat sumber ialah 100%.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Graf bar piramid komponen",
+        "Carta pai mudah",
+        "Carta pai bertingkat (tong/silinder)"
+      ],
+      "correctAnswer": "Carta pai mudah",
+      "explanation": "Sumbangan empat sumber ialah pecahan satu jumlah pada satu masa; satu pai mencukupi. Satu jumlah pada satu masa dibahagikan kepada bahagian yang saling melengkapi. Satu carta pai memaparkan komposisi itu.",
+      "clue": "Sumbangan empat sumber ialah pecahan satu jumlah pada satu masa; satu pai mencukupi.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q020": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan arah aliran jumlah keseluruhan pengunjung tempatan ke semua taman rekreasi pada setiap bulan dari Januari hingga Disember 2023. Hanya jumlah bulanan diperlukan; pecahan mengikut taman tidak diminta.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Graf garis tunggal",
+        "Graf garis kompaun",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf garis tunggal",
+      "explanation": "Setiap bulan mempunyai satu nilai keseluruhan, maka satu siri garis menepati tugas dan tiada komponen lokasi perlu diplot. Hanya satu jumlah keseluruhan diplot pada setiap titik masa, tanpa pecahan. Oleh itu satu garis mencukupi; perkataan jumlah sahaja tidak mewajibkan graf komponen.",
+      "clue": "Setiap bulan mempunyai satu nilai keseluruhan, maka satu siri garis menepati tugas dan tiada komponen lokasi perlu diplot.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q021": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan petikan, sediakan graf yang menunjukkan turun naik imbangan dagangan bulanan dari Januari hingga Disember 2023, meliputi bulan lebihan dan bulan defisit.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf histogram piramid",
+        "Carta pai berbanding",
+        "Graf garis memesong",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis memesong",
+      "explanation": "Imbangan bulanan ialah siri masa dengan nilai di atas dan di bawah sifar, bukan dua kategori kumpulan yang perlu dicerminkan. Siri masa berkala mengandungi nilai positif dan negatif. Garis memesong menunjukkan laluan siri yang melintasi aras sifar; ini bukan peratus bahagian daripada jumlah.",
+      "clue": "Imbangan bulanan ialah siri masa dengan nilai di atas dan di bawah sifar, bukan dua kategori kumpulan yang perlu dicerminkan.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q022": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan peratus perubahan bilangan peserta mengikut kolej antara tempoh 2018–2019 dengan tempoh 2020–2021. Terdapat kenaikan serta penurunan dalam kedua-dua tempoh.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Carta pai mudah",
+        "Graf bar memesong",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf bar memesong",
+      "explanation": "Kategori kolej dengan dua kadar perubahan memerlukan bar positif/negatif berkelompok, bukan garis masa nilai bilangan asal. Nilai perubahan atau baki mempunyai tanda positif dan negatif. Bar memesong memaparkan kedua-dua arah berbanding garis sifar; dua nilai asal tidak semestinya perlu diplot.",
+      "clue": "Kategori kolej dengan dua kadar perubahan memerlukan bar positif/negatif berkelompok, bukan garis masa nilai bilangan asal.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q023": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan maklumat yang diberikan, sediakan graf untuk menunjukkan kuantiti beras dan jagung yang dikeluarkan di empat daerah pada tahun 2022 dalam unit tan metrik. Perbandingan setiap tanaman antara daerah hendaklah jelas.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai mudah",
+        "Graf bar kompaun",
+        "Graf bar memesong",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Kedua-dua tanaman menggunakan unit sama dan dibandingkan secara berasingan bagi kategori daerah. Nilai beberapa siri dibandingkan secara berasingan; arahan tidak meminta pecahan bertindan yang membentuk satu jumlah. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Kedua-dua tanaman menggunakan unit sama dan dibandingkan secara berasingan bagi kategori daerah.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q024": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan arah aliran kadar penggunaan internet dalam kalangan tiga kumpulan pekerjaan dari tahun 2019 hingga tahun 2024. Kadar dikira secara berasingan bagi setiap kumpulan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf garis memesong",
+        "Graf garis komponen",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Arah aliran beberapa kadar kumpulan perlu dibandingkan, bukannya ditambah secara kumulatif. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Arah aliran beberapa kadar kumpulan perlu dibandingkan, bukannya ditambah secara kumulatif.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q025": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi membandingkan peratus rumah yang mempunyai internet di enam negeri pada tahun 2023. Penyebut peratus ialah jumlah rumah dalam negeri masing-masing.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Graf bar mudah (tunggal)",
+        "Graf bar kompaun",
+        "Graf bar memesong"
+      ],
+      "correctAnswer": "Graf bar mudah (tunggal)",
+      "explanation": "Satu peratus diberikan bagi setiap negeri, bukan beberapa siri; enam kadar berlainan penyebut bukan komposisi satu pai. Satu nilai dibandingkan bagi setiap kategori. Graf bar mudah mencukupi; graf kompaun memerlukan beberapa siri perbandingan.",
+      "clue": "Satu peratus diberikan bagi setiap negeri, bukan beberapa siri; enam kadar berlainan penyebut bukan komposisi satu pai.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q026": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan carta yang membandingkan bahagian setiap jenis perbelanjaan dalam jumlah perbelanjaan bandar A dengan bandar B pada tahun 2024. Setiap bandar mempunyai jumlahnya sendiri.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis memesong",
+        "Graf histogram piramid",
+        "Carta pai berbanding",
+        "Carta pai bertingkat (tong/silinder)"
+      ],
+      "correctAnswer": "Carta pai berbanding",
+      "explanation": "Dua bandar menggantikan dua tahun sebagai dua keseluruhan yang hendak dibandingkan. Komposisi satu pengelasan dibandingkan antara dua masa atau dua kumpulan keseluruhan. Carta pai berbanding memerlukan pai berasingan, bukan dua pengelasan pada satu tong.",
+      "clue": "Dua bandar menggantikan dua tahun sebagai dua keseluruhan yang hendak dibandingkan.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q027": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan arah aliran jumlah hasil kerajaan tempatan mengikut sumber cukai, lesen dan sewaan dari tahun 2018 hingga tahun 2024. Tiga sumber itu meliputi semua hasil.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf garis kompaun",
+        "Carta pai mudah",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Sempadan kumulatif dapat menunjukkan jumlah hasil dan perubahan sumbangan setiap sumber mengikut tahun. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Sempadan kumulatif dapat menunjukkan jumlah hasil dan perubahan sumbangan setiap sumber mengikut tahun.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q028": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan jumlah tenaga dijana mengikut sumber hidro, solar dan gas dalam GWh serta jumlah kos penjanaan dalam RM juta dari tahun 2019 hingga tahun 2024. Ketiga-tiga sumber meliputi semua tenaga.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf gabungan bar komponen dan garis",
+        "Graf histogram piramid",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Bar perlu mengekalkan jumlah tenaga dan komponennya; kos bukan komponen tenaga dan diletakkan sebagai garis. Jumlah dan pecahan bagi ukuran pertama dipaparkan secara komponen; ukuran kedua yang berlainan unit dipaparkan sebagai garis. Kedua-dua tugas perlu dikekalkan.",
+      "clue": "Bar perlu mengekalkan jumlah tenaga dan komponennya; kos bukan komponen tenaga dan diletakkan sebagai garis.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q029": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan jumlah pengeluaran tenaga elektrik di tiga wilayah pada tahun 2023 dengan pecahan kepada sumber hidro, solar dan gas. Setiap unit tenaga hanya dikira dalam satu sumber.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis memesong",
+        "Graf bar kompaun",
+        "Carta pai berbanding",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Sumber tenaga ialah komponen yang saling melengkapi bagi jumlah setiap wilayah. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Sumber tenaga ialah komponen yang saling melengkapi bagi jumlah setiap wilayah.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q030": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf jumlah peserta bandar dan luar bandar dari tahun 2021 hingga tahun 2023 dengan pecahan kepada tiga kursus yang tidak bertindih. Jumlah setiap kumpulan dan bahagian kursus mesti kelihatan bersama.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar piramid komponen",
+        "Graf bar piramid kompaun",
+        "Carta pai bertingkat (tong/silinder)"
+      ],
+      "correctAnswer": "Graf bar piramid komponen",
+      "explanation": "Piramid mengekalkan pasangan bandar/luar bandar, sementara komponen mengekalkan jumlah dan pecahan kursus. Dua kumpulan berpasangan menggunakan unit sama. Jumlah setiap kumpulan dipecahkan kepada komponen yang boleh ditambah, lalu sesuai dipaparkan bertindan pada dua sisi.",
+      "clue": "Piramid mengekalkan pasangan bandar/luar bandar, sementara komponen mengekalkan jumlah dan pecahan kursus.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q031": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bilangan peserta lelaki dan perempuan mengikut kelas umur 30–34 hingga 55–59 tahun, dengan setiap kelas merangkumi lima tahun dan tiada jurang kelas, bagi tahun 2024.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf histogram piramid",
+        "Graf bar piramid komponen",
+        "Graf garis kompaun",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf histogram piramid",
+      "explanation": "Paksi kategori menggunakan kelas umur berurutan sama lebar, bukan nama negeri atau bidang kursus. Dua kumpulan dibandingkan mengikut selang umur berurutan yang sama lebar. Selang kelas berangka itu membezakan histogram piramid daripada bar untuk kategori diskret.",
+      "clue": "Paksi kategori menggunakan kelas umur berurutan sama lebar, bukan nama negeri atau bidang kursus.",
+      "selfCheck": "Adakah kategori ialah kelas umur berurutan yang sama lebar? Apakah dua kumpulan yang dibandingkan dalam kelas tersebut?"
+    },
+    "s2-01-q032-r2": {
+      "questionText": "Bandingkan bilangan pengunjung tiga pusat rekreasi dari 2019 hingga 2024. Nilai setiap pusat perlu dibaca berasingan pada paksi yang sama, tanpa membentuk jumlah pengunjung. Paparkan juga aliran pendapatan tiket semua pusat dalam RM ribu. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf histogram piramid",
+        "Graf garis komponen",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Bilangan mengikut pusat memerlukan bar berasingan. Satu garis dengan skala wang menunjukkan pendapatan keseluruhan.",
+      "clue": "Bilangan pusat dibandingkan sebagai siri bar; pendapatan keseluruhan ialah ukuran kedua untuk satu garis.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q033": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan petikan, sediakan graf jumlah nilai jualan koperasi bandar dan koperasi luar bandar bagi tahun 2020 dan tahun 2024, dipecahkan kepada makanan, pakaian dan kraftangan. Semua nilai dalam RM ribu.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar piramid komponen",
+        "Graf bar kompaun",
+        "Carta pai mudah"
+      ],
+      "correctAnswer": "Graf bar piramid komponen",
+      "explanation": "Dua jenis lokasi dipasangkan; kategori produk ialah bahagian yang membina jumlah jualan setiap lokasi. Dua kumpulan berpasangan menggunakan unit sama. Jumlah setiap kumpulan dipecahkan kepada komponen yang boleh ditambah, lalu sesuai dipaparkan bertindan pada dua sisi.",
+      "clue": "Dua jenis lokasi dipasangkan; kategori produk ialah bahagian yang membina jumlah jualan setiap lokasi.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q034-r2": {
+      "questionText": "Paparkan kadar pertumbuhan tiga sektor pada setiap suku tahun dari 2022 hingga 2024. Sambungkan bacaan setiap sektor dan tonjolkan sisihan positif atau negatif daripada aras pertumbuhan sifar. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf bar komponen",
+        "Graf garis memesong",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf garis memesong",
+      "explanation": "Perubahan bertanda dibaca terhadap garis sifar secara berterusan. Istilah khusus yang sepadan ialah graf garis memesong.",
+      "clue": "Siri masa berkala setiap sektor perlu menunjukkan laluan melintasi sifar; bukan komponen yang boleh ditambah menjadi 100%.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q035": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan maklumat dalam petikan, sediakan graf bagi memperlihatkan turun naik harga purata tiga jenis sayur di Malaysia sepanjang enam bulan pertama tahun 2024.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis komponen",
+        "Graf histogram piramid",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Tiga harga dalam unit sama membentuk beberapa garis masa; harga tidak membentuk bahagian satu jumlah. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Tiga harga dalam unit sama membentuk beberapa garis masa; harga tidak membentuk bahagian satu jumlah.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q036": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bagi membandingkan nilai jualan perabot kayu dan perabot logam di Malaysia pada tahun 2018, 2020 dan 2022. Nilai setiap jenis jualan ditunjukkan secara berasingan, bukan sebagai jumlah bertindan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf bar kompaun",
+        "Graf bar komponen",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Pemisahan nilai mengikut jenis dan tahun menyokong bar berkelompok; komponen bertindan tidak diminta. Nilai beberapa siri dibandingkan secara berasingan; arahan tidak meminta pecahan bertindan yang membentuk satu jumlah. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Pemisahan nilai mengikut jenis dan tahun menyokong bar berkelompok; komponen bertindan tidak diminta.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q037-r2": {
+      "questionText": "Paparkan jumlah tahunan sisa kitar semula dalam tan dari 2020 hingga 2024, lengkap dengan sumbangan kertas, kaca dan logam kepada jumlah itu. Setiap tan direkod sekali. Sertakan aliran hasil jualan dalam RM ribu pada graf yang sama. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis memesong",
+        "Graf garis komponen",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Pecahan berat membentuk jumlah tahunan. Hasil jualan memerlukan siri lain dengan unit wang.",
+      "clue": "Bahan kitar semula membentuk satu jumlah kuantiti tahunan; hasil jualan memerlukan ukuran wang yang berasingan.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q038": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf bagi menunjukkan jumlah hasil tiga koperasi pada tahun 2024 mengikut sumber yuran, jualan dan sewaan. Jumlah setiap koperasi dan pecahannya hendaklah ditunjukkan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Tugasnya mengekalkan jumlah koperasi dan bahagian hasil yang membentuknya, bukan sekadar bar terpisah. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Tugasnya mengekalkan jumlah koperasi dan bahagian hasil yang membentuknya, bukan sekadar bar terpisah.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q039": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf imbangan perdagangan Malaysia dengan negara-negara terpilih pada tahun 2023. Sesetengah negara mencatat lebihan dan sesetengahnya defisit.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf bar piramid komponen",
+        "Graf bar kompaun",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf bar memesong",
+      "explanation": "Baki eksport tolak import boleh berada di kedua-dua sisi sifar; negara ialah kategori, bukan siri tahun berterusan. Nilai perubahan atau baki mempunyai tanda positif dan negatif. Bar memesong memaparkan kedua-dua arah berbanding garis sifar; dua nilai asal tidak semestinya perlu diplot.",
+      "clue": "Baki eksport tolak import boleh berada di kedua-dua sisi sifar; negara ialah kategori, bukan siri tahun berterusan.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q040": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan maklumat dalam petikan, sediakan carta yang menunjukkan komposisi penggunaan ruang sebuah pusat komuniti pada tahun 2024 mengikut empat fungsi yang tidak bertindih.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai mudah",
+        "Carta pai berbanding",
+        "Graf bar memesong",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Carta pai mudah",
+      "explanation": "Ruang dikelaskan sekali sahaja kepada satu daripada empat fungsi, maka membentuk komposisi satu keseluruhan. Satu jumlah pada satu masa dibahagikan kepada bahagian yang saling melengkapi. Satu carta pai memaparkan komposisi itu.",
+      "clue": "Ruang dikelaskan sekali sahaja kepada satu daripada empat fungsi, maka membentuk komposisi satu keseluruhan.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q041": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf bilangan pekerja tempatan dan pekerja asing pada tahun 2022 mengikut selang umur 20–24, 25–29, 30–34 dan 35–39 tahun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf bar mudah (tunggal)",
+        "Graf bar kompaun",
+        "Graf histogram piramid"
+      ],
+      "correctAnswer": "Graf histogram piramid",
+      "explanation": "Dua kumpulan pekerja dipasangkan dalam kelas umur berterusan yang sama lebar; jantina bukan syarat wajib bagi piramid umur. Dua kumpulan dibandingkan mengikut selang umur berurutan yang sama lebar. Selang kelas berangka itu membezakan histogram piramid daripada bar untuk kategori diskret.",
+      "clue": "Dua kumpulan pekerja dipasangkan dalam kelas umur berterusan yang sama lebar; jantina bukan syarat wajib bagi piramid umur.",
+      "selfCheck": "Adakah kategori ialah kelas umur berurutan yang sama lebar? Apakah dua kumpulan yang dibandingkan dalam kelas tersebut?"
+    },
+    "s2-01-q042": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bagi menunjukkan jumlah pengeluaran tenaga boleh baharu mengikut sumber hidro, solar dan biojisim dari tahun 2015 hingga tahun 2022 dalam unit GWh.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf garis kompaun",
+        "Graf bar piramid komponen",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Tiga sumber dalam unit sama ialah bahagian jumlah tenaga, bukan siri harga atau kadar yang bebas. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Tiga sumber dalam unit sama ialah bahagian jumlah tenaga, bukan siri harga atau kadar yang bebas.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q043": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf yang menunjukkan kuantiti pengeluaran fabrik kapas dan sintetik dalam meter serta harga purata fabrik dalam RM semeter dari tahun 2020 hingga tahun 2024. Kuantiti dua jenis tidak diminta sebagai jumlah.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf gabungan bar komponen dan garis",
+        "Graf garis kompaun",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Perbezaan meter dengan RM semeter memerlukan pemisahan ukuran, manakala kuantiti jenis dibandingkan secara kompaun. Dua ukuran berlainan unit perlu dipaparkan bersama. Siri bar dibandingkan secara berasingan, manakala ukuran lain diwakili garis dengan skala yang sesuai.",
+      "clue": "Perbezaan meter dengan RM semeter memerlukan pemisahan ukuran, manakala kuantiti jenis dibandingkan secara kompaun.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q044": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan carta yang menunjukkan keseluruhan jualan sebuah perusahaan pada tahun 2024 mengikut jenis produk dan juga mengikut saluran jualan. Jumlah nilai bagi kedua-dua pengelasan adalah sama.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf gabungan bar kompaun dan garis",
+        "Carta pai berbanding",
+        "Carta pai mudah"
+      ],
+      "correctAnswer": "Carta pai bertingkat (tong/silinder)",
+      "explanation": "Produk dan saluran ialah dua pengelasan terhadap nilai jualan sama pada satu tahun, bukannya komposisi dua tahun untuk dibandingkan. Satu populasi dan satu masa mempunyai dua pengelasan yang masing-masing merujuk jumlah keseluruhan sama. Carta pai bertingkat memaparkan kedua-dua pengelasan; ini bukan perbandingan dua tahun.",
+      "clue": "Produk dan saluran ialah dua pengelasan terhadap nilai jualan sama pada satu tahun, bukannya komposisi dua tahun untuk dibandingkan.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q045": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan petikan, sediakan graf bilangan pengunjung tempatan dan antarabangsa mengikut taman rekreasi pada tahun 2019, 2021 dan 2023, tanpa menindan jumlah semua taman.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar piramid komponen",
+        "Graf bar piramid kompaun"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Dua kumpulan pengunjung mempunyai unit orang yang sama dan dibandingkan mengikut kategori serta tahun. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Dua kumpulan pengunjung mempunyai unit orang yang sama dan dibandingkan mengikut kategori serta tahun.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q046": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan petikan, sediakan carta bagi membandingkan komposisi nilai eksport mengikut tiga produk pada tahun 2020 dan tahun 2024. Komposisi setiap tahun dikira daripada jumlah eksport tahun berkenaan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Carta pai mudah",
+        "Graf bar piramid komponen",
+        "Carta pai bertingkat (tong/silinder)"
+      ],
+      "correctAnswer": "Carta pai berbanding",
+      "explanation": "Dua komposisi tahunan bagi pengelasan produk yang sama memerlukan carta pai berbanding, bukan dua pengelasan satu tong. Komposisi satu pengelasan dibandingkan antara dua masa atau dua kumpulan keseluruhan. Carta pai berbanding memerlukan pai berasingan, bukan dua pengelasan pada satu tong.",
+      "clue": "Dua komposisi tahunan bagi pengelasan produk yang sama memerlukan carta pai berbanding, bukan dua pengelasan satu tong.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q047": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf peratus perubahan nilai jualan tiga kategori produk antara tahun 2021 dengan tahun 2022, dengan nilai +8%, -5% dan +3% yang dinyatakan dalam petikan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar memesong",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf bar memesong",
+      "explanation": "Tanda positif/negatif menunjukkan arah perubahan, bukannya bahagian satu keseluruhan 100%. Nilai perubahan atau baki mempunyai tanda positif dan negatif. Bar memesong memaparkan kedua-dua arah berbanding garis sifar; dua nilai asal tidak semestinya perlu diplot.",
+      "clue": "Tanda positif/negatif menunjukkan arah perubahan, bukannya bahagian satu keseluruhan 100%.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q048": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bilangan pencarum lelaki dan perempuan pada tahun 2021 mengikut kelas umur lima tahun yang berurutan, bermula 25–29 tahun dan berakhir 50–54 tahun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf histogram piramid",
+        "Graf bar piramid komponen",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf histogram piramid",
+      "explanation": "Kelas umur, bukannya bilangan tahun pemerhatian, menentukan sifat histogram piramid ini. Dua kumpulan dibandingkan mengikut selang umur berurutan yang sama lebar. Selang kelas berangka itu membezakan histogram piramid daripada bar untuk kategori diskret.",
+      "clue": "Kelas umur, bukannya bilangan tahun pemerhatian, menentukan sifat histogram piramid ini.",
+      "selfCheck": "Adakah kategori ialah kelas umur berurutan yang sama lebar? Apakah dua kumpulan yang dibandingkan dalam kelas tersebut?"
+    },
+    "s2-01-q049": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf untuk membandingkan bilangan pengguna bas dan rel di bandar-bandar terpilih pada satu hari bekerja. Seorang pengguna boleh menggunakan kedua-dua perkhidmatan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf garis tunggal",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Kumpulan boleh bertindih; menjumlahkannya sebagai satu keseluruhan atau satu pai akan mengelirukan. Nilai beberapa siri dibandingkan secara berasingan; arahan tidak meminta pecahan bertindan yang membentuk satu jumlah. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Kumpulan boleh bertindih; menjumlahkannya sebagai satu keseluruhan atau satu pai akan mengelirukan.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q050": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf yang menunjukkan pola pengeluaran tiga jenis minuman di Malaysia dari tahun 2017 hingga tahun 2022 dalam unit juta liter, dengan setiap jenis dikekalkan sebagai siri tersendiri.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Graf garis kompaun",
+        "Graf garis komponen",
+        "Graf bar piramid kompaun"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Kuantiti bagi beberapa produk diplot berasingan mengikut masa; tiada ukuran wang atau unit kedua. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Kuantiti bagi beberapa produk diplot berasingan mengikut masa; tiada ukuran wang atau unit kedua.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q051-r2": {
+      "questionText": "Tunjukkan sisihan bulanan tiga indeks perkhidmatan daripada nilai asas sepanjang 2024. Sambungkan bacaan bulanan dan gunakan sifar sebagai garis rujukan bagi sisihan negatif dan positif. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Graf bar piramid kompaun",
+        "Graf garis memesong",
+        "Graf bar mudah (tunggal)"
+      ],
+      "correctAnswer": "Graf garis memesong",
+      "explanation": "Yang diplot ialah sisihan daripada nilai asas. Tanda serta jaraknya dari sifar perlu jelas bagi ketiga-tiga siri masa.",
+      "clue": "Garis memesong sesuai dalam senarai kerana nilai perubahan bagi siri masa boleh positif dan negatif.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q052": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang menunjukkan pola jumlah perbelanjaan penyelidikan bagi sektor awam dan swasta dari tahun 2016 hingga tahun 2023. Setiap perbelanjaan dikira sekali sahaja dalam jumlah tersebut.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis memesong",
+        "Graf garis kompaun",
+        "Graf garis komponen",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Sektor awam dan swasta membentuk jumlah tahunan yang hendak dikekalkan bersama pecahannya. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Sektor awam dan swasta membentuk jumlah tahunan yang hendak dikekalkan bersama pecahannya.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q053": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan carta bagi menunjukkan pembahagian keseluruhan hasil sebuah koperasi mengikut tiga sumber pada tahun 2022. Tiada pengelasan kedua atau tahun kedua diminta.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Graf histogram piramid",
+        "Graf bar piramid kompaun",
+        "Carta pai mudah"
+      ],
+      "correctAnswer": "Carta pai mudah",
+      "explanation": "Satu pengelasan bagi satu jumlah memerlukan satu pai; carta berbanding dan bertingkat membawa tugas tambahan yang tidak diminta. Satu jumlah pada satu masa dibahagikan kepada bahagian yang saling melengkapi. Satu carta pai memaparkan komposisi itu.",
+      "clue": "Satu pengelasan bagi satu jumlah memerlukan satu pai; carta berbanding dan bertingkat membawa tugas tambahan yang tidak diminta.",
+      "selfCheck": "Berapa keseluruhan yang dibandingkan? Adakah data menunjukkan satu pengelasan atau dua pengelasan bagi populasi yang sama?"
+    },
+    "s2-01-q054": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf jumlah pengunjung tempatan dan jumlah pengunjung asing bagi tahun 2019, 2021 dan 2023 dengan pecahan mengikut tiga pusat pameran yang tidak bertindih. Kedua-dua jumlah dan pecahannya perlu ditunjukkan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar mudah (tunggal)",
+        "Graf bar piramid komponen",
+        "Graf bar memesong"
+      ],
+      "correctAnswer": "Graf bar piramid komponen",
+      "explanation": "Kumpulan pengunjung menggunakan unit sama pada dua sisi; pecahan pusat membentuk timbunan bagi jumlah masing-masing. Dua kumpulan berpasangan menggunakan unit sama. Jumlah setiap kumpulan dipecahkan kepada komponen yang boleh ditambah, lalu sesuai dipaparkan bertindan pada dua sisi.",
+      "clue": "Kumpulan pengunjung menggunakan unit sama pada dua sisi; pecahan pusat membentuk timbunan bagi jumlah masing-masing.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q055": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang menunjukkan bilangan bas elektrik dan bas biasa yang beroperasi serta purata masa perjalanan dalam minit di Malaysia dari tahun 2018 hingga tahun 2023. Bilangan setiap jenis bas dikekalkan berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf histogram piramid",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Unit buah bas dan minit tidak boleh digabungkan dalam satu jumlah atau pada satu skala nilai yang sama. Dua ukuran berlainan unit perlu dipaparkan bersama. Siri bar dibandingkan secara berasingan, manakala ukuran lain diwakili garis dengan skala yang sesuai.",
+      "clue": "Unit buah bas dan minit tidak boleh digabungkan dalam satu jumlah atau pada satu skala nilai yang sama.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q056-r2": {
+      "questionText": "Paparkan jumlah perjalanan berbayar mengikut tahun dari 2018 hingga 2023 serta pecahannya kepada bas, rel dan feri. Setiap perjalanan dikira bagi satu mod sahaja. Tunjukkan juga jumlah hasil tambang tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Carta pai berbanding",
+        "Graf bar memesong",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Pecahan perjalanan membentuk satu jumlah. Hasil tambang dalam RM juta ialah ukuran berasingan.",
+      "clue": "Pecahan penumpang diminta bersama jumlahnya, maka bahagian bar bersifat komponen; hasil tambang diwakili garis.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q057-r2": {
+      "questionText": "Bandingkan nilai dana dimohon di sebelah kiri paksi tengah dengan nilai dana diluluskan di sebelah kanan bagi setiap jenis projek pada 2021 dan 2023. Kekalkan nilai projek berasingan pada setiap sisi. Semua nilai dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar komponen",
+        "Graf bar kompaun",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Nilai dimohon dan diluluskan ialah ukuran berpasangan dalam unit sama. Membandingkan projek secara berasingan pada dua sisi memerlukan piramid kompaun.",
+      "clue": "Permohonan diterima dan diluluskan ialah pasangan dalam unit sama; tiada sebab menggunakan dua unit seperti graf gabungan.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q058": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat yang diberikan, sediakan graf bagi menunjukkan jumlah sisa yang dikitar semula di empat bandar mengikut bahan kertas, kaca dan logam pada tahun 2022, dalam unit tan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar komponen",
+        "Graf garis memesong",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Bahan berlainan dijumlahkan dalam unit sama untuk menghasilkan jumlah kitar semula setiap bandar. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Bahan berlainan dijumlahkan dalam unit sama untuk menghasilkan jumlah kitar semula setiap bandar.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q059": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bilangan pelajar lelaki dan perempuan mengikut bidang pengajian bagi tahun 2018 dan tahun 2022. Nilai bidang dikekalkan berasingan untuk setiap tahun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis kompaun",
+        "Graf bar piramid kompaun",
+        "Graf bar komponen",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Pasangan jantina, kategori bidang dan dua tahun memerlukan struktur perbandingan piramid, bukan histogram umur. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Pasangan jantina, kategori bidang dan dua tahun memerlukan struktur perbandingan piramid, bukan histogram umur.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q060": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf arah aliran pertambahan bersih pelanggan bagi setiap bulan dari Januari hingga Jun 2024. Terdapat bulan pertambahan dan bulan pengurangan bersih.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Carta pai berbanding",
+        "Graf garis memesong",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis memesong",
+      "explanation": "Paksi masa berterusan dan nilai bersih bertanda memerlukan siri yang boleh melintasi aras sifar. Siri masa berkala mengandungi nilai positif dan negatif. Garis memesong menunjukkan laluan siri yang melintasi aras sifar; ini bukan peratus bahagian daripada jumlah.",
+      "clue": "Paksi masa berterusan dan nilai bersih bertanda memerlukan siri yang boleh melintasi aras sifar.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q061-r2": {
+      "questionText": "Bandingkan keluasan padi dan jagung dalam hektar bagi setiap tahun dari 2017 hingga 2022. Setiap tanaman perlu ditunjukkan berasingan tanpa menjumlahkan keluasannya. Tunjukkan juga perbelanjaan pengairan tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis",
+        "Graf garis tunggal",
+        "Graf bar mudah (tunggal)"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Keluasan perlu dibandingkan secara berasingan. Garis dengan skala kedua menunjukkan perbelanjaan.",
+      "clue": "Keluasan bagi dua tanaman dibandingkan berasingan, sementara perbelanjaan ialah siri wang pada garis.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q062-r2": {
+      "questionText": "Bandingkan nilai pelaburan industri makanan, tekstil dan perabot di dua negeri pada 2023. Susun ketiga-tiga nilai bersebelahan bagi setiap negeri pada sisi yang sama bagi paksi sifar, supaya nilai setiap industri dapat dibandingkan. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf garis tunggal",
+        "Graf bar kompaun",
+        "Graf bar komponen",
+        "Graf bar piramid kompaun"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Bar berkelompok pada sisi yang sama memenuhi arahan. Piramid meletakkan kumpulan pada dua sisi bertentangan.",
+      "clue": "Satu ukuran wang dibandingkan antara kategori industri dan negeri, tanpa tugas memaparkan jumlah berkomponen.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q063": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan unjuran kadar penyertaan latihan bagi kumpulan belia, dewasa dan warga emas dari tahun 2025 hingga tahun 2029. Penyebut kadar berbeza mengikut kumpulan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf garis kompaun",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Unjuran beberapa siri kadar sesuai dibandingkan sepanjang masa; kadar itu bukan pecahan satu keseluruhan. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Unjuran beberapa siri kadar sesuai dibandingkan sepanjang masa; kadar itu bukan pecahan satu keseluruhan.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q064": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf jumlah pengeluaran tiga jenis pakaian dalam ribu helai dan jumlah nilai jualan dalam RM juta dari tahun 2017 hingga tahun 2022. Semua jenis pakaian hendaklah kekal sebagai pecahan jumlah pengeluaran.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Nilai mutlak kuantiti ditindankan mengikut jenis, manakala nilai wang tidak boleh ditambah ke dalam timbunan kuantiti. Jumlah dan pecahan bagi ukuran pertama dipaparkan secara komponen; ukuran kedua yang berlainan unit dipaparkan sebagai garis. Kedua-dua tugas perlu dikekalkan.",
+      "clue": "Nilai mutlak kuantiti ditindankan mengikut jenis, manakala nilai wang tidak boleh ditambah ke dalam timbunan kuantiti.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q065": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf jumlah peruntukan dimohon dan jumlah peruntukan diluluskan pada tahun 2021 dan tahun 2024, dengan pecahan kepada tiga projek bagi setiap jumlah. Nilai projek saling melengkapi dan menggunakan RM juta.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar memesong",
+        "Graf bar piramid komponen",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf bar piramid komponen",
+      "explanation": "Permohonan dan kelulusan ialah pasangan, manakala tiga projek membina jumlah setiap pasangan; ini memerlukan komponen, bukan bar siri berasingan. Dua kumpulan berpasangan menggunakan unit sama. Jumlah setiap kumpulan dipecahkan kepada komponen yang boleh ditambah, lalu sesuai dipaparkan bertindan pada dua sisi.",
+      "clue": "Permohonan dan kelulusan ialah pasangan, manakala tiga projek membina jumlah setiap pasangan; ini memerlukan komponen, bukan bar siri berasingan.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q066": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf perubahan bersih bilangan ahli koperasi mengikut daerah pada tahun 2024. Ada daerah bertambah ahli dan ada daerah berkurang ahli.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf bar memesong",
+        "Graf bar piramid kompaun"
+      ],
+      "correctAnswer": "Graf bar memesong",
+      "explanation": "Pertambahan dan pengurangan bersih perlu diletakkan berbanding sifar; data ini bukan komposisi satu pai. Nilai perubahan atau baki mempunyai tanda positif dan negatif. Bar memesong memaparkan kedua-dua arah berbanding garis sifar; dua nilai asal tidak semestinya perlu diplot.",
+      "clue": "Pertambahan dan pengurangan bersih perlu diletakkan berbanding sifar; data ini bukan komposisi satu pai.",
+      "selfCheck": "Apakah makna nilai positif, sifar dan negatif? Adakah data dibandingkan mengikut kategori atau mengikut siri masa?"
+    },
+    "s2-01-q067": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang menunjukkan jumlah pelajar bagi tiga kolej pada tahun 2023, dibahagikan kepada aliran sains dan aliran sastera. Dua aliran itu tidak bertindih dan meliputi semua pelajar.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Graf bar kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Aliran sains dan sastera ialah dua bahagian sah bagi jumlah pelajar setiap kolej. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Aliran sains dan sastera ialah dua bahagian sah bagi jumlah pelajar setiap kolej.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q068": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf bagi menunjukkan perkembangan jumlah kapasiti simpanan air mengikut tiga empangan dari tahun 2018 hingga tahun 2024. Semua nilai dinyatakan dalam juta meter padu.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis kompaun",
+        "Graf garis tunggal",
+        "Graf garis komponen",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Kapasiti tiga empangan ialah komponen kepada jumlah yang berubah mengikut masa. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Kapasiti tiga empangan ialah komponen kepada jumlah yang berubah mengikut masa.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q069": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat dalam petikan, sediakan graf bilangan pengguna bandar dan luar bandar pada tahun 2024 mengikut kumpulan umur 15–19, 20–24, 25–29, 30–34 dan 35–39 tahun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf bar piramid komponen",
+        "Graf histogram piramid",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf histogram piramid",
+      "explanation": "Kumpulan bandar/luar bandar ialah pasangan, manakala selang umur seragam menyokong histogram piramid. Dua kumpulan dibandingkan mengikut selang umur berurutan yang sama lebar. Selang kelas berangka itu membezakan histogram piramid daripada bar untuk kategori diskret.",
+      "clue": "Kumpulan bandar/luar bandar ialah pasangan, manakala selang umur seragam menyokong histogram piramid.",
+      "selfCheck": "Adakah kategori ialah kelas umur berurutan yang sama lebar? Apakah dua kumpulan yang dibandingkan dalam kelas tersebut?"
+    },
+    "s2-01-q070": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang menunjukkan pergerakan indeks pengeluaran industri makanan, pakaian dan perabot di Malaysia secara tahunan dari tahun 2018 hingga tahun 2024.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf garis komponen",
+        "Graf garis kompaun",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Beberapa indeks dibandingkan mengikut masa dan tidak bermakna jika ditambah sebagai komponen jumlah. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Beberapa indeks dibandingkan mengikut masa dan tidak bermakna jika ditambah sebagai komponen jumlah.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q071-r2": {
+      "questionText": "Paparkan jumlah penggunaan air tahunan dari 2019 hingga 2024 dalam juta liter dan sumbangan setiap sektor kepada jumlah itu. Rumah, perdagangan dan industri merangkumi semua pengguna dalam latihan ini. Paparkan juga kutipan bil dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf bar komponen",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Pecahan sektor yang lengkap membentuk jumlah air. Kutipan bil ialah ukuran wang pada skala lain.",
+      "clue": "Sektor penggunaan saling melengkapi kepada jumlah air; kutipan bil ialah ukuran kedua untuk garis.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q072": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan bilangan permohonan kursus di tiga kolej serta kadar purata penempatan peserta dalam peratus dari tahun 2019 hingga tahun 2024. Bilangan permohonan bagi setiap kolej hendaklah dibandingkan secara berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf bar komponen",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Bilangan permohonan dan kadar penempatan ialah dua ukuran berlainan; peratus itu bukan komponen kepada bilangan. Dua ukuran berlainan unit perlu dipaparkan bersama. Siri bar dibandingkan secara berasingan, manakala ukuran lain diwakili garis dengan skala yang sesuai.",
+      "clue": "Bilangan permohonan dan kadar penempatan ialah dua ukuran berlainan; peratus itu bukan komponen kepada bilangan.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q073": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi membandingkan nilai jualan dalam talian dan jualan di kedai mengikut jenis produk pada tahun 2020 dan tahun 2024. Semua nilai menggunakan RM ribu dan bukan jumlah bertindan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Carta pai mudah",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Dua saluran jualan ialah pasangan utama; produk dan tahun membezakan siri pada kedua-dua sisi. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Dua saluran jualan ialah pasangan utama; produk dan tahun membezakan siri pada kedua-dua sisi.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q074": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, tunjukkan jumlah nilai eksport tiga kumpulan produk pada tahun 2019, 2021 dan 2023 menggunakan graf yang turut mengekalkan nilai setiap kumpulan produk sebagai bahagian jumlah.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf garis kompaun",
+        "Graf bar komponen",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Jumlah keseluruhan dan sumbangan produk diperlukan serentak; unit wang sama membolehkan penambahan komponen. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Jumlah keseluruhan dan sumbangan produk diperlukan serentak; unit wang sama membolehkan penambahan komponen.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q075": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan jumlah nilai jualan koperasi mengikut produk makanan, kraftangan dan pakaian dari tahun 2017 hingga tahun 2023. Fokusnya ialah jumlah dan pecahan yang saling melengkapi.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf gabungan bar kompaun dan garis",
+        "Carta pai mudah",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Tiga kumpulan jualan boleh ditindan secara kumulatif untuk mengekalkan jumlah setiap tahun. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Tiga kumpulan jualan boleh ditindan secara kumulatif untuk mengekalkan jumlah setiap tahun.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q076": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf untuk menunjukkan perbandingan bilangan permohonan kursus sains dan kursus sastera di tiga kolej pada tahun 2021. Kedua-dua siri hendaklah dikekalkan berasingan bagi setiap kolej.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar komponen",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf histogram piramid"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Terdapat dua siri bagi kategori kolej, bukan dua unit yang memerlukan graf gabungan. Nilai beberapa siri dibandingkan secara berasingan; arahan tidak meminta pecahan bertindan yang membentuk satu jumlah. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Terdapat dua siri bagi kategori kolej, bukan dua unit yang memerlukan graf gabungan.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q077-r2": {
+      "questionText": "Bandingkan kuantiti penghantaran jalan raya dan rel secara berasingan dalam tan dari 2018 hingga 2023. Pada graf yang sama, tunjukkan aliran kos purata penghantaran dalam RM bagi setiap tan. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf garis memesong",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Dua mod dibandingkan dengan bar yang berasingan. Garis menggunakan skala kedua bagi kos setiap tan.",
+      "clue": "Kuantiti bagi dua mod dipaparkan berasingan; kos seunit memerlukan garis dan skala ukuran kedua.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q078": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan jumlah jarak jalan yang diselenggara di lima daerah pada tahun 2024, dengan pecahan kepada jalan persekutuan dan jalan negeri yang tidak bertindih.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis memesong",
+        "Graf histogram piramid",
+        "Graf bar kompaun",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Dua jenis jalan membentuk jumlah jarak bagi setiap daerah; kedua-duanya menggunakan kilometer. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Dua jenis jalan membentuk jumlah jarak bagi setiap daerah; kedua-duanya menggunakan kilometer.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q079": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf bilangan pelanggan prabayar dan pascabayar mengikut syarikat telekomunikasi pada tahun 2019 dan tahun 2023.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Carta pai mudah",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Pasangan prabayar/pascabayar menggunakan unit sama; kategori syarikat bukan selang kelas umur yang bersambung. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Pasangan prabayar/pascabayar menggunakan unit sama; kategori syarikat bukan selang kelas umur yang bersambung.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q080-r2": {
+      "questionText": "Paparkan jumlah naskhah buku diterbitkan setiap tahun dari 2018 hingga 2023 serta sumbangan setiap kategori kepada jumlah itu. Setiap naskhah direkod sekali sebagai fiksyen atau bukan fiksyen. Tunjukkan juga hasil jualan tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis komponen",
+        "Carta pai berbanding",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Dua kategori yang saling eksklusif membentuk jumlah naskhah. Hasil jualan diukur dalam wang dan menggunakan skala lain.",
+      "clue": "Jumlah naskhah memerlukan pecahan berkomponen; hasil penerbitan diwakili ukuran wang, bukan satu lagi komponen naskhah.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q081": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf bagi menunjukkan pola purata masa menunggu di tiga kaunter perkhidmatan dari Januari hingga Jun 2024 dalam unit minit.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis komponen",
+        "Graf garis kompaun",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Purata minit setiap kaunter ialah siri berasingan; purata itu tidak membentuk jumlah masa menunggu semua pelanggan. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Purata minit setiap kaunter ialah siri berasingan; purata itu tidak membentuk jumlah masa menunggu semua pelanggan.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q082": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat dalam petikan, sediakan graf yang memperlihatkan pola jumlah penggunaan elektrik oleh sektor rumah, perdagangan dan industri dari tahun 2019 hingga tahun 2024.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf garis komponen",
+        "Carta pai mudah",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Penggunaan tiga sektor membentuk jumlah dalam unit sama; inilah struktur komponen, bukan tiga indeks bebas. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Penggunaan tiga sektor membentuk jumlah dalam unit sama; inilah struktur komponen, bukan tiga indeks bebas.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q083": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf perbandingan indeks kepuasan bagi perkhidmatan air, elektrik dan internet di lima daerah pada tahun 2024. Indeks menggunakan skala yang sama.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Graf bar kompaun",
+        "Graf bar piramid kompaun",
+        "Graf bar memesong"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Indeks perkhidmatan dibandingkan pada satu masa; indeks itu bukan bahagian yang boleh ditambah menjadi jumlah. Nilai beberapa siri dibandingkan secara berasingan; arahan tidak meminta pecahan bertindan yang membentuk satu jumlah. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Indeks perkhidmatan dibandingkan pada satu masa; indeks itu bukan bahagian yang boleh ditambah menjadi jumlah.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q084-r2": {
+      "questionText": "Bandingkan bilangan projek solar bumbung dengan projek solar ladang secara berasingan pada setiap tahun dari 2020 hingga 2024. Paparkan juga aliran kapasiti purata bagi semua projek dalam MW. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Kedua-dua jenis projek perlu dibandingkan tanpa ditindan. Kapasiti purata ialah ukuran kedua.",
+      "clue": "Bilangan projek tidak boleh ditambah dengan MW; gabungan membolehkan kedua-dua ukuran dibaca bersama.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q085": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan perubahan jumlah perbelanjaan program komuniti mengikut latihan, kemudahan dan pentadbiran dari tahun 2020 hingga tahun 2025. Kategori meliputi semua perbelanjaan tanpa pertindihan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf garis kompaun",
+        "Carta pai berbanding",
+        "Graf garis komponen"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Arahan mengekalkan jumlah serta kategori perbelanjaan sepanjang masa; garis komponen ialah pilihan yang sesuai dalam senarai. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Arahan mengekalkan jumlah serta kategori perbelanjaan sepanjang masa; garis komponen ialah pilihan yang sesuai dalam senarai.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q086": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bagi menunjukkan pola kadar kehadiran di tiga pusat pembelajaran dari tahun 2020 hingga tahun 2024. Semua kadar berada antara 60% dengan 95%.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf garis kompaun",
+        "Graf garis komponen",
+        "Graf garis tunggal"
+      ],
+      "correctAnswer": "Graf garis kompaun",
+      "explanation": "Ini kadar kehadiran positif mengikut masa, bukan kadar perubahan yang mempunyai nilai negatif; peratus sahaja bukan petunjuk graf memesong. Beberapa siri dipaparkan sepanjang masa secara berasingan. Graf garis kompaun sesuai; graf bar kompaun juga boleh diterima bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain di sini.",
+      "clue": "Ini kadar kehadiran positif mengikut masa, bukan kadar perubahan yang mempunyai nilai negatif; peratus sahaja bukan petunjuk graf memesong.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q087-r2": {
+      "questionText": "Bandingkan bilangan lawatan ke muzium A, B dan C pada 2019 dan 2023. Bagi setiap muzium, letakkan dua nilai tahunan bersebelahan pada sisi yang sama bagi paksi sifar. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar komponen",
+        "Graf bar kompaun",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf bar kompaun",
+      "explanation": "Dua bar bersebelahan bagi setiap muzium membolehkan perbandingan tahun. Arahan tidak meminta dua sisi piramid.",
+      "clue": "Arahan mengekalkan siri muzium berasingan pada dua tahun; bilangan tahun sahaja tidak menentukan carta pai.",
+      "selfCheck": "Adakah setiap kategori mempunyai satu siri atau beberapa siri nilai? Adakah arahan meminta perbandingan kategori atau aliran mengikut masa?"
+    },
+    "s2-01-q088": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan kuantiti produk gred premium dan gred biasa mengikut kilang pada tahun 2021 dan tahun 2024 dalam tan. Nilai setiap kilang dan tahun hendaklah dapat dibandingkan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf garis komponen",
+        "Carta pai mudah",
+        "Graf bar piramid kompaun"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Dua gred membentuk pasangan untuk cerminan; kilang dan dua tahun ialah kategori perbandingan. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Dua gred membentuk pasangan untuk cerminan; kilang dan dua tahun ialah kategori perbandingan.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q089-r2": {
+      "questionText": "Tunjukkan jumlah kapasiti pengangkutan dalam tan dari 2020 hingga 2024 bersama sumbangan mod darat, laut dan udara kepada jumlah itu. Setiap unit kapasiti hanya dikira dalam satu mod. Paparkan juga perbelanjaan operasi dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf garis tunggal",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Jumlah kapasiti dan pecahannya menggunakan skala tan. Perbelanjaan menggunakan ukuran kedua.",
+      "clue": "Tiga mod membentuk jumlah kapasiti dalam satu unit, sementara perbelanjaan dipaparkan pada ukuran berbeza.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q090-r2": {
+      "questionText": "Bandingkan jumlah pengunjung tahunan pusat sains dari 2020 hingga 2023. Tunjukkan sumbangan tiga kumpulan umur kepada jumlah setiap tahun: bawah 18 tahun, 18 hingga 59 tahun, dan 60 tahun ke atas. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar memesong",
+        "Carta pai mudah",
+        "Graf bar komponen"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Setiap pengunjung termasuk dalam tepat satu kumpulan umur. Bar komponen menunjukkan jumlah tahunan bersama ketiga-tiga pecahan.",
+      "clue": "Komponen pengunjung perlu membina jumlah tahunan, bukan sekadar dibandingkan secara berkelompok.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q091": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang menunjukkan jumlah peruntukan setiap daerah bagi tahun 2024, dipecahkan kepada tiga projek yang saling berasingan. Arahan meminta nilai mutlak RM juta, bukan komposisi peratus.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis kompaun",
+        "Graf bar piramid komponen",
+        "Graf bar komponen",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Bar komponen mengekalkan nilai mutlak jumlah dan bahagian; data tidak perlu ditukar kepada sektor pai. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Bar komponen mengekalkan nilai mutlak jumlah dan bahagian; data tidak perlu ditukar kepada sektor pai.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q092-r2": {
+      "questionText": "Paparkan jumlah keluasan projek hijau dalam hektar setiap tahun dari 2018 hingga 2023. Tunjukkan pecahannya kepada taman, hutan bandar dan kebun komuniti, dengan setiap hektar dikira sekali. Tunjukkan juga peruntukan tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Segmen keluasan boleh ditambah untuk memperoleh jumlah hektar. Peruntukan tahunan menggunakan skala wang yang berasingan.",
+      "clue": "Bar komponen mengekalkan jumlah hektar dan pecahan projek; garis mewakili peruntukan wang.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q093": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan petikan, sediakan graf bagi menunjukkan pola jumlah keluasan hutan yang diurus oleh tiga agensi dari tahun 2014 hingga tahun 2020. Setiap kawasan hanya di bawah satu agensi.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf garis komponen",
+        "Graf garis kompaun",
+        "Graf bar mudah (tunggal)"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Keluasan tidak bertindih, maka boleh dijumlahkan sebagai komponen keluasan keseluruhan. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Keluasan tidak bertindih, maka boleh dijumlahkan sebagai komponen keluasan keseluruhan.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q094": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf yang menunjukkan kuantiti pengeluaran ikan kolam dan ikan sangkar secara berasingan serta jumlah nilai eksport ikan dari tahun 2017 hingga tahun 2022. Unit ialah tan metrik dan RM juta.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar komponen",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Dua siri kuantiti memerlukan perbandingan, bukan bar bertindan; nilai eksport ialah ukuran kedua. Dua ukuran berlainan unit perlu dipaparkan bersama. Siri bar dibandingkan secara berasingan, manakala ukuran lain diwakili garis dengan skala yang sesuai.",
+      "clue": "Dua siri kuantiti memerlukan perbandingan, bukan bar bertindan; nilai eksport ialah ukuran kedua.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q095": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat yang diberikan, sediakan graf bilangan pengguna kemudahan awam bandar dan luar bandar mengikut negeri bagi tahun 2018 dan tahun 2022. Jumlah semua negeri tidak diminta.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Carta pai berbanding",
+        "Graf garis tunggal",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Dua kumpulan lokasi menggunakan unit bilangan sama, dengan negeri dan tahun yang perlu dikekalkan secara berasingan. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Dua kumpulan lokasi menggunakan unit bilangan sama, dengan negeri dan tahun yang perlu dikekalkan secara berasingan.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q096-r2": {
+      "questionText": "Bandingkan bilangan langganan jalur lebar tetap dan jalur lebar mudah alih dalam ribu langganan dari 2019 hingga 2024. Tunjukkan setiap jenis berasingan tanpa menjumlahkannya. Sertakan aliran purata penggunaan data dalam GB bagi setiap langganan. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "explanation": "Bilangan setiap jenis dibandingkan menggunakan bar berasingan. Purata GB bagi setiap langganan menggunakan skala lain.",
+      "clue": "Dua unit memerlukan gabungan; purata GB bukan satu bahagian yang boleh ditindan pada bilangan pelanggan.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q097": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang menunjukkan perubahan jumlah sumbangan dana pendidikan mengikut kerajaan, syarikat dan orang awam dari tahun 2018 hingga tahun 2024, sambil mengekalkan nilai setiap penyumbang.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf bar piramid kompaun",
+        "Graf bar mudah (tunggal)",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "explanation": "Ketiga-tiga sumber ialah bahagian jumlah dana; memplot garis bebas sahaja tidak menunjukkan sempadan kumulatif jumlah. Komponen yang saling melengkapi membentuk jumlah sepanjang masa. Graf garis komponen sesuai; graf bar komponen ialah alternatif bagi arahan umum tertentu, tetapi tidak disenaraikan sebagai pilihan lain.",
+      "clue": "Ketiga-tiga sumber ialah bahagian jumlah dana; memplot garis bebas sahaja tidak menunjukkan sempadan kumulatif jumlah.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    },
+    "s2-01-q098": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi membandingkan nilai peruntukan dimohon dan nilai diluluskan mengikut agensi pada tahun 2020 dan tahun 2023. Kedua-duanya dalam RM juta dan tidak diminta sebagai pecahan satu jumlah.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf bar komponen",
+        "Graf garis kompaun",
+        "Graf bar piramid kompaun"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "explanation": "Nilai dimohon dan diluluskan dibandingkan sebagai pasangan; menambah kedua-duanya menjadi satu jumlah adalah tidak menepati tugas. Dua kumpulan utama yang berpasangan menggunakan unit sama, dengan siri kategori/tempoh di setiap sisi. Nilai siri dibandingkan berasingan, bukan ditindankan menjadi jumlah.",
+      "clue": "Nilai dimohon dan diluluskan dibandingkan sebagai pasangan; menambah kedua-duanya menjadi satu jumlah adalah tidak menepati tugas.",
+      "selfCheck": "Apakah dua kumpulan pada kedua-dua sisi? Adakah bar pada setiap sisi dibandingkan berasingan atau ditindankan menjadi jumlah?"
+    },
+    "s2-01-q099": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan jumlah eksport buah-buahan mengikut tiga jenis dalam tan dan jumlah pendapatan eksport dalam RM juta. Arahan meliputi lima tahun dan meminta jumlah kuantiti ditunjukkan bersama pecahan setiap jenis.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf garis kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar memesong"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "explanation": "Kehendak jumlah bersama bahagian menentukan komponen pada bar; dua unit menentukan bentuk gabungan. Jumlah dan pecahan bagi ukuran pertama dipaparkan secara komponen; ukuran kedua yang berlainan unit dipaparkan sebagai garis. Kedua-dua tugas perlu dikekalkan.",
+      "clue": "Kehendak jumlah bersama bahagian menentukan komponen pada bar; dua unit menentukan bentuk gabungan.",
+      "selfCheck": "Apakah ukuran yang diwakili bar dan garis? Adakah bar perlu menunjukkan siri berasingan atau jumlah bersama pecahan?"
+    },
+    "s2-01-q100": {
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bagi menunjukkan jumlah keluasan tanaman di tiga kawasan mengikut padi, jagung dan sayuran pada tahun 2023. Setiap hektar hanya dikelaskan sekali.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar komponen",
+        "Carta pai mudah",
+        "Graf bar mudah (tunggal)"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "explanation": "Keluasan bagi tanaman saling eksklusif boleh ditambah menjadi jumlah keluasan kawasan. Arahan meminta jumlah bersama bahagian-bahagian yang membentuknya. Bar komponen mengekalkan jumlah dan pecahan dalam satu bar bagi setiap kategori/tempoh. Pilihan setara berasaskan garis tidak dijadikan pengganggu dalam item ini.",
+      "clue": "Keluasan bagi tanaman saling eksklusif boleh ditambah menjadi jumlah keluasan kawasan.",
+      "selfCheck": "Adakah bahagian saling melengkapi untuk membina jumlah, atau perlu dibandingkan secara berasingan?"
+    }
+  }
+}

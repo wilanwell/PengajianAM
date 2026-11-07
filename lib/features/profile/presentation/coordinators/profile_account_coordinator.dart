@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../app/session/app_logout_controller.dart';
+import '../../../../core/errors/error_reporter.dart';
 import '../controllers/profile_controller.dart';
 
 typedef ProfileDisplayNameUpdateAction = Future<String?> Function(String value);
@@ -35,7 +36,8 @@ class ProfileAccountCoordinator {
   Future<String?> updateDisplayName(String value) async {
     try {
       return await updateDisplayNameAction(value);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       return 'Nama paparan tidak dapat '
           'dikemas kini. Sila cuba semula.';
     }
@@ -46,7 +48,8 @@ class ProfileAccountCoordinator {
       await logoutAction();
 
       return null;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       return 'Log keluar tidak dapat '
           'diselesaikan.';
     }

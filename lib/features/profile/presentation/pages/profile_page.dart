@@ -5,16 +5,17 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../app/router/route_names.dart';
+import '../../../guest/presentation/guest_account_card.dart';
+import '../../../guest/presentation/guest_providers.dart';
+import '../../../guest/presentation/guest_transfer_notice.dart';
 import '../../../mistake_book/presentation/controllers/mistake_book_controller.dart';
 import '../../../progress/domain/entities/user_progress.dart';
 import '../../../progress/presentation/controllers/user_progress_controller.dart';
-import '../../domain/entities/student_profile.dart';
-import '../coordinators/profile_account_coordinator.dart';
-import '../coordinators/profile_load_coordinator.dart';
 import '../controllers/profile_controller.dart';
 import '../controllers/profile_state.dart';
+import '../coordinators/profile_account_coordinator.dart';
+import '../coordinators/profile_load_coordinator.dart';
 import '../dialogs/about_application_dialog.dart';
-import '../dialogs/edit_display_name_dialog.dart';
 import '../dialogs/logout_confirmation_dialog.dart';
 import '../widgets/profile_error_view.dart';
 import '../widgets/profile_loading_view.dart';
@@ -45,33 +46,16 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
     return ref.read(profileLoadCoordinatorProvider).refreshAll();
   }
 
-  Future<void> _editDisplayName(StudentProfile profile) async {
-    final value = await showEditDisplayNameDialog(
-      context,
-      initialName: profile.displayName,
-    );
-    if (!mounted || value == null) {
-      return;
-    }
-
-    final errorMessage = await ref
-        .read(profileAccountCoordinatorProvider)
-        .updateDisplayName(value);
-
-    if (!mounted) {
+  Future<void> _editProfile() async {
+    final saved = await context.pushNamed<bool>(RouteNames.editProfile);
+    if (!mounted || saved != true) {
       return;
     }
 
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(
-        SnackBar(
-          content: Text(
-            errorMessage ??
-                'Nama paparan telah '
-                    'dikemas kini.',
-          ),
-        ),
+        const SnackBar(content: Text('Profil telah dikemas kini.')),
       );
   }
 
@@ -92,7 +76,10 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
       return;
     }
 
-    final shouldLogout = await showLogoutConfirmationDialog(context);
+    final shouldLogout = await showLogoutConfirmationDialog(
+      context,
+      isGuest: ref.read(guestModeProvider),
+    );
 
     if (!shouldLogout || !mounted) {
       return;
@@ -135,6 +122,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
       );
     });
     final state = ref.watch(profileControllerProvider);
+    final isGuest = ref.watch(guestModeProvider);
 
     final mistakeBookState = ref.watch(mistakeBookControllerProvider);
 
@@ -146,6 +134,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
           ProfileStatus.loading => const ProfileLoadingView(),
 
           ProfileStatus.failure => ProfileErrorView(
+            notice: const GuestTransferNotice(),
             message:
                 state.errorMessage ??
                 'Profil tidak dapat '
@@ -158,6 +147,7 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
           ProfileStatus.success =>
             state.profile == null
                 ? ProfileErrorView(
+                    notice: const GuestTransferNotice(),
                     message:
                         'Maklumat profil tidak '
                         'tersedia.',
@@ -166,13 +156,16 @@ class _ProfilePageState extends ConsumerState<ProfilePage> {
                     },
                   )
                 : ProfilePageContent(
+                    isGuest: isGuest,
+                    accountHeader: isGuest
+                        ? const GuestAccountCard(compact: true)
+                        : null,
+                    accountNotice: const GuestTransferNotice(),
                     profile: state.profile!,
                     mistakeBookState: mistakeBookState,
                     isLoggingOut: _isLoggingOut,
                     onRefresh: _refreshProfileContent,
-                    onEditName: () {
-                      _editDisplayName(state.profile!);
-                    },
+                    onEditName: _editProfile,
                     onOpenMistakeBook: () {
                       context.pushNamed(RouteNames.mistakeBook);
                     },

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "subject": "Pengajian Am STPM",
+  "cohort": 2026,
+  "semester_priority": [
+    2,
+    1,
+    3
+  ],
+  "initial_focus": "Alih Bentuk Komunikasi (ABK)",
+  "semester_2_exam_scope": "Gubal latihan Semester 2 untuk kertas peperiksaan bertulis. Kecualikan soalan yang menguji kaedah penyelidikan atau pelaksanaan kerja kursus.",
+  "decision_basis": "Pengguna menerima cadangan pembantu; asas bahan Semester 2 sudah tersedia dalam projek.",
+  "official_syllabus": {
+    "url": "https://www.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2",
+    "checked_on": "2026-11-05",
+    "edition": "900 Pengajian Am, sukatan dimurnikan (kemas kini 2 September 2024), mulai Semester 1 STPM 2026 sehingga diberitahu kelak",
+    "status": "Dokumen MPM disemak terus: skema pentaksiran bermula pada hlm. 4; Semester 1 §2.3 MA63 pada hlm. 11 (PDF 21). Ini pengesahan lokasi dalam sukatan, bukan pengesahan semua item aplikasi.",
+    "authoring_rule": "Untuk setiap draf baharu atau pindaan, rekod kod kertas, seksyen, hasil pembelajaran dan halaman MPM serta sumber berasingan bagi fakta jawapan. Jika padanan belum jelas, kekalkan sebagai draf. Kertas percubaan dan Telegram hanya rujukan tambahan."
+  },
+  "legacy_material_alignment": "pending_item_level_review",
+  "teacher_review": "pending",
+  "telegram_full_chat_import": "three_sources_indexed_with_selective_media_four_sources_pending",
+  "telegram_import_status": "private/telegram-batch-2026-11-02-selective.json",
+  "telegram_export_session": "private/telegram-batch-2026-11-02-selective.json",
+  "existing_source_summary": "existing-summary.json",
+  "existing_source_register": "private/existing-sources.json",
+  "telegram_media_policy": {
+    "include": [
+      "photos",
+      "files"
+    ],
+    "exclude": [
+      "videos",
+      "video_messages",
+      "voice_messages",
+      "stickers",
+      "gifs",
+      "news_portal_photos",
+      "news_portal_files"
+    ],
+    "exclude_videos": true,
+    "exclude_voice_messages": true,
+    "exclude_news_portal_photos": true,
+    "exclude_news_portal_files": true,
+    "uncertain_origin": "hold_for_review_do_not_download",
+    "selection_method": "metadata_first_then_native_UI_download_of_reviewed_exam_material_only",
+    "cnm_media_order": "last",
+    "set_by_user_on": "2026-11-02",
+    "new_download_priority": "academic_pdf_not_news",
+    "review_remaining_photos": false,
+    "preserve_acquired_photos": true,
+    "latest_user_instruction_on": "2026-11-05"
+  },
+  "telegram_source_content_policies": {
+    "all_authorized_sources": {
+      "exclude_news_portal_files": true,
+      "exclude_news_portal_photos": true,
+      "method": "metadata_first_selective_download",
+      "cnm_media_last": true
+    }
+  },
+  "telegram_acquisition_status": "cnm_selected_pdf_scope_complete_and_catalogued",
+  "telegram_download_authorized": true,
+  "telegram_export_deletion_status": "verified_main_archives_removed_two_residual_files_remain",
+  "telegram_active_batch": "private/telegram-batch-2026-11-02-selective.json",
+  "telegram_ui_control_status": "active_on_user_authorized_telegram_web_tab",
+  "telegram_preferred_surface": "telegram_web_iab",
+  "telegram_last_verified_catalog_counts": {
+    "import_batches": 3,
+    "distinct_chats": 3,
+    "message_records": 7015,
+    "unique_primary_media": 266,
+    "media_hashes_repeated_across_imports": 0,
+    "unavailable_selected_attachments": 0,
+    "held_for_review_attachments": 2
+  },
+  "download_open_policy": {
+    "mode": "save_only",
+    "open_external_viewer": false,
+    "set_by_user_on": "2026-11-02",
+    "verification": "Acrobat AutoDocOpen user preferences disabled; see private/acrobat-auto-open-preference-change-2026-11-02.json"
+  },
+  "pdf_priority_instruction": "Complete academic non-news PDF acquisition first. Preserve acquired photos; remaining photo review no longer required. Save only; no auto-open.",
+  "reviewed_web_pdf_bank": {
+    "catalog": "private/catalog.json",
+    "index": "private/reviewed-web-pdfs.jsonl",
+    "coverage": "Reviewed selected PDFs; full chat metadata and all-media coverage remain partial.",
+    "progress": "private/telegram-batch-2026-11-02-selective.json",
+    "cnm_verified_records": 1014,
+    "cnm_unique_pdf_sha256": 540,
+    "cnm_remaining": 0,
+    "cnm_scope": "private/telegram-selective-2026-11-02/cnm/web-pdf-scope-status.json"
+  }
+}

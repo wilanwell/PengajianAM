@@ -1,3 +1,4 @@
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/entities/quiz_draft.dart';
 import '../../domain/repositories/quiz_draft_repository.dart';
 
@@ -22,7 +23,8 @@ class QuizDraftPersistenceCoordinator {
 
     try {
       await _repository.saveDraft(ownerUserId: ownerUserId, draft: draft);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       /*
        * Kegagalan autosave tidak menghentikan
        * sesi kuiz atau proses keluar.
@@ -45,7 +47,8 @@ class QuizDraftPersistenceCoordinator {
     _operationQueue = _operationQueue.then((_) async {
       try {
         await _repository.saveDraft(ownerUserId: ownerUserId, draft: draft);
-      } catch (_) {
+      } catch (error, stackTrace) {
+        reportError(error, stackTrace);
         /*
          * Queue diteruskan walaupun satu
          * operasi autosave gagal.
@@ -63,7 +66,8 @@ class QuizDraftPersistenceCoordinator {
       await _operationQueue;
 
       await _repository.deleteDraft(ownerUserId: ownerUserId);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       /*
        * Kegagalan operasi draft tidak
        * membatalkan submission atau keluar.

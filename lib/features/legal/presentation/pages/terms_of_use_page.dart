@@ -156,6 +156,9 @@ class TermsOfUsePage extends StatelessWidget {
               title: 'Penggunaan yang Dibenarkan',
               children: [
                 LegalParagraph(
+                  'Foto profil mestilah milik anda atau digunakan dengan izin. Kandungan seksual atau bogel, keganasan, kebencian, buli, penyamaran dan pelanggaran privasi adalah dilarang. Pengguna boleh melaporkan foto/pengguna dan menyekat peserta melalui menu pada ranking. Moderator menyemak laporan, boleh membuang foto dan menyekat muat naik foto. Rayuan boleh dihantar kepada e-mel sokongan. Persetujuan peraturan foto diperlukan sebelum muat naik.',
+                ),
+                LegalParagraph(
                   'Pengguna bersetuju menggunakan '
                   'aplikasi secara sah dan untuk '
                   'tujuan pembelajaran.',
@@ -184,10 +187,10 @@ class TermsOfUsePage extends StatelessWidget {
             ),
             const SizedBox(height: AppSpacing.md),
 
-            LegalSectionCard(
+            const LegalSectionCard(
               number: '5',
               title: 'Penafian Kandungan',
-              children: const [
+              children: [
                 LegalParagraph(AppDisclaimer.fullMessage),
                 LegalParagraph(
                   'Walaupun usaha munasabah dibuat '
@@ -398,10 +401,10 @@ class TermsOfUsePage extends StatelessWidget {
             ),
             const SizedBox(height: AppSpacing.md),
 
-            LegalSectionCard(
+            const LegalSectionCard(
               number: '13',
               title: 'Hubungi Kami',
-              children: const [
+              children: [
                 LegalParagraph(
                   'Pertanyaan berkaitan aplikasi '
                   'atau Terma Penggunaan boleh '

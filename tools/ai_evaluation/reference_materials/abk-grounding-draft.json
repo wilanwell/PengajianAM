@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": 1,
+  "preparedOn": "2026-10-27",
+  "language": "ms-MY",
+  "status": "editorial_draft_not_connected_to_inference",
+  "teacherApproval": "pending",
+  "purpose": "Rujukan berstruktur untuk calon prompt seterusnya selepas semakan bahan Telegram. Bukan skema rasmi baharu atau bukti peningkatan model.",
+  "provenance": {
+    "requestedSource": "Telegram Desktop > STPM SOCIAL SCIENCES > Pengajian AM > SEM 2 > GRAF, halaman 1 hingga 3",
+    "localEvidence": "build/release-checks/telegram-abk-source-review/source-manifest.json",
+    "sourceFilesCopiedIntoRepository": false,
+    "complete190PageReviewClaimed": false,
+    "notes": "Inventori 21 PDF (190 halaman) dan dua DOCX berkaitan; semakan tertumpu pada halaman definisi, rajah, jadual, teknik dan struktur latihan. Pautan jawapan video belum ditonton. Draf ini ialah sintesis editorial pembantu, bukan petikan penuh bahan."
+  },
+  "sources": [
+    {
+      "id": "source-02",
+      "filename": "1.Graf Garis Kompaun.pdf",
+      "authority": "SMK Kanowit, local publication 2018; salinan bahan pengajaran",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "method": "rajah dan jadual dilihat melalui render; teks imbasan tidak lengkap"
+    },
+    {
+      "id": "source-04",
+      "filename": "2. Graf Garis Kompenen.pdf",
+      "authority": "SMK Kanowit, local publication 2018; salinan bahan pengajaran",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "method": "rajah dan jadual dilihat melalui render; teks imbasan tidak lengkap"
+    },
+    {
+      "id": "source-05",
+      "filename": "3. Graf Bar Kompaun.pdf",
+      "authority": "SMK Kanowit, local publication 2018; salinan bahan pengajaran",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "method": "rajah dan jadual dilihat melalui render; teks imbasan tidak lengkap"
+    },
+    {
+      "id": "source-06",
+      "filename": "4. Graf Bar Komponen.pdf",
+      "authority": "SMK Kanowit, local publication 2018; salinan bahan pengajaran",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "method": "rajah dan jadual dilihat melalui render; teks imbasan tidak lengkap"
+    },
+    {
+      "id": "source-08",
+      "filename": "NOTA ABK - GRAF PENGAJIAN AM PENGGAL 2 (1).pdf",
+      "authority": "Editor SHZ; kredit Salmiah Ramli; Channel Himpunan Nota-Nota STPM, bahan 2020",
+      "reviewedPdfPages": [
+        8,
+        9,
+        10,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        34,
+        35,
+        50,
+        51,
+        53,
+        55,
+        57,
+        60,
+        61,
+        62,
+        63,
+        64,
+        69
+      ],
+      "method": "teks halaman relevan; rajah silang semak melalui nota visual berasingan; bukan semakan semua 69 halaman"
+    },
+    {
+      "id": "source-09",
+      "filename": "nota graf pam 2.pdf",
+      "authority": "Bahan pengajaran; pengarang belum disahkan",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "method": "semakan rajah dan ciri utama pada render contact sheet; butiran kecil tidak dianggap disahkan"
+    },
+    {
+      "id": "source-11",
+      "filename": "PA SEM 2 Bahagian B Summary (1)(1).pdf",
+      "authority": "Nota YONG JIE; bahan ulang kaji, bukan skema rasmi",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "method": "teks lengkap; rajah kecil tidak digunakan sebagai bukti tunggal"
+    },
+    {
+      "id": "source-12",
+      "filename": "5_6316526222322959240.pdf",
+      "authority": "Bahan pengajaran imbasan; pengarang belum disahkan",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "method": "render; formula dan petua dirujuk secara bersyarat"
+    },
+    {
+      "id": "source-13",
+      "filename": "ABK Sem 2  Mengenal Media_Graf_Carta .pdf",
+      "authority": "Channel PA 900 STPM @CNM; bahan pengajaran",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3
+      ],
+      "method": "teks lengkap; petua ringkas tidak diterima sebagai hukum mutlak"
+    },
+    {
+      "id": "source-20",
+      "filename": "Nota Graf.pdf",
+      "authority": "Nota tulisan tangan; pengarang belum disahkan",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3
+      ],
+      "method": "render ketiga-tiga halaman; perbandingan struktur rajah"
+    },
+    {
+      "id": "source-21",
+      "filename": "Tip Pemilihan Media ABK Sem 2.pdf",
+      "authority": "Slaid pengajaran; pengarang belum disahkan",
+      "reviewedPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "method": "contact sheet; halaman 11 dan 14 dibaca pada imej berasingan; panduan dianggap heuristik"
+    },
+    {
+      "id": "docx-keywords",
+      "filename": "KATA KUNCI ABK (GRAF).docx",
+      "authority": "Label SMK Penanti dalam dokumen; bahan pengajaran",
+      "method": "teks OOXML sahaja; susunan rajah tidak disahkan"
+    },
+    {
+      "id": "docx-checklist",
+      "filename": "11 P2 Checklist Graf.docx",
+      "authority": "Senarai semak pengajaran; pengarang belum disahkan",
+      "method": "teks OOXML sahaja; perkara bersifat skema perlu semakan berasingan"
+    },
+    {
+      "id": "mpm2013",
+      "authority": "official examiner report",
+      "url": "https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2013?download=40:laporan-peperiksaan-stpm-penggal-2",
+      "locator": "PDF halaman 3, Pengajian Am, Bahagian B soalan 5",
+      "checkedClaim": "Contoh jumlah aset menerima bar komponen atau garis komponen; label dan unit lengkap penting."
+    },
+    {
+      "id": "mpm2015",
+      "authority": "official examiner report",
+      "url": "https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2015?download=30:laporan-peperiksaan-stpm-penggal-2",
+      "locator": "PDF halaman 3, Pengajian Am, Bahagian B soalan 5 dan 6",
+      "checkedClaim": "Contoh penggunaan air menggunakan piramid kompaun; pengelasan PATI mengikut negara asal dan program penyelesaian menggunakan pai bertingkat."
+    },
+    {
+      "id": "mpm2021",
+      "authority": "official examiner report",
+      "url": "https://mpmweb.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2021?download=307:900-pengajian-am-laporan-peperiksaan",
+      "locator": "PDF halaman 12, halaman bercetak 10, Semester 2 soalan 5",
+      "checkedClaim": "Contoh jumlah kuantiti eksport dan jumlah pendapatan menggunakan bar komponen bersama satu garis; label ukuran dan unit kedua-dua bahagian perlu tepat."
+    },
+    {
+      "id": "mpm2022",
+      "authority": "official examiner report",
+      "url": "https://portal.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2022?download=334:900-pengajian-am",
+      "locator": "PDF halaman 11-12, halaman bercetak 10-11, Semester 2 soalan 5 dan 6",
+      "checkedClaim": "Dalam contoh pola perubahan, garis kompaun dan bar kompaun diterima. Satu kata kunci tidak menentukan media tunggal secara universal."
+    }
+  ],
+  "workflow": [
+    "Kenal pasti kehendak arahan: nilai berasingan, jumlah bersama pecahan, komposisi, perubahan bertanda atau dua ukuran berkaitan.",
+    "Kenal pasti kategori, bilangan siri, kumpulan berpasangan, unit dan masa. Perkataan kategori atau jumlah sahaja tidak mencukupi.",
+    "Semak petikan atau jadual jika tersedia: adakah bahagian saling berasingan dan boleh dijumlahkan? Adakah kadar mempunyai penyebut berasingan? Adakah kelas umur dan pasangan kumpulan jelas?",
+    "Bandingkan struktur media yang dipilih dengan media rujukan menggunakan data dan pilihan item. Kekalkan jawapan alternatif yang sah; jelaskan had pilihan objektif.",
+    "Terangkan satu perbezaan konkrit dan satu soalan semak kendiri. Jika data tidak cukup atau rujukan bercanggah, minta semakan dan jangan mereka nilai atau alasan pelajar."
+  ],
+  "media": [
+    {
+      "key": "single_bar",
+      "label": "Graf bar mudah (tunggal)",
+      "definition": "Satu siri nilai, dengan satu bar bagi setiap kategori.",
+      "contrast": "Beberapa kategori tidak semestinya beberapa siri. Kadar negeri yang berpenyebut berasingan bukan pecahan yang boleh dicampurkan menjadi satu pai.",
+      "sources": [
+        {
+          "id": "source-05",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "basis": "Sintesis struktur satu siri daripada rajah kompaun; item khusus perlu kekal berpandukan rujukan editorial."
+    },
+    {
+      "key": "bar",
+      "label": "Graf bar kompaun",
+      "definition": "Beberapa siri dipaparkan sebagai bar berasingan yang dikelompokkan untuk perbandingan.",
+      "contrast": "Bar kompaun boleh memaparkan nilai mutlak atau kadar. Ia tidak menindankan pecahan menjadi satu bar jumlah.",
+      "sources": [
+        {
+          "id": "source-05",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stack",
+      "label": "Graf bar komponen",
+      "definition": "Bahagian yang membina keseluruhan ditindankan dalam satu bar; panjang atau ketinggian penuh menunjukkan jumlah.",
+      "contrast": "Setiap segmen mewakili satu bahagian. Nilai boleh kekal mutlak, tanpa perlu ditukar menjadi peratus.",
+      "sources": [
+        {
+          "id": "source-06",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            16
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "single_line",
+      "label": "Graf garis tunggal",
+      "definition": "Satu siri nilai mengikut masa atau urutan yang bermakna ditunjukkan oleh satu garis.",
+      "contrast": "Beberapa titik masa pada satu garis masih satu siri. Satu garis jumlah dalam graf gabungan tidak membuktikan terdapat beberapa lapisan komponen.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            50,
+            51
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "basis": "Sintesis struktur satu siri; istilah garis komponen tunggal dalam sebahagian nota perlu diselaraskan."
+    },
+    {
+      "key": "line",
+      "label": "Graf garis kompaun",
+      "definition": "Setiap siri mempunyai garis nilai sendiri sepanjang masa; titik siri tidak ditokokkan kepada siri lain.",
+      "contrast": "Bukan semua siri digabungkan menjadi satu garis. Beberapa garis boleh naik turun, dan kebolehan melintasi sifar tidak boleh dinafikan secara teknikal.",
+      "sources": [
+        {
+          "id": "source-02",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "key": "area",
+      "label": "Graf garis komponen",
+      "definition": "Bahagian kepada jumlah dipaparkan melalui sempadan kumulatif atau jalur bertindan; ketebalan setiap jalur menunjukkan nilai bahagian dan sempadan tertinggi menunjukkan jumlah.",
+      "contrast": "Bukan sekadar beberapa garis bebas. Jangan membaca nilai kumulatif pada sempadan atas sebagai nilai satu komponen sahaja.",
+      "sources": [
+        {
+          "id": "source-04",
+          "pages": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            16
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diverge",
+      "label": "Graf bar memesong",
+      "definition": "Bar menunjukkan nilai bertanda positif dan negatif pada arah berlawanan daripada aras sifar yang sama.",
+      "contrast": "Untuk perubahan antara dua masa, nilai asal mungkin perlu ditukar menjadi satu kadar perubahan. Jika terdapat beberapa tempoh perbandingan, bar perubahan boleh dikelompokkan.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            17
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "diverge_line",
+      "label": "Graf garis memesong",
+      "definition": "Siri masa nilai bertanda ditunjukkan relatif kepada aras sifar, supaya perubahan positif dan negatif dapat dilihat.",
+      "contrast": "Bukan graf pecahan atau komposisi. Penamaan boleh bertindih dengan istilah garis kompaun dalam nota; jangan dakwa garis kompaun mustahil melintasi sifar.",
+      "sources": [
+        {
+          "id": "source-09",
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "teacherCheck": "Selaraskan label memesong/kompaun dengan skema item; source-08 halaman 34-35 menggunakan label yang bertindih."
+    },
+    {
+      "key": "pyramid",
+      "label": "Graf bar piramid kompaun",
+      "definition": "Dua kumpulan dibandingkan pada dua sisi paksi tengah, dengan bar siri berasingan pada sisi yang berkenaan.",
+      "contrast": "Piramid kompaun dan komponen kedua-duanya mempunyai dua sisi. Pasangan itu boleh melibatkan jantina, tempat, status atau tahun; jangan menetapkan jantina tanpa memeriksa jadual.",
+      "sources": [
+        {
+          "id": "source-09",
+          "pages": [
+            6
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            20,
+            57,
+            63
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "teacherCheck": "Jika beberapa pasangan wujud serentak, orientasi sisi perlu ikut jadual dan konvensyen item."
+    },
+    {
+      "key": "pyramid_stack",
+      "label": "Graf bar piramid komponen",
+      "definition": "Dua kumpulan berada pada dua sisi, dan bahagian pada setiap sisi ditindankan untuk menunjukkan jumlah kumpulan bersama pecahannya.",
+      "contrast": "Bukan satu sisi sahaja dan bukan ketiadaan sektor. Perbezaan daripada kompaun ialah segmen yang membina jumlah berbanding bar siri berasingan.",
+      "sources": [
+        {
+          "id": "source-09",
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            60,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "key": "age",
+      "label": "Graf histogram piramid",
+      "definition": "Dua kumpulan dibandingkan mengikut selang umur. Bagi kes ujian semasa yang menggunakan kelas berurutan sama lebar, bar kelas bersebelahan dirapatkan.",
+      "contrast": "Dua kumpulan tidak semestinya lelaki dan perempuan. Elakkan penjelasan ketumpatan yang tidak diperlukan bagi soalan bilangan kelas sama lebar.",
+      "sources": [
+        {
+          "id": "source-09",
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            61,
+            62
+          ]
+        },
+        {
+          "id": "source-21",
+          "pages": [
+            11,
+            13
+          ]
+        }
+      ],
+      "teacherCheck": "Nota menggabungkan istilah piramid umur dan histogram serta contoh kelas tidak sama lebar/terbuka. Jangan generalisasikan rawatan kelas tersebut daripada kes sama lebar; perlu semakan guru/statistik."
+    },
+    {
+      "key": "combo",
+      "label": "Graf gabungan bar kompaun dan garis",
+      "definition": "Bar siri berasingan menunjukkan ukuran atau tugasan pertama, manakala garis menunjukkan ukuran atau tugasan kedua yang berkaitan.",
+      "contrast": "Bezanya daripada gabungan bar komponen ialah susunan bar. Kedua-duanya sudah mempunyai garis. Dua unit berbeza memerlukan label/skala yang sesuai, tetapi bukan syarat mutlak semua graf gabungan.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            18,
+            19,
+            50,
+            53
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            12
+          ]
+        },
+        {
+          "id": "source-21",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "key": "combo_stack",
+      "label": "Graf gabungan bar komponen dan garis",
+      "definition": "Bar bertindan mengekalkan jumlah serta pecahan ukuran pertama; garis mewakili ukuran kedua mengikut struktur siri yang diminta.",
+      "contrast": "Jangan memilih komponen semata-mata kerana ejaan istilah. Terangkan bahagian yang boleh ditambah menjadi jumlah dan peranan garis secara berasingan.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            55
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            11,
+            13
+          ]
+        },
+        {
+          "id": "mpm2021",
+          "locator": "Semester 2, soalan 5"
+        }
+      ]
+    },
+    {
+      "key": "pie",
+      "label": "Carta pai mudah",
+      "definition": "Satu keseluruhan dibahagikan kepada bahagian yang saling melengkapi; keseluruhan sektor mewakili 100%.",
+      "contrast": "Beberapa kadar yang berpenyebut berasingan tidak automatik membentuk satu keseluruhan.",
+      "sources": [
+        {
+          "id": "source-20",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            21,
+            22
+          ]
+        }
+      ],
+      "basis": "Sintesis konsep satu keseluruhan daripada contoh pai; sesuaikan dengan item editorial pai tunggal."
+    },
+    {
+      "key": "pies",
+      "label": "Carta pai berbanding",
+      "definition": "Pai berasingan membandingkan komposisi beberapa keseluruhan, misalnya pada dua tahun atau dua kumpulan.",
+      "contrast": "Jumlah yang kebetulan sama tidak menukar dua keseluruhan berasingan menjadi pai bertingkat. Pai tidak wajib membandingkan dua tahun; kumpulan pada tahun sama juga boleh dibandingkan.",
+      "sources": [
+        {
+          "id": "source-20",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            10,
+            21
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tier",
+      "label": "Carta pai bertingkat (tong/silinder)",
+      "definition": "Dua pengelasan merujuk kumpulan dan jumlah keseluruhan yang sama; permukaan pai dan bahagian menegak mewakili pengelasan itu.",
+      "contrast": "Jumlah sama secara angka sahaja tidak mencukupi. Dua pengelasan tidak semestinya dua unit fizikal berbeza; kedua-duanya boleh berupa bilangan orang yang sama.",
+      "sources": [
+        {
+          "id": "source-20",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "source-08",
+          "pages": [
+            22
+          ]
+        },
+        {
+          "id": "mpm2015",
+          "locator": "Bahagian B soalan 6"
+        }
+      ]
+    }
+  ],
+  "technique": [
+    {
+      "id": "extract-values",
+      "summary": "Bezakan nilai akhir daripada nilai pertambahan: 'bertambah kepada' memberi nilai baharu; 'bertambah sebanyak' memerlukan penambahan pada nilai asal. Kekalkan unit dan tanda anggaran.",
+      "sources": [
+        {
+          "id": "source-11",
+          "pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cumulative-values",
+      "summary": "Asingkan nilai komponen asal daripada nilai tokokan. Jumlah kumulatif sesuai untuk sempadan graf komponen; nilai asal masih diperlukan untuk menerangkan sumbangan setiap bahagian.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            16
+          ]
+        },
+        {
+          "id": "source-12",
+          "pages": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "percent-change",
+      "summary": "Peratus perubahan = (nilai baharu - nilai asas) / nilai asas × 100. Kekalkan tanda. Jika nilai asas sifar, jangan bahagikan dengan sifar atau mereka peratus perubahan biasa.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            17
+          ]
+        }
+      ],
+      "basis": "Formula sumber disintesis; kawalan nilai asas sifar ialah semakan aritmetik editorial."
+    },
+    {
+      "id": "pie-calculation",
+      "summary": "Bahagian (%) = nilai bahagian / jumlah × 100; sudut = nilai bahagian / jumlah × 360°. Jika luas pai mewakili jumlah, nisbah jejari ialah punca kuasa dua nisbah jumlah. Jangan samakan peratus dengan sudut.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            21
+          ]
+        },
+        {
+          "id": "source-11",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-check",
+      "summary": "Semak tajuk mengikut tempat, isu dan masa; label ukuran, unit, skala, petunjuk, sumber dan tanda anggaran. Sesuaikan senarai semak dengan media: carta pai tidak mempunyai paksi X/Y atau titik asas sifar seperti graf paksi.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            69
+          ]
+        },
+        {
+          "id": "source-11",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": "docx-checklist",
+          "locator": "jadual senarai semak"
+        }
+      ],
+      "basis": "Senarai sumber ditapis mengikut media; bukan semua arahan nota diterima secara literal."
+    }
+  ],
+  "doNotEncodeAsUniversalRules": [
+    {
+      "id": "keyword-only",
+      "claim": "Satu kata kunci atau bilangan tahun menentukan satu media sahaja.",
+      "reason": "Petua tempoh dalam nota berbeza antara tiga tahun, empat tahun dan lebih lima tahun. MPM 2022 menerima pilihan garis dan bar kompaun dalam contoh pola perubahan.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            8,
+            10
+          ]
+        },
+        {
+          "id": "source-11",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "docx-keywords",
+          "locator": "garis kompaun"
+        },
+        {
+          "id": "mpm2022",
+          "locator": "soalan 5 dan 6"
+        }
+      ]
+    },
+    {
+      "id": "equal-totals",
+      "claim": "Dua jumlah sama bermaksud mesti pai bertingkat; jumlah berbeza bermaksud mesti pai berbanding.",
+      "reason": "Periksa identiti keseluruhan dan pengelasan, bukan kesamaan angka sahaja.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            21,
+            22
+          ]
+        },
+        {
+          "id": "source-11",
+          "pages": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mandatory-two-units",
+      "claim": "Semua graf gabungan atau pai tong wajib mempunyai dua unit berbeza.",
+      "reason": "Contoh graf gabungan nota menggunakan unit sama; contoh dua pengelasan peserta atau PATI menggunakan bilangan orang yang sama. Nilai dan maksud ukuran mesti diteliti.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            18,
+            19,
+            22,
+            50,
+            55
+          ]
+        },
+        {
+          "id": "source-13",
+          "pages": [
+            3
+          ]
+        },
+        {
+          "id": "source-21",
+          "pages": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender-only",
+      "claim": "Piramid mesti menggunakan jantina sebagai pasangan sisi.",
+      "reason": "Nota juga memberikan pasangan tempat dan tahun. Pilihan sisi dan susunan siri perlu ikut jadual serta skema item.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            20,
+            63
+          ]
+        },
+        {
+          "id": "source-21",
+          "pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "names-cross-zero",
+      "claim": "Garis kompaun tidak boleh melintasi sifar dan sentiasa mewakili komposisi.",
+      "reason": "Kompaun ialah siri berasingan. Nota sendiri mempunyai contoh negatif di bawah label kompaun; istilah memesong perlu diselaraskan dengan rujukan soalan, bukan dijadikan dakwaan ketidakmampuan teknikal.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            34,
+            35
+          ]
+        },
+        {
+          "id": "source-20",
+          "pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "all-checklist-literal",
+      "claim": "Carta pai wajib mempunyai titik asas sifar; semua formula imbasan dan penalti markah boleh disalin terus.",
+      "reason": "Senarai semak sumber mencampurkan beberapa media dan terdapat ringkasan formula yang perlu dibaca dengan konteks. Jangan menyalin kesilapan formula, aturan paksi atau penalti lama ke pemarkahan aplikasi.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            69
+          ]
+        },
+        {
+          "id": "source-12",
+          "pages": [
+            2
+          ]
+        },
+        {
+          "id": "docx-checklist",
+          "locator": "titik asas dan label"
+        }
+      ]
+    },
+    {
+      "id": "all-age-is-one-histogram",
+      "claim": "Perkataan umur sahaja menentukan satu susunan histogram untuk semua kelas dan tahun.",
+      "reason": "Sumber mengandungi piramid umur mudah, kompaun dan komponen serta kelas terbuka/tidak sama lebar. Kes ujian kini hanya menilai selang sama lebar dengan dua kumpulan.",
+      "sources": [
+        {
+          "id": "source-08",
+          "pages": [
+            61,
+            62,
+            63,
+            64
+          ]
+        },
+        {
+          "id": "source-09",
+          "pages": [
+            5
+          ]
+        }
+      ]
+    }
+  ],
+  "regressionMapping": [
+    {
+      "cases": [
+        "abk-eval-01",
+        "abk-eval-02"
+      ],
+      "media": [
+        "single_bar",
+        "bar",
+        "pies"
+      ],
+      "focus": "Satu siri, penyebut kadar dan makna keseluruhan."
+    },
+    {
+      "cases": [
+        "abk-eval-03",
+        "abk-eval-04",
+        "abk-eval-15"
+      ],
+      "media": [
+        "line",
+        "area",
+        "bar",
+        "stack"
+      ],
+      "focus": "Bezakan siri berasingan dengan tokokan; nilai mutlak boleh dikekalkan."
+    },
+    {
+      "cases": [
+        "abk-eval-05",
+        "abk-eval-06",
+        "abk-eval-16"
+      ],
+      "media": [
+        "single_bar",
+        "combo",
+        "combo_stack"
+      ],
+      "focus": "Kedua-dua pilihan gabungan sudah mempunyai garis; jelaskan susunan bar dan unit sebenar."
+    },
+    {
+      "cases": [
+        "abk-eval-07",
+        "abk-eval-08",
+        "abk-eval-17"
+      ],
+      "media": [
+        "pyramid",
+        "pyramid_stack"
+      ],
+      "focus": "Kedua-dua piramid mempunyai dua sisi; bezakan bar berasingan dengan bahagian bertindan."
+    },
+    {
+      "cases": [
+        "abk-eval-09",
+        "abk-eval-10",
+        "abk-eval-18"
+      ],
+      "media": [
+        "age",
+        "pyramid_stack"
+      ],
+      "focus": "Dua kumpulan mengikut kelas umur sama lebar; elakkan andaian jantina dan butiran ketumpatan tanpa keperluan."
+    },
+    {
+      "cases": [
+        "abk-eval-11",
+        "abk-eval-12",
+        "abk-eval-19"
+      ],
+      "media": [
+        "diverge",
+        "diverge_line",
+        "line",
+        "stack"
+      ],
+      "focus": "Nilai bertanda, peranan sifar, peratus perubahan dan label memesong/kompaun yang tepat mengikut item."
+    },
+    {
+      "cases": [
+        "abk-eval-13",
+        "abk-eval-14",
+        "abk-eval-20"
+      ],
+      "media": [
+        "pie",
+        "pies",
+        "tier"
+      ],
+      "focus": "Satu keseluruhan, beberapa keseluruhan atau dua pengelasan keseluruhan sama."
+    }
+  ],
+  "practiceMaterials": {
+    "files": [
+      "100.PA2-GRAF.pdf",
+      "LATIHAN 1 MENGENAL PASTI MEDIA.pdf",
+      "LATIHAN 2 MENGENAL PASTI MEDIA.pdf",
+      "LATIHAN 3 MENGENAL PASTI MEDIA.pdf",
+      "LATIHAN 4 MENGENAL PASTI MEDIA.pdf",
+      "LATIHAN 5 MENGENAL PASTI MEDIA.pdf",
+      "Modul Soalan _ Mengenal Media ABK Sem 2 .pdf"
+    ],
+    "use": "Calon variasi arahan dan ujian selepas pelabelan; jangan anggap semuanya mempunyai satu jawapan unik tanpa petikan.",
+    "limitations": "Sebahagian latihan Halo Budy mempunyai pautan jawapan video berbahasa Cina, bukan skema teks. Video belum ditonton. Semak skema dan pertindihan dengan bank/kes lama sebelum menamakan sesuatu set sebagai ujian bebas atau baharu."
+  },
+  "nextEvaluationContract": {
+    "baseline": "Kekalkan prompt v2 dan keputusan 6 memuaskan/14 perlu pembetulan sebagai rekod sejarah.",
+    "candidate": "Prompt baharu perlu memasukkan definisi media yang dipilih dan media rujukan, petunjuk item serta dasar alternatif.",
+    "requiredChecks": [
+      "Semakan guru untuk konflik istilah, kelas umur dan orientasi piramid.",
+      "Ulang kesemua 20 kes regresi serta kes baharu yang mempunyai rujukan disahkan dan tidak bertindih.",
+      "Uji pasangan perangkap: jumlah sama tetapi populasi berbeza; dua ukuran unit sama; pasangan bukan jantina; kata pola dengan alternatif sah; rujukan tidak cukup.",
+      "Nilai ketepatan alasan dan kesesuaian Bahasa Melayu; padanan jawapan skema yang dibekalkan bukan metrik pemilihan jawapan bebas."
+    ],
+    "liveCallsMadeForThisSourceReview": 0,
+    "appOrBackendDeployment": false
+  },
+  "additionalExamEvidence": {
+    "file": "abk-exam-evidence-draft.json",
+    "pastYearTasks": 20,
+    "selectedTrialTasks": 16,
+    "report": "build/release-checks/abk-past-year-trials-review/report.html",
+    "status": "draft; no new live model evaluation",
+    "importantAddition": "Baris jumlah sahaja tidak memaksa graf komponen; semak arahan dan senarai media diterima. Skema angka yang mempunyai ralat mesti diasingkan."
+  }
+}

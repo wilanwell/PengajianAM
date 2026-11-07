@@ -7,6 +7,7 @@ import '../../../../app/theme/app_spacing.dart';
 import '../../domain/entities/topic_performance.dart';
 import '../controllers/topic_analytics_controller.dart';
 import '../controllers/topic_analytics_state.dart';
+import '../widgets/analytics_semester_selector.dart';
 import '../widgets/topic_performance_card.dart';
 
 class TopicAnalyticsPage extends ConsumerStatefulWidget {
@@ -45,6 +46,7 @@ class _TopicAnalyticsPageState extends ConsumerState<TopicAnalyticsPage> {
           onRetry: () {
             controller.loadAnalytics(forceRefresh: true);
           },
+          onSemesterChanged: controller.semesterChanged,
         ),
       ),
     );
@@ -54,6 +56,7 @@ class _TopicAnalyticsPageState extends ConsumerState<TopicAnalyticsPage> {
     required TopicAnalyticsState state,
     required Future<void> Function() onRefresh,
     required VoidCallback onRetry,
+    required ValueChanged<int> onSemesterChanged,
   }) {
     switch (state.status) {
       case TopicAnalyticsStatus.initial:
@@ -67,13 +70,17 @@ class _TopicAnalyticsPageState extends ConsumerState<TopicAnalyticsPage> {
         return _AnalyticsContent(
           state: state,
           onRefresh: onRefresh,
+          onSemesterChanged: onSemesterChanged,
           isRefreshing: true,
         );
 
       case TopicAnalyticsStatus.failure:
         if (state.performances.isEmpty) {
           return _AnalyticsErrorView(
-            message: state.errorMessage ?? 'Analitik tidak dapat dimuatkan.',
+            message:
+                state.errorMessage ??
+                'Analitik tidak dapat '
+                    'dimuatkan.',
             onRetry: onRetry,
           );
         }
@@ -81,14 +88,20 @@ class _TopicAnalyticsPageState extends ConsumerState<TopicAnalyticsPage> {
         return _AnalyticsContent(
           state: state,
           onRefresh: onRefresh,
+          onSemesterChanged: onSemesterChanged,
           staleErrorMessage:
               state.errorMessage ??
-              'Data baharu tidak dapat dimuatkan. '
-                  'Data terakhir masih dipaparkan.',
+              'Data baharu tidak dapat '
+                  'dimuatkan. Data terakhir '
+                  'masih dipaparkan.',
         );
 
       case TopicAnalyticsStatus.success:
-        return _AnalyticsContent(state: state, onRefresh: onRefresh);
+        return _AnalyticsContent(
+          state: state,
+          onRefresh: onRefresh,
+          onSemesterChanged: onSemesterChanged,
+        );
     }
   }
 }
@@ -97,6 +110,7 @@ class _AnalyticsContent extends StatelessWidget {
   const _AnalyticsContent({
     required this.state,
     required this.onRefresh,
+    required this.onSemesterChanged,
     this.isRefreshing = false,
     this.staleErrorMessage,
   });
@@ -105,6 +119,8 @@ class _AnalyticsContent extends StatelessWidget {
 
   final Future<void> Function() onRefresh;
 
+  final ValueChanged<int> onSemesterChanged;
+
   final bool isRefreshing;
 
   final String? staleErrorMessage;
@@ -112,6 +128,8 @@ class _AnalyticsContent extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+
+    final semesterPerformances = state.semesterPerformances;
 
     return RefreshIndicator(
       onRefresh: onRefresh,
@@ -131,9 +149,14 @@ class _AnalyticsContent extends StatelessWidget {
             _AnalyticsStaleDataWarning(message: staleErrorMessage!),
             const SizedBox(height: AppSpacing.md),
           ],
+          AnalyticsSemesterSelector(
+            selectedSemester: state.selectedSemester,
+            onChanged: onSemesterChanged,
+          ),
+          const SizedBox(height: AppSpacing.lg),
           _AnalyticsSummaryCard(state: state),
           const SizedBox(height: AppSpacing.lg),
-          if (state.performances.isEmpty)
+          if (semesterPerformances.isEmpty)
             const _AnalyticsEmptyView()
           else ...[
             Text('Sorotan Prestasi', style: textTheme.titleLarge),
@@ -141,7 +164,7 @@ class _AnalyticsContent extends StatelessWidget {
             _AnalyticsHighlights(
               strongestTopic: state.strongestTopic!,
               weakestTopic: state.weakestTopic!,
-              showWeakest: state.performances.length > 1,
+              showWeakest: semesterPerformances.length > 1,
             ),
             const SizedBox(height: AppSpacing.lg),
             Row(
@@ -162,7 +185,7 @@ class _AnalyticsContent extends StatelessWidget {
               ],
             ),
             const SizedBox(height: AppSpacing.sm),
-            for (final performance in state.performances) ...[
+            for (final performance in semesterPerformances) ...[
               TopicPerformanceCard(
                 key: Key(
                   'topic-analytics-performance-'
@@ -218,8 +241,9 @@ class _AnalyticsSummaryCard extends StatelessWidget {
           ),
           const SizedBox(height: AppSpacing.xs),
           Text(
-            'Berdasarkan rekod kuiz dalam '
-            'akaun Supabase anda.',
+            'Berdasarkan rekod kuiz '
+            '${state.semesterLabel} '
+            'dalam akaun Supabase anda.',
             textAlign: TextAlign.center,
             style: textTheme.bodyMedium?.copyWith(color: Colors.white70),
           ),
@@ -430,7 +454,8 @@ class _AnalyticsStaleDataWarning extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Data Terakhir Dipaparkan',
+                  'Data Terakhir '
+                  'Dipaparkan',
                   style: Theme.of(
                     context,
                   ).textTheme.titleSmall?.copyWith(color: AppColors.warning),
@@ -477,9 +502,10 @@ class _AnalyticsEmptyView extends StatelessWidget {
           Text('Belum Ada Data Analitik', style: textTheme.titleMedium),
           const SizedBox(height: AppSpacing.xs),
           Text(
-            'Jawab dan hantar sekurang-kurangnya '
-            'satu kuiz untuk melihat prestasi '
-            'mengikut topik.',
+            'Jawab dan hantar '
+            'sekurang-kurangnya '
+            'satu kuiz untuk melihat '
+            'prestasi mengikut topik.',
             textAlign: TextAlign.center,
             style: textTheme.bodyMedium?.copyWith(
               color: AppColors.secondaryText,

@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/quiz_attempt.dart';
@@ -93,7 +94,8 @@ class SupabaseQuizHistoryRepository implements QuizHistoryRepository {
       );
     } on PostgrestException catch (error) {
       throw QuizHistoryFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizHistoryFailure(
         'Sejarah kuiz tidak dapat '
         'dimuatkan. Semak sambungan '
@@ -139,7 +141,8 @@ class SupabaseQuizHistoryRepository implements QuizHistoryRepository {
       throw QuizHistoryFailure(error.message);
     } on PostgrestException catch (error) {
       throw QuizHistoryFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizHistoryFailure(
         'Rekod kuiz tidak dapat '
         'dipadamkan. Semak sambungan '
@@ -167,7 +170,8 @@ class SupabaseQuizHistoryRepository implements QuizHistoryRepository {
       throw QuizHistoryFailure(error.message);
     } on PostgrestException catch (error) {
       throw QuizHistoryFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizHistoryFailure(
         'Semua sejarah kuiz tidak dapat '
         'dipadamkan. Semak sambungan '

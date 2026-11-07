@@ -1,5 +1,7 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/config/auth_callback_links.dart';
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/auth_registration_result.dart';
@@ -9,6 +11,10 @@ import '../../domain/repositories/auth_session_repository.dart';
 
 class SupabaseAuthSessionRepository implements AuthSessionRepository {
   const SupabaseAuthSessionRepository(this._client, this._requestExecutor);
+
+  // Verified Android App Link, with an HTTPS fallback for older installations.
+  static const String emailConfirmationRedirectUrl =
+      AuthCallbackLinks.confirmationUrl;
 
   static const String _passwordRecoveryRedirectUrl =
       'com.welljoel.pengajianam://'
@@ -59,7 +65,8 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
       throw AuthenticationFailure(error.message);
     } on AuthException catch (error) {
       throw AuthenticationFailure(_mapAuthErrorMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const AuthenticationFailure(
         'Tidak dapat berhubung dengan pelayan. '
         'Semak sambungan Internet anda.',
@@ -82,6 +89,7 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
             email: normalizedEmail,
             password: password,
             data: {'display_name': displayName.trim()},
+            emailRedirectTo: emailConfirmationRedirectUrl,
           );
         },
       );
@@ -103,7 +111,8 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
       throw AuthenticationFailure(error.message);
     } on AuthException catch (error) {
       throw AuthenticationFailure(_mapAuthErrorMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const AuthenticationFailure(
         'Pendaftaran tidak dapat diselesaikan. '
         'Semak sambungan Internet anda.',
@@ -134,7 +143,8 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
       throw AuthenticationFailure(error.message);
     } on AuthException catch (error) {
       throw AuthenticationFailure(_mapPasswordResetRequestError(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const AuthenticationFailure(
         'Permintaan reset kata laluan '
         'tidak dapat dihantar. '
@@ -184,7 +194,8 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
       throw AuthenticationFailure(error.message);
     } on AuthException catch (error) {
       throw AuthenticationFailure(_mapPasswordUpdateError(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const AuthenticationFailure(
         'Kata laluan tidak dapat dikemas kini. '
         'Semak sambungan Internet anda.',
@@ -204,7 +215,8 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
       throw AuthenticationFailure(error.message);
     } on AuthException catch (error) {
       throw AuthenticationFailure(_mapAuthErrorMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const AuthenticationFailure('Log keluar tidak dapat diselesaikan.');
     }
   }

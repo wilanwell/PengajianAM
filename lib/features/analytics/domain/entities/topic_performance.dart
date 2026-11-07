@@ -15,12 +15,14 @@ class TopicPerformance {
     required this.topicId,
     required this.topicCode,
     required this.topicTitle,
+    required this.semester,
     required this.attemptCount,
     required this.totalQuestions,
     required this.totalCorrectAnswers,
     required this.bestScore,
     required this.totalEarnedXp,
-  }) : assert(attemptCount >= 0),
+  }) : assert(semester >= 1 && semester <= 3),
+       assert(attemptCount >= 0),
        assert(totalQuestions >= 0),
        assert(totalCorrectAnswers >= 0),
        assert(totalCorrectAnswers <= totalQuestions),
@@ -30,6 +32,8 @@ class TopicPerformance {
   final String topicId;
   final String topicCode;
   final String topicTitle;
+
+  final int semester;
 
   final int attemptCount;
   final int totalQuestions;

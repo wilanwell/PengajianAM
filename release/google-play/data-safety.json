@@ -1,0 +1,151 @@
+{
+  "packageName": "com.welljoel.pengajian_am_stpm_objektif",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "savedOn": "2026-10-19",
+  "status": "SAVED_READY_FOR_REVIEW",
+  "collectsRequiredDataTypes": true,
+  "encryptedInTransit": true,
+  "accountCreationMethods": [
+    "Username and password"
+  ],
+  "accountDeletionUrl": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/delete-account",
+  "privacyPolicyUrl": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/privacy-policy",
+  "optionalStandaloneDataDeletionAnswer": "NOT_ANSWERED",
+  "optionalStandaloneDataDeletionRationale": "In-app learning reset exists, but a separate public partial-deletion request URL has not been prepared. No optional public partial-deletion badge was claimed.",
+  "independentSecurityReviewBadgeClaimed": false,
+  "upiBadgeClaimed": false,
+  "sharingDeclaration": "NO_NON_EXEMPT_THIRD_PARTY_SHARING",
+  "sharingRationale": [
+    "Supabase processes data as the app's technical service provider.",
+    "Rankings expose pseudonyms, XP and selected avatars/photos only after explicit prominent disclosure and user opt-in. This was assessed under Google's user-initiated action/prominent disclosure and consent exemption.",
+    "No advertising or marketing data transfer was identified in the release dependencies or source."
+  ],
+  "dataTypes": [
+    {
+      "type": "Name",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": false,
+      "purposes": [
+        "App functionality",
+        "Account management"
+      ]
+    },
+    {
+      "type": "Email address",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": false,
+      "purposes": [
+        "App functionality",
+        "Account management"
+      ]
+    },
+    {
+      "type": "User IDs",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": false,
+      "purposes": [
+        "App functionality",
+        "Fraud prevention, security and compliance",
+        "Account management"
+      ]
+    },
+    {
+      "type": "Other info",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": true,
+      "covers": [
+        "User-provided semester",
+        "School",
+        "STPM examination year"
+      ],
+      "purposes": [
+        "App functionality",
+        "Account management"
+      ]
+    },
+    {
+      "type": "Photos",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": true,
+      "purposes": [
+        "App functionality",
+        "Fraud prevention, security and compliance",
+        "Account management"
+      ]
+    },
+    {
+      "type": "App interactions",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": false,
+      "purposes": [
+        "App functionality",
+        "Analytics"
+      ]
+    },
+    {
+      "type": "Other user-generated content",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": true,
+      "covers": [
+        "User reports and optional free-text report details"
+      ],
+      "purposes": [
+        "App functionality",
+        "Fraud prevention, security and compliance"
+      ]
+    },
+    {
+      "type": "Other actions",
+      "collected": true,
+      "shared": false,
+      "ephemeral": false,
+      "optional": false,
+      "covers": [
+        "Quiz answers and results",
+        "XP",
+        "Progress and learning history",
+        "Mistake Book"
+      ],
+      "purposes": [
+        "App functionality",
+        "Analytics"
+      ]
+    }
+  ],
+  "evidence": [
+    "pubspec.yaml",
+    "pubspec.lock",
+    "build/app/intermediates/merged_manifests/release/processReleaseManifest/AndroidManifest.xml",
+    "lib/features/authentication/data/repositories/supabase_auth_session_repository.dart",
+    "lib/features/profile/data/repositories/supabase_profile_photo_repository.dart",
+    "lib/features/leaderboard/data/repositories/content_safety_repository.dart",
+    "docs/privacy-policy.html",
+    "build/release-checks/play-content-data-safety-saved.png"
+  ],
+  "googleGuidance": "https://support.google.com/googleplay/android-developer/answer/10787469",
+  "reviewedForVersionName": "1.1.0",
+  "reviewedForVersionCode": 3,
+  "guestModeReview": {
+    "reviewedOn": "2026-10-21",
+    "guestLearningLocalUntilAccountChosen": true,
+    "existingConsoleAnswersRetained": true,
+    "rationale": "Data safety covers all distributed versions. Older Internal and Alpha builds require sign-in, so required data cannot yet be declared optional globally.",
+    "followUp": "Review optional collection classifications after replacing sign-in-only versions on all distributed tracks.",
+    "guidance": "https://support.google.com/googleplay/android-developer/answer/10787469"
+  }
+}

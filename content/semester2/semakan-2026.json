@@ -1,0 +1,1194 @@
+{
+  "excludedExamTopicIds": ["topic-s2-02", "topic-s2-03"],
+  "topics": [
+    {
+      "id": "topic-s2-02",
+      "code": "S2-02",
+      "semester": 2,
+      "title": "Penyelidikan dan kerja kursus",
+      "description": "Latihan memilih kaedah, instrumen dan cara mentafsir dapatan kajian.",
+      "sortOrder": 2
+    },
+    {
+      "id": "topic-s2-03",
+      "code": "S2-03",
+      "semester": 2,
+      "title": "Malaysia Maju",
+      "description": "Latihan menilai pembangunan, kesejahteraan dan kelestarian dalam konteks Malaysia.",
+      "sortOrder": 3
+    }
+  ],
+  "questions": [
+    {
+      "id": "s2-01-q001-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan tenaga kerja lelaki di sebelah kiri paksi tengah dengan tenaga kerja perempuan di sebelah kanannya pada tahun 2020 dan 2023. Bagi setiap jantina, paparkan jumlah pekerja dan sumbangan setiap sektor ekonomi kepada jumlah itu. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar piramid komponen",
+        "Graf bar kompaun",
+        "Graf bar komponen"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 1,
+      "correctOptionIndex": 1,
+      "explanation": "Dua sisi membandingkan jantina. Segmen yang ditindan pada setiap sisi menunjukkan pecahan sektor serta jumlah pekerjanya.",
+      "replaces": "s2-01-q001",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q002-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Paparkan arah aliran jumlah perjalanan pengangkutan awam dari tahun 2017 hingga 2023 serta sumbangan bas, rel dan feri kepada jumlah setiap tahun. Setiap perjalanan dikira sekali di bawah satu mod. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Carta pai mudah",
+        "Graf bar kompaun",
+        "Graf garis kompaun"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 2,
+      "correctOptionIndex": 0,
+      "explanation": "Unitnya ialah perjalanan. Ketiga-tiga mod membentuk jumlah perjalanan setiap tahun. Antara pilihan diberi, graf garis komponen menunjukkan jumlah dan pecahannya sepanjang masa.",
+      "replaces": "s2-01-q002",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q004-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan satu nilai peratus perubahan pengeluaran bagi setiap komoditi antara 2020 dan 2021. Gunakan bar yang berpangkal pada aras sifar supaya arah kenaikan dan penurunan jelas. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf bar kompaun",
+        "Graf garis tunggal",
+        "Graf bar memesong"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 4,
+      "correctOptionIndex": 3,
+      "explanation": "Satu bar mewakili perubahan setiap komoditi. Nilai positif dan negatif berada pada sisi bertentangan garis sifar.",
+      "replaces": "s2-01-q004",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q009-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan pekerja lelaki dan perempuan mengikut sektor pada tahun 2018 dan 2022. Letakkan dua jantina pada sisi bertentangan paksi tengah dan bandingkan nilai setiap sektor secara berasingan tanpa menindan sektor. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar piramid kompaun",
+        "Graf bar piramid komponen",
+        "Graf bar mudah (tunggal)"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 9,
+      "correctOptionIndex": 1,
+      "explanation": "Sisi bertentangan membezakan jantina dan bar berasingan membandingkan sektor. Bar komponen pula akan menunjukkan pecahan yang ditindan.",
+      "replaces": "s2-01-q009",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q011-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bagi setiap tahun dari 2018 hingga 2023, tunjukkan jumlah kuantiti eksport tiga jenis makanan dalam tan dan sumbangan setiap jenis kepada jumlah itu. Pada graf yang sama, tunjukkan aliran pendapatan eksport dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis komponen"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 11,
+      "correctOptionIndex": 1,
+      "explanation": "Bahagian jenis makanan membentuk jumlah tan tahunan. Pendapatan ialah siri wang berasingan yang menggunakan skala kedua.",
+      "replaces": "s2-01-q011",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q032-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan bilangan pengunjung tiga pusat rekreasi dari 2019 hingga 2024. Nilai setiap pusat perlu dibaca berasingan pada paksi yang sama, tanpa membentuk jumlah pengunjung. Paparkan juga aliran pendapatan tiket semua pusat dalam RM ribu. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf histogram piramid",
+        "Graf garis komponen",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 32,
+      "correctOptionIndex": 3,
+      "explanation": "Bilangan mengikut pusat memerlukan bar berasingan. Satu garis dengan skala wang menunjukkan pendapatan keseluruhan.",
+      "replaces": "s2-01-q032",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q034-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Paparkan kadar pertumbuhan tiga sektor pada setiap suku tahun dari 2022 hingga 2024. Sambungkan bacaan setiap sektor dan tonjolkan sisihan positif atau negatif daripada aras pertumbuhan sifar. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf bar komponen",
+        "Graf garis memesong",
+        "Carta pai berbanding"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 34,
+      "correctOptionIndex": 2,
+      "explanation": "Perubahan bertanda dibaca terhadap garis sifar secara berterusan. Istilah khusus yang sepadan ialah graf garis memesong.",
+      "replaces": "s2-01-q034",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q037-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Paparkan jumlah tahunan sisa kitar semula dalam tan dari 2020 hingga 2024, lengkap dengan sumbangan kertas, kaca dan logam kepada jumlah itu. Setiap tan direkod sekali. Sertakan aliran hasil jualan dalam RM ribu pada graf yang sama. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis memesong",
+        "Graf garis komponen",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 37,
+      "correctOptionIndex": 3,
+      "explanation": "Pecahan berat membentuk jumlah tahunan. Hasil jualan memerlukan siri lain dengan unit wang.",
+      "replaces": "s2-01-q037",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q051-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Tunjukkan sisihan bulanan tiga indeks perkhidmatan daripada nilai asas sepanjang 2024. Sambungkan bacaan bulanan dan gunakan sifar sebagai garis rujukan bagi sisihan negatif dan positif. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Graf bar piramid kompaun",
+        "Graf garis memesong",
+        "Graf bar mudah (tunggal)"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 51,
+      "correctOptionIndex": 2,
+      "explanation": "Yang diplot ialah sisihan daripada nilai asas. Tanda serta jaraknya dari sifar perlu jelas bagi ketiga-tiga siri masa.",
+      "replaces": "s2-01-q051",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q056-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Paparkan jumlah perjalanan berbayar mengikut tahun dari 2018 hingga 2023 serta pecahannya kepada bas, rel dan feri. Setiap perjalanan dikira bagi satu mod sahaja. Tunjukkan juga jumlah hasil tambang tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Carta pai berbanding",
+        "Graf bar memesong",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 56,
+      "correctOptionIndex": 0,
+      "explanation": "Pecahan perjalanan membentuk satu jumlah. Hasil tambang dalam RM juta ialah ukuran berasingan.",
+      "replaces": "s2-01-q056",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q057-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan nilai dana dimohon di sebelah kiri paksi tengah dengan nilai dana diluluskan di sebelah kanan bagi setiap jenis projek pada 2021 dan 2023. Kekalkan nilai projek berasingan pada setiap sisi. Semua nilai dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar komponen",
+        "Graf bar kompaun",
+        "Graf bar piramid komponen"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 57,
+      "correctOptionIndex": 0,
+      "explanation": "Nilai dimohon dan diluluskan ialah ukuran berpasangan dalam unit sama. Membandingkan projek secara berasingan pada dua sisi memerlukan piramid kompaun.",
+      "replaces": "s2-01-q057",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q061-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan keluasan padi dan jagung dalam hektar bagi setiap tahun dari 2017 hingga 2022. Setiap tanaman perlu ditunjukkan berasingan tanpa menjumlahkan keluasannya. Tunjukkan juga perbelanjaan pengairan tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis",
+        "Graf garis tunggal",
+        "Graf bar mudah (tunggal)"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 61,
+      "correctOptionIndex": 0,
+      "explanation": "Keluasan perlu dibandingkan secara berasingan. Garis dengan skala kedua menunjukkan perbelanjaan.",
+      "replaces": "s2-01-q061",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q062-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan nilai pelaburan industri makanan, tekstil dan perabot di dua negeri pada 2023. Susun ketiga-tiga nilai bersebelahan bagi setiap negeri pada sisi yang sama bagi paksi sifar, supaya nilai setiap industri dapat dibandingkan. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf garis tunggal",
+        "Graf bar kompaun",
+        "Graf bar komponen",
+        "Graf bar piramid kompaun"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 62,
+      "correctOptionIndex": 1,
+      "explanation": "Bar berkelompok pada sisi yang sama memenuhi arahan. Piramid meletakkan kumpulan pada dua sisi bertentangan.",
+      "replaces": "s2-01-q062",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q071-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Paparkan jumlah penggunaan air tahunan dari 2019 hingga 2024 dalam juta liter dan sumbangan setiap sektor kepada jumlah itu. Rumah, perdagangan dan industri merangkumi semua pengguna dalam latihan ini. Paparkan juga kutipan bil dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf bar komponen",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 71,
+      "correctOptionIndex": 3,
+      "explanation": "Pecahan sektor yang lengkap membentuk jumlah air. Kutipan bil ialah ukuran wang pada skala lain.",
+      "replaces": "s2-01-q071",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q077-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan kuantiti penghantaran jalan raya dan rel secara berasingan dalam tan dari 2018 hingga 2023. Pada graf yang sama, tunjukkan aliran kos purata penghantaran dalam RM bagi setiap tan. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf garis memesong",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 77,
+      "correctOptionIndex": 3,
+      "explanation": "Dua mod dibandingkan dengan bar yang berasingan. Garis menggunakan skala kedua bagi kos setiap tan.",
+      "replaces": "s2-01-q077",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q080-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Paparkan jumlah naskhah buku diterbitkan setiap tahun dari 2018 hingga 2023 serta sumbangan setiap kategori kepada jumlah itu. Setiap naskhah direkod sekali sebagai fiksyen atau bukan fiksyen. Tunjukkan juga hasil jualan tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis komponen",
+        "Carta pai berbanding",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 80,
+      "correctOptionIndex": 3,
+      "explanation": "Dua kategori yang saling eksklusif membentuk jumlah naskhah. Hasil jualan diukur dalam wang dan menggunakan skala lain.",
+      "replaces": "s2-01-q080",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q084-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan bilangan projek solar bumbung dengan projek solar ladang secara berasingan pada setiap tahun dari 2020 hingga 2024. Paparkan juga aliran kapasiti purata bagi semua projek dalam MW. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 84,
+      "correctOptionIndex": 3,
+      "explanation": "Kedua-dua jenis projek perlu dibandingkan tanpa ditindan. Kapasiti purata ialah ukuran kedua.",
+      "replaces": "s2-01-q084",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q087-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan bilangan lawatan ke muzium A, B dan C pada 2019 dan 2023. Bagi setiap muzium, letakkan dua nilai tahunan bersebelahan pada sisi yang sama bagi paksi sifar. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf bar komponen",
+        "Graf bar kompaun",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 87,
+      "correctOptionIndex": 2,
+      "explanation": "Dua bar bersebelahan bagi setiap muzium membolehkan perbandingan tahun. Arahan tidak meminta dua sisi piramid.",
+      "replaces": "s2-01-q087",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q089-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Tunjukkan jumlah kapasiti pengangkutan dalam tan dari 2020 hingga 2024 bersama sumbangan mod darat, laut dan udara kepada jumlah itu. Setiap unit kapasiti hanya dikira dalam satu mod. Paparkan juga perbelanjaan operasi dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf garis tunggal",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 89,
+      "correctOptionIndex": 0,
+      "explanation": "Jumlah kapasiti dan pecahannya menggunakan skala tan. Perbelanjaan menggunakan ukuran kedua.",
+      "replaces": "s2-01-q089",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q090-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan jumlah pengunjung tahunan pusat sains dari 2020 hingga 2023. Tunjukkan sumbangan tiga kumpulan umur kepada jumlah setiap tahun: bawah 18 tahun, 18 hingga 59 tahun, dan 60 tahun ke atas. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar memesong",
+        "Carta pai mudah",
+        "Graf bar komponen"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 90,
+      "correctOptionIndex": 3,
+      "explanation": "Setiap pengunjung termasuk dalam tepat satu kumpulan umur. Bar komponen menunjukkan jumlah tahunan bersama ketiga-tiga pecahan.",
+      "replaces": "s2-01-q090",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q092-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Paparkan jumlah keluasan projek hijau dalam hektar setiap tahun dari 2018 hingga 2023. Tunjukkan pecahannya kepada taman, hutan bandar dan kebun komuniti, dengan setiap hektar dikira sekali. Tunjukkan juga peruntukan tahunan dalam RM juta. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf garis komponen",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 92,
+      "correctOptionIndex": 2,
+      "explanation": "Segmen keluasan boleh ditambah untuk memperoleh jumlah hektar. Peruntukan tahunan menggunakan skala wang yang berasingan.",
+      "replaces": "s2-01-q092",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-01-q096-r2",
+      "topicId": "topic-s2-01",
+      "questionText": "Bandingkan bilangan langganan jalur lebar tetap dan jalur lebar mudah alih dalam ribu langganan dari 2019 hingga 2024. Tunjukkan setiap jenis berasingan tanpa menjumlahkannya. Sertakan aliran purata penggunaan data dalam GB bagi setiap langganan. Antara pilihan berikut, media manakah paling sesuai?",
+      "options": [
+        "Graf bar memesong",
+        "Graf bar piramid kompaun",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf gabungan bar komponen dan garis"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 96,
+      "correctOptionIndex": 2,
+      "explanation": "Bilangan setiap jenis dibandingkan menggunakan bar berasingan. Purata GB bagi setiap langganan menggunakan skala lain.",
+      "replaces": "s2-01-q096",
+      "mpm": "900/2 §5.1(a)–(b), hlm. 19"
+    },
+    {
+      "id": "s2-02-n01",
+      "topicId": "topic-s2-02",
+      "questionText": "Seorang guru mengubah kaedah perbincangan, memerhati kesannya pada kelas sendiri dan menambah baik kaedah pada pusingan berikutnya. Apakah jenis penyelidikan ini?",
+      "options": [
+        "Penyelidikan asas",
+        "Tinjauan pendapat nasional",
+        "Penyelidikan tindakan",
+        "Kajian sejarah"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Tindakan, pemerhatian dan penambahbaikan berulang bertujuan menyelesaikan masalah amalan guru sendiri.",
+      "shuffleOptions": true,
+      "sortOrder": 1,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n02",
+      "topicId": "topic-s2-02",
+      "questionText": "Pengkaji mahu mengetahui sebab pelajar mengelakkan kantin berdasarkan pengalaman mereka sendiri. Apakah cara paling sesuai memperoleh huraian mendalam?",
+      "options": [
+        "Mengira jumlah transaksi sahaja",
+        "Merekod harga setiap hidangan sahaja",
+        "Mengira bilangan kerusi mengikut lokasi",
+        "Temu bual dengan soalan susulan terbuka"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Temu bual membolehkan pelajar menghuraikan pengalaman serta menjelaskan sebab pilihan mereka.",
+      "shuffleOptions": true,
+      "sortOrder": 2,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n03",
+      "topicId": "topic-s2-02",
+      "questionText": "Peserta sudah diberitahu tujuan kajian dan cara rakaman suara digunakan. Sebelum merakam, apakah tindakan paling sesuai?",
+      "options": [
+        "Dapatkan persetujuan sukarela peserta",
+        "Anggap kehadiran sebagai persetujuan rakaman",
+        "Dapatkan persetujuan selepas menyebarkan rakaman",
+        "Gunakan persetujuan seorang peserta untuk semua peserta"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Peserta perlu diberi peluang membuat keputusan tentang rakaman sebelum data dikumpulkan.",
+      "shuffleOptions": true,
+      "sortOrder": 3,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n04",
+      "topicId": "topic-s2-02",
+      "questionText": "Pelajar mahu melindungi identiti responden dalam laporan kajian sebuah kelas kecil. Apakah tindakan paling tepat?",
+      "options": [
+        "Gantikan nama tetapi senaraikan jawatan unik setiap peserta",
+        "Gunakan kod dan gugurkan butiran yang boleh mengenal pasti individu",
+        "Paparkan nombor telefon tanpa nama",
+        "Sertakan senarai kod berserta nama dalam laporan umum"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Gabungan butiran boleh mendedahkan identiti walaupun nama dibuang.",
+      "shuffleOptions": true,
+      "sortOrder": 4,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n05",
+      "topicId": "topic-s2-02",
+      "questionText": "Seorang calon menulis semula idea penulis lain menggunakan bahasanya sendiri. Apakah langkah yang memenuhi etika penyelidikan?",
+      "options": [
+        "Nyatakan sumber idea dalam laporan",
+        "Nyatakan sumber hanya jika menyalin ayat penuh",
+        "Gantikan beberapa istilah dan gugurkan sumber",
+        "Nyatakan nama rakan yang menemui buku itu sahaja"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Parafrasa masih menggunakan idea orang lain dan memerlukan pengiktirafan sumber.",
+      "shuffleOptions": true,
+      "sortOrder": 5,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n06",
+      "topicId": "topic-s2-02",
+      "questionText": "Pengkaji mahu mengukur kekerapan penggunaan perpustakaan. Item soal selidik manakah paling mudah dibandingkan antara responden?",
+      "options": [
+        "Adakah perpustakaan ini menarik dan selesa?",
+        "Berapa kalikah anda menggunakan perpustakaan dalam tujuh hari lalu?",
+        "Mengapakah perpustakaan patut digemari semua orang?",
+        "Apakah pandangan anda tentang budaya membaca?"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Tempoh rujukan dan unit bilangan yang sama menjadikan respons boleh dibandingkan.",
+      "shuffleOptions": true,
+      "sortOrder": 6,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n07",
+      "topicId": "topic-s2-02",
+      "questionText": "Pengkaji bertanya sama ada bas sekolah murah dan menepati masa dalam satu item ya atau tidak. Apakah pembaikan paling tepat?",
+      "options": [
+        "Gantikan jawapan tidak dengan kadangkala",
+        "Tambah nama responden pada item",
+        "Pisahkan kos dan ketepatan masa kepada dua item",
+        "Gantikan bas sekolah dengan pengangkutan"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Responden boleh berpuas hati dengan kos tetapi tidak dengan masa. Dua item membolehkan kedua-duanya dinilai.",
+      "shuffleOptions": true,
+      "sortOrder": 7,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n08",
+      "topicId": "topic-s2-02",
+      "questionText": "Pelajar memperoleh artikel tanpa tarikh yang mendakwa penggunaan bas meningkat. Apakah langkah pertama untuk menilai dakwaan itu?",
+      "options": [
+        "Terima dakwaan kerana artikelnya panjang",
+        "Guna jumlah perkongsian sebagai ukuran ketepatan",
+        "Semak sumber asal, tempoh dan takrif ukuran",
+        "Bandingkan warna grafik kedua-dua penerbit"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Dakwaan peningkatan memerlukan ukuran dan tempoh yang boleh dibandingkan daripada sumber yang dapat dijejaki.",
+      "shuffleOptions": true,
+      "sortOrder": 8,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n09",
+      "topicId": "topic-s2-02",
+      "questionText": "Apakah ciri soalan temu bual separa berstruktur?",
+      "options": [
+        "Ada panduan soalan dan ruang untuk soalan susulan",
+        "Semua respons dipilih daripada dua angka sahaja",
+        "Pengkaji merekod peristiwa tanpa bertanya",
+        "Tiada perkara kajian ditentukan sebelum temu bual"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Panduan memastikan tema utama diliputi, manakala susulan membolehkan jawapan diterokai.",
+      "shuffleOptions": true,
+      "sortOrder": 9,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n10",
+      "topicId": "topic-s2-02",
+      "questionText": "Data latihan menunjukkan 12 daripada 30 pelajar yang ditemu bual menggunakan bas. Rumusan manakah disokong?",
+      "options": [
+        "40% semua penduduk kawasan itu menggunakan bas",
+        "40% daripada pelajar yang ditemu bual menggunakan bas",
+        "Penggunaan bas menyebabkan pelajar hadir awal",
+        "Bilangan pengguna bas meningkat 40%"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "12 dibahagi 30 bersamaan 40%. Satu sampel pada satu masa tidak membuktikan trend atau sebab.",
+      "shuffleOptions": true,
+      "sortOrder": 10,
+      "mpm": "900/2 §3.1–3.2, hlm. 15–16"
+    },
+    {
+      "id": "s2-02-n11",
+      "topicId": "topic-s2-02",
+      "questionText": "Kajian meneliti masa menunggu bas di satu sekolah. Objektif manakah paling selaras dengan rekod waktu ketibaan pelajar dan bas?",
+      "options": [
+        "Menilai pendapatan semua keluarga di daerah itu",
+        "Mengukur purata masa menunggu pelajar di sekolah itu",
+        "Membuktikan bahawa pemandu menyebabkan semua kelewatan",
+        "Mengukur kepuasan penduduk tanpa mendapatkan respons"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Masa menunggu boleh diperoleh daripada beza waktu. Objektif lain memerlukan data tambahan.",
+      "shuffleOptions": true,
+      "sortOrder": 11,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n12",
+      "topicId": "topic-s2-02",
+      "questionText": "Satu kumpulan mahu mengkaji penggunaan pusat komuniti tetapi belum menentukan masalah kajian. Pernyataan manakah paling membantu?",
+      "options": [
+        "Pusat komuniti ialah bangunan yang penting",
+        "Kajian akan mempunyai lima bab",
+        "Semua pusat komuniti patut dibuka lebih lama",
+        "Kadar penggunaan waktu petang rendah dan sebabnya belum dikenal pasti"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Pernyataan pertama mengenal pasti keadaan khusus dan jurang pengetahuan yang boleh dikaji.",
+      "shuffleOptions": true,
+      "sortOrder": 12,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n13",
+      "topicId": "topic-s2-02",
+      "questionText": "Calon mahu mengetahui dapatan terdahulu tentang penggunaan taman awam. Apakah kegunaan utama kajian lepas?",
+      "options": [
+        "Menggantikan pengumpulan data kajian semasa",
+        "Menjamin hasil kajian akan sama",
+        "Membolehkan semua ayat disalin ke laporan",
+        "Mengenal pasti pengetahuan sedia ada dan perkara yang masih perlu dikaji"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Kajian lepas memberi asas kepada persoalan dan membantu menentukan sumbangan kajian semasa.",
+      "shuffleOptions": true,
+      "sortOrder": 13,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n14",
+      "topicId": "topic-s2-02",
+      "questionText": "Daftar pelajar dibahagi mengikut tingkatan. Pengkaji memilih secara rawak daripada setiap tingkatan mengikut bahagiannya dalam sekolah. Apakah tujuan kaedah ini?",
+      "options": [
+        "Memilih peserta yang paling mudah ditemui sahaja",
+        "Menjamin semua jawapan pelajar adalah sama",
+        "Mengecualikan tingkatan dengan bilangan kecil",
+        "Memastikan setiap tingkatan diwakili secara berkadar"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Pembahagian kepada strata membolehkan sampel merangkumi setiap tingkatan mengikut komposisinya.",
+      "shuffleOptions": true,
+      "sortOrder": 14,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n15",
+      "topicId": "topic-s2-02",
+      "questionText": "Objektif kajian ialah mengukur tempoh menunggu di kaunter tanpa bergantung pada ingatan pengguna. Instrumen manakah paling sesuai?",
+      "options": [
+        "Skala kepuasan terhadap hiasan kaunter",
+        "Borang pemerhatian waktu mula dan tamat menunggu",
+        "Senarai pendapatan bulanan pengguna",
+        "Soalan tentang tempoh yang biasanya dirasai"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Merekod masa sebenar membolehkan tempoh dikira terus tanpa anggaran berdasarkan ingatan.",
+      "shuffleOptions": true,
+      "sortOrder": 15,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n16",
+      "topicId": "topic-s2-02",
+      "questionText": "Mengapakah soal selidik wajar diuji pada kumpulan kecil sebelum kajian utama?",
+      "options": [
+        "Mengesan arahan atau pilihan jawapan yang mengelirukan",
+        "Menetapkan awal semua dapatan utama",
+        "Menggantikan semua responden kajian utama",
+        "Menjamin setiap peserta akan bersetuju"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Ujian awal membantu membaiki instrumen sebelum ia digunakan secara meluas.",
+      "shuffleOptions": true,
+      "sortOrder": 16,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n17",
+      "topicId": "topic-s2-02",
+      "questionText": "Sebahagian responden membiarkan item pendapatan kosong. Bagaimanakah pengkaji patut merekodnya?",
+      "options": [
+        "Anggap semua ruang kosong bermaksud pendapatan sifar",
+        "Isikan nilai paling tinggi dalam sampel",
+        "Gantikan dengan pendapatan pengkaji",
+        "Tandakan sebagai tiada jawapan dan nyatakan bilangan respons sah"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Tiada jawapan berbeza daripada nilai sifar dan perlu diambil kira ketika menentukan penyebut.",
+      "shuffleOptions": true,
+      "sortOrder": 17,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n18",
+      "topicId": "topic-s2-02",
+      "questionText": "Pengkaji menemui hubungan antara jarak rumah dan kelewatan hadir melalui tinjauan sekali sahaja. Apakah tafsiran paling wajar?",
+      "options": [
+        "Sampel menunjukkan perkaitan yang memerlukan siasatan lanjut",
+        "Jarak rumah terbukti satu-satunya punca kelewatan",
+        "Semua pelajar yang tinggal jauh pasti lewat",
+        "Mengubah jarak pasti menghapuskan kelewatan"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Perkaitan yang diperhatikan tidak mengasingkan faktor lain seperti pengangkutan atau waktu bertolak.",
+      "shuffleOptions": true,
+      "sortOrder": 18,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n19",
+      "topicId": "topic-s2-02",
+      "questionText": "Bilakah graf dalam laporan kajian paling membantu pembaca menyemak dapatan?",
+      "options": [
+        "Apabila warna diganti bagi setiap angka walaupun kategori sama",
+        "Apabila paksi tidak berlabel untuk menjimatkan ruang",
+        "Apabila unit, tempoh, sumber dan asas perbandingan dinyatakan",
+        "Apabila peratus menggunakan penyebut yang tidak dijelaskan"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Label dan asas perbandingan membolehkan pembaca mentafsir nilai secara tepat.",
+      "shuffleOptions": true,
+      "sortOrder": 19,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-02-n20",
+      "topicId": "topic-s2-02",
+      "questionText": "Sampel kajian hanya melibatkan satu sekolah bandar. Bagaimanakah batasan itu patut dinyatakan dalam laporan?",
+      "options": [
+        "Nyatakan sampel mewakili semua sekolah di Malaysia",
+        "Keluarkan lokasi kajian supaya dapatan kelihatan umum",
+        "Jelaskan bahawa peluasan dapatan kepada sekolah lain memerlukan bukti tambahan",
+        "Gantikan semua dapatan dengan andaian tentang sekolah luar bandar"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Skop sampel mengehadkan populasi yang boleh diwakili oleh rumusan.",
+      "shuffleOptions": true,
+      "sortOrder": 20,
+      "mpm": "900/2 §4.1, hlm. 17–18"
+    },
+    {
+      "id": "s2-03-n01",
+      "topicId": "topic-s2-03",
+      "questionText": "Daerah X mencatat peningkatan pengeluaran tetapi masih mengalami gangguan air dan keciciran sekolah. Ukuran tambahan manakah paling membantu menilai pembangunan daerah?",
+      "options": [
+        "Nilai pengeluaran kasar yang sama dicatat sekali lagi",
+        "Bilangan ucapan pelancaran projek",
+        "Bilangan iklan pembangunan",
+        "Akses isi rumah kepada air bersih dan pendidikan"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Akses perkhidmatan asas menunjukkan sejauh mana peningkatan ekonomi memperbaik kehidupan penduduk.",
+      "shuffleOptions": true,
+      "sortOrder": 1,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n02",
+      "topicId": "topic-s2-03",
+      "questionText": "Kerajaan tempatan mahu memenuhi keperluan air kini sambil memelihara bekalan untuk generasi akan datang. Cadangan manakah paling selaras dengan pembangunan lestari?",
+      "options": [
+        "Tambah pengambilan tanpa memantau simpanan",
+        "Tukar semua kawasan tadahan kepada kawasan kediaman",
+        "Abaikan kebocoran kerana permintaan kini tinggi",
+        "Lindungi kawasan tadahan dan kawal pengambilan mengikut kadar pemulihan"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Melindungi sumber dan mengehadkan tekanan terhadapnya menyokong keperluan semasa serta masa hadapan.",
+      "shuffleOptions": true,
+      "sortOrder": 2,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n03",
+      "topicId": "topic-s2-03",
+      "questionText": "Kawasan pedalaman mempunyai sekolah tetapi perjalanan pelajar terganggu apabila jalan dinaiki air. Apakah ukuran terbaik bagi kesan program pengangkutan baharu?",
+      "options": [
+        "Bilangan pelekat program pada bas",
+        "Jumlah ucapan ketika perasmian",
+        "Perubahan kadar kehadiran pelajar terlibat sepanjang musim banjir",
+        "Warna kenderaan baharu"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Kehadiran dalam tempoh yang mencabar mengukur kesan program terhadap akses pendidikan.",
+      "shuffleOptions": true,
+      "sortOrder": 3,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n04",
+      "topicId": "topic-s2-03",
+      "questionText": "Sebuah daerah menawarkan latihan digital kepada usahawan kecil. Bukti manakah lebih dekat dengan hasil ekonomi program?",
+      "options": [
+        "Jumlah risalah yang dicetak",
+        "Bilangan kerusi yang disediakan",
+        "Panjang ucapan tenaga pengajar",
+        "Peserta menggunakan kemahiran itu dan mencatat jualan susulan"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Penggunaan kemahiran dan perubahan jualan mengukur hasil kepada usahawan berbanding persediaan kursus.",
+      "shuffleOptions": true,
+      "sortOrder": 4,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n05",
+      "topicId": "topic-s2-03",
+      "questionText": "Sebuah majlis menilai program lampu cekap tenaga. Apakah perbandingan paling adil?",
+      "options": [
+        "Penggunaan elektrik sebelum dan selepas bagi waktu operasi serta liputan setara",
+        "Bilangan gambar tiang lampu selepas program",
+        "Bilangan lampu dibeli tanpa data penggunaan",
+        "Jumlah penduduk Malaysia sahaja"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Waktu dan liputan setara membolehkan penjimatan dinilai tanpa mengelirukan kesan perubahan perkhidmatan.",
+      "shuffleOptions": true,
+      "sortOrder": 5,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n06",
+      "topicId": "topic-s2-03",
+      "questionText": "Program latihan kerja terbuka kepada semua tetapi penyertaan penjaga anak kecil sangat rendah. Langkah manakah paling langsung meluaskan akses?",
+      "options": [
+        "Tambah syarat menghadiri latihan sepanjang hari",
+        "Tambah iklan tanpa menyemak halangan masa",
+        "Sediakan jadual anjal dan kemudahan penjagaan yang sesuai",
+        "Nilai kejayaan melalui jumlah poster"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Masalah yang diberi ialah kekangan penjagaan dan masa. Penyesuaian pelaksanaan menangani kedua-duanya.",
+      "shuffleOptions": true,
+      "sortOrder": 6,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n07",
+      "topicId": "topic-s2-03",
+      "questionText": "Majlis mahu menilai keberkesanan dasar mengurangkan sisa ke tapak pelupusan. Petunjuk manakah paling sesuai?",
+      "options": [
+        "Bilangan sepanduk kitar semula",
+        "Jumlah sisa dihantar ke tapak pelupusan bagi setiap penduduk",
+        "Warna tong yang dibeli",
+        "Bilangan mesyuarat pelancaran"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Kuantiti per penduduk mengaitkan hasil dengan objektif dan membantu membandingkan kawasan berlainan saiz.",
+      "shuffleOptions": true,
+      "sortOrder": 7,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n08",
+      "topicId": "topic-s2-03",
+      "questionText": "Apakah tanda pembangunan yang lebih seimbang antara daerah di Malaysia?",
+      "options": [
+        "Semua daerah membina bilangan bangunan yang sama",
+        "Setiap daerah menggunakan bajet yang sama tanpa melihat keperluan",
+        "Jurang akses kepada kemudahan asas semakin kecil",
+        "Semua kawasan memperoleh jenis industri yang sama"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Pembangunan seimbang mengambil kira keperluan dan hasil akses, walaupun bentuk pelaburan setempat berbeza.",
+      "shuffleOptions": true,
+      "sortOrder": 8,
+      "mpm": "900/2 §6.1(a)–(b), hlm. 19–20"
+    },
+    {
+      "id": "s2-03-n09",
+      "topicId": "topic-s2-03",
+      "questionText": "Penduduk kampung melaporkan bekalan air kerap terputus walaupun loji mempunyai kapasiti mencukupi. Audit mendapati kebocoran paip tinggi. Apakah tindakan paling langsung?",
+      "options": [
+        "Tambah kapasiti loji sahaja",
+        "Baiki rangkaian pengagihan dan pantau kehilangan air",
+        "Tambah jadual iklan penjimatan tanpa membaiki paip",
+        "Kurangkan ujian kebocoran"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Kebocoran berlaku selepas rawatan. Pembaikan rangkaian menangani punca gangguan yang dikenal pasti.",
+      "shuffleOptions": true,
+      "sortOrder": 9,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n10",
+      "topicId": "topic-s2-03",
+      "questionText": "Dua komuniti jarang berinteraksi walaupun tinggal berjiran. Aktiviti manakah paling sesuai untuk mengukuhkan perpaduan?",
+      "options": [
+        "Acara berasingan tanpa interaksi",
+        "Pertandingan yang menilai identiti kaum semata-mata",
+        "Kempen yang membatalkan semua pertemuan",
+        "Projek setempat yang memerlukan perancangan dan pelaksanaan bersama"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Kerjasama berulang untuk menyelesaikan keperluan bersama membuka ruang membina kepercayaan.",
+      "shuffleOptions": true,
+      "sortOrder": 10,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n11",
+      "topicId": "topic-s2-03",
+      "questionText": "Permintaan perumahan meningkat berhampiran sungai yang membekalkan air minuman. Keputusan manakah menyeimbangkan pembangunan dan perlindungan sumber?",
+      "options": [
+        "Nilai risiko pencemaran serta tetapkan zon perlindungan dan kawalan efluen",
+        "Luluskan semua projek sebelum mengkaji risiko",
+        "Pindahkan pemantauan selepas pencemaran berlaku sahaja",
+        "Hapuskan sempadan kawasan tadahan"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Penilaian awal dan kawalan pencemaran membolehkan pembangunan dirancang dalam had yang melindungi sumber air.",
+      "shuffleOptions": true,
+      "sortOrder": 11,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n12",
+      "topicId": "topic-s2-03",
+      "questionText": "Daerah mempunyai liputan internet tetapi ramai warga emas sukar menggunakan perkhidmatan awam dalam talian. Apakah langkah paling sesuai?",
+      "options": [
+        "Tutup semua saluran bantuan",
+        "Bimbingan praktikal disertai saluran bantuan yang mudah dicapai",
+        "Tambah kelajuan untuk pengguna mahir sahaja",
+        "Ukur kejayaan melalui bilangan menara sahaja"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Halangannya ialah kebolehan menggunakan perkhidmatan. Latihan dan bantuan menangani jurang tersebut.",
+      "shuffleOptions": true,
+      "sortOrder": 12,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n13",
+      "topicId": "topic-s2-03",
+      "questionText": "Majlis mahu mengurangkan penyakit akibat persekitaran perumahan yang mempunyai banyak takungan air. Apakah langkah pencegahan paling dekat dengan puncanya?",
+      "options": [
+        "Tambah papan tanda tanpa membersihkan kawasan",
+        "Pindahkan semua aktiviti penduduk ke dalam rumah",
+        "Selenggara saliran dan hapuskan takungan dengan penglibatan penduduk",
+        "Kurangkan pemeriksaan saliran"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Menghapuskan tempat pembiakan menangani risiko persekitaran pada puncanya.",
+      "shuffleOptions": true,
+      "sortOrder": 13,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n14",
+      "topicId": "topic-s2-03",
+      "questionText": "Sebuah bandar sering banjir selepas permukaan berturap meluas. Strategi manakah menangani kesan itu secara langsung?",
+      "options": [
+        "Turap kawasan lapang yang masih ada",
+        "Tambah tempat letak kereta di kawasan resapan",
+        "Alihkan semua papan tanda banjir",
+        "Kekalkan kawasan resapan dan sediakan kolam takungan yang diselenggara"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Resapan dan takungan membantu mengurangkan aliran permukaan yang tiba serentak ketika hujan.",
+      "shuffleOptions": true,
+      "sortOrder": 14,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n15",
+      "topicId": "topic-s2-03",
+      "questionText": "Pengusaha tempatan mahu melindungi kraftangan tradisional sambil menambah pendapatan belia. Pendekatan manakah memenuhi kedua-dua tujuan?",
+      "options": [
+        "Latih belia bersama penggiat warisan dan bina saluran jualan yang sesuai",
+        "Gantikan semua teknik tempatan dengan barangan import siap",
+        "Hadkan latihan kepada seorang pengusaha tanpa pelapis",
+        "Ukur kejayaan melalui jumlah iklan sahaja"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Pemindahan kemahiran menyokong kesinambungan warisan, manakala saluran jualan membuka peluang pendapatan.",
+      "shuffleOptions": true,
+      "sortOrder": 15,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n16",
+      "topicId": "topic-s2-03",
+      "questionText": "Kawasan perumahan mempunyai taman baharu tetapi penduduk berkerusi roda tidak dapat memasuki pintu utamanya. Apakah pembaikan paling langsung?",
+      "options": [
+        "Sediakan laluan masuk tanpa halangan dan uji kebolehgunaannya bersama pengguna",
+        "Tambah pokok di luar pagar sahaja",
+        "Cat semula pintu tanpa menukar laluan",
+        "Tambah bilangan sepanduk taman"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Akses sebenar menentukan sama ada kemudahan awam dapat dimanfaatkan oleh penduduk yang disasarkan.",
+      "shuffleOptions": true,
+      "sortOrder": 16,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n17",
+      "topicId": "topic-s2-03",
+      "questionText": "Pengeluaran makanan di suatu daerah kerap terganggu semasa kemarau. Strategi manakah menyokong kelestarian jangka panjang?",
+      "options": [
+        "Tingkatkan pengambilan air tanpa had",
+        "Gunakan satu tanaman yang paling memerlukan air",
+        "Pelbagaikan tanaman yang sesuai dan tingkatkan kecekapan pengairan",
+        "Abaikan rekod penggunaan air"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Kepelbagaian dan penggunaan air yang cekap mengurangkan kebergantungan pada satu tanaman serta sumber terhad.",
+      "shuffleOptions": true,
+      "sortOrder": 17,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n18",
+      "topicId": "topic-s2-03",
+      "questionText": "Keluhan penduduk tentang pencemaran lambat ditangani kerana agensi merekod kes secara berasingan. Apakah penambahbaikan paling tepat?",
+      "options": [
+        "Tetapkan tanggungjawab, saluran rujukan dan tempoh tindakan bersama",
+        "Tambah satu lagi borang tanpa menentukan agensi susulan",
+        "Kira jumlah aduan tanpa menjejaki penyelesaian",
+        "Hentikan perkongsian status dengan penduduk"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Penyelarasan membolehkan kes dirujuk, ditindak dan dipantau sehingga selesai.",
+      "shuffleOptions": true,
+      "sortOrder": 18,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n19",
+      "topicId": "topic-s2-03",
+      "questionText": "Kawasan perindustrian mahu mengurangkan pencemaran tanpa menjejaskan peluang pekerjaan secara mendadak. Pilihan manakah paling seimbang?",
+      "options": [
+        "Gugurkan kawalan pelepasan untuk semua kilang",
+        "Laksanakan peralihan teknologi bersih secara berperingkat bersama latihan pekerja dan pemantauan pelepasan",
+        "Tutup semua kilang tanpa pelan pekerja",
+        "Tukar nama kawasan tanpa mengubah proses"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Peralihan terancang menangani pencemaran dan menyediakan kemahiran yang diperlukan pekerja.",
+      "shuffleOptions": true,
+      "sortOrder": 19,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-03-n20",
+      "topicId": "topic-s2-03",
+      "questionText": "Bantuan makanan diagihkan sama rata mengikut kampung, tetapi bilangan isi rumah terjejas sangat berbeza. Apakah pembaikan paling tepat?",
+      "options": [
+        "Kekalkan jumlah sama tanpa melihat penerima",
+        "Gunakan data keperluan isi rumah dan pantau penerimaan bantuan",
+        "Ukur kejayaan melalui bilangan lori sahaja",
+        "Hadkan rekod kepada jumlah ucapan penyerahan"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Pengagihan berdasarkan keperluan meningkatkan peluang isi rumah terjejas menerima sokongan yang sesuai.",
+      "shuffleOptions": true,
+      "sortOrder": 20,
+      "mpm": "900/2 §6.2–6.3, hlm. 20–21"
+    },
+    {
+      "id": "s2-01-n01",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: sebuah klinik merekod 80 kunjungan pada Januari dan 100 pada Februari. Apakah baris jadual yang tepat bagi perubahan peratus dari Januari ke Februari?",
+      "options": [
+        "Januari 80, Februari 100, perubahan +20%",
+        "Januari 100, Februari 80, perubahan −25%",
+        "Januari 80, Februari 100, perubahan +125%",
+        "Januari 80, Februari 100, perubahan +25%"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Beza 20 kunjungan dibahagi nilai asas 80 dan didarab 100 menghasilkan 25%.",
+      "shuffleOptions": true,
+      "sortOrder": 101,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    },
+    {
+      "id": "s2-01-n02",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: peruntukan RM2 juta terdiri daripada latihan RM800 ribu, peralatan RM700 ribu dan selebihnya penyelenggaraan. Apakah nilai penyelenggaraan jika tajuk lajur ialah RM ribu?",
+      "options": [
+        "500",
+        "0.5",
+        "1,500",
+        "2,000"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Jumlah dalam RM ribu ialah 2,000. Baki ialah 2,000 − 800 − 700 = 500.",
+      "shuffleOptions": true,
+      "sortOrder": 102,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    },
+    {
+      "id": "s2-01-n03",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: 30 peserta hanya ke bengkel A, 20 hanya ke B dan 5 ke kedua-duanya. Berapakah jumlah peserta unik dalam jadual ringkasan?",
+      "options": [
+        "60",
+        "50",
+        "65",
+        "55"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Kategori hanya A, hanya B dan kedua-duanya saling eksklusif. Jumlah peserta unik ialah 30 + 20 + 5.",
+      "shuffleOptions": true,
+      "sortOrder": 103,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    },
+    {
+      "id": "s2-01-n04",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: sebuah daerah melaporkan kadar literasi meningkat daripada 80% kepada 84%. Apakah tajuk lajur dan nilai yang tepat bagi beza langsung kedua-dua kadar?",
+      "options": [
+        "Perubahan dalam mata peratus: +5",
+        "Perubahan relatif: +4%",
+        "Perubahan relatif: +84%",
+        "Perubahan dalam mata peratus: +4"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Beza langsung ialah 84 − 80 = 4 mata peratus. Perubahan relatif pula 4 ÷ 80 × 100 = 5%.",
+      "shuffleOptions": true,
+      "sortOrder": 104,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    },
+    {
+      "id": "s2-01-n05",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: jumlah hasil RM60 ribu terdiri daripada yuran RM15 ribu dan jualan RM45 ribu. Berapakah sudut sektor yuran pada carta pai?",
+      "options": [
+        "25°",
+        "90°",
+        "120°",
+        "270°"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Bahagian yuran ialah satu perempat daripada jumlah. Satu perempat daripada 360° ialah 90°.",
+      "shuffleOptions": true,
+      "sortOrder": 105,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    },
+    {
+      "id": "s2-01-n06",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: kawasan A menggunakan 1.2 juta liter air dan kawasan B menggunakan 800 ribu liter. Jika jadual menggunakan unit ribu liter, apakah pasangan nilai A dan B?",
+      "options": [
+        "1.2 dan 800",
+        "1,200 dan 800",
+        "120 dan 800",
+        "1,200 dan 0.8"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Satu juta bersamaan seribu ribu. A perlu ditukar kepada 1,200 ribu liter dan B kekal 800.",
+      "shuffleOptions": true,
+      "sortOrder": 106,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    },
+    {
+      "id": "s2-01-n07",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: sebuah pusat merekod 40 lawatan pada Isnin dan 60 pada Rabu. Rekod Selasa hilang. Bagaimanakah jadual perlu menunjukkan Selasa?",
+      "options": [
+        "Tandakan data tidak tersedia",
+        "Masukkan sifar lawatan",
+        "Masukkan purata 50 sebagai bilangan sebenar",
+        "Ulang nilai Isnin"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Rekod hilang tidak membuktikan tiada lawatan. Nilai anggaran memerlukan pelabelan dan asas yang berasingan.",
+      "shuffleOptions": true,
+      "sortOrder": 107,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    },
+    {
+      "id": "s2-01-n08",
+      "topicId": "topic-s2-01",
+      "questionText": "Data latihan: kilang A menghasilkan 40 tan pada 2022 dan 50 tan pada 2023. Kilang B menghasilkan 30 tan pada 2022 dan 25 tan pada 2023. Apakah baris jumlah dua kilang mengikut tahun?",
+      "options": [
+        "2022: 90 tan, 2023: 55 tan",
+        "2022: 75 tan, 2023: 70 tan",
+        "2022: 10 tan, 2023: 25 tan",
+        "2022: 70 tan, 2023: 75 tan"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Jumlah mengikut lajur tahun ialah 40 + 30 dan 50 + 25. Menambah merentasi tahun bagi setiap kilang menjawab soalan lain.",
+      "shuffleOptions": true,
+      "sortOrder": 108,
+      "mpm": "900/2 §5.1(b)–(c), hlm. 19 (latihan persediaan objektif)"
+    }
+  ],
+  "retired": [
+    "s2-01-q001",
+    "s2-01-q002",
+    "s2-01-q004",
+    "s2-01-q009",
+    "s2-01-q011",
+    "s2-01-q032",
+    "s2-01-q034",
+    "s2-01-q037",
+    "s2-01-q051",
+    "s2-01-q056",
+    "s2-01-q057",
+    "s2-01-q061",
+    "s2-01-q062",
+    "s2-01-q071",
+    "s2-01-q077",
+    "s2-01-q080",
+    "s2-01-q084",
+    "s2-01-q087",
+    "s2-01-q089",
+    "s2-01-q090",
+    "s2-01-q092",
+    "s2-01-q096"
+  ],
+  "originalFingerprint": "e5a0936c757e0d0c801cdf8909d4d3cf",
+  "activeFingerprint": "f106df8a2602f7ed7f6004fed51d11b1",
+  "references": {
+    "mpm": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2"
+  }
+}

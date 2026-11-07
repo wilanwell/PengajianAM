@@ -1,7 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
 import '../../../../core/services/supabase_client_provider.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../data/repositories/supabase_quiz_history_repository.dart';
 import '../../domain/entities/quiz_attempt.dart';
 import '../../domain/entities/quiz_result.dart';
@@ -10,6 +12,9 @@ import '../../domain/repositories/quiz_history_repository.dart';
 import 'quiz_history_state.dart';
 
 final quizHistoryRepositoryProvider = Provider<QuizHistoryRepository>((ref) {
+  if (ref.watch(guestModeProvider)) {
+    return ref.read(guestLearningRepositoryProvider);
+  }
   return SupabaseQuizHistoryRepository(
     ref.read(supabaseClientProvider),
     ref.read(networkRequestExecutorProvider),
@@ -85,9 +90,7 @@ class QuizHistoryController extends Notifier<QuizHistoryState> {
     late final QuizHistoryState resultState;
 
     try {
-      final snapshot = await _repository.fetchHistory(
-        limit: maximumLoadedAttempts,
-      );
+      final snapshot = await _repository.fetchHistory();
 
       resultState = QuizHistoryState(
         status: QuizHistoryStatus.success,
@@ -103,7 +106,8 @@ class QuizHistoryController extends Notifier<QuizHistoryState> {
         lastUpdated: existingLastUpdated,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       resultState = QuizHistoryState(
         status: QuizHistoryStatus.failure,
         attempts: existingAttempts,
@@ -214,7 +218,8 @@ class QuizHistoryController extends Notifier<QuizHistoryState> {
       }
 
       return false;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       if (operationGeneration == _requestGeneration) {
         state = state.copyWith(
           status: QuizHistoryStatus.success,
@@ -251,7 +256,8 @@ class QuizHistoryController extends Notifier<QuizHistoryState> {
       }
 
       return false;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       if (operationGeneration == _requestGeneration) {
         state = state.copyWith(
           status: QuizHistoryStatus.success,

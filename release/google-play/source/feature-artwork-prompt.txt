@@ -1,0 +1,7 @@
+Mode: built-in imagegen. Use case: ads-marketing.
+Asset type: decorative illustration background for a Google Play feature graphic for a Malay STPM revision app.
+Create one premium, restrained editorial vector-like illustration, wide landscape 2.048:1 composition intended for a 1024x500 graphic.
+Palette: rich navy #0B2550 and #123A72, bright blue #155EEF, restrained warm gold #D6A323, pale blue accents.
+The LEFT 55% is almost empty deep navy with subtle tonal curves for later typography. On the RIGHT, an elegant open study notebook, a fountain-pen nib and a few abstract answer/checkmark motifs, polished clean flat geometric forms with gentle dimensional shadows. Calm, focused, academic, modern; generous spacing, visual focus centrally inset away from edges.
+NO text, NO letters, NO numbers, NO logos, NO app UI, NO phones, NO badges, NO awards, NO promotional claims, NO people. This is decorative artwork only, not a screenshot. Keep all artwork on the right and the left uncluttered.
+Final composition: see tools/render_store_assets_test.dart. Exact text: LATIHAN OBJEKTIF; Pengajian AM / STPM Objektif; Ulang kaji lebih teratur.; Kuiz · Buku Kesilapan · Analitik.

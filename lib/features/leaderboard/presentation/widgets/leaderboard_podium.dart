@@ -4,6 +4,8 @@ import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
 import '../../domain/entities/leaderboard_entry.dart';
+import 'content_safety_actions.dart';
+import 'leaderboard_avatar.dart';
 
 class LeaderboardPodium extends StatelessWidget {
   const LeaderboardPodium({required this.entries, super.key});
@@ -74,10 +76,6 @@ class _PodiumCard extends StatelessWidget {
   final double avatarRadius;
   final Color color;
 
-  Color get _avatarTextColor {
-    return rank == 1 ? AppColors.primaryText : AppColors.textOnPrimary;
-  }
-
   Color get _rankTextColor {
     return rank == 1 ? AppColors.primaryText : AppColors.textOnPrimary;
   }
@@ -104,16 +102,9 @@ class _PodiumCard extends StatelessWidget {
           : Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                CircleAvatar(
+                LeaderboardAvatar(
+                  entry: leaderboardEntry,
                   radius: avatarRadius,
-                  backgroundColor: color,
-                  foregroundColor: _avatarTextColor,
-                  child: Text(
-                    leaderboardEntry.initials,
-                    style: textTheme.labelLarge?.copyWith(
-                      color: _avatarTextColor,
-                    ),
-                  ),
                 ),
                 const SizedBox(height: AppSpacing.sm),
                 SizedBox(
@@ -140,6 +131,8 @@ class _PodiumCard extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: AppSpacing.sm),
+                if (!leaderboardEntry.isCurrentUser)
+                  ContentSafetyActions(entry: leaderboardEntry),
                 Container(
                   width: 34,
                   height: 34,

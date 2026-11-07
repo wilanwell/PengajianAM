@@ -35,7 +35,6 @@ class _TimerQuizRepository implements QuizRepository {
       sessionId: '00000000-0000-0000-0000-000000000701',
       topicId: topicId,
       mode: QuizMode.exam,
-      source: QuizSessionSource.standard,
       questionCount: 2,
       createdAt: serverTime,
       serverTime: serverTime,

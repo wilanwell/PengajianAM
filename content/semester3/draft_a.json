@@ -1,0 +1,266 @@
+{
+  "topics": [
+    {"id":"topic-s3-01","code":"S3-01","semester":3,"title":"Dasar dan Hubungan Luar Malaysia","description":"Konsep, prinsip dan faktor dasar luar serta hubungan dua hala dan pelbagai hala Malaysia.","sortOrder":1},
+    {"id":"topic-s3-02","code":"S3-02","semester":3,"title":"Kerjasama Serantau","description":"Peranan Malaysia dalam ASEAN, integrasi ekonomi serta kerjasama subserantau.","sortOrder":2},
+    {"id":"topic-s3-03","code":"S3-03","semester":3,"title":"Kerjasama Global","description":"Penglibatan Malaysia dalam PBB, Komanwel, OIC, NAM dan kerjasama Selatan-Selatan.","sortOrder":3}
+  ],
+  "sources": {
+    "wisma-policy":"https://www.kln.gov.my/web/guest/foreign-policy",
+    "wisma-strategic":"https://www.kln.gov.my/documents/8390448/8414662/Strategic%2BPlan%2B2016%2B-%2B2020%2B-%2BMinistry%2Bof%2BForeign%2BAffairs%2B%28Public%29.pdf/51de835d-6e92-4bc8-8ec9-fb74c3d7cddd?version=1.0",
+    "pmo-framework":"https://www.pmo.gov.my/wp-content/uploads/2019/09/Foreign-Policy-Framework-for-New-Malaysia-min.pdf",
+    "un-charter":"https://www.un.org/en/about-us/un-charter/full-text",
+    "un-cooperation":"https://www.un.org/en/about-us/un-charter/chapter-9",
+    "asean-charter":"https://asean.org/wp-content/uploads/2021/08/November-2020-The-ASEAN-Charter-28th-Reprint.pdf",
+    "asean-consensus":"https://asean.org/media-release-asean-leaders-sign-asean-charter-singapore-20-november-2007/",
+    "asean-roo":"https://asean.org/our-communities/economic-community/rules-of-origin/",
+    "asean-atiga":"https://asean.org/wp-content/uploads/2021/08/ASEAN-Trade-in-Goods-Agreement.pdf",
+    "asean-ascc":"https://asean.org/our-communities/asean-socio-cultural-community/",
+    "asean-asw":"https://asean.org/our-communities/economic-community/asean-single-window/",
+    "commonwealth-charter":"https://thecommonwealth.org/charter",
+    "oic-objectives":"https://www.tihek.gov.tr/en/pages/The-Organization-of-Islamic-Cooperation",
+    "nam-bandung":"https://www.nam.go.ug/bandung-principles",
+    "mtcp":"https://mtcp.kln.gov.my/"
+  },
+  "questions": [
+    {
+      "id":"s3-01-q01","topicId":"topic-s3-01","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Apakah matlamat utama dasar luar Malaysia dalam hubungannya dengan negara lain?",
+      "options":["Memelihara kedaulatan dan kepentingan negara melalui hubungan antarabangsa","Menyelaraskan pentadbiran semua negara mengikut sistem Malaysia","Memberikan keutamaan kepada kepentingan rakan dagang dalam keputusan negara","Menggantikan dasar pembangunan dalam negara dengan keputusan pertubuhan luar"],
+      "correctOptionIndex":0,
+      "explanation":"Dasar luar melindungi kepentingan dan kedaulatan Malaysia melalui diplomasi. Kerjasama dengan rakan dagang menyokong matlamat itu, tetapi tidak bermaksud kepentingan mereka mengatasi kepentingan negara.",
+      "sourceKeys":["wisma-policy"]
+    },
+    {
+      "id":"s3-01-q02","topicId":"topic-s3-01","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Malaysia dan Jepun merundingkan program pertukaran pelajar yang melibatkan kedua-dua kerajaan sahaja. Hubungan ini dikategorikan sebagai",
+      "options":["kerjasama subserantau","hubungan pelbagai hala","hubungan dua hala","integrasi serantau"],
+      "correctOptionIndex":2,
+      "explanation":"Hubungan dua hala melibatkan dua pihak negara, seperti Malaysia dengan Jepun. Hubungan pelbagai hala pula melibatkan lebih daripada dua negara dalam sesuatu urusan.",
+      "sourceKeys":["wisma-strategic"]
+    },
+    {
+      "id":"s3-01-q03","topicId":"topic-s3-01","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Malaysia bekerjasama dengan negara pesisir lain bagi melancarkan pelayaran melalui Selat Melaka. Faktor pembentukan dasar luar yang paling jelas dalam situasi ini ialah",
+      "options":["persamaan sistem pendidikan","kedudukan geografi yang strategik","keseragaman bahasa kebangsaan","persamaan saiz penduduk"],
+      "correctOptionIndex":1,
+      "explanation":"Kedudukan Malaysia di laluan perdagangan antarabangsa menjadikan kerjasama dengan negara pesisir penting. Persamaan pendidikan mungkin membantu hubungan lain, tetapi bukan faktor yang ditonjolkan dalam situasi pelayaran ini.",
+      "sourceKeys":["wisma-strategic"]
+    },
+    {
+      "id":"s3-01-q04","topicId":"topic-s3-01","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia bekerjasama dalam penyelidikan dengan negara yang mempunyai sistem politik berbeza, sambil mengekalkan pendirian sendiri tentang isu antarabangsa. Apakah tafsiran paling tepat?",
+      "options":["Kerjasama tersebut memerlukan penyelarasan pendirian politik kedua-dua negara","Malaysia mengutamakan manfaat penyelidikan berbanding semua prinsip dasar luar","Perbezaan politik menjadikan hubungan itu bersifat pelbagai hala","Malaysia mengamalkan pendekatan pragmatik tanpa melepaskan kebebasan pendirian"],
+      "correctOptionIndex":3,
+      "explanation":"Pragmatisme membolehkan kerjasama yang bermanfaat walaupun sistem negara berbeza. Pendirian bebas masih dipelihara; manfaat penyelidikan tidak semestinya memerlukan prinsip dasar luar diketepikan.",
+      "sourceKeys":["wisma-policy","pmo-framework"]
+    },
+    {
+      "id":"s3-01-q05","topicId":"topic-s3-01","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Mengapakah sifat Malaysia sebagai negara perdagangan mempengaruhi hubungan luarnya?",
+      "options":["Akses pasaran dan rantaian bekalan memerlukan hubungan baik dengan pelbagai negara","Hubungan baik dengan pembeli menjamin harga eksport tidak akan berubah","Perdagangan membolehkan keputusan diplomatik ditentukan oleh syarikat pengeksport","Perjanjian dagangan menggantikan keperluan mematuhi piawaian produk negara pengimport"],
+      "correctOptionIndex":0,
+      "explanation":"Hubungan baik membantu akses pasaran, pelaburan dan kelancaran bekalan. Hubungan diplomatik tidak menjamin harga eksport kekal kerana harga turut dipengaruhi permintaan, penawaran dan keadaan pasaran.",
+      "sourceKeys":["wisma-strategic"]
+    },
+    {
+      "id":"s3-01-q06","topicId":"topic-s3-01","difficulty":"medium","shuffleOptions":false,
+      "questionText":"Yang manakah selaras dengan prinsip hubungan luar Malaysia?\n\nI Menghormati kedaulatan negara lain\nII Mengutamakan penyelesaian pertikaian secara aman\nIII Mengusahakan manfaat bersama dalam kerjasama\nIV Menentukan dasar dalaman rakan kerjasama sebagai syarat persahabatan",
+      "options":["I dan II","II dan IV","I, II dan III","I, III dan IV"],
+      "correctOptionIndex":2,
+      "explanation":"Penghormatan terhadap kedaulatan, penyelesaian aman dan manfaat bersama menyokong hubungan baik. Pernyataan IV bercanggah dengan prinsip tidak mencampuri urusan dalaman negara lain.",
+      "sourceKeys":["wisma-policy"]
+    },
+    {
+      "id":"s3-01-q07","topicId":"topic-s3-01","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia mengembangkan hubungan pendidikan dan kebudayaan dengan negara yang mempunyai pertalian masyarakat dan warisan dengan rakyatnya. Faktor dasar luar yang paling berkaitan ialah",
+      "options":["keluasan wilayah negara rakan","ciri demografi dan kepelbagaian masyarakat Malaysia","kedudukan negara rakan dalam laluan perkapalan","kesamaan kadar pertumbuhan ekonomi kedua-dua negara"],
+      "correctOptionIndex":1,
+      "explanation":"Kepelbagaian masyarakat serta pertalian sejarah dan budaya ialah unsur demografi yang boleh membentuk hubungan luar. Kedudukan perkapalan ialah faktor geografi, bukan ciri utama program pendidikan dan budaya yang diberikan.",
+      "sourceKeys":["wisma-policy"]
+    },
+    {
+      "id":"s3-01-q08","topicId":"topic-s3-01","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Dua rakan utama Malaysia mengambil pendirian berbeza dalam suatu rundingan antarabangsa. Tindakan manakah paling mengekalkan dasar luar yang bebas dan berprinsip?",
+      "options":["Mengikut rakan yang menawarkan nilai perdagangan paling tinggi tanpa menilai isu","Menangguhkan semua hubungan dengan kedua-dua negara sehingga mereka sependapat","Menyokong pendirian setiap rakan secara bergilir supaya hubungan kelihatan seimbang","Menilai isu berdasarkan kepentingan negara dan prinsip yang konsisten sambil meneruskan dialog"],
+      "correctOptionIndex":3,
+      "explanation":"Kebebasan dasar bermaksud keputusan dibuat melalui penilaian sendiri yang berprinsip. Menyokong pihak secara bergilir mungkin kelihatan seimbang, tetapi tidak memberikan asas keputusan yang konsisten.",
+      "sourceKeys":["pmo-framework","nam-bandung"]
+    },
+    {
+      "id":"s3-01-q09","topicId":"topic-s3-01","difficulty":"hard","shuffleOptions":false,
+      "questionText":"Malaysia dan sebuah negara jiran berbeza pandangan tentang pengurusan sumber bersama. Langkah manakah menyokong penyelesaian diplomatik yang menghormati kedua-dua pihak?\n\nI Mengadakan rundingan berdasarkan bukti\nII Membentuk kumpulan teknikal bersama\nIII Memilih kaedah penyelesaian yang dipersetujui bersama\nIV Menyerahkan keputusan dasar dalaman satu pihak kepada pihak yang lain",
+      "options":["I, II dan III","I dan IV","II dan IV","II, III dan IV"],
+      "correctOptionIndex":0,
+      "explanation":"Rundingan, penelitian teknikal dan kaedah yang dipersetujui bersama membolehkan perbezaan diurus secara aman. Kerjasama tersebut tidak memerlukan penyerahan kuasa menentukan dasar dalaman kepada negara rakan.",
+      "sourceKeys":["un-charter","nam-bandung"]
+    },
+    {
+      "id":"s3-01-q10","topicId":"topic-s3-01","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Sebuah negara menawarkan projek bersama kepada Malaysia tetapi mahu diberi kuasa meluluskan dasar ekonomi Malaysia yang tidak berkaitan dengan projek itu. Apakah respons paling wajar?",
+      "options":["Menerima syarat tersebut kerana manfaat ekonomi menunjukkan hubungan yang setara","Merundingkan semula syarat supaya manfaat projek dicapai tanpa menyerahkan autonomi dasar","Menukar nama projek kepada program kebudayaan supaya syarat itu tidak lagi berkaitan","Menerima syarat itu jika negara rakan turut menyertai pertubuhan antarabangsa yang sama"],
+      "correctOptionIndex":1,
+      "explanation":"Manfaat bersama perlu dinilai bersama perlindungan autonomi dan kedaulatan. Keanggotaan pertubuhan yang sama tidak menjadikan kuasa pihak luar meluluskan dasar Malaysia sebagai hubungan yang setara.",
+      "sourceKeys":["pmo-framework","un-charter"]
+    },
+    {
+      "id":"s3-02-q01","topicId":"topic-s3-02","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Mengapakah kerjasama ASEAN penting dalam hubungan luar Malaysia?",
+      "options":["ASEAN menyatukan semua dasar luar negara anggota di bawah satu kerajaan","ASEAN mengehadkan hubungan ekonomi Malaysia kepada negara Asia Tenggara","ASEAN menyediakan saluran kerjasama antara negara serantau yang berkepentingan bersama","ASEAN menggantikan perjanjian dua hala Malaysia dengan setiap negara jiran"],
+      "correctOptionIndex":2,
+      "explanation":"ASEAN ialah wadah kerjasama serantau yang penting kepada Malaysia. Kerjasama ini melengkapi hubungan dua hala; ia tidak menggantikan semua perjanjian Malaysia dengan negara jiran.",
+      "sourceKeys":["wisma-policy","asean-charter"]
+    },
+    {
+      "id":"s3-02-q02","topicId":"topic-s3-02","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Apakah tujuan utama pengurangan halangan tarif dalam kerangka Kawasan Perdagangan Bebas ASEAN (AFTA) bagi pengeluar Malaysia?",
+      "options":["Memudahkan perdagangan barangan yang layak antara negara anggota","Menyamakan kadar semua cukai domestik negara anggota","Menetapkan harga eksport yang sama bagi semua pengeluar","Mewajibkan penggunaan satu mata wang bagi pembayaran perdagangan"],
+      "correctOptionIndex":0,
+      "explanation":"Pengurangan tarif menyokong perdagangan intra-ASEAN bagi barangan yang memenuhi syarat. AFTA tidak bermaksud semua cukai domestik diseragamkan atau satu mata wang diwajibkan.",
+      "sourceKeys":["asean-atiga"]
+    },
+    {
+      "id":"s3-02-q03","topicId":"topic-s3-02","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Malaysia menyertai perbincangan ASEAN untuk mencapai pendirian bersama. Apakah prinsip asas pembuatan keputusan ASEAN menurut Piagam ASEAN?",
+      "options":["Keputusan negara yang paling besar ekonominya","Undian berwajaran mengikut jumlah penduduk","Keputusan sekretariat tanpa rundingan negara anggota","Perundingan dan konsensus"],
+      "correctOptionIndex":3,
+      "explanation":"Piagam ASEAN menetapkan perundingan dan konsensus sebagai prinsip asas keputusan. Saiz ekonomi atau jumlah penduduk tidak memberikan satu negara kuasa umum menentukan pendirian ASEAN.",
+      "sourceKeys":["asean-consensus"]
+    },
+    {
+      "id":"s3-02-q04","topicId":"topic-s3-02","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia terlibat dalam projek ekonomi yang menghubungkan kawasan berdekatan di Indonesia dan Thailand melalui IMT-GT. Apakah ciri utama bentuk kerjasama ini?",
+      "options":["Penyatuan pentadbiran kawasan terlibat menjadi sebuah wilayah baharu","Pembangunan ekonomi subserantau yang memanfaatkan hubungan antara kawasan berdekatan","Perjanjian yang hanya boleh melibatkan keseluruhan wilayah setiap negara","Penyelarasan dasar ekonomi oleh sebuah kerajaan antarabangsa"],
+      "correctOptionIndex":1,
+      "explanation":"IMT-GT ialah kerjasama pertumbuhan subserantau yang memanfaatkan hubungan kawasan Indonesia, Malaysia dan Thailand. Kawasan terlibat terus berada di bawah pentadbiran negara masing-masing, bukan menjadi wilayah baharu.",
+      "sourceKeys":["wisma-policy"]
+    },
+    {
+      "id":"s3-02-q05","topicId":"topic-s3-02","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Sebuah syarikat Malaysia mahu mendapatkan tarif keutamaan ATIGA untuk barangannya. Mengapakah peraturan asal barang perlu diperiksa?",
+      "options":["Untuk menentukan sama ada pembeli mempunyai kewarganegaraan ASEAN","Untuk menentukan mata wang yang wajib digunakan dalam invois","Untuk menentukan sama ada barangan memenuhi kriteria asal bagi layanan tarif keutamaan","Untuk menentukan sama ada harga jualan menyamai harga pengeluar negara pengimport"],
+      "correctOptionIndex":2,
+      "explanation":"Peraturan asal menguji kelayakan asal barangan untuk tarif keutamaan. Pendaftaran syarikat atau kewarganegaraan pembeli sahaja tidak membuktikan bahawa sesuatu barangan memenuhi kriteria asal.",
+      "sourceKeys":["asean-roo"]
+    },
+    {
+      "id":"s3-02-q06","topicId":"topic-s3-02","difficulty":"medium","shuffleOptions":false,
+      "questionText":"Yang manakah menggambarkan hubungan Malaysia dengan ASEAN?\n\nI Malaysia bekerjasama dengan kerajaan negara anggota\nII Malaysia mengekalkan kedaulatannya sebagai sebuah negara\nIII Kerjasama serantau merangkumi bidang ekonomi dan sosial\nIV Penyertaan ASEAN menukar negara anggota kepada negeri dalam satu persekutuan",
+      "options":["I, II dan III","I dan IV","II dan IV","II, III dan IV"],
+      "correctOptionIndex":0,
+      "explanation":"ASEAN membolehkan negara berdaulat bekerjasama dalam pelbagai bidang. Ia bukan sebuah persekutuan; oleh itu, pernyataan IV tidak menggambarkan kedudukan Malaysia sebagai negara anggota.",
+      "sourceKeys":["asean-charter"]
+    },
+    {
+      "id":"s3-02-q07","topicId":"topic-s3-02","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia menyertai program ASEAN yang menghubungkan sekolah dan pertukaran kebudayaan belia. Tonggak Komuniti ASEAN yang paling berkaitan ialah",
+      "options":["Komuniti Ekonomi ASEAN kerana peserta membeli tiket perjalanan","Komuniti Politik-Keselamatan ASEAN kerana program melibatkan sempadan negara","Sekretariat ASEAN kerana semua aktiviti serantau merupakan pentadbiran sekretariat","Komuniti Sosio-Budaya ASEAN kerana program menumpukan pendidikan dan kefahaman budaya"],
+      "correctOptionIndex":3,
+      "explanation":"Pendidikan, belia dan budaya ialah bidang utama kerjasama sosio-budaya ASEAN. Perbelanjaan perjalanan tidak menjadikan matlamat utama program pendidikan itu sebagai integrasi ekonomi.",
+      "sourceKeys":["asean-ascc"]
+    },
+    {
+      "id":"s3-02-q08","topicId":"topic-s3-02","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Dalam pelaksanaan suatu komitmen ekonomi ASEAN, Malaysia dan beberapa anggota bersedia bergerak lebih awal manakala anggota lain memerlukan masa. Berdasarkan formula ASEAN Minus X, apakah keadaan yang membolehkan penyertaan fleksibel itu?",
+      "options":["Anggota yang bersedia memperoleh majoriti undi tanpa berunding dengan anggota lain","Terdapat konsensus untuk menggunakan penyertaan fleksibel dalam pelaksanaan komitmen tersebut","Sekretariat menamatkan keanggotaan negara yang belum bersedia","Negara yang belum bersedia menyerahkan kuasa ekonomi domestiknya kepada negara pelaksana"],
+      "correctOptionIndex":1,
+      "explanation":"Piagam ASEAN membenarkan formula ASEAN Minus X bagi pelaksanaan komitmen ekonomi apabila terdapat konsensus untuk berbuat demikian. Ini berbeza daripada menganggap majoriti negara boleh mengetepikan asas persetujuan bersama.",
+      "sourceKeys":["asean-consensus"]
+    },
+    {
+      "id":"s3-02-q09","topicId":"topic-s3-02","difficulty":"hard","shuffleOptions":false,
+      "questionText":"Yang manakah merupakan manfaat munasabah integrasi ekonomi ASEAN kepada Malaysia?\n\nI Peluang pasaran serantau yang lebih luas\nII Penyertaan dalam rantaian pengeluaran serantau\nIII Pengurangan kos urusan apabila prosedur perdagangan dipermudah\nIV Penghapusan automatik semua perbezaan peraturan domestik negara anggota",
+      "options":["I dan IV","II dan IV","I, II dan III","I, III dan IV"],
+      "correctOptionIndex":2,
+      "explanation":"Akses pasaran, hubungan pengeluaran dan pemudahan perdagangan boleh meningkatkan kecekapan. Integrasi tidak menghapuskan semua perbezaan peraturan domestik secara automatik; penyesuaian masih memerlukan langkah khusus.",
+      "sourceKeys":["asean-atiga","asean-asw"]
+    },
+    {
+      "id":"s3-02-q10","topicId":"topic-s3-02","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Pengeksport Malaysia menghadapi kelewatan kerana dokumen perdagangan perlu dihantar semula secara manual kepada pihak kastam negara ASEAN lain. Inisiatif manakah paling langsung menangani masalah ini?",
+      "options":["Menambah dialog kebudayaan antara pelajar ASEAN","Memperluas promosi pelancongan bersama ASEAN","Mengadakan perundingan dasar luar dua hala tanpa perubahan proses dokumen","Memanfaatkan ASEAN Single Window untuk pertukaran dokumen perdagangan secara elektronik"],
+      "correctOptionIndex":3,
+      "explanation":"ASEAN Single Window menghubungkan sistem nasional bagi pertukaran dokumen perdagangan elektronik dan membantu pelepasan rentas sempadan. Dialog dua hala boleh menyokong kerjasama, tetapi tanpa perubahan proses, ia tidak terus mengatasi penghantaran dokumen berulang.",
+      "sourceKeys":["asean-asw"]
+    },
+    {
+      "id":"s3-03-q01","topicId":"topic-s3-03","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Malaysia bekerjasama dengan negara dari pelbagai rantau untuk menangani masalah ekonomi dan sosial melalui Pertubuhan Bangsa-Bangsa Bersatu (PBB). Apakah sifat kerjasama ini?",
+      "options":["Kerjasama dua hala yang terhad kepada negara berjiran","Kerjasama pelbagai hala pada peringkat global","Kerjasama subserantau dalam satu kawasan pertumbuhan","Hubungan domestik antara kerajaan negeri"],
+      "correctOptionIndex":1,
+      "explanation":"PBB menyediakan wadah pelbagai hala yang merentasi rantau. Kerjasama subserantau pula melibatkan kawasan yang lebih kecil, bukannya rangkaian negara global seperti dalam situasi ini.",
+      "sourceKeys":["un-cooperation"]
+    },
+    {
+      "id":"s3-03-q02","topicId":"topic-s3-03","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Apakah kedudukan Malaysia sebagai anggota Komanwel?",
+      "options":["Negara yang dasar dalamannya ditentukan oleh semua anggota Komanwel secara bersama","Negara yang wajib menggunakan sistem mata wang yang sama dengan United Kingdom","Wilayah pentadbiran yang tertakluk kepada sebuah kerajaan Komanwel","Negara berdaulat yang menyertai persatuan sukarela negara yang merdeka dan setara"],
+      "correctOptionIndex":3,
+      "explanation":"Komanwel ialah persatuan sukarela negara merdeka dan setara. Keanggotaan tidak menjadikan Malaysia wilayah pentadbiran atau menyerahkan dasar dalamannya kepada sebuah kerajaan Komanwel.",
+      "sourceKeys":["commonwealth-charter"]
+    },
+    {
+      "id":"s3-03-q03","topicId":"topic-s3-03","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Malaysia mencadangkan projek penyelidikan bersama dan perkongsian kepakaran antara negara anggota Pertubuhan Kerjasama Islam (OIC). Cadangan ini menepati matlamat",
+      "options":["memperkukuh kerjasama sains dan teknologi antara anggota","menyeragamkan semua sistem pentadbiran negara anggota","menggantikan universiti tempatan dengan satu universiti pusat","menghadkan kerjasama ilmu kepada pertemuan ketua kerajaan"],
+      "correctOptionIndex":0,
+      "explanation":"Kerjasama penyelidikan dan kepakaran selaras dengan bidang sains serta teknologi OIC. Penyelarasan projek ilmu tidak bermakna sistem pentadbiran negara anggota perlu diseragamkan.",
+      "sourceKeys":["oic-objectives"]
+    },
+    {
+      "id":"s3-03-q04","topicId":"topic-s3-03","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia menyertai Pergerakan Negara-Negara Berkecuali (NAM) sambil mengekalkan kerjasama dengan pelbagai kuasa dunia. Apakah pendirian yang paling selaras dengan prinsip NAM?",
+      "options":["Mengelakkan perbincangan tentang semua isu antarabangsa","Menerima pendirian negara paling berpengaruh dalam setiap isu","Mempertahankan kebebasan keputusan dan menghormati kedaulatan negara lain","Mengehadkan hubungan Malaysia kepada negara yang mempunyai dasar ekonomi sama"],
+      "correctOptionIndex":2,
+      "explanation":"NAM menekankan kedaulatan, kesetaraan dan kebebasan negara menentukan pendiriannya. Prinsip berkecuali tidak bermaksud Malaysia perlu mengasingkan diri atau mengelak semua perbincangan antarabangsa.",
+      "sourceKeys":["nam-bandung"]
+    },
+    {
+      "id":"s3-03-q05","topicId":"topic-s3-03","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia menawarkan latihan pengurusan awam kepada pegawai negara membangun melalui Program Kerjasama Teknikal Malaysia (MTCP). Apakah sumbangan utama program tersebut?",
+      "options":["Membentuk pentadbiran tunggal bagi negara peserta","Membangunkan keupayaan sumber manusia melalui perkongsian pengalaman dan kepakaran","Menggantikan pelan pembangunan negara peserta dengan pelan Malaysia","Memindahkan tanggungjawab perkhidmatan awam negara peserta kepada Malaysia"],
+      "correctOptionIndex":1,
+      "explanation":"MTCP menyokong pembangunan keupayaan melalui latihan dan nasihat teknikal. Perkongsian pengalaman membantu negara peserta membuat penyesuaian sendiri, bukan menggantikan pelan pembangunan atau pentadbirannya.",
+      "sourceKeys":["mtcp"]
+    },
+    {
+      "id":"s3-03-q06","topicId":"topic-s3-03","difficulty":"medium","shuffleOptions":false,
+      "questionText":"Yang manakah boleh menjadi bentuk kerjasama pembangunan antarabangsa Malaysia?\n\nI Perkongsian kepakaran kesihatan dengan negara lain\nII Program pendidikan bersama negara rakan\nIII Latihan teknikal untuk peserta negara membangun\nIV Penyerahan kuasa mentadbir semua negara peserta kepada satu negara penyumbang",
+      "options":["I dan IV","II dan IV","I, III dan IV","I, II dan III"],
+      "correctOptionIndex":3,
+      "explanation":"Kerjasama pembangunan boleh melibatkan kesihatan, pendidikan dan latihan teknikal. Bantuan pembangunan tidak bermaksud negara penerima perlu menyerahkan kuasa pentadbirannya kepada negara penyumbang.",
+      "sourceKeys":["un-cooperation","mtcp"]
+    },
+    {
+      "id":"s3-03-q07","topicId":"topic-s3-03","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Dalam kerjasama Komanwel, Malaysia dan negara rakan menyesuaikan projek bersama mengikut keperluan tempatan masing-masing. Apakah prinsip yang paling jelas dicerminkan?",
+      "options":["Negara anggota setara dan bertanggungjawab terhadap dasar masing-masing","Semua anggota mesti mempunyai keutamaan pembangunan yang sama","Saiz penduduk menentukan jumlah kuasa dasar setiap anggota","Projek bersama menggantikan semua perjanjian antarabangsa anggota"],
+      "correctOptionIndex":0,
+      "explanation":"Piagam Komanwel mengiktiraf negara anggota sebagai setara dan bertanggungjawab terhadap dasar sendiri. Kerjasama atas kepentingan bersama tidak menuntut semua negara mempunyai keutamaan pembangunan yang serupa.",
+      "sourceKeys":["commonwealth-charter"]
+    },
+    {
+      "id":"s3-03-q08","topicId":"topic-s3-03","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Malaysia dan beberapa negara bersetuju melaksanakan projek pembangunan bersama, tetapi setiap negara mempunyai keupayaan teknikal yang berbeza. Apakah susunan paling sesuai untuk memastikan persetujuan itu menghasilkan manfaat?",
+      "options":["Mengenakan sasaran seragam tanpa mengambil kira keupayaan supaya laporan mudah dibandingkan","Mengehadkan penilaian kepada jumlah persidangan yang dihadiri oleh setiap negara","Menetapkan peranan, sokongan keupayaan dan petunjuk hasil yang dipersetujui bersama","Menyerahkan semua pelaksanaan kepada negara paling maju tanpa penglibatan peserta lain"],
+      "correctOptionIndex":2,
+      "explanation":"Pembahagian peranan, latihan dan penilaian hasil membantu mengubah persetujuan kepada manfaat pembangunan. Banyak persidangan sahaja tidak membuktikan keberkesanan jika keupayaan pelaksanaan dan hasil sebenar tidak dipantau.",
+      "sourceKeys":["un-cooperation","mtcp"]
+    },
+    {
+      "id":"s3-03-q09","topicId":"topic-s3-03","difficulty":"hard","shuffleOptions":false,
+      "questionText":"Yang manakah padanan tepat tentang wadah hubungan luar Malaysia?\n\nI ASEAN — kerjasama serantau\nII PBB — kerjasama pelbagai hala global\nIII Komanwel — persatuan sukarela negara berdaulat\nIV OIC — kesatuan kastam yang mewajibkan satu kadar tarif luar",
+      "options":["I dan IV","I, II dan III","II dan IV","II, III dan IV"],
+      "correctOptionIndex":1,
+      "explanation":"ASEAN bersifat serantau, PBB menyediakan wadah global dan Komanwel ialah persatuan sukarela. OIC menggalakkan kerjasama dalam pelbagai bidang; ia bukan kesatuan kastam dengan satu kadar tarif luar wajib.",
+      "sourceKeys":["asean-charter","un-charter","commonwealth-charter","oic-objectives"]
+    },
+    {
+      "id":"s3-03-q10","topicId":"topic-s3-03","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Sebuah negara membangun meminta Malaysia membantu memperbaik sistem pentadbirannya. Antara cadangan berikut, yang manakah paling menepati pendekatan kerjasama Selatan-Selatan melalui MTCP?",
+      "options":["Melatih pegawai negara rakan dan berkongsi amalan yang boleh disesuaikan dengan keperluannya","Memberikan nasihat hanya jika negara rakan menyalin keseluruhan struktur pentadbiran Malaysia","Mengukur kejayaan semata-mata melalui bilangan dokumen yang disediakan oleh perunding Malaysia","Mengekalkan semua pengetahuan teknikal pada pihak Malaysia supaya negara rakan sentiasa memerlukan bantuan"],
+      "correctOptionIndex":0,
+      "explanation":"MTCP mengutamakan pembangunan sumber manusia dan perkongsian pengalaman. Kejayaan lebih berkaitan keupayaan yang dibina pada negara rakan, bukannya kebergantungan berterusan atau penyalinan sistem tanpa penyesuaian.",
+      "sourceKeys":["mtcp"]
+    }
+  ]
+}

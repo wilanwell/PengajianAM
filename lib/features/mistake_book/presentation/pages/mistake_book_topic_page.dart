@@ -6,6 +6,7 @@ import '../../../../app/router/route_names.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../personal_practice/presentation/personal_practice_entry_card.dart';
 import '../../domain/entities/mistake_book_topic_detail.dart';
 import '../controllers/mistake_book_topic_controller.dart';
 import '../controllers/mistake_book_topic_state.dart';
@@ -229,6 +230,10 @@ class _MistakeBookTopicPageState extends ConsumerState<MistakeBookTopicPage> {
           const SizedBox(height: AppSpacing.md),
         ],
         MistakeBookTopicOverviewCard(detail: detail),
+        if (detail.topicId == 'topic-s2-01') ...[
+          const SizedBox(height: AppSpacing.md),
+          const PersonalPracticeEntryCard(),
+        ],
         const SizedBox(height: AppSpacing.md),
         MistakeBookTopicReviewAction(
           detail: detail,

@@ -1,0 +1,36 @@
+{
+  "runs": [
+    {
+      "mode": "practice",
+      "topicId": "topic-s2-01",
+      "sessionId": "aa92845b-8f97-46e9-af2f-e1e8bb117d49",
+      "questionCount": 10,
+      "correctAnswers": 3
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s2-01",
+      "sessionId": "64f8eda2-a8e7-447d-9df5-f3abbf62d91a",
+      "questionCount": 10,
+      "correctAnswers": 1
+    },
+    {
+      "mode": "practice",
+      "topicId": "topic-s2-01",
+      "sessionId": "94941a88-55df-4785-b9b2-a84218c313fe",
+      "questionCount": 20,
+      "correctAnswers": 5
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s2-01",
+      "sessionId": "8a93ad01-fced-4ec8-b086-3cb561f938d0",
+      "questionCount": 20,
+      "correctAnswers": 3
+    }
+  ],
+  "status": "PASS",
+  "sessions": 4,
+  "rolledBack": true,
+  "scoredResponses": 60
+}

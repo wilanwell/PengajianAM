@@ -6,6 +6,7 @@ import '../../../../app/router/route_names.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../personal_practice/presentation/personal_practice_entry_card.dart';
 import '../../domain/entities/mistake_book_snapshot.dart';
 import '../../domain/entities/mistake_book_topic_summary.dart';
 import '../controllers/mistake_book_controller.dart';
@@ -161,6 +162,8 @@ class _MistakeBookContent extends StatelessWidget {
             const SizedBox(height: AppSpacing.md),
           ],
           _MistakeBookOverview(snapshot: snapshot),
+          const SizedBox(height: AppSpacing.md),
+          const PersonalPracticeEntryCard(),
           const SizedBox(height: AppSpacing.lg),
           const _MistakeBookExplanation(),
           const SizedBox(height: AppSpacing.lg),
@@ -453,9 +456,9 @@ class _MistakeBookTopicCard extends StatelessWidget {
           '${topic.topicTitle}',
       child: Material(
         color: AppColors.surface,
-        shape: RoundedRectangleBorder(
+        shape: const RoundedRectangleBorder(
           borderRadius: AppRadius.large,
-          side: const BorderSide(color: AppColors.border),
+          side: BorderSide(color: AppColors.border),
         ),
         child: InkWell(
           key: Key('mistake-book-topic-${topic.topicId}'),

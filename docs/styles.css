@@ -108,16 +108,12 @@ a {
 }
 
 .brand-mark {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
+  width: 48px;
+  height: 48px;
+  display: block;
+  object-fit: contain;
   flex-shrink: 0;
-  border-radius: 13px;
-  background: var(--primary);
-  color: #ffffff;
-  font-size: 20px;
-  font-weight: 900;
+  border-radius: 12px;
 }
 
 .brand-text {

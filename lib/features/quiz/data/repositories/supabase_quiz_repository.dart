@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/quiz_mode.dart';
@@ -247,7 +248,8 @@ class SupabaseQuizRepository implements QuizRepository {
       );
     } on PostgrestException catch (error) {
       throw QuizFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw QuizFailure(fallbackMessage);
     }
   }
@@ -298,7 +300,8 @@ class SupabaseQuizRepository implements QuizRepository {
       );
     } on PostgrestException catch (error) {
       throw QuizFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizFailure(
         'Status sesi kuiz tidak dapat '
         'disemak. Semak sambungan '
@@ -399,7 +402,8 @@ class SupabaseQuizRepository implements QuizRepository {
       );
     } on PostgrestException catch (error) {
       throw QuizFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizFailure(
         'Jawapan tidak dapat dihantar. '
         'Semak sambungan Internet anda.',

@@ -1,6 +1,7 @@
 import {
   createClient,
-} from 'npm:@supabase/supabase-js@2'
+} from 'npm:@supabase/supabase-js@2.118.0'
+import { removeClaimedProfilePhotos } from '../_shared/profile-photo-cleanup.ts'
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -247,8 +248,7 @@ async function readRequestPassword(
   }
 }
 
-Deno.serve(
-  async (
+export const handleDeleteAccount = async (
     request: Request,
   ): Promise<Response> => {
     if (request.method === 'OPTIONS') {
@@ -516,6 +516,13 @@ Deno.serve(
       },
     )
 
+    try {
+      await removeClaimedProfilePhotos(adminClient, callerUser.id, true)
+    } catch {
+      console.error('Delete-account photo cleanup failed.')
+      return jsonResponse({ success: false, message: 'Foto akaun belum dapat dipadamkan. Sila cuba semula untuk melengkapkan pemadaman akaun.' }, 503)
+    }
+
     const {
       error: deleteError,
     } = await adminClient.auth.admin
@@ -549,5 +556,6 @@ Deno.serve(
           'Akaun telah dipadamkan.',
       },
     )
-  },
-)
+  }
+
+if (import.meta.main) Deno.serve(handleDeleteAccount)

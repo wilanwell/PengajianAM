@@ -1,0 +1,27 @@
+{
+  "status": "SAVED_IN_PLAY_CONSOLE",
+  "savedOn": "2026-10-19",
+  "developerAccountId": "6008052015819104497",
+  "accountType": "PERSONAL",
+  "developerName": "Welljoel Ali @ Walter",
+  "country": "Malaysia",
+  "developerEmail": "joelwelljoelwaltervia@gmail.com",
+  "website": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/",
+  "defaultContentLocale": "en-GB",
+  "promotionalText": "Educational apps for focused revision, objective practice and clear learning progress.",
+  "featuredApp": null,
+  "publicPageLiveVerified": false,
+  "consoleUrl": "https://play.google.com/console/u/0/developers/6008052015819104497/account/public-details",
+  "assets": [
+    {
+      "file": "developer-header-4096x2304.jpg",
+      "bytes": 780233,
+      "sha256": "192d4a57e99265e080d7378aa08c6d0e172f1c0d0a5c1ee78ce1c37a165594e7"
+    },
+    {
+      "file": "developer-icon-512.png",
+      "bytes": 221148,
+      "sha256": "f0c9af5174333676bf5fe9f28a981538527d2046e3aec95677433513cec91b52"
+    }
+  ]
+}

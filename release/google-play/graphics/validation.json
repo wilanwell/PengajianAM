@@ -1,0 +1,82 @@
+[
+  {
+    "file": "graphics/app-icon-512.png",
+    "width": 512,
+    "height": 512,
+    "bitDepth": 8,
+    "pngColorType": 6,
+    "alphaChannel": true,
+    "bytes": 249319,
+    "sha256": "7f876c8a57560dc26171ae6f67e89aff14a78284e8479fac7659a3027d6794bf"
+  },
+  {
+    "file": "graphics/feature-graphic-1024x500.png",
+    "width": 1024,
+    "height": 500,
+    "bitDepth": 8,
+    "pngColorType": 2,
+    "alphaChannel": false,
+    "bytes": 424464,
+    "sha256": "b347c71629de135356700df529705238120884ef20948c6b44b699bf8f5368cc"
+  },
+  {
+    "file": "graphics/screenshots/01-utama.png",
+    "width": 1080,
+    "height": 1920,
+    "bitDepth": 8,
+    "pngColorType": 2,
+    "alphaChannel": false,
+    "bytes": 112834,
+    "sha256": "4c35b53b25050ea654e7eb80b30ae2a8331dcf40b046f2880c0a801ea82f69c3"
+  },
+  {
+    "file": "graphics/screenshots/02-topik.png",
+    "width": 1080,
+    "height": 1920,
+    "bitDepth": 8,
+    "pngColorType": 2,
+    "alphaChannel": false,
+    "bytes": 107443,
+    "sha256": "bbcb4613334b7e18735a55b309673327b65bc42a3ad122407c63e2b865c91b99"
+  },
+  {
+    "file": "graphics/screenshots/03-kuiz.png",
+    "width": 1080,
+    "height": 1920,
+    "bitDepth": 8,
+    "pngColorType": 2,
+    "alphaChannel": false,
+    "bytes": 106014,
+    "sha256": "7a938225a3c36125c2ca9af160df5ff5e7a52c5de355d53723597a596328f90e"
+  },
+  {
+    "file": "graphics/screenshots/04-keputusan.png",
+    "width": 1080,
+    "height": 1920,
+    "bitDepth": 8,
+    "pngColorType": 2,
+    "alphaChannel": false,
+    "bytes": 85210,
+    "sha256": "b6c4b4af27172d05ce65ec89853bc9cbf33ce5280ecca5ccc3641594702f1cd3"
+  },
+  {
+    "file": "graphics/screenshots/05-buku-kesilapan.png",
+    "width": 1080,
+    "height": 1920,
+    "bitDepth": 8,
+    "pngColorType": 2,
+    "alphaChannel": false,
+    "bytes": 104210,
+    "sha256": "2414f1a8e5bef452428807d02d1ade9380e9dd82f1a677a69f6ca1bb7911aff8"
+  },
+  {
+    "file": "graphics/screenshots/06-analitik.png",
+    "width": 1080,
+    "height": 1920,
+    "bitDepth": 8,
+    "pngColorType": 2,
+    "alphaChannel": false,
+    "bytes": 99279,
+    "sha256": "e4cd1c0510ed7b3c0ef4794b6538f9c89d4310cf8a70391b993ac6dac73ac83f"
+  }
+]

@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "preparedOn": "2026-10-27",
+  "status": "source_review_draft_not_connected_to_inference",
+  "teacherApproval": "pending",
+  "purpose": "Contoh bukti pemilihan media daripada Past Year dan percubaan untuk menambah rujukan calon prompt AI. Ringkasan ditulis semula; bukan penerbitan semula kertas atau skema.",
+  "scope": {
+    "pastYear": "Bahagian B, dua soalan setiap tahun 2013-2022; salinan Telegram disilang semak dengan laporan pemeriksa MPM.",
+    "trials": "Lapan set 2022 dipilih daripada menu Johor, Kedah, Kelantan dan Pahang; 16 tugasan dipadankan dengan skema atau struktur rajah/jadual dalam skema.",
+    "notClaimed": "Bukan semakan semua tahun/negeri dalam bot; bukan audit semua angka atau semua bahagian kertas. Bukan set ujian bebas sehingga pertindihan dan pelabelan disemak.",
+    "evidenceDirectory": "build/release-checks/abk-past-year-trials-review",
+    "liveApiCalls": 0,
+    "appOrBankChanged": false
+  },
+  "officialReports": [
+    {
+      "id": "mpm2013",
+      "url": "https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2013?download=40:laporan-peperiksaan-stpm-penggal-2",
+      "locator": "PDF halaman 3-4, Pengajian Am Bahagian B soalan 5-6"
+    },
+    {
+      "id": "mpm2014",
+      "url": "https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2014?download=44:laporan-peperiksaan-stpm-penggal-2",
+      "locator": "PDF halaman 3, soalan 5-6"
+    },
+    {
+      "id": "mpm2015",
+      "url": "https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2015?download=30:laporan-peperiksaan-stpm-penggal-2",
+      "locator": "PDF halaman 3, soalan 5-6"
+    },
+    {
+      "id": "mpm2016",
+      "url": "https://www.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2016?download=25:laporan-peperiksaan-stpm-penggal-2",
+      "locator": "PDF halaman 3, soalan 5-6"
+    },
+    {
+      "id": "mpm2017",
+      "url": "https://portal.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2017?download=74:laporan-peperiksaan-stpm-penggal-2",
+      "locator": "PDF halaman 3-4, soalan 5-6; salinan rasmi dimuat turun dan dilihat kerana melebihi had saiz pembaca web",
+      "localFile": "build/release-checks/abk-past-year-trials-review/official-2017.pdf"
+    },
+    {
+      "id": "mpm2018",
+      "url": "https://portal.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2018?download=1:900-pengajian-am",
+      "locator": "PDF halaman 10, Semester 2 soalan 5-6"
+    },
+    {
+      "id": "mpm2019",
+      "url": "https://portal.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2019?download=207:900-pengajian-am",
+      "locator": "PDF halaman 11-12, Semester 2 soalan 5-6"
+    },
+    {
+      "id": "mpm2020",
+      "url": "https://mpmweb.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2020?download=242:900-pengajian-am",
+      "locator": "PDF halaman 12-13, Semester 2 soalan 5-6"
+    },
+    {
+      "id": "mpm2021",
+      "url": "https://mpmweb.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2021?download=307:900-pengajian-am-laporan-peperiksaan",
+      "locator": "PDF halaman 12-13, Semester 2 soalan 5-6"
+    },
+    {
+      "id": "mpm2022",
+      "url": "https://portal.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2022?download=334:900-pengajian-am",
+      "locator": "PDF halaman 11-12, Semester 2 soalan 5-6"
+    }
+  ],
+  "pastYearCases": [
+    {
+      "id": "past-2013-q5",
+      "source": "past-2013",
+      "question": 5,
+      "pdfPage": 3,
+      "summary": "Jumlah aset bank mengikut komponen aset dan tahun.",
+      "acceptedMediaLabels": [
+        "Graf bar komponen",
+        "Graf garis komponen"
+      ],
+      "report": "mpm2013",
+      "lesson": "Jumlah keseluruhan dan bahagian yang membinanya; kedua-dua media komponen diterima."
+    },
+    {
+      "id": "past-2013-q6",
+      "source": "past-2013",
+      "question": 6,
+      "pdfPage": 4,
+      "summary": "Aliran indeks pengeluaran beberapa sektor perindustrian sepanjang beberapa tahun.",
+      "acceptedMediaLabels": [
+        "Graf garis"
+      ],
+      "report": "mpm2013",
+      "lesson": "Siri indeks berasingan; laporan menamakan keluarga garis tanpa menetapkan semua subjenis. Label indeks menggunakan unit mata."
+    },
+    {
+      "id": "past-2014-q5",
+      "source": "past-2014",
+      "question": 5,
+      "pdfPage": 4,
+      "summary": "Jumlah penduduk mengikut kumpulan umur dari tahun 2005 hingga 2009.",
+      "acceptedMediaLabels": [
+        "Graf bar komponen",
+        "Graf garis komponen"
+      ],
+      "report": "mpm2014",
+      "lesson": "Perkataan umur tidak memaksa histogram: tugasan ialah jumlah serta pecahan umur merentasi masa."
+    },
+    {
+      "id": "past-2014-q6",
+      "source": "past-2014",
+      "question": 6,
+      "pdfPage": 5,
+      "summary": "Nilai permohonan bantuan modal diterima dan diluluskan mengikut projek bagi dua tahun.",
+      "acceptedMediaLabels": [
+        "Graf bar piramid"
+      ],
+      "report": "mpm2014",
+      "lesson": "Bandingkan dua ukuran berpasangan dengan projek/tahun. Laporan menamakan bar piramid tanpa label subjenis kompaun; jangan menambah kepastian yang tiada dalam laporan."
+    },
+    {
+      "id": "past-2015-q5",
+      "source": "past-2015",
+      "question": 5,
+      "pdfPage": 4,
+      "summary": "Penggunaan air bermeter mengikut sektor dan negeri dalam beberapa tahun.",
+      "acceptedMediaLabels": [
+        "Graf bar piramid kompaun"
+      ],
+      "report": "mpm2015",
+      "lesson": "Kombinasi kumpulan, kategori dan masa perlu dibaca bersama; pasangan bukan semestinya jantina."
+    },
+    {
+      "id": "past-2015-q6",
+      "source": "past-2015",
+      "question": 6,
+      "pdfPage": 5,
+      "summary": "PATI mengikut negara asal dan program penyelesaian pada satu tarikh.",
+      "acceptedMediaLabels": [
+        "Carta pai bertingkat"
+      ],
+      "report": "mpm2015",
+      "lesson": "Dua pengelasan kepada kumpulan yang sama, bukan dua populasi keseluruhan berasingan."
+    },
+    {
+      "id": "past-2016-q5",
+      "source": "past-2016",
+      "question": 5,
+      "pdfPage": 4,
+      "summary": "Pembahagian guna tenaga mengikut industri bagi dua tahun.",
+      "acceptedMediaLabels": [
+        "Carta pai berbanding"
+      ],
+      "report": "mpm2016",
+      "lesson": "Bandingkan komposisi keseluruhan setiap tahun; arahan carta disokong oleh data pembahagian."
+    },
+    {
+      "id": "past-2016-q6",
+      "source": "past-2016",
+      "question": 6,
+      "pdfPage": 5,
+      "summary": "Pelawat tempatan dan luar negara di taman laut mengikut negeri dan tahun.",
+      "acceptedMediaLabels": [
+        "Graf bar piramid",
+        "Graf bar cermin"
+      ],
+      "report": "mpm2016",
+      "lesson": "Dua kategori pelawat ialah pasangan utama; label keluarga piramid/cermin dalam laporan tidak wajar disempitkan tanpa skema tambahan."
+    },
+    {
+      "id": "past-2017-q5",
+      "source": "past-2017",
+      "question": 5,
+      "pdfPage": 4,
+      "summary": "Perbelanjaan pembangunan kerajaan mengikut sektor bagi 2010-2012.",
+      "acceptedMediaLabels": [
+        "Graf bar kompaun",
+        "Graf garis kompaun"
+      ],
+      "report": "mpm2017",
+      "lesson": "Laporan menerima bar kompaun dan alternatif garis kompaun. Jangan menukar kepada komponen hanya kerana jadual boleh dijumlahkan."
+    },
+    {
+      "id": "past-2017-q6",
+      "source": "past-2017",
+      "question": 6,
+      "pdfPage": 5,
+      "summary": "Peratus perubahan pendaftaran kenderaan bermotor antara 2009 dan 2010.",
+      "acceptedMediaLabels": [
+        "Graf bar memesong"
+      ],
+      "report": "mpm2017",
+      "lesson": "Kira satu perubahan bagi setiap kategori; bukan dua bar nilai asal."
+    },
+    {
+      "id": "past-2018-q5",
+      "source": "past-2018",
+      "question": 5,
+      "pdfPage": 3,
+      "summary": "Bilangan calon tapisan keutuhan SPRM mengikut jenis tapisan bagi 2012-2014.",
+      "acceptedMediaLabels": [
+        "Graf bar kompaun"
+      ],
+      "report": "mpm2018",
+      "lesson": "Siri bilangan dipaparkan berasingan; makna penuh label dan unit orang/calon mesti dikekalkan."
+    },
+    {
+      "id": "past-2018-q6",
+      "source": "past-2018",
+      "question": 6,
+      "pdfPage": 4,
+      "summary": "Peratus perubahan buangan terjadual mengikut negeri bagi dua tempoh berturutan.",
+      "acceptedMediaLabels": [
+        "Graf bar positif dan negatif"
+      ],
+      "report": "mpm2018",
+      "lesson": "Unit paparan ialah peratus perubahan, bukannya tan metrik asal. Beberapa tempoh perubahan boleh dikelompokkan."
+    },
+    {
+      "id": "past-2019-q5",
+      "source": "past-2019",
+      "question": 5,
+      "pdfPage": 3,
+      "summary": "Jumlah KDNK mengikut aktiviti ekonomi bagi 2010, 2012 dan 2015.",
+      "acceptedMediaLabels": [
+        "Graf bar komponen",
+        "Graf garis komponen"
+      ],
+      "report": "mpm2019",
+      "lesson": "Baris jumlah dan sumbangan aktiviti perlu dibaca sebagai struktur keseluruhan; alternatif garis komponen diterima."
+    },
+    {
+      "id": "past-2019-q6",
+      "source": "past-2019",
+      "question": 6,
+      "pdfPage": 4,
+      "summary": "Jumlah penduduk mengikut kaum bagi suku ketiga 2012 dan anggaran suku ketiga 2020.",
+      "acceptedMediaLabels": [
+        "Carta pai bandingan"
+      ],
+      "report": "mpm2019",
+      "lesson": "Dua keseluruhan berbeza masa, satu pengelasan kaum; tanda anggaran mesti dikekalkan."
+    },
+    {
+      "id": "past-2020-q5",
+      "source": "past-2020",
+      "question": 5,
+      "pdfPage": 3,
+      "summary": "Aduan perkhidmatan air mengikut negeri dan jenis aduan bagi 2015 dan 2016.",
+      "acceptedMediaLabels": [
+        "Graf piramid kompaun"
+      ],
+      "report": "mpm2020",
+      "lesson": "Pasangan tahun dan siri negeri/jenis aduan; unit kes, bukan ribu kes. Petikan diperlukan untuk mengekstrak data sebenar."
+    },
+    {
+      "id": "past-2020-q6",
+      "source": "past-2020",
+      "question": 6,
+      "pdfPage": 4,
+      "summary": "Bilangan permohonan mengikut skim pengeluaran KWSP serta jumlah amaun yang diluluskan.",
+      "acceptedMediaLabels": [
+        "Graf gabungan bar kompaun dan satu garis"
+      ],
+      "report": "mpm2020",
+      "lesson": "Bar ialah bilangan permohonan; garis ialah satu jumlah amaun dalam RM juta. Jangan melukis satu garis bagi setiap skim jika hanya jumlah diminta.",
+      "caveat": "Salinan kertas memaparkan 2015-2017; laporan mempunyai ringkasan 2015-2016. Percanggahan tempoh direkodkan; tahun bagi penerangan item mesti ikut kertas asal."
+    },
+    {
+      "id": "past-2021-q5",
+      "source": "past-2021",
+      "question": 5,
+      "pdfPage": 3,
+      "summary": "Jumlah kuantiti eksport dan jumlah pendapatan eksport produk berasaskan sawit.",
+      "acceptedMediaLabels": [
+        "Graf gabungan bar komponen dan satu garis"
+      ],
+      "report": "mpm2021",
+      "lesson": "Bahagian kuantiti membina jumlah bertindan; pendapatan ialah ukuran berbeza dan satu siri garis."
+    },
+    {
+      "id": "past-2021-q6",
+      "source": "past-2021",
+      "question": 6,
+      "pdfPage": 4,
+      "summary": "Perubahan bilangan kematian mengikut punca sepanjang 2012-2016.",
+      "acceptedMediaLabels": [
+        "Graf garis kompaun",
+        "Graf bar kompaun"
+      ],
+      "report": "mpm2021",
+      "lesson": "Perubahan bilangan merentas masa bukan semestinya peratus perubahan atau graf memesong."
+    },
+    {
+      "id": "past-2022-q5",
+      "source": "past-2022",
+      "question": 5,
+      "pdfPage": 3,
+      "summary": "Pola perubahan pelaburan langsung asing mengikut sektor bagi 2008-2012.",
+      "acceptedMediaLabels": [
+        "Graf garis kompaun",
+        "Graf bar kompaun"
+      ],
+      "report": "mpm2022",
+      "lesson": "Kata pola perubahan masih mempunyai alternatif sah dalam skema; jangan menolak bar kompaun secara mutlak."
+    },
+    {
+      "id": "past-2022-q6",
+      "source": "past-2022",
+      "question": 6,
+      "pdfPage": 4,
+      "summary": "Pola perubahan pengeluaran beberapa produk utama bagi 2006-2010.",
+      "acceptedMediaLabels": [
+        "Graf garis kompaun",
+        "Graf bar kompaun"
+      ],
+      "report": "mpm2022",
+      "lesson": "Siri pengeluaran bebas berbeza daripada jalur kumulatif atau perubahan bertanda."
+    }
+  ],
+  "trialCases": [
+    {
+      "id": "batu-pahat-2022-q5",
+      "paper": "Batu Pahat 2022",
+      "source": "trial-01",
+      "questionPages": [
+        3,
+        21
+      ],
+      "schemePages": [
+        22,
+        23
+      ],
+      "summary": "Jenis minyak dan taburan pengeluaran mengikut suku tahun bagi satu keseluruhan tahunan.",
+      "acceptedMediaLabels": [
+        "Carta pai bertingkat/tong"
+      ],
+      "basis": "label skema serta jadual dan rajah",
+      "lesson": "Kuantiti dan taburan masa ialah dua pengelasan jumlah sama; kehadiran masa tidak semestinya memerlukan pai berbanding."
+    },
+    {
+      "id": "batu-pahat-2022-q6",
+      "paper": "Batu Pahat 2022",
+      "source": "trial-01",
+      "questionPages": [
+        4,
+        24
+      ],
+      "schemePages": [
+        25
+      ],
+      "summary": "Aliran kadar pertumbuhan guna tenaga mengikut kumpulan pekerjaan hingga tahun jangkaan.",
+      "acceptedMediaLabels": [
+        "Graf garis positif dan negatif"
+      ],
+      "basis": "struktur rajah skema; label media disintesis daripada garis dan data bertanda",
+      "lesson": "Kadar pertumbuhan sudah diberi: plot kadarnya, jangan kira perubahan kadar sekali lagi tanpa arahan."
+    },
+    {
+      "id": "ledang-2022-q5",
+      "paper": "SMK Ledang 2022",
+      "source": "trial-02",
+      "questionPages": [
+        4
+      ],
+      "schemePages": [
+        5
+      ],
+      "summary": "Pinjaman Agro Bank mengikut jenis perniagaan dan skim dalam tahun yang sama.",
+      "acceptedMediaLabels": [
+        "Carta pai bertingkat/tong"
+      ],
+      "basis": "inferens struktur jadual skema: satu pengelasan peratus/sudut dan satu peratus/ketinggian, jumlah sama",
+      "lesson": "Kedua-dua pengelasan menggunakan RM juta; dua unit berbeza bukan syarat pai tong."
+    },
+    {
+      "id": "ledang-2022-q6",
+      "paper": "SMK Ledang 2022",
+      "source": "trial-02",
+      "questionPages": [
+        6
+      ],
+      "schemePages": [
+        7
+      ],
+      "summary": "Nilai eksport beberapa komoditi dan kadar pertumbuhan jumlah eksport.",
+      "acceptedMediaLabels": [
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "basis": "rajah skema dan jadual",
+      "lesson": "Perkataan jumlah pada ukuran garis tidak menjadikan bahagian bar komponen secara automatik."
+    },
+    {
+      "id": "palong-timur-2022-q5",
+      "paper": "SMK Palong Timur 2022",
+      "source": "trial-03",
+      "questionPages": [
+        3,
+        14
+      ],
+      "schemePages": [
+        15,
+        16,
+        17
+      ],
+      "summary": "Perubahan statistik pendaftaran pelatih mengikut kursus bagi 2017-2020.",
+      "acceptedMediaLabels": [
+        "Graf bar kompaun",
+        "Graf garis kompaun"
+      ],
+      "basis": "label dua alternatif dan kedua-dua rajah skema",
+      "lesson": "Jadual mempunyai baris jumlah, tetapi skema masih meminta siri kompaun. Baris jumlah sahaja tidak memaksa komponen.",
+      "caveat": "Bahagian skema mengulang nombor 7 untuk soalan asal 5; padanan dibuat menggunakan stem dan data, bukan nombor sahaja."
+    },
+    {
+      "id": "palong-timur-2022-q6",
+      "paper": "SMK Palong Timur 2022",
+      "source": "trial-03",
+      "questionPages": [
+        4,
+        18
+      ],
+      "schemePages": [
+        19,
+        20
+      ],
+      "summary": "Hutan perlindungan dan hutan pengeluaran mengikut negeri pada satu tahun.",
+      "acceptedMediaLabels": [
+        "Carta pai perbandingan"
+      ],
+      "basis": "label, jadual dan rajah skema",
+      "lesson": "Dua keseluruhan mengikut jenis hutan boleh dibandingkan pada tahun sama; pai berbanding tidak wajib dua tahun."
+    },
+    {
+      "id": "sultan-ismail-2022-q5",
+      "paper": "SMK Sultan Ismail 2022",
+      "source": "trial-07",
+      "questionPages": [
+        3,
+        17,
+        18
+      ],
+      "schemePages": [
+        18,
+        19
+      ],
+      "summary": "Bilangan tenaga buruh, tenaga buruh bekerja dan luar tenaga buruh serta kadar pengangguran.",
+      "acceptedMediaLabels": [
+        "Graf gabungan bar kompaun dan garis"
+      ],
+      "basis": "rajah skema",
+      "lesson": "Tenaga buruh bekerja ialah sebahagian tenaga buruh; siri bertindih tidak boleh ditambah menjadi satu jumlah komponen tanpa menyemak definisi."
+    },
+    {
+      "id": "sultan-ismail-2022-q6",
+      "paper": "SMK Sultan Ismail 2022",
+      "source": "trial-07",
+      "questionPages": [
+        4,
+        20,
+        21
+      ],
+      "schemePages": [
+        21,
+        22
+      ],
+      "summary": "Sumbangan beberapa industri pelancongan kepada KDNK bagi 2018 dan 2019.",
+      "acceptedMediaLabels": [
+        "Carta pai berbanding"
+      ],
+      "basis": "rajah skema",
+      "lesson": "Komposisi sektor dibandingkan bagi dua keseluruhan tahunan; tahun dan jumlah besar perlu dipelihara."
+    },
+    {
+      "id": "muar-2022-q5",
+      "paper": "Muar 2022",
+      "source": "trial-08",
+      "questionPages": [
+        11
+      ],
+      "schemePages": [
+        12
+      ],
+      "summary": "Perbelanjaan mengurus mengikut sektor ekonomi bagi 2014 dan 2015.",
+      "acceptedMediaLabels": [
+        "Carta pai banding"
+      ],
+      "basis": "label dan jadual skema",
+      "lesson": "Arahan carta serta komposisi sektor dua tahun menyokong pai berbanding. Semua pengiraan jadual belum diaudit."
+    },
+    {
+      "id": "muar-2022-q6",
+      "paper": "Muar 2022",
+      "source": "trial-08",
+      "questionPages": [
+        13
+      ],
+      "schemePages": [
+        14
+      ],
+      "summary": "Peratus perubahan jualan kenderaan mengikut suku bagi dua tempoh perubahan.",
+      "acceptedMediaLabels": [
+        "Graf bar memesong"
+      ],
+      "basis": "label skema; aritmetik dikira semula secara berasingan",
+      "lesson": "Bezakan kategori suku dan tempoh perubahan; tanda positif/negatif mesti berdasarkan pengiraan.",
+      "numericStatus": "quarantined_as_printed",
+      "issueId": "muar-sign-error"
+    },
+    {
+      "id": "kedah-ktek-2022-q5",
+      "paper": "Gerak Gempur Kedah 2022, fail KTEK",
+      "source": "trial-10",
+      "questionPages": [
+        5
+      ],
+      "schemePages": [
+        6,
+        7
+      ],
+      "summary": "Peratus perubahan pengeluaran hasil pertanian bagi beberapa tahun.",
+      "acceptedMediaLabels": [
+        "Graf bar memesong berkelompok"
+      ],
+      "basis": "jadual dan rajah skema",
+      "lesson": "Tempoh perubahan dan siri hasil pertanian perlu dikekalkan; tanda dan unit peratus penting.",
+      "caveat": "Rajah mengandungi tajuk awal tempoh yang berbeza daripada stem/jadual. Gunakan tempoh pada stem/jadual dan semak guru sebelum menggunakan rajah sebagai contoh siap."
+    },
+    {
+      "id": "kedah-ktek-2022-q6",
+      "paper": "Gerak Gempur Kedah 2022, fail KTEK",
+      "source": "trial-10",
+      "questionPages": [
+        8
+      ],
+      "schemePages": [
+        9,
+        10
+      ],
+      "summary": "Perbandingan komposisi jenis kes jenayah indeks mengikut negeri pada 2017.",
+      "acceptedMediaLabels": [
+        "Carta pai berbanding"
+      ],
+      "basis": "jadual peratus/sudut dan dua pai skema",
+      "lesson": "Satu tahun dengan dua keseluruhan mengikut jenis kes; bukan dua pengelasan satu jumlah yang sama."
+    },
+    {
+      "id": "kelantan-menu-2022-q5",
+      "paper": "Menu Kelantan 2022; pengarang institusi belum disahkan",
+      "source": "trial-13",
+      "questionPages": [
+        14,
+        15
+      ],
+      "schemePages": [
+        15,
+        16
+      ],
+      "summary": "Pola peratus perubahan kereta hilang mengikut jenis buatan hingga tahun jangkaan.",
+      "acceptedMediaLabels": [
+        "Graf garis positif negatif"
+      ],
+      "basis": "label dan rajah skema",
+      "lesson": "Siri masa peratus perubahan bertanda menggunakan aras sifar; tanda jangkaan kekal pada tempoh yang berkaitan.",
+      "questionSource": "trial-14",
+      "originalQuestionPages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "kelantan-menu-2022-q6",
+      "paper": "Menu Kelantan 2022; pengarang institusi belum disahkan",
+      "source": "trial-13",
+      "questionPages": [
+        17,
+        18
+      ],
+      "schemePages": [
+        18,
+        19
+      ],
+      "summary": "Kes Covid-19 mengikut klasifikasi kes dan negeri dalam satu tahun.",
+      "acceptedMediaLabels": [
+        "Carta pai bertingkat"
+      ],
+      "basis": "label, jumlah jadual dan rajah skema",
+      "lesson": "Klasifikasi dan negeri ialah dua pengelasan kes sama, bukannya dua populasi berasingan.",
+      "questionSource": "trial-14",
+      "originalQuestionPages": [
+        5
+      ]
+    },
+    {
+      "id": "pahang-menu-2022-q5",
+      "paper": "Menu Pahang 2022; pengarang institusi belum disahkan",
+      "source": "trial-15",
+      "questionPages": [
+        6
+      ],
+      "schemePages": [
+        7
+      ],
+      "summary": "Peratus perubahan kes Covid-19 mengikut negeri antara beberapa bulan.",
+      "acceptedMediaLabels": [
+        "Graf bar memesong kompaun"
+      ],
+      "basis": "label dan rajah skema",
+      "lesson": "Perubahan bertanda boleh dipaparkan sebagai bar berkelompok; perkataan dari bulan tidak memaksa garis.",
+      "questionSource": "trial-16",
+      "originalQuestionPages": [
+        4
+      ]
+    },
+    {
+      "id": "pahang-menu-2022-q6",
+      "paper": "Menu Pahang 2022; pengarang institusi belum disahkan",
+      "source": "trial-15",
+      "questionPages": [
+        8
+      ],
+      "schemePages": [
+        9
+      ],
+      "summary": "Permintaan komoditi makanan mengikut jenis bagi 2015 dan 2020.",
+      "acceptedMediaLabels": [
+        "Carta pai berbanding"
+      ],
+      "basis": "label dan rajah skema",
+      "lesson": "Dua keseluruhan dengan pengelasan komoditi yang sama; kira komposisi setiap tahun secara berasingan.",
+      "questionSource": "trial-16",
+      "originalQuestionPages": [
+        5
+      ]
+    }
+  ],
+  "sourceIssues": [
+    {
+      "id": "muar-sign-error",
+      "source": "trial-08",
+      "pdfPage": 14,
+      "status": "confirmed_by_visual_and_recalculation",
+      "printed": 25.49,
+      "expected": -25.49,
+      "calculation": "(106582 - 143036) / 143036 * 100 = -25.48589166363712631785005174%",
+      "explanation": "Suku pertama merosot daripada 143036 kepada 106582 unit, jadi perubahan 2019-2020 negatif. Jadual mencetak 25.49 tanpa tanda negatif.",
+      "action": "Jangan gunakan jadual tercetak sebagai jawapan angka. Simpan pembetulan editorial berasingan dan semak sebelum pelabelan AI; fail sumber tidak diubah."
+    },
+    {
+      "id": "source-numbering",
+      "source": "trial-03",
+      "pdfPages": [
+        3,
+        14,
+        18
+      ],
+      "status": "observed",
+      "explanation": "Nombor pada halaman skema tidak konsisten dengan nombor asal. Padankan stem, kategori, tempoh dan unit sebelum menghubungkan skema."
+    },
+    {
+      "id": "report-period-2020",
+      "source": "past-2020",
+      "pdfPage": 4,
+      "report": "mpm2020",
+      "status": "observed",
+      "explanation": "Ringkasan tempoh laporan dan kertas asal tidak sepadan. Ambil tempoh daripada soalan asal; gunakan laporan untuk media dan komen teknik sahaja."
+    },
+    {
+      "id": "not-all-media-covered",
+      "status": "coverage_limit",
+      "explanation": "20 soalan Past Year yang dipilih tidak menyediakan bukti skema khusus bagi semua 16 jenis media aplikasi, terutamanya histogram piramid dan piramid komponen. Jangan mendakwa semua jenis telah disahkan oleh set ini."
+    }
+  ],
+  "promptImprovementsSupported": [
+    "Baca arahan bersama petikan/jadual. Simpan kategori, unit, masa, anggaran dan struktur keseluruhan dalam rujukan item.",
+    "Simpan senarai media yang diterima, termasuk alternatif sah. Bezakan label keluarga dalam laporan daripada subjenis yang hanya disimpulkan oleh editor.",
+    "Baris jumlah bukan bukti tunggal graf komponen. Tentukan sama ada arahan meminta jumlah bersama pecahan atau perbandingan siri berasingan.",
+    "Perubahan bilangan, kadar pertumbuhan yang sudah diberi dan peratus perubahan yang perlu dikira ialah tiga tugas berbeza.",
+    "Pai berbanding boleh menggunakan satu tahun dengan dua keseluruhan; pai tong memerlukan pengelasan keseluruhan sama, bukan jumlah sama secara kebetulan.",
+    "Bagi gabungan, tentukan struktur bahagian bar dan bilangan siri garis secara berasingan. Satu garis jumlah tidak bermaksud semua siri bar perlu ditindankan.",
+    "Asingkan ketepatan media daripada ketepatan pengiraan skema. Halang sumber yang mempunyai ralat daripada menjadi jawapan angka automatik.",
+    "Gunakan ringkasan konsep dan contoh berlabel yang disahkan; jangan hantar keseluruhan kertas, skema atau arahan luaran kepada model tanpa penapisan."
+  ],
+  "integrationGate": "HOLD. Tiada peningkatan skor model dibuktikan dalam semakan sumber ini. Calon prompt masih perlu diuji pada kes lama dan kes baharu yang dilabel serta disemak pertindihannya."
+}

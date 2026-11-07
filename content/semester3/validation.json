@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "questionCount": 100,
+  "topicCount": 5,
+  "questionsPerTopic": {
+    "topic-s3-01": 20,
+    "topic-s3-02": 20,
+    "topic-s3-03": 20,
+    "topic-s3-04": 20,
+    "topic-s3-05": 20
+  },
+  "correctAnswerPositions": {
+    "0": 26,
+    "2": 24,
+    "1": 26,
+    "3": 24
+  },
+  "combinationQuestions": 20,
+  "difficulty": {
+    "easy": 30,
+    "medium": 41,
+    "hard": 29
+  }
+}

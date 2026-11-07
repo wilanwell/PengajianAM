@@ -25,11 +25,7 @@ void main() {
         home: Scaffold(
           body: QuizHubContent(
             topics: _sampleTopics(),
-            setupState: const QuizSetupState(
-              selectedTopicId: 'topic-1',
-              mode: QuizMode.practice,
-              questionCount: 10,
-            ),
+            setupState: const QuizSetupState(selectedTopicId: 'topic-1'),
             questionCounts: const [10, 20],
             onTopicChanged: (topicId) {
               selectedTopicId = topicId;

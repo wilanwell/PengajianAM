@@ -17,7 +17,6 @@ class _OptOutLeaderboardRepository implements LeaderboardRepository {
       generatedAt: DateTime.utc(2026, 7, 24, 3),
       periodStartsAt: DateTime.utc(2026, 7, 19, 16),
       periodEndsAt: DateTime.utc(2026, 7, 26, 16),
-      timezone: 'Asia/Kuala_Lumpur',
       isParticipating: false,
       currentUserXp: 140,
       participantCount: 0,

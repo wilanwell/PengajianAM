@@ -25,6 +25,7 @@ class SettingsPageContent extends StatelessWidget {
     required this.onTermsOfUseTap,
     required this.onPrivacyPolicyTap,
     required this.onDeleteAccountTap,
+    this.hasAccount = true,
     super.key,
   });
 
@@ -51,6 +52,7 @@ class SettingsPageContent extends StatelessWidget {
   final VoidCallback onPrivacyPolicyTap;
 
   final VoidCallback onDeleteAccountTap;
+  final bool hasAccount;
   @override
   Widget build(BuildContext context) {
     return RefreshIndicator(
@@ -83,7 +85,8 @@ class SettingsPageContent extends StatelessWidget {
             onReset: onResetData,
           ),
           const SizedBox(height: AppSpacing.lg),
-          AccountManagementSection(onDeleteAccountTap: onDeleteAccountTap),
+          if (hasAccount)
+            AccountManagementSection(onDeleteAccountTap: onDeleteAccountTap),
           const SizedBox(height: AppSpacing.lg),
         ],
       ),

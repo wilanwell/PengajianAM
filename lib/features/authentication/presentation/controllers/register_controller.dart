@@ -1,5 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../domain/exceptions/authentication_failure.dart';
 import 'auth_session_controller.dart';
 import 'register_state.dart';
@@ -79,6 +81,9 @@ class RegisterController extends Notifier<RegisterState> {
             password: state.password,
           );
 
+      if (ref.read(guestModeProvider)) {
+        await ref.read(guestLearningStoreProvider).bindToAccount(result.userId);
+      }
       state = state.copyWith(
         status: RegisterStatus.success,
         requiresEmailConfirmation: result.requiresEmailConfirmation,
@@ -89,7 +94,8 @@ class RegisterController extends Notifier<RegisterState> {
         status: RegisterStatus.failure,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = state.copyWith(
         status: RegisterStatus.failure,
         errorMessage: 'Pendaftaran tidak dapat diselesaikan.',

@@ -4,6 +4,8 @@ import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
 import '../../domain/entities/leaderboard_entry.dart';
+import 'content_safety_actions.dart';
+import 'leaderboard_avatar.dart';
 
 class LeaderboardRankTile extends StatelessWidget {
   const LeaderboardRankTile({required this.entry, super.key});
@@ -47,15 +49,7 @@ class LeaderboardRankTile extends StatelessWidget {
             ),
           ),
           const SizedBox(width: AppSpacing.sm),
-          CircleAvatar(
-            backgroundColor: entry.isCurrentUser
-                ? AppColors.actionBlue
-                : AppColors.surfaceMuted,
-            foregroundColor: entry.isCurrentUser
-                ? AppColors.textOnPrimary
-                : AppColors.primary,
-            child: Text(entry.initials, style: textTheme.labelMedium),
-          ),
+          LeaderboardAvatar(entry: entry),
           const SizedBox(width: AppSpacing.sm),
           Expanded(
             child: Column(
@@ -81,6 +75,7 @@ class LeaderboardRankTile extends StatelessWidget {
           ),
           const SizedBox(width: AppSpacing.xs),
           _MovementIndicator(entry: entry),
+          if (!entry.isCurrentUser) ContentSafetyActions(entry: entry),
         ],
       ),
     );

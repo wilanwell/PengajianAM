@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
@@ -73,16 +74,7 @@ Future<void> showAboutApplicationDialog(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Center(
-                child: Text(
-                  SupportInformation.versionLabel,
-                  key: const Key('profile-about-version'),
-                  textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: AppColors.secondaryText,
-                  ),
-                ),
-              ),
+              const Center(child: _AppVersionText()),
               const SizedBox(height: AppSpacing.lg),
               const Text(
                 'Aplikasi latihan objektif '
@@ -244,6 +236,36 @@ class _AboutInformationRow extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+}
+
+class _AppVersionText extends StatefulWidget {
+  const _AppVersionText();
+
+  @override
+  State<_AppVersionText> createState() => _AppVersionTextState();
+}
+
+class _AppVersionTextState extends State<_AppVersionText> {
+  late final Future<PackageInfo> _info = PackageInfo.fromPlatform();
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<PackageInfo>(
+      future: _info,
+      builder: (context, snapshot) {
+        final info = snapshot.data;
+        if (info == null) return const SizedBox.shrink();
+        return Text(
+          SupportInformation.versionLabel(info.version, info.buildNumber),
+          key: const Key('profile-about-version'),
+          textAlign: TextAlign.center,
+          style: Theme.of(
+            context,
+          ).textTheme.bodySmall?.copyWith(color: AppColors.secondaryText),
+        );
+      },
     );
   }
 }

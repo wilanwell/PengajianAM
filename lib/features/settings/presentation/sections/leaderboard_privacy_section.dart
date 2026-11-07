@@ -156,7 +156,7 @@ class _LeaderboardParticipationCard extends StatelessWidget {
                       'anda digunakan untuk '
                       'menentukan ranking. '
                       'Pengguna lain hanya '
-                      'melihat nama samaran.'
+                      'melihat nama samaran, ranking, XP serta avatar atau foto profil pilihan anda.'
                 : 'Anda tidak muncul dalam '
                       'ranking. XP, progress '
                       'dan sejarah pembelajaran '

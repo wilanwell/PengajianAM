@@ -24,11 +24,28 @@
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
                 android:resource="@style/NormalTheme" />
+            <!-- AppLinks owns incoming auth URIs; keep credentials out of GoRouter. -->
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="false" />
 
             <!-- Launcher aplikasi -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
+                    android:host="pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site"
+                    android:pathPrefix="/email-confirmed" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="com.welljoel.pengajianam"
+                    android:host="email-confirmed" />
             </intent-filter>
 
             <!--

@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/exceptions/account_deletion_failure.dart';
@@ -80,7 +81,8 @@ class SupabaseAccountDeletionRepository implements AccountDeletionRepository {
       throw AccountDeletionFailure(error.message);
     } on FunctionException catch (error) {
       throw AccountDeletionFailure(_mapFunctionError(error));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const AccountDeletionFailure(
         'Akaun tidak dapat dipadamkan. '
         'Semak sambungan Internet dan '
@@ -134,7 +136,8 @@ class SupabaseAccountDeletionRepository implements AccountDeletionRepository {
 
     try {
       return jsonDecode(normalizedValue);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       return value;
     }
   }

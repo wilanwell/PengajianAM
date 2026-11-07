@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/exceptions/authentication_failure.dart';
 import 'auth_session_controller.dart';
 import 'password_recovery_state.dart';
@@ -93,7 +94,8 @@ class PasswordRecoveryController extends Notifier<PasswordRecoveryState> {
         status: PasswordRecoveryStatus.failure,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = state.copyWith(
         status: PasswordRecoveryStatus.failure,
         errorMessage:
@@ -151,7 +153,8 @@ class PasswordRecoveryController extends Notifier<PasswordRecoveryState> {
         status: PasswordRecoveryStatus.failure,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = state.copyWith(
         status: PasswordRecoveryStatus.failure,
         errorMessage:

@@ -1,0 +1,125 @@
+{
+  "questions": [
+    {
+      "id":"s3-extra-social-q01","topicId":"topic-s3-extra-social","questionText":"Sebuah universiti Malaysia menilai permohonan pemegang kelayakan luar negara. Maklumat manakah paling relevan untuk menilai kelayakan itu secara akademik?",
+      "options":["Tahap, status dan hasil pembelajaran kelayakan tersebut","Jumlah pengikut media sosial universiti yang mengeluarkannya","Jarak negara asal pemohon dari Malaysia","Bilangan ahli keluarga pemohon yang pernah belajar di Malaysia"],
+      "correctOptionIndex":0,"explanation":"Penilaian akademik memerlukan maklumat yang boleh dipercayai tentang kelayakan dan pembelajaran yang dicapai. Populariti sesebuah universiti tidak dengan sendirinya menunjukkan kesetaraan kelayakan pemohon.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["extra_unesco_recognition"]
+    },
+    {
+      "id":"s3-extra-social-q02","topicId":"topic-s3-extra-social","questionText":"Universiti Malaysia menerima pelajar antarabangsa yang kurang memahami amalan kehidupan kampus tempatan. Langkah manakah paling membantu penyesuaian dua hala antara pelajar tempatan dengan pelajar antarabangsa?",
+      "options":["Mengasingkan semua aktiviti pelajar mengikut kewarganegaraan","Mengadakan program rakan pembimbing dan orientasi antara budaya","Menghadkan komunikasi kepada pengumuman rasmi universiti","Mengandaikan semua pelajar dari satu negara mempunyai keperluan yang sama"],
+      "correctOptionIndex":1,"explanation":"Rakan pembimbing dan orientasi memberi ruang bertanya serta memahami keperluan kedua-dua kumpulan. Mengasingkan semua aktiviti mungkin mengurangkan interaksi dan tidak menyokong penyesuaian bersama.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["extra_mohe_internationalisation","extra_unesco_dialogue"]
+    },
+    {
+      "id":"s3-extra-social-q03","topicId":"topic-s3-extra-social","questionText":"Pasukan Malaysia dan pasukan asing menggunakan unit ukuran berlainan dalam projek penyelidikan bersama. Mengapakah unit itu perlu diselaraskan sebelum data digabungkan?",
+      "options":["Supaya kedua-dua pasukan memperoleh keputusan yang sama","Supaya saiz sampel tidak lagi perlu dinyatakan dalam laporan","Supaya perbandingan data dibuat atas asas ukuran yang setara","Supaya proses semakan oleh penyelidik lain dapat digantikan"],
+      "correctOptionIndex":2,"explanation":"Unit yang setara membolehkan data dibandingkan secara bermakna tanpa ralat tafsiran. Penyelarasan unit tidak menjamin hasil yang sama kerana perbezaan sebenar antara sampel masih boleh wujud.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["extra_unesco_researchers"]
+    },
+    {
+      "id":"s3-extra-social-q04","topicId":"topic-s3-extra-social","questionText":"Malaysia dan rakan luar negara mahu meningkatkan kepercayaan terhadap penilaian kelayakan pengajian. Yang manakah menyokong penilaian yang adil dan telus?\n\nI Menggunakan maklumat institusi dan kelayakan yang boleh disahkan\nII Menjelaskan alasan bagi keputusan penilaian\nIII Menganggap nama kursus yang sama membuktikan kandungannya setara\nIV Menggunakan kriteria akademik yang relevan secara konsisten",
+      "options":["I dan III","II dan III","II, III dan IV","I, II dan IV"],
+      "correctOptionIndex":3,"explanation":"Maklumat yang sah, alasan yang jelas dan kriteria konsisten menyokong penilaian yang boleh difahami pemohon. Nama kursus sahaja tidak membuktikan persamaan tahap atau kandungan pembelajaran.","difficulty":"medium","shuffleOptions":false,"sourceKeys":["extra_unesco_recognition","extra_mqa_equivalency"]
+    },
+    {
+      "id":"s3-extra-social-q05","topicId":"topic-s3-extra-social","questionText":"Dalam projek Malaysia dengan negara rakan, istilah teknikal yang sama ditafsirkan secara berbeza oleh dua pasukan bahasa. Apakah langkah paling sesuai sebelum pelaksanaan diteruskan?",
+      "options":["Membina glosari bersama dan mengesahkan makna melalui contoh penggunaan","Mengekalkan setiap tafsiran tanpa merekod perbezaannya","Memilih tafsiran pasukan yang menghantar laporan paling awal","Menambah bilangan mesyuarat tanpa meneliti istilah yang dipertikaikan"],
+      "correctOptionIndex":0,"explanation":"Glosari dan contoh yang disahkan bersama mengurangkan salah faham pada peringkat pelaksanaan. Menambah mesyuarat sahaja tidak menyelesaikan masalah jika perbezaan makna tidak dikenal pasti.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["extra_unesco_dialogue","extra_unesco_researchers"]
+    },
+    {
+      "id":"s3-extra-social-q06","topicId":"topic-s3-extra-social","questionText":"Penyelidik Malaysia dan rakan antarabangsa menghasilkan laporan bersama. Apakah asas paling wajar untuk mengiktiraf sumbangan dalam laporan itu?",
+      "options":["Mendahulukan penyelidik daripada negara yang paling ramai penduduknya","Merekod peranan dan sumbangan sebenar setiap pihak secara jelas","Menggunakan jumlah pengikut institusi sebagai ukuran sumbangan","Mengecualikan pasukan kecil walaupun analisisnya digunakan"],
+      "correctOptionIndex":1,"explanation":"Pengiktirafan patut mencerminkan peranan sebenar dalam penghasilan pengetahuan. Saiz negara atau populariti institusi tidak menunjukkan sumbangan intelektual seseorang penyelidik.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["extra_unesco_researchers"]
+    },
+    {
+      "id":"s3-extra-social-q07","topicId":"topic-s3-extra-social","questionText":"Malaysia memperoleh teknologi penjimatan air daripada negara beriklim berbeza. Mengapakah projek rintis tempatan penting sebelum penggunaan diperluas?",
+      "options":["Untuk menangguhkan keperluan latihan pengguna sehingga teknologi digunakan meluas","Untuk memastikan reka bentuk asal tidak boleh diubah oleh mana-mana pihak","Untuk menguji kesesuaian prestasi dengan keadaan dan keperluan tempatan","Untuk menggantikan semua data ujian dengan pandangan pengguna pertama"],
+      "correctOptionIndex":2,"explanation":"Teknologi perlu berfungsi dalam konteks penerima, termasuk keadaan alam sekitar dan keupayaan pengguna. Projek rintis memberikan bukti untuk penyesuaian; ia tidak menggantikan penilaian teknikal dengan satu pandangan pengguna.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["extra_un_technology"]
+    },
+    {
+      "id":"s3-extra-social-q08","topicId":"topic-s3-extra-social","questionText":"Dua makmal Malaysia dan negara rakan mahu menghasilkan dapatan bersama yang boleh dipercayai. Yang manakah patut dimasukkan dalam protokol penyelidikan mereka?\n\nI Dokumentasi cara data diperoleh dan diproses\nII Penentukuran peralatan mengikut kaedah yang dipersetujui\nIII Pemilihan data yang menyokong hasil yang dikehendaki sahaja\nIV Pelaporan kaedah supaya dapatan dapat diteliti semula",
+      "options":["I dan III","II dan III","II, III dan IV","I, II dan IV"],
+      "correctOptionIndex":3,"explanation":"Dokumentasi, pengukuran yang terkawal dan keterbukaan kaedah membantu semakan dapatan. Memilih hanya data yang menyokong hasil tertentu boleh memesongkan kesimpulan walaupun kerjasama melibatkan institusi terkenal.","difficulty":"hard","shuffleOptions":false,"sourceKeys":["extra_unesco_researchers"]
+    },
+    {
+      "id":"s3-extra-social-q09","topicId":"topic-s3-extra-social","questionText":"Selepas pertukaran belia Malaysia dengan negara rakan, soal selidik menunjukkan peserta memahami fakta budaya tetapi masih mengelakkan kerja berkumpulan antara negara. Apakah penambahbaikan paling menepati jurang yang ditemui?",
+      "options":["Menambah projek bersama yang memerlukan kerjasama dan refleksi tentang pengalaman peserta","Menambah ujian hafalan fakta budaya tanpa interaksi baharu","Memperluas kempen publisiti sebelum menilai pengalaman peserta","Menyusun semua tugasan baharu mengikut kumpulan kewarganegaraan yang sama"],
+      "correctOptionIndex":0,"explanation":"Jurang yang ditemui ialah hubungan dan kesediaan bekerjasama, bukan kekurangan fakta semata-mata. Tugasan bersama dengan refleksi memberi peluang mengubah pengalaman interaksi; ujian hafalan tambahan tidak terus menangani jurang itu.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["extra_unesco_dialogue"]
+    },
+    {
+      "id":"s3-extra-social-q10","topicId":"topic-s3-extra-social","questionText":"Pasukan Malaysia dan rakan luar negara memperoleh dapatan berbeza bagi kajian yang sama. Apakah cara paling berasaskan ilmu untuk mengurus perbezaan itu?",
+      "options":["Memilih dapatan pasukan yang mempunyai peruntukan paling besar","Meneliti kaedah, mutu data dan konteks sampel sebelum membuat kesimpulan","Mengambil purata kesimpulan kedua-dua pasukan tanpa memeriksa data","Menentukan dapatan melalui undian mengikut bilangan penyelidik"],
+      "correctOptionIndex":1,"explanation":"Perbezaan dapatan perlu disiasat melalui bukti, termasuk kaedah dan sampel yang digunakan. Peruntukan atau jumlah penyelidik tidak membuktikan sesuatu dapatan lebih tepat, manakala purata kesimpulan boleh menyembunyikan masalah kaedah.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["extra_unesco_researchers"]
+    },
+    {
+      "id":"s3-extra-environment-q01","topicId":"topic-s3-extra-environment","questionText":"Malaysia dan negara jiran berkongsi lembangan sungai. Apakah kegunaan utama pertukaran maklumat kualiti air secara berkala antara kedua-dua negara?",
+      "options":["Menyeragamkan semua kegiatan ekonomi di sepanjang sungai","Menggantikan penguatkuasaan pencemaran dalam negara masing-masing","Mengesan perubahan keadaan air dan menyokong tindakan yang terselaras","Menentukan sempadan negara berdasarkan paras pencemaran semasa"],
+      "correctOptionIndex":2,"explanation":"Maklumat bersama membantu kedua-dua negara memahami keadaan sungai dan menyelaras pengurusan. Perkongsian data menyokong tindakan kebangsaan, bukan menggantikan tanggungjawab penguatkuasaan atau menentukan sempadan.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["extra_unece_water"]
+    },
+    {
+      "id":"s3-extra-environment-q02","topicId":"topic-s3-extra-environment","questionText":"Malaysia dan negara rakan mahu menerapkan ekonomi kitaran dalam industri peralatan elektrik. Inisiatif manakah paling jelas mengekalkan nilai produk lebih lama?",
+      "options":["Mempercepat penukaran model walaupun produk lama masih berfungsi","Mengukur kejayaan melalui jumlah bahan mentah baharu yang digunakan","Mengalihkan produk terpakai ke negara rakan tanpa menilai pengurusannya","Mereka bentuk produk yang boleh dibaiki dan menyediakan komponen gantian"],
+      "correctOptionIndex":3,"explanation":"Produk yang boleh dibaiki dapat digunakan lebih lama dan mengekalkan nilai bahan serta komponen. Pemindahan produk terpakai sahaja tidak membuktikan kitaran sumber diurus dengan baik.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["extra_unep_circularity","extra_unece_design"]
+    },
+    {
+      "id":"s3-extra-environment-q03","topicId":"topic-s3-extra-environment","questionText":"Bantuan bencana dari Malaysia dan beberapa negara rakan bertindih di satu lokasi, sedangkan lokasi lain kekurangan bekalan. Penambahbaikan manakah paling langsung mengatasi masalah itu?",
+      "options":["Menyelaraskan maklumat keperluan dan penghantaran melalui pusat koordinasi yang dipersetujui","Menambah pembungkusan berlogo negara penyumbang pada semua bekalan","Menilai keperluan berdasarkan jumlah liputan media setiap lokasi","Menetapkan jumlah bekalan yang sama bagi setiap lokasi tanpa semakan"],
+      "correctOptionIndex":0,"explanation":"Koordinasi maklumat membolehkan bekalan dipadankan dengan keperluan dan mengurangkan pertindihan. Pembahagian sama rata belum tentu sesuai kerana jumlah penduduk dan tahap keperluan setiap lokasi berbeza.","difficulty":"easy","shuffleOptions":true,"sourceKeys":["extra_asean_disaster"]
+    },
+    {
+      "id":"s3-extra-environment-q04","topicId":"topic-s3-extra-environment","questionText":"Malaysia dan rakan antarabangsa membandingkan kemajuan projek pengurangan pelepasan. Yang manakah menyokong pelaporan yang telus?\n\nI Menjelaskan kaedah pengiraan yang digunakan\nII Menyatakan batasan dan ketidakpastian data\nIII Melaporkan hanya tempoh yang menunjukkan pencapaian baik\nIV Menjelaskan perubahan skop atau kaedah antara laporan",
+      "options":["I dan III","I, II dan IV","II dan III","II, III dan IV"],
+      "correctOptionIndex":1,"explanation":"Kaedah, batasan data dan perubahan skop perlu jelas supaya kemajuan dapat ditafsirkan secara wajar. Memilih tempoh yang baik sahaja boleh memberikan gambaran mengelirukan tentang prestasi keseluruhan.","difficulty":"medium","shuffleOptions":false,"sourceKeys":["extra_unfccc_transparency"]
+    },
+    {
+      "id":"s3-extra-environment-q05","topicId":"topic-s3-extra-environment","questionText":"Malaysia dan negara jiran berkongsi bacaan hujan untuk ramalan serantau. Apakah maklumat yang perlu disertakan supaya bacaan itu boleh digunakan dengan tepat?",
+      "options":["Warna logo agensi yang menerbitkan bacaan","Bilangan pegawai yang hadir ketika alat dibeli","Lokasi, masa pemerhatian, unit dan maklumat mutu data","Kedudukan agensi dalam senarai populariti media sosial"],
+      "correctOptionIndex":2,"explanation":"Lokasi, masa, unit dan mutu data membolehkan bacaan hujan dibandingkan dan digabungkan secara bermakna. Bilangan pegawai atau rupa logo tidak menerangkan keadaan pemerhatian meteorologi.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["extra_wmo_data","extra_wmo_standards"]
+    },
+    {
+      "id":"s3-extra-environment-q06","topicId":"topic-s3-extra-environment","questionText":"Malaysia memaklumkan negara pengguna laluan pelayaran tentang perubahan sementara pada suatu laluan. Bentuk maklumat manakah paling berguna untuk keputusan navigasi?",
+      "options":["Senarai tetamu yang menghadiri mesyuarat penyelarasan pelabuhan","Ringkasan promosi destinasi pelancongan berhampiran laluan","Anggaran nilai semua barangan yang dihantar melalui laluan itu","Notis rasmi dengan lokasi, tempoh berkuat kuasa dan kemas kini berkaitan"],
+      "correctOptionIndex":3,"explanation":"Keputusan navigasi memerlukan maklumat operasi yang tepat pada lokasi dan masa yang berkaitan. Nilai perdagangan memberi konteks ekonomi, tetapi tidak memberitahu pelayar bagaimana perubahan laluan terpakai kepada perjalanannya.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["extra_uk_navigation","extra_imo_straits"]
+    },
+    {
+      "id":"s3-extra-environment-q07","topicId":"topic-s3-extra-environment","questionText":"Pasukan Malaysia meminta bantuan pasukan tindak balas insiden negara rakan untuk menyemak satu penipuan digital. Apakah bentuk perkongsian maklumat yang paling seimbang antara tindakan berkesan dengan perlindungan data?",
+      "options":["Berkongsi petunjuk teknikal yang relevan melalui saluran sesuai dengan mengehadkan data peribadi","Menerbitkan semua maklumat mangsa secara terbuka supaya mudah dicari","Menghantar keseluruhan pangkalan data pelanggan walaupun tidak berkaitan","Menggantikan petunjuk teknikal dengan jumlah tontonan hantaran media sosial"],
+      "correctOptionIndex":0,"explanation":"Maklumat yang relevan membantu pasukan menyelaras tindak balas sambil mengehadkan pendedahan yang tidak perlu. Jumlah data yang lebih besar tidak semestinya lebih berguna jika kebanyakannya tidak berkaitan dengan insiden.","difficulty":"medium","shuffleOptions":true,"sourceKeys":["extra_apcert_policy","extra_jpcert_cooperation"]
+    },
+    {
+      "id":"s3-extra-environment-q08","topicId":"topic-s3-extra-environment","questionText":"Malaysia dan negara rakan mahu mengelakkan kerjasama ekonomi kitaran daripada sekadar memindahkan masalah sisa. Yang manakah menyokong tujuan itu?\n\nI Mengutamakan reka bentuk yang memudahkan pembaikan\nII Berkongsi amalan pengasingan dan pemulihan bahan yang sesuai\nIII Menganggap penghantaran semua produk terpakai ke negara rakan sebagai kejayaan\nIV Menilai pengurusan bahan pada akhir hayat produk",
+      "options":["I dan III","I, II dan IV","II dan III","II, III dan IV"],
+      "correctOptionIndex":1,"explanation":"Reka bentuk, pemulihan bahan dan pengurusan akhir hayat menilai keseluruhan kitaran sumber. Peningkatan penghantaran produk terpakai tidak dengan sendirinya membuktikan manfaat jika pengurusan selepas penghantaran tidak diketahui.","difficulty":"hard","shuffleOptions":false,"sourceKeys":["extra_unep_circularity","extra_basel_management"]
+    },
+    {
+      "id":"s3-extra-environment-q09","topicId":"topic-s3-extra-environment","questionText":"Makmal Malaysia dan negara jiran melaporkan bacaan kualiti air yang berbeza bagi sungai yang dikongsi. Sebelum menentukan punca perbezaan, tindakan bersama manakah paling kukuh dari segi bukti?",
+      "options":["Mengambil bacaan yang lebih rendah supaya keputusan cepat dicapai","Memilih keputusan makmal yang mempunyai bangunan lebih besar","Menyemak masa, lokasi, kaedah pensampelan dan penentukuran serta menjalankan ujian perbandingan","Menganggap setiap perbezaan bacaan membuktikan satu pihak menyembunyikan maklumat"],
+      "correctOptionIndex":2,"explanation":"Bacaan boleh berbeza kerana keadaan pemerhatian atau kaedah pengukuran. Ujian perbandingan dan semakan prosedur membantu membezakan variasi sebenar daripada perbezaan kaedah; memilih bacaan tertentu tanpa semakan tidak menyelesaikan persoalan itu.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["extra_unece_water","extra_unece_monitoring"]
+    },
+    {
+      "id":"s3-extra-environment-q10","topicId":"topic-s3-extra-environment","questionText":"Laporan projek iklim Malaysia dengan negara rakan menunjukkan jumlah pelepasan lebih rendah, tetapi beberapa kegiatan yang pernah dikira tidak lagi termasuk dalam laporan baharu. Apakah kesimpulan paling wajar sebelum mendakwa prestasi bertambah baik?",
+      "options":["Penurunan angka sahaja mencukupi untuk membuktikan kejayaan projek","Perubahan skop tidak penting jika laporan diterbitkan oleh institusi terkenal","Semua kegiatan yang dikecualikan semestinya sudah tiada pelepasan","Perbandingan perlu dibuat pada skop yang setara dan perubahan pengiraan dijelaskan"],
+      "correctOptionIndex":3,"explanation":"Jumlah yang lebih rendah mungkin berpunca daripada perubahan skop, bukannya pengurangan pelepasan sebenar. Perbandingan atas asas setara serta penjelasan kaedah diperlukan untuk menilai kemajuan dengan jujur.","difficulty":"hard","shuffleOptions":true,"sourceKeys":["extra_unfccc_transparency"]
+    }
+  ],
+  "sources": {
+    "extra_unesco_recognition":"https://www.unesco.org/en/higher-education/global-convention/about?hub=70286",
+    "extra_mqa_equivalency":"https://www.mqa.gov.my/new/nilai_taraf.cfm",
+    "extra_mohe_internationalisation":"https://jpt.mohe.gov.my/index.php/en/22-e-services/324-internationalisation-of-higher-education",
+    "extra_unesco_dialogue":"https://www.unesco.org/interculturaldialogue/en/what-intercultural-dialogue",
+    "extra_unesco_researchers":"https://www.unesco.org/en/legal-affairs/recommendation-science-and-scientific-researchers?hub=66535",
+    "extra_un_technology":"https://www.un.org/esa/dsd/agenda21/res_agenda21_34.shtml",
+    "extra_unece_water":"https://unece.org/environment-policy/publications/updated-strategies-monitoring-and-assessment-transboundary-rivers",
+    "extra_unece_monitoring":"https://unece.org/environment-policy/water/about-the-convention/convention-bodies/working-group-monitoring-and-assessment",
+    "extra_unep_circularity":"https://www.unep.org/en/circularity",
+    "extra_unece_design":"https://unece.org/circular-economy/designing-and-planning-circularity",
+    "extra_basel_management":"https://www.basel.int/tabid/3615/Default.aspx",
+    "extra_asean_disaster":"https://asean.org/wp-content/uploads/2017/04/59.-December-2016-East-Asia-Summit-Document-Series-2005-2016.pdf",
+    "extra_wmo_data":"https://wmo.int/activities/type-of-activity/exchange-data",
+    "extra_wmo_standards":"https://wmo.int/about-us/governance/technical-commissions/standards-and-recommended-practices",
+    "extra_unfccc_transparency":"https://www.unfccc.int/Transparency",
+    "extra_uk_navigation":"https://www.gov.uk/maritime-safety-weather-and-navigation/navigational-guidance-and-warnings",
+    "extra_imo_straits":"https://www.imo.org/en/mediacentre/hottopics/pages/faq-safety-of-straits-used-for-international-navigation-.aspx",
+    "extra_apcert_policy":"https://www.apcert.org/documents/",
+    "extra_jpcert_cooperation":"https://www.jpcert.or.jp/english/ir/"
+  }
+}
