@@ -6,17 +6,19 @@ import '../../features/authentication/presentation/controllers/auth_session_cont
 import '../../features/authentication/presentation/controllers/login_controller.dart';
 import '../../features/authentication/presentation/controllers/password_recovery_controller.dart';
 import '../../features/authentication/presentation/controllers/register_controller.dart';
+import '../../features/guest/presentation/guest_providers.dart';
 import '../../features/home/presentation/controllers/home_controller.dart';
 import '../../features/leaderboard/presentation/controllers/leaderboard_controller.dart';
+import '../../features/leaderboard/presentation/controllers/leaderboard_preference_controller.dart';
 import '../../features/mistake_book/presentation/controllers/mistake_book_controller.dart';
 import '../../features/mistake_book/presentation/controllers/mistake_book_topic_controller.dart';
+import '../../features/personal_practice/presentation/personal_practice_providers.dart';
 import '../../features/profile/presentation/controllers/profile_controller.dart';
 import '../../features/progress/presentation/controllers/user_progress_controller.dart';
 import '../../features/quiz/presentation/controllers/quiz_history_controller.dart';
 import '../../features/quiz/presentation/controllers/quiz_session_controller.dart';
 import '../../features/quiz/presentation/controllers/quiz_setup_controller.dart';
 import '../../features/topics/presentation/controllers/topics_controller.dart';
-import '../../features/leaderboard/presentation/controllers/leaderboard_preference_controller.dart';
 
 final appLogoutControllerProvider = NotifierProvider<AppLogoutController, bool>(
   AppLogoutController.new,
@@ -52,7 +54,11 @@ class AppLogoutController extends Notifier<bool> {
        * Logout hanya dilakukan selepas semua
        * operasi draft selesai.
        */
-      await ref.read(authSessionControllerProvider.notifier).signOut();
+      if (ref.read(guestModeProvider)) {
+        await ref.read(guestModeProvider.notifier).leave();
+      } else {
+        await ref.read(authSessionControllerProvider.notifier).signOut();
+      }
 
       /*
        * Selepas logout berjaya, kosongkan semua
@@ -66,6 +72,9 @@ class AppLogoutController extends Notifier<bool> {
   }
 
   void _clearUserScopedState() {
+    ref.invalidate(personalPracticeOwnerProvider);
+    ref.invalidate(personalPracticeRepositoryProvider);
+    ref.invalidate(personalPracticeDashboardProvider);
     /*
      * Authentication form state.
      */

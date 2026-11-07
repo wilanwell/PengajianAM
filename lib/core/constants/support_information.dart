@@ -7,17 +7,18 @@ abstract final class SupportInformation {
 
   static const String privacyEmail = 'joelwelljoelwaltervia@gmail.com';
 
-  static const String appVersion = '1.0.0';
+  static const String effectiveDate = '17 Oktober 2026';
 
-  static const String buildNumber = '1';
+  static const String privacyEffectiveDate = '21 Oktober 2026';
 
-  static const String effectiveDate = '21 Julai 2026';
+  static const String termsVersion = '1.1';
 
-  static const String termsVersion = '1.0';
+  static const String privacyPolicyVersion = '1.2';
 
-  static const String privacyPolicyVersion = '1.0';
-
-  static const String versionLabel = 'Versi $appVersion (Build $buildNumber)';
+  /// Version comes from the installed build (pubspec `version:`), never from
+  /// a hand-maintained constant that can drift from the released app.
+  static String versionLabel(String version, String buildNumber) =>
+      'Versi $version (Build $buildNumber)';
 
   const SupportInformation._();
 }

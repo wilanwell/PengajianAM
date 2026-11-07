@@ -111,6 +111,12 @@ void main() {
 
     final firstTopicCard = find.byKey(const Key('mistake-book-topic-topic-1'));
 
+    await tester.scrollUntilVisible(
+      firstTopicCard,
+      250,
+      scrollable: find.byType(Scrollable).first,
+    );
+
     expect(firstTopicCard, findsOneWidget);
 
     expect(
@@ -258,6 +264,11 @@ void main() {
       ),
     );
 
+    await tester.scrollUntilVisible(
+      find.text('Belum Ada Kesilapan Direkodkan'),
+      250,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text('Belum Ada Kesilapan Direkodkan'), findsOneWidget);
   });
 

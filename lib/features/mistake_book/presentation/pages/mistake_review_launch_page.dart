@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../../../../app/router/route_names.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../core/errors/error_reporter.dart';
 import '../../../quiz/domain/entities/quiz_draft.dart';
 import '../../../quiz/domain/entities/quiz_mode.dart';
 import '../../../quiz/domain/entities/quiz_session_source.dart';
@@ -123,7 +124,8 @@ class _MistakeReviewLaunchPageState
       _returnToMistakeBookTopic();
 
       return;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       if (!mounted) {
         return;
       }

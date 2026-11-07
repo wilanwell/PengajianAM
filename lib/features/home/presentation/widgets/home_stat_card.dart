@@ -13,6 +13,7 @@ class HomeStatCard extends StatelessWidget {
     required this.iconBackgroundColor,
     this.onTap,
     this.semanticLabel,
+    this.loading = false,
     super.key,
   });
 
@@ -21,6 +22,7 @@ class HomeStatCard extends StatelessWidget {
   final String label;
 
   final String value;
+  final bool loading;
 
   final Color iconColor;
 
@@ -70,12 +72,21 @@ class HomeStatCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
-                        value,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: textTheme.titleLarge,
-                      ),
+                      if (loading)
+                        const SizedBox(
+                          width: 64,
+                          height: 24,
+                          child: Center(
+                            child: LinearProgressIndicator(minHeight: 3),
+                          ),
+                        )
+                      else
+                        Text(
+                          value,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: textTheme.titleLarge,
+                        ),
                       const SizedBox(height: AppSpacing.xxs),
                       Text(
                         label,

@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/topic_analytics_snapshot.dart';
@@ -86,7 +87,8 @@ class SupabaseTopicAnalyticsRepository implements TopicAnalyticsRepository {
       throw TopicAnalyticsFailure(error.message);
     } on PostgrestException catch (error) {
       throw TopicAnalyticsFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const TopicAnalyticsFailure(
         'Analitik prestasi tidak dapat '
         'dimuatkan. Semak sambungan '
@@ -106,6 +108,14 @@ class SupabaseTopicAnalyticsRepository implements TopicAnalyticsRepository {
       minimum: 0,
     );
 
+    final semester = _readInteger(json, 'semester', minimum: 1);
+
+    if (semester > 3) {
+      throw const TopicAnalyticsFailure(
+        'Semester analitik berada di luar julat.',
+      );
+    }
+
     if (totalCorrectAnswers > totalQuestions) {
       throw const TopicAnalyticsFailure(
         'Jumlah jawapan betul melebihi '
@@ -119,6 +129,7 @@ class SupabaseTopicAnalyticsRepository implements TopicAnalyticsRepository {
       topicId: _readRequiredString(json, 'topicId'),
       topicCode: _readOptionalString(json, 'topicCode'),
       topicTitle: _readRequiredString(json, 'topicTitle'),
+      semester: semester,
       attemptCount: attemptCount,
       totalQuestions: totalQuestions,
       totalCorrectAnswers: totalCorrectAnswers,

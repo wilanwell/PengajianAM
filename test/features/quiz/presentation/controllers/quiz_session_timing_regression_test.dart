@@ -88,7 +88,7 @@ class _TimingDraftRepository implements QuizDraftRepository {
 
 void main() {
   test('Exam session menggunakan server timing dan server deadline', () async {
-    final createdAt = DateTime.utc(2026, 8, 9, 4, 0);
+    final createdAt = DateTime.utc(2026, 8, 9, 4);
 
     final serverTime = DateTime.utc(2026, 8, 9, 4, 2);
 
@@ -136,7 +136,7 @@ void main() {
   });
 
   test('restore Exam draft tidak boleh memanjangkan server expiry', () async {
-    final serverTime = DateTime.utc(2026, 8, 9, 5, 0);
+    final serverTime = DateTime.utc(2026, 8, 9, 5);
 
     final serverCreatedAt = DateTime.utc(2026, 8, 9, 4, 50);
 
@@ -197,7 +197,7 @@ void main() {
   test(
     'restore Exam draft mengekalkan deadline draft yang lebih awal',
     () async {
-      final serverTime = DateTime.utc(2026, 8, 9, 6, 0);
+      final serverTime = DateTime.utc(2026, 8, 9, 6);
 
       final serverExpiresAt = DateTime.utc(2026, 8, 9, 6, 10);
 

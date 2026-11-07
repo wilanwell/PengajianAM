@@ -195,8 +195,6 @@ void main() {
                 topicCode: 'S2-01',
                 topicTitle: 'Topik Semester 2',
                 semester: 2,
-                sortOrder: 1,
-                needsReviewCount: 1,
                 includeReviewableCount: true,
                 reviewableCount: 1,
               ),
@@ -214,17 +212,11 @@ void main() {
                 topicId: 'topic-2',
                 topicCode: 'S1-02',
                 topicTitle: 'Topik Kedua',
-                sortOrder: 1,
-                needsReviewCount: 1,
                 includeReviewableCount: true,
                 reviewableCount: 0,
               ),
               _topic(
-                topicId: 'topic-1',
-                topicCode: 'S1-01',
                 topicTitle: 'Topik Pertama',
-                sortOrder: 1,
-                needsReviewCount: 1,
                 includeReviewableCount: true,
                 reviewableCount: 1,
               ),
@@ -269,7 +261,7 @@ void main() {
 
         expect(archivedTopic.hasItemsToReview, isFalse);
 
-        expect(() => snapshot.topics.clear(), throwsUnsupportedError);
+        expect(snapshot.topics.clear, throwsUnsupportedError);
       },
     );
 
@@ -277,10 +269,9 @@ void main() {
       final fixture = _createFixture(
         response: _response(
           needsReviewCount: 2,
-          masteredCount: 0,
           topics: [
-            _topic(topicId: 'topic-1', needsReviewCount: 1),
-            _topic(topicId: 'topic-2', topicCode: 'S1-02', needsReviewCount: 1),
+            _topic(),
+            _topic(topicId: 'topic-2', topicCode: 'S1-02'),
           ],
         ),
       );
@@ -300,7 +291,6 @@ void main() {
       final fixture = _createFixture(
         response: _response(
           needsReviewCount: 0,
-          masteredCount: 0,
           includeReviewableCount: true,
           reviewableCount: 0,
           topics: const [],
@@ -348,7 +338,7 @@ void main() {
         response: _response(
           needsReviewCount: 2,
           topics: [
-            _topic(topicCode: 'S1-01'),
+            _topic(),
             _topic(topicCode: 'S1-02'),
           ],
         ),
@@ -364,10 +354,7 @@ void main() {
       'menolak jumlah keseluruhan yang tidak sepadan dengan topik',
       () async {
         final fixture = _createFixture(
-          response: _response(
-            needsReviewCount: 5,
-            topics: [_topic(needsReviewCount: 1)],
-          ),
+          response: _response(needsReviewCount: 5, topics: [_topic()]),
         );
 
         await expectLater(
@@ -383,20 +370,13 @@ void main() {
       final fixture = _createFixture(
         response: _response(
           needsReviewCount: 2,
-          masteredCount: 0,
           includeReviewableCount: true,
           reviewableCount: 2,
           topics: [
-            _topic(
-              topicId: 'topic-1',
-              needsReviewCount: 1,
-              includeReviewableCount: true,
-              reviewableCount: 1,
-            ),
+            _topic(includeReviewableCount: true, reviewableCount: 1),
             _topic(
               topicId: 'topic-2',
               topicCode: 'S1-02',
-              needsReviewCount: 1,
               includeReviewableCount: true,
               reviewableCount: 0,
             ),
@@ -417,16 +397,9 @@ void main() {
       () async {
         final fixture = _createFixture(
           response: _response(
-            needsReviewCount: 1,
             includeReviewableCount: true,
             reviewableCount: 1,
-            topics: [
-              _topic(
-                needsReviewCount: 1,
-                includeReviewableCount: true,
-                reviewableCount: 2,
-              ),
-            ],
+            topics: [_topic(includeReviewableCount: true, reviewableCount: 2)],
           ),
         );
 
@@ -441,7 +414,7 @@ void main() {
       final fixture = _createFixture(
         response: _response(
           needsReviewCount: 0,
-          topics: [_topic(needsReviewCount: 0, masteredCount: 0)],
+          topics: [_topic(needsReviewCount: 0)],
         ),
       );
 
@@ -569,14 +542,13 @@ void main() {
 
         expect(masteredItem.isArchived, isFalse);
 
-        expect(() => detail.items.clear(), throwsUnsupportedError);
+        expect(detail.items.clear, throwsUnsupportedError);
       },
     );
 
     test('menyokong response detail lama tanpa isReviewable', () async {
       final fixture = _createFixture(
         response: _detailResponse(
-          needsReviewCount: 1,
           masteredCount: 1,
           items: [
             _detailItem(questionId: 'question-needs-review'),
@@ -618,7 +590,6 @@ void main() {
       final fixture = _createFixture(
         response: _detailResponse(
           needsReviewCount: 2,
-          masteredCount: 0,
           includeReviewableCount: true,
           reviewableCount: 2,
           items: [
@@ -703,9 +674,7 @@ void main() {
             _detailItem(options: const ['Satu']),
           ],
         ),
-        _detailResponse(
-          items: [_detailItem(selectedOptionIndex: 1, correctOptionIndex: 1)],
-        ),
+        _detailResponse(items: [_detailItem(selectedOptionIndex: 1)]),
         _detailResponse(items: [_detailItem(status: 'status-tidak-sah')]),
         _detailResponse(
           items: [_detailItem(lastIncorrectAt: '2026-07-25T07:00:00Z')],

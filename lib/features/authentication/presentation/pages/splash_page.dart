@@ -7,6 +7,8 @@ import '../../../../app/session/app_authenticated_session_controller.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../core/errors/error_reporter.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../controllers/auth_session_controller.dart';
 
 class SplashPage extends ConsumerStatefulWidget {
@@ -47,6 +49,22 @@ class _SplashPageState extends ConsumerState<SplashPage> {
     final sessionState = ref.read(authSessionControllerProvider);
 
     if (!sessionState.isAuthenticated) {
+      try {
+        if (await ref.read(guestModeProvider.notifier).restore()) {
+          ref
+              .read(appAuthenticatedSessionControllerProvider.notifier)
+              .prepareGuestSession();
+          if (mounted && !_hasNavigated) {
+            _hasNavigated = true;
+            context.goNamed(RouteNames.home);
+          }
+          return;
+        }
+      } catch (error, stackTrace) {
+        reportError(error, stackTrace);
+        // Keep a damaged journal intact; the user can retry from login.
+      }
+      if (!mounted) return;
       _hasNavigated = true;
 
       context.goNamed(RouteNames.login);

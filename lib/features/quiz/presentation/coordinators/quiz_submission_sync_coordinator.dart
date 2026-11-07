@@ -1,3 +1,4 @@
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/entities/quiz_session_source.dart';
 import '../../domain/entities/quiz_submission.dart';
 
@@ -43,7 +44,8 @@ abstract final class QuizSubmissionSyncCoordinator {
 
     try {
       await syncProgress(submission);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       /*
        * Progress sebenar sudah disimpan oleh
        * transaction server.
@@ -55,7 +57,8 @@ abstract final class QuizSubmissionSyncCoordinator {
 
     try {
       await syncHistory(submission);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       /*
        * Attempt sebenar sudah disimpan pada
        * server.

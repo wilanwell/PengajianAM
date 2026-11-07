@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pengajian_am_stpm_objektif/features/mistake_book/presentation/controllers/mistake_book_controller.dart';
 import 'package:pengajian_am_stpm_objektif/features/mistake_book/presentation/controllers/mistake_book_state.dart';
+import 'package:pengajian_am_stpm_objektif/features/progress/domain/entities/user_profile_details.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/domain/entities/user_progress.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/domain/repositories/user_progress_repository.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/presentation/controllers/user_progress_controller.dart';
@@ -235,6 +236,14 @@ class _FakeUserProgressRepository implements UserProgressRepository {
   @override
   Future<void> saveProgress(UserProgress progress) async {
     storedProgress = progress;
+  }
+
+  @override
+  Future<void> updateProfile({
+    required String userId,
+    required UserProfileDetails details,
+  }) async {
+    storedProgress = storedProgress?.withProfileDetails(details);
   }
 
   @override

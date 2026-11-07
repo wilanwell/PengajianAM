@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/exceptions/mistake_book_failure.dart';
 import 'mistake_book_controller.dart';
 import 'mistake_book_topic_state.dart';
@@ -105,7 +106,8 @@ class MistakeBookTopicController extends Notifier<MistakeBookTopicState> {
         detail: existingDetail,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       resultState = MistakeBookTopicState(
         status: MistakeBookTopicStatus.failure,
         topicId: topicId,

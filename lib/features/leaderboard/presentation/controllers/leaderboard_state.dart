@@ -68,7 +68,9 @@ class LeaderboardState {
         return first.rank.compareTo(second.rank);
       });
 
-    return List<LeaderboardEntry>.unmodifiable(sortedEntries.take(3));
+    return List<LeaderboardEntry>.unmodifiable(
+      sortedEntries.where((e) => e.rank <= 3),
+    );
   }
 
   List<LeaderboardEntry> get remainingEntries {
@@ -77,7 +79,9 @@ class LeaderboardState {
         return first.rank.compareTo(second.rank);
       });
 
-    return List<LeaderboardEntry>.unmodifiable(sortedEntries.skip(3));
+    return List<LeaderboardEntry>.unmodifiable(
+      sortedEntries.where((e) => e.rank > 3),
+    );
   }
 
   LeaderboardState copyWith({

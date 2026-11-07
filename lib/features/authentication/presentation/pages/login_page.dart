@@ -4,18 +4,23 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../../../app/session/app_authenticated_session_controller.dart';
 import '../../../../app/router/route_names.dart';
+import '../../../../app/session/app_authenticated_session_controller.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/widgets/app_text_field.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../domain/validators/auth_validators.dart';
+import '../controllers/auth_session_controller.dart';
 import '../controllers/login_controller.dart';
 import '../controllers/login_state.dart';
 
 class LoginPage extends ConsumerStatefulWidget {
-  const LoginPage({super.key});
+  const LoginPage({this.notice, super.key});
+
+  final String? notice;
 
   @override
   ConsumerState<LoginPage> createState() {
@@ -50,6 +55,12 @@ class _LoginPageState extends ConsumerState<LoginPage> {
     });
 
     try {
+      if (ref.read(guestModeProvider)) {
+        final id = ref.read(authSessionControllerProvider).session.userId;
+        if (id != null) {
+          await ref.read(guestLearningStoreProvider).bindToAccount(id);
+        }
+      }
       final errorMessage = await ref
           .read(appAuthenticatedSessionControllerProvider.notifier)
           .prepareAuthenticatedSession();
@@ -150,6 +161,23 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                         ),
                       ),
                       const SizedBox(height: AppSpacing.xl),
+                      if (widget.notice != null) ...[
+                        Semantics(
+                          liveRegion: true,
+                          child: Container(
+                            padding: AppSpacing.cardPadding,
+                            decoration: const BoxDecoration(
+                              color: AppColors.softBlue,
+                              borderRadius: AppRadius.medium,
+                            ),
+                            child: Text(
+                              widget.notice!,
+                              style: textTheme.bodyMedium,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: AppSpacing.md),
+                      ],
                       Container(
                         padding: AppSpacing.largeCardPadding,
                         decoration: BoxDecoration(
@@ -303,6 +331,55 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                                     },
                               icon: const Icon(Icons.person_add_alt_1_outlined),
                               label: const Text('Daftar Akaun'),
+                            ),
+                            const SizedBox(height: AppSpacing.sm),
+                            TextButton.icon(
+                              onPressed:
+                                  loginState.isLoading || _isCompletingLogin
+                                  ? null
+                                  : () async {
+                                      setState(() => _isCompletingLogin = true);
+                                      try {
+                                        await ref
+                                            .read(guestModeProvider.notifier)
+                                            .enter();
+                                        ref
+                                            .read(
+                                              appAuthenticatedSessionControllerProvider
+                                                  .notifier,
+                                            )
+                                            .prepareGuestSession();
+                                        if (context.mounted) {
+                                          context.goNamed(RouteNames.home);
+                                        }
+                                      } catch (error, stackTrace) {
+                                        reportError(error, stackTrace);
+                                        if (context.mounted) {
+                                          ScaffoldMessenger.of(
+                                            context,
+                                          ).showSnackBar(
+                                            const SnackBar(
+                                              content: Text(
+                                                'Mod tetamu tidak dapat dibuka. Sila cuba semula.',
+                                              ),
+                                            ),
+                                          );
+                                        }
+                                      } finally {
+                                        if (mounted) {
+                                          setState(
+                                            () => _isCompletingLogin = false,
+                                          );
+                                        }
+                                      }
+                                    },
+                              icon: const Icon(Icons.explore_outlined),
+                              label: const Text('Cuba tanpa akaun'),
+                            ),
+                            Text(
+                              'Kemajuan tetamu disimpan pada telefon ini. Daftar kemudian untuk memindahkannya ke akaun.',
+                              textAlign: TextAlign.center,
+                              style: textTheme.bodySmall,
                             ),
                           ],
                         ),

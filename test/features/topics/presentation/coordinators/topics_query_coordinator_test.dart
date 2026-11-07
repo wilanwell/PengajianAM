@@ -12,6 +12,7 @@ void main() {
           receivedValue = value;
         },
         clearSearchAction: () {},
+        semesterChangedAction: (_) {},
         filterChangedAction: (_) {},
       );
 
@@ -20,7 +21,8 @@ void main() {
       expect(receivedValue, 'perlembagaan');
     });
 
-    test('clearSearch menjalankan tindakan kosongkan carian', () {
+    test('clearSearch menjalankan tindakan '
+        'kosongkan carian', () {
       var clearCount = 0;
 
       final coordinator = TopicsQueryCoordinator(
@@ -28,6 +30,7 @@ void main() {
         clearSearchAction: () {
           clearCount++;
         },
+        semesterChangedAction: (_) {},
         filterChangedAction: (_) {},
       );
 
@@ -36,12 +39,32 @@ void main() {
       expect(clearCount, 1);
     });
 
-    test('selectFilter menghantar filter yang dipilih', () {
+    test('selectSemester menghantar semester '
+        'yang dipilih', () {
+      int? receivedSemester;
+
+      final coordinator = TopicsQueryCoordinator(
+        searchChangedAction: (_) {},
+        clearSearchAction: () {},
+        semesterChangedAction: (semester) {
+          receivedSemester = semester;
+        },
+        filterChangedAction: (_) {},
+      );
+
+      coordinator.selectSemester(3);
+
+      expect(receivedSemester, 3);
+    });
+
+    test('selectFilter menghantar filter '
+        'yang dipilih', () {
       TopicProgressFilter? receivedFilter;
 
       final coordinator = TopicsQueryCoordinator(
         searchChangedAction: (_) {},
         clearSearchAction: () {},
+        semesterChangedAction: (_) {},
         filterChangedAction: (filter) {
           receivedFilter = filter;
         },

@@ -1,14 +1,17 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/errors/error_reporter.dart';
 import '../../features/analytics/presentation/controllers/topic_analytics_controller.dart';
 import '../../features/authentication/presentation/controllers/account_deletion_controller.dart';
 import '../../features/authentication/presentation/controllers/auth_session_controller.dart';
 import '../../features/authentication/presentation/controllers/auth_session_state.dart';
+import '../../features/guest/presentation/guest_providers.dart';
 import '../../features/home/presentation/controllers/home_controller.dart';
 import '../../features/leaderboard/presentation/controllers/leaderboard_controller.dart';
 import '../../features/leaderboard/presentation/controllers/leaderboard_preference_controller.dart';
 import '../../features/mistake_book/presentation/controllers/mistake_book_controller.dart';
 import '../../features/mistake_book/presentation/controllers/mistake_book_topic_controller.dart';
+import '../../features/personal_practice/presentation/personal_practice_providers.dart';
 import '../../features/profile/presentation/controllers/profile_controller.dart';
 import '../../features/progress/presentation/controllers/user_progress_controller.dart';
 import '../../features/quiz/presentation/controllers/quiz_history_controller.dart';
@@ -22,6 +25,7 @@ final appAuthenticatedSessionControllerProvider =
     );
 
 class AppAuthenticatedSessionController extends Notifier<bool> {
+  void prepareGuestSession() => _invalidateUserScopedState();
   Future<String?>? _inFlightPreparation;
 
   @override
@@ -93,9 +97,14 @@ class AppAuthenticatedSessionController extends Notifier<bool> {
        * menggunakan forceRefresh.
        */
       _invalidateUserScopedState();
+      await ref
+          .read(guestTransferProvider.notifier)
+          .transfer(authenticatedUserId);
+      _invalidateUserScopedState();
 
       return null;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       return 'Sesi log masuk tidak dapat '
           'disediakan. Sila cuba semula.';
     } finally {
@@ -104,6 +113,9 @@ class AppAuthenticatedSessionController extends Notifier<bool> {
   }
 
   void _invalidateUserScopedState() {
+    ref.invalidate(personalPracticeOwnerProvider);
+    ref.invalidate(personalPracticeRepositoryProvider);
+    ref.invalidate(personalPracticeDashboardProvider);
     ref.invalidate(accountDeletionControllerProvider);
 
     ref.invalidate(homeControllerProvider);

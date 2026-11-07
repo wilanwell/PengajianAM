@@ -14,7 +14,6 @@ void main() {
         sessionId: '00000000-0000-0000-0000-000000002001',
         topicId: 'topic-empty',
         mode: QuizMode.practice,
-        source: QuizSessionSource.standard,
         questionCount: 10,
         expiresAt: localNow.add(const Duration(hours: 2)),
         questions: const [],
@@ -84,7 +83,7 @@ void main() {
         session: session,
         requestedMode: QuizMode.practice,
         expectedSource: QuizSessionSource.standard,
-        localNow: DateTime.utc(2030, 1, 1),
+        localNow: DateTime.utc(2030),
       );
 
       expect(resolution.isAccepted, isTrue);
@@ -124,7 +123,7 @@ void main() {
         session: session,
         requestedMode: QuizMode.exam,
         expectedSource: QuizSessionSource.standard,
-        localNow: DateTime.utc(2030, 1, 1),
+        localNow: DateTime.utc(2030),
       );
 
       expect(resolution.isAccepted, isTrue);

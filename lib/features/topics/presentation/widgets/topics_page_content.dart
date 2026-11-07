@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
+import '../../../../app/router/route_names.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
 import '../../domain/entities/study_topic.dart';
 import '../controllers/topics_state.dart';
+import 'semester_selector.dart';
 import 'topic_card.dart';
 import 'topic_filter_bar.dart';
 
@@ -14,6 +17,7 @@ class TopicsPageContent extends StatelessWidget {
     required this.searchController,
     required this.onSearchChanged,
     required this.onClearSearch,
+    required this.onSemesterSelected,
     required this.onFilterSelected,
     required this.onRefresh,
     required this.onTopicSelected,
@@ -28,6 +32,8 @@ class TopicsPageContent extends StatelessWidget {
 
   final VoidCallback onClearSearch;
 
+  final ValueChanged<int> onSemesterSelected;
+
   final ValueChanged<TopicProgressFilter> onFilterSelected;
 
   final Future<void> Function() onRefresh;
@@ -37,6 +43,7 @@ class TopicsPageContent extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final visibleTopics = state.visibleTopics;
+    final semesterTopics = state.semesterTopics;
     final textTheme = Theme.of(context).textTheme;
 
     return RefreshIndicator(
@@ -46,10 +53,47 @@ class TopicsPageContent extends StatelessWidget {
         physics: const AlwaysScrollableScrollPhysics(),
         padding: AppSpacing.screenPadding,
         children: [
+          Text('Semester', style: textTheme.titleMedium),
+          const SizedBox(height: AppSpacing.xs),
+          SemesterSelector(
+            selectedSemester: state.selectedSemester,
+            onSemesterSelected: onSemesterSelected,
+          ),
+          const SizedBox(height: AppSpacing.lg),
           _TopicSummaryCard(
-            topicCount: state.topics.length,
+            semesterLabel: state.semesterLabel,
+            topicCount: semesterTopics.length,
             completedTopics: state.completedTopics,
             totalQuestions: state.totalQuestions,
+          ),
+          const SizedBox(height: AppSpacing.md),
+          Card(
+            child: ListTile(
+              key: Key('semester-${state.selectedSemester}-bahagian-c'),
+              contentPadding: AppSpacing.cardPadding,
+              leading: Container(
+                padding: const EdgeInsets.all(AppSpacing.xs),
+                decoration: const BoxDecoration(
+                  color: AppColors.softBlue,
+                  borderRadius: AppRadius.medium,
+                ),
+                child: const Icon(
+                  Icons.edit_note_rounded,
+                  color: AppColors.primary,
+                ),
+              ),
+              title: Text(
+                'Bahagian C · Latihan merangka esei',
+                style: textTheme.titleMedium,
+              ),
+              subtitle: Text(
+                'Kenal pasti kehendak soalan dan bina rangka ${state.selectedSemester == 3 ? 'empat' : 'lima'} isi.',
+              ),
+              trailing: const Icon(Icons.chevron_right_rounded),
+              onTap: () => context.pushNamed(
+                RouteNames.essayPractice(state.selectedSemester),
+              ),
+            ),
           ),
           const SizedBox(height: AppSpacing.lg),
           Text('Cari Topik', style: textTheme.titleMedium),
@@ -94,7 +138,7 @@ class TopicsPageContent extends StatelessWidget {
           ),
           const SizedBox(height: AppSpacing.sm),
           if (visibleTopics.isEmpty)
-            const _TopicsEmptyView()
+            _TopicsEmptyView(semesterLabel: state.semesterLabel)
           else
             for (final topic in visibleTopics) ...[
               TopicCard(
@@ -114,15 +158,15 @@ class TopicsPageContent extends StatelessWidget {
 
 class _TopicSummaryCard extends StatelessWidget {
   const _TopicSummaryCard({
+    required this.semesterLabel,
     required this.topicCount,
     required this.completedTopics,
     required this.totalQuestions,
   });
 
+  final String semesterLabel;
   final int topicCount;
-
   final int completedTopics;
-
   final int totalQuestions;
 
   @override
@@ -140,7 +184,8 @@ class _TopicSummaryCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'Semester 1',
+            semesterLabel,
+            key: const Key('topics-summary-semester'),
             style: textTheme.headlineSmall?.copyWith(color: AppColors.primary),
           ),
           const SizedBox(height: AppSpacing.xs),
@@ -195,9 +240,7 @@ class _SummaryItem extends StatelessWidget {
   });
 
   final IconData icon;
-
   final String value;
-
   final String label;
 
   @override
@@ -223,7 +266,9 @@ class _SummaryItem extends StatelessWidget {
 }
 
 class _TopicsEmptyView extends StatelessWidget {
-  const _TopicsEmptyView();
+  const _TopicsEmptyView({required this.semesterLabel});
+
+  final String semesterLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -248,8 +293,10 @@ class _TopicsEmptyView extends StatelessWidget {
           Text('Tiada topik ditemui', style: textTheme.titleMedium),
           const SizedBox(height: AppSpacing.xs),
           Text(
-            'Cuba gunakan kata carian atau '
-            'penapis yang lain.',
+            'Tiada topik yang sepadan '
+            'dalam $semesterLabel. '
+            'Cuba gunakan kata carian '
+            'atau penapis yang lain.',
             textAlign: TextAlign.center,
             style: textTheme.bodyMedium?.copyWith(
               color: AppColors.secondaryText,

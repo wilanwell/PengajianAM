@@ -7,22 +7,25 @@ class ProfileErrorView extends StatelessWidget {
   const ProfileErrorView({
     required this.message,
     required this.onRetry,
+    this.notice,
     super.key,
   });
 
   final String message;
 
   final VoidCallback onRetry;
+  final Widget? notice;
 
   @override
   Widget build(BuildContext context) {
     return Center(
       key: const Key('profile-error-view'),
-      child: Padding(
+      child: SingleChildScrollView(
         padding: AppSpacing.screenPadding,
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
+            ?notice,
             const Icon(
               Icons.error_outline_rounded,
               size: 64,

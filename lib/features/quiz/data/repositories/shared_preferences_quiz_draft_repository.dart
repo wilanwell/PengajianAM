@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/entities/quiz_draft.dart';
 import '../../domain/exceptions/quiz_draft_failure.dart';
 import '../../domain/repositories/quiz_draft_repository.dart';
@@ -41,7 +42,8 @@ class SharedPreferencesQuizDraftRepository implements QuizDraftRepository {
       }
     } on QuizDraftFailure {
       rethrow;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizDraftFailure('Draft kuiz tidak dapat dimuatkan.');
     }
   }
@@ -68,7 +70,8 @@ class SharedPreferencesQuizDraftRepository implements QuizDraftRepository {
       }
     } on QuizDraftFailure {
       rethrow;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizDraftFailure('Draft kuiz tidak dapat disimpan.');
     }
   }
@@ -81,7 +84,8 @@ class SharedPreferencesQuizDraftRepository implements QuizDraftRepository {
       final preferences = await SharedPreferences.getInstance();
 
       await preferences.remove(_buildKey(normalizedUserId));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizDraftFailure('Draft kuiz tidak dapat dipadamkan.');
     }
   }

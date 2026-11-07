@@ -63,7 +63,7 @@ class QuizQuestion {
 
     final shuffleOptions = switch (rawShuffleOptions) {
       null => true,
-      bool value => value,
+      final bool value => value,
       _ => throw const FormatException('Invalid shuffleOptions value.'),
     };
 

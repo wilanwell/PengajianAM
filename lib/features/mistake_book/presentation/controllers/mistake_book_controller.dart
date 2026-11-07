@@ -1,13 +1,18 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
 import '../../../../core/services/supabase_client_provider.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../data/repositories/supabase_mistake_book_repository.dart';
 import '../../domain/exceptions/mistake_book_failure.dart';
 import '../../domain/repositories/mistake_book_repository.dart';
 import 'mistake_book_state.dart';
 
 final mistakeBookRepositoryProvider = Provider<MistakeBookRepository>((ref) {
+  if (ref.watch(guestModeProvider)) {
+    return ref.read(guestLearningRepositoryProvider);
+  }
   return SupabaseMistakeBookRepository(
     ref.read(supabaseClientProvider),
     ref.read(networkRequestExecutorProvider),
@@ -87,7 +92,8 @@ class MistakeBookController extends Notifier<MistakeBookState> {
         snapshot: existingSnapshot,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       resultState = MistakeBookState(
         status: MistakeBookStatus.failure,
         snapshot: existingSnapshot,

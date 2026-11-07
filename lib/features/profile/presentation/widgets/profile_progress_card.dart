@@ -56,7 +56,7 @@ class ProfileProgressCard extends StatelessWidget {
           const SizedBox(height: AppSpacing.xs),
           Text(
             '${profile.topicProgressPercentage}% daripada '
-            'silibus Semester 1 telah diselesaikan.',
+            'topik pembelajaran yang tersedia telah diselesaikan.',
             style: textTheme.bodySmall?.copyWith(
               color: AppColors.secondaryText,
             ),
@@ -147,7 +147,7 @@ class _ProgressMetric extends StatelessWidget {
 
     return Container(
       padding: AppSpacing.cardPadding,
-      decoration: BoxDecoration(
+      decoration: const BoxDecoration(
         color: AppColors.surfaceMuted,
         borderRadius: AppRadius.large,
       ),

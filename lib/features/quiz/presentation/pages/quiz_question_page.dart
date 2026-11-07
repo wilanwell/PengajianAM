@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../app/router/route_names.dart';
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/entities/quiz_draft.dart';
 import '../../domain/entities/quiz_mode.dart';
 import '../../domain/entities/quiz_session_source.dart';
@@ -69,7 +70,8 @@ class _QuizQuestionPageState extends ConsumerState<QuizQuestionPage> {
       _leaveAfterRestoreFailure(error.message);
 
       return;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       if (!mounted) {
         return;
       }
@@ -104,7 +106,8 @@ class _QuizQuestionPageState extends ConsumerState<QuizQuestionPage> {
       _leaveAfterRestoreFailure(error.message);
 
       return;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       if (!mounted) {
         return;
       }
@@ -367,9 +370,7 @@ class _QuizQuestionPageState extends ConsumerState<QuizQuestionPage> {
               message:
                   state.errorMessage ??
                   '${pageSource.label} tidak dapat dimulakan.',
-              onRetry: () {
-                _startRequestedSession();
-              },
+              onRetry: _startRequestedSession,
             ),
 
             QuizSessionStatus.ready => QuizQuestionContent(

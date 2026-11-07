@@ -1,0 +1,95 @@
+import 'package:supabase_flutter/supabase_flutter.dart';
+
+import '../../../../core/config/auth_callback_links.dart';
+import '../../../../core/errors/error_reporter.dart';
+
+enum AuthCallbackDestination { home, login, resetPassword }
+
+class AuthCallbackResult {
+  const AuthCallbackResult(this.destination, {this.message});
+  final AuthCallbackDestination destination;
+  final String? message;
+}
+
+abstract interface class AuthCallbackService {
+  Future<AuthCallbackResult> resolve(Uri uri);
+}
+
+class SupabaseAuthCallbackService implements AuthCallbackService {
+  const SupabaseAuthCallbackService(this.client);
+  final SupabaseClient client;
+
+  static const loginResult = AuthCallbackResult(
+    AuthCallbackDestination.login,
+    message: 'Jika e-mel sudah disahkan, sila log masuk untuk meneruskan.',
+  );
+
+  @override
+  Future<AuthCallbackResult> resolve(Uri uri) async {
+    if (!AuthCallbackLinks.accepts(uri)) return loginResult;
+    try {
+      final parameters = {
+        ...uri.queryParameters,
+        ...Uri.splitQueryString(uri.fragment),
+      };
+      if ([
+        'error',
+        'error_code',
+        'error_description',
+      ].any(parameters.containsKey)) {
+        return const AuthCallbackResult(
+          AuthCallbackDestination.login,
+          message:
+              'Pautan tamat tempoh atau tidak sah. '
+              'Jika e-mel sudah disahkan, cuba log masuk.',
+        );
+      }
+
+      final hasCredentials =
+          parameters.containsKey('code') ||
+          parameters.containsKey('access_token');
+      if (hasCredentials) {
+        // This is the only owner of callback exchange. Automatic SDK URI
+        // detection is disabled in main.dart to avoid consuming a code twice.
+        final response = await client.auth
+            .getSessionFromUrl(uri)
+            .timeout(const Duration(seconds: 15));
+        final recovery =
+            response.redirectType == 'recovery' ||
+            response.redirectType == 'passwordRecovery';
+        if (recovery) {
+          return const AuthCallbackResult(
+            AuthCallbackDestination.resetPassword,
+          );
+        }
+        if (AuthCallbackLinks.isRecovery(uri)) return loginResult;
+        if (!response.session.isExpired &&
+            response.session.user.emailConfirmedAt != null) {
+          return const AuthCallbackResult(AuthCallbackDestination.home);
+        }
+        return loginResult;
+      }
+
+      // A plain "Open app" link must not create a session or permit password
+      // recovery. Validate an existing session before opening the dashboard.
+      if (AuthCallbackLinks.isRecovery(uri)) return loginResult;
+      final session = client.auth.currentSession;
+      if (session == null) return loginResult;
+      if (session.isExpired) {
+        await client.auth.refreshSession().timeout(const Duration(seconds: 10));
+      }
+      final user = await client.auth.getUser().timeout(
+        const Duration(seconds: 10),
+      );
+      if (user.user?.id == client.auth.currentSession?.user.id &&
+          user.user?.emailConfirmedAt != null) {
+        return const AuthCallbackResult(AuthCallbackDestination.home);
+      }
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
+      // Includes a missing PKCE verifier when the link opens on another device,
+      // expired codes and offline requests. Never log callback credentials.
+    }
+    return loginResult;
+  }
+}

@@ -35,6 +35,7 @@ void main() {
               searchValue = value;
             },
             onClearSearch: () {},
+            onSemesterSelected: (_) {},
             onFilterSelected: (filter) {
               selectedFilter = filter;
             },
@@ -129,6 +130,7 @@ void main() {
             onClearSearch: () {
               clearCount++;
             },
+            onSemesterSelected: (_) {},
             onFilterSelected: (_) {},
             onRefresh: () async {},
             onTopicSelected: (_) {},
@@ -175,6 +177,7 @@ void main() {
             searchController: searchController,
             onSearchChanged: (_) {},
             onClearSearch: () {},
+            onSemesterSelected: (_) {},
             onFilterSelected: (_) {},
             onRefresh: () async {
               refreshCount++;

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../app/theme/app_colors.dart';
+import '../../../../core/presentation/widgets/current_user_avatar.dart';
 
 /// Main application shell containing the persistent bottom navigation.
 ///
@@ -56,8 +57,7 @@ class MainNavigationPage extends StatelessWidget {
                 label: 'Ranking',
               ),
               NavigationDestination(
-                icon: Icon(Icons.person_outline_rounded),
-                selectedIcon: Icon(Icons.person_rounded),
+                icon: CurrentUserAvatar(radius: 13),
                 label: 'Profil',
               ),
             ],

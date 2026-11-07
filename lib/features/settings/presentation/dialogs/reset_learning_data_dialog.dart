@@ -15,22 +15,25 @@ Future<bool> showResetLearningDataDialog(BuildContext context) async {
           color: AppColors.error,
         ),
         title: const Text('Reset Semua Data?'),
-        content: const Text(
-          'Tindakan ini akan memadam dan '
-          'mengembalikan data berikut kepada '
-          'nilai asal:\n\n'
-          '\u2022 Nama paparan\n'
-          '\u2022 XP dan statistik kuiz\n'
-          '\u2022 Aktiviti mingguan\n'
-          '\u2022 Sejarah kuiz\n'
-          '\u2022 Analitik prestasi\n'
-          '\u2022 Sesi kuiz belum selesai\n'
-          '\u2022 Jawapan draft pada peranti\n'
-          '\u2022 Tetapan kuiz lalai\n\n'
-          'Akaun log masuk anda tidak akan '
-          'dipadamkan.\n\n'
-          'Tindakan ini tidak boleh '
-          'dibatalkan.',
+        content: const SingleChildScrollView(
+          child: Text(
+            'Tindakan ini akan memadam dan '
+            'mengembalikan data berikut kepada '
+            'nilai asal:\n\n'
+            '\u2022 Nama paparan\n'
+            '\u2022 XP dan statistik kuiz\n'
+            '\u2022 Aktiviti mingguan\n'
+            '\u2022 Sejarah kuiz\n'
+            '\u2022 Buku Kesilapan dan rekod ulang kaji\n'
+            '\u2022 Analitik prestasi\n'
+            '\u2022 Sesi kuiz belum selesai\n'
+            '\u2022 Jawapan draft pada peranti\n'
+            '\u2022 Tetapan kuiz lalai\n\n'
+            'Akaun log masuk anda tidak akan '
+            'dipadamkan.\n\n'
+            'Tindakan ini tidak boleh '
+            'dibatalkan.',
+          ),
         ),
         actions: [
           TextButton(

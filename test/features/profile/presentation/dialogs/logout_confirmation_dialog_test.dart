@@ -36,10 +36,7 @@ void main() {
     expect(find.text('Log Keluar?'), findsOneWidget);
 
     expect(
-      find.text(
-        'Anda perlu log masuk semula '
-        'untuk menggunakan aplikasi.',
-      ),
+      find.text('Anda boleh log masuk semula atau terus mencuba tanpa akaun.'),
       findsOneWidget,
     );
 

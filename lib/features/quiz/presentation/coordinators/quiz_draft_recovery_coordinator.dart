@@ -1,3 +1,4 @@
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/entities/quiz_draft.dart';
 import '../../domain/entities/quiz_session_validation.dart';
 import '../../domain/exceptions/quiz_draft_failure.dart';
@@ -19,7 +20,8 @@ class QuizDraftRecoveryCoordinator {
       draft = await _draftRepository.loadDraft(ownerUserId: ownerUserId);
     } on QuizDraftFailure {
       rethrow;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizDraftFailure(
         'Draft kuiz tidak dapat dibaca '
         'daripada peranti.',
@@ -84,7 +86,8 @@ class QuizDraftRecoveryCoordinator {
       );
     } on QuizDraftFailure {
       rethrow;
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const QuizDraftFailure(
         'Sesi kuiz tersimpan tidak dapat '
         'disahkan sekarang. Draft anda masih '

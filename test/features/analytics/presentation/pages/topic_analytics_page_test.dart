@@ -83,6 +83,7 @@ void main() {
 
     expect(find.text('Perlu Diberi Perhatian'), findsWidgets);
 
+    await _showPerformance(tester);
     expect(
       find.byKey(const Key('topic-analytics-performance-topic-1')),
       findsOneWidget,
@@ -115,6 +116,7 @@ void main() {
 
     expect(find.text('Ringkasan Prestasi'), findsOneWidget);
 
+    await _showPerformance(tester);
     expect(find.text('S1-01 · Topik Pertama'), findsOneWidget);
 
     expect(repository.fetchCallCount, 2);
@@ -130,12 +132,18 @@ void main() {
 
     await _pumpPage(tester, repository: repository);
 
+    await _showPerformance(tester);
     expect(find.text('S1-01 · Topik Pertama'), findsOneWidget);
 
     final listView = find.byKey(
       const PageStorageKey<String>('topic-analytics-main-list'),
     );
 
+    tester
+        .state<ScrollableState>(find.byType(Scrollable).first)
+        .position
+        .jumpTo(0);
+    await tester.pumpAndSettle();
     await tester.drag(listView, const Offset(0, 450));
 
     await tester.pump();
@@ -150,10 +158,10 @@ void main() {
 
     expect(find.text('Sambungan Internet terputus.'), findsOneWidget);
 
-    expect(find.text('S1-01 · Topik Pertama'), findsOneWidget);
-
     expect(find.byKey(const Key('topic-analytics-summary')), findsOneWidget);
 
+    await _showPerformance(tester);
+    expect(find.text('S1-01 · Topik Pertama'), findsOneWidget);
     expect(repository.fetchCallCount, 2);
   });
 
@@ -186,6 +194,15 @@ void main() {
   });
 }
 
+Future<void> _showPerformance(WidgetTester tester) async {
+  await tester.scrollUntilVisible(
+    find.byKey(const Key('topic-analytics-performance-topic-1')),
+    200,
+    scrollable: find.byType(Scrollable).first,
+  );
+  await tester.pumpAndSettle();
+}
+
 Future<void> _pumpPage(
   WidgetTester tester, {
   required TopicAnalyticsRepository repository,
@@ -210,6 +227,7 @@ TopicAnalyticsSnapshot _sampleSnapshot() {
         topicId: 'topic-1',
         topicCode: 'S1-01',
         topicTitle: 'Topik Pertama',
+        semester: 1,
         attemptCount: 2,
         totalQuestions: 10,
         totalCorrectAnswers: 9,
@@ -220,6 +238,7 @@ TopicAnalyticsSnapshot _sampleSnapshot() {
         topicId: 'topic-2',
         topicCode: 'S1-02',
         topicTitle: 'Topik Kedua',
+        semester: 1,
         attemptCount: 3,
         totalQuestions: 20,
         totalCorrectAnswers: 11,

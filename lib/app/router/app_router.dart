@@ -3,13 +3,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/errors/error_reporter.dart';
 import '../../features/analytics/presentation/pages/topic_analytics_page.dart';
+import '../../features/authentication/presentation/controllers/auth_session_controller.dart';
+import '../../features/authentication/presentation/pages/auth_callback_page.dart';
 import '../../features/authentication/presentation/pages/delete_account_page.dart';
 import '../../features/authentication/presentation/pages/forgot_password_page.dart';
 import '../../features/authentication/presentation/pages/login_page.dart';
 import '../../features/authentication/presentation/pages/register_page.dart';
 import '../../features/authentication/presentation/pages/reset_password_page.dart';
 import '../../features/authentication/presentation/pages/splash_page.dart';
+import '../../features/essay_preview/essay_preview_page.dart';
+import '../../features/guest/presentation/guest_account_page.dart';
+import '../../features/guest/presentation/guest_providers.dart';
 import '../../features/home/presentation/pages/home_page.dart';
 import '../../features/leaderboard/presentation/pages/leaderboard_page.dart';
 import '../../features/legal/presentation/pages/privacy_policy_page.dart';
@@ -18,6 +24,10 @@ import '../../features/mistake_book/presentation/pages/mistake_book_page.dart';
 import '../../features/mistake_book/presentation/pages/mistake_book_topic_page.dart';
 import '../../features/mistake_book/presentation/pages/mistake_review_launch_page.dart';
 import '../../features/navigation/presentation/pages/main_navigation_page.dart';
+import '../../features/personal_practice/presentation/personal_practice_page.dart';
+import '../../features/personal_practice/presentation/personal_practice_providers.dart';
+import '../../features/personal_practice/presentation/personal_practice_session_page.dart';
+import '../../features/profile/presentation/pages/edit_profile_page.dart';
 import '../../features/profile/presentation/pages/profile_page.dart';
 import '../../features/quiz/domain/entities/quiz_mode.dart';
 import '../../features/quiz/domain/entities/quiz_result.dart';
@@ -32,13 +42,70 @@ import '../../features/settings/presentation/pages/settings_page.dart';
 import '../../features/topics/presentation/pages/topics_page.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_spacing.dart';
+import 'auth_redirect.dart';
 import 'route_names.dart';
 
 final appRouterProvider = Provider<GoRouter>((ref) {
   final router = GoRouter(
     initialLocation: RoutePaths.splash,
     debugLogDiagnostics: kDebugMode,
+    redirect: (context, state) {
+      bool hasSession;
+      try {
+        hasSession =
+            ref
+                .read(authSessionRepositoryProvider)
+                .currentSession
+                ?.hasValidUser ??
+            false;
+      } catch (error, stackTrace) {
+        // Auth not initialised yet: let the splash page resolve the session.
+        reportError(error, stackTrace);
+        hasSession = false;
+      }
+      return authRedirect(
+        location: state.matchedLocation,
+        hasSession: hasSession,
+        isGuest: ref.read(guestModeProvider),
+      );
+    },
     routes: [
+      for (final semester in [1, 2, 3])
+        GoRoute(
+          path: RoutePaths.essayPractice(semester),
+          name: RouteNames.essayPractice(semester),
+          builder: (_, _) => Consumer(
+            builder: (context, ref, _) => ref
+                .watch(personalPracticeOwnerProvider)
+                .when(
+                  data: (owner) => EssayPracticePage(
+                    key: ValueKey((owner, semester)),
+                    owner: owner,
+                    semester: semester,
+                  ),
+                  loading: () => const Scaffold(
+                    body: Center(child: CircularProgressIndicator()),
+                  ),
+                  error: (_, _) => Scaffold(
+                    appBar: AppBar(title: const Text('Bahagian C')),
+                    body: Center(
+                      child: TextButton(
+                        onPressed: () =>
+                            ref.invalidate(personalPracticeOwnerProvider),
+                        child: const Text(
+                          'Sesi latihan gagal dimuatkan. Cuba lagi',
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+          ),
+        ),
+      GoRoute(
+        path: RoutePaths.authCallback,
+        name: RouteNames.authCallback,
+        builder: (context, state) => const AuthCallbackPage(),
+      ),
       GoRoute(
         path: RoutePaths.splash,
         name: RouteNames.splash,
@@ -50,7 +117,9 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: RoutePaths.login,
         name: RouteNames.login,
         builder: (context, state) {
-          return const LoginPage();
+          return LoginPage(
+            notice: state.extra is String ? state.extra as String : null,
+          );
         },
       ),
       GoRoute(
@@ -199,11 +268,32 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         },
       ),
       GoRoute(
+        path: RoutePaths.editProfile,
+        name: RouteNames.editProfile,
+        builder: (context, state) => Consumer(
+          builder: (context, ref, _) => ref.watch(guestModeProvider)
+              ? const GuestAccountPage()
+              : const EditProfilePage(),
+        ),
+      ),
+      GoRoute(
         path: RoutePaths.mistakeBook,
         name: RouteNames.mistakeBook,
         builder: (context, state) {
           return const MistakeBookPage();
         },
+      ),
+      GoRoute(
+        path: RoutePaths.personalPractice,
+        name: RouteNames.personalPractice,
+        builder: (context, state) => const PersonalPracticePage(),
+      ),
+      GoRoute(
+        path: RoutePaths.personalPracticeSession,
+        name: RouteNames.personalPracticeSession,
+        builder: (context, state) => PersonalPracticeSessionPage(
+          sessionId: state.pathParameters['sessionId'] ?? '',
+        ),
       ),
       GoRoute(
         path: RoutePaths.mistakeBookTopic,

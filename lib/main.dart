@@ -4,20 +4,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import 'app/app.dart';
+import 'app/app_startup.dart';
 import 'app/theme/app_colors.dart';
 import 'core/config/supabase_config.dart';
+import 'core/errors/error_reporter.dart';
 
-Future<void> main() async {
+void main() {
   WidgetsFlutterBinding.ensureInitialized();
-
-  const supabaseConfig = SupabaseConfig.fromEnvironment();
-
-  supabaseConfig.validate();
-
-  await Supabase.initialize(
-    url: supabaseConfig.url,
-    publishableKey: supabaseConfig.publishableKey,
-  );
+  AppErrorReporting.install();
 
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
@@ -28,5 +22,19 @@ Future<void> main() async {
     ),
   );
 
-  runApp(const ProviderScope(child: App()));
+  runApp(
+    AppStartup(
+      initialize: () async {
+        final supabaseConfig = await SupabaseConfig.load();
+        await Supabase.initialize(
+          url: supabaseConfig.url,
+          publishableKey: supabaseConfig.publishableKey,
+          authOptions: const FlutterAuthClientOptions(
+            detectSessionInUri: false,
+          ),
+        );
+      },
+      child: const ProviderScope(child: App()),
+    ),
+  );
 }

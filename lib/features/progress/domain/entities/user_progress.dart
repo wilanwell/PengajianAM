@@ -1,3 +1,5 @@
+import 'user_profile_details.dart';
+
 class UserProgress {
   const UserProgress({
     required this.userId,
@@ -17,6 +19,10 @@ class UserProgress {
     required this.currentStreakDays,
     required this.bestStreakDays,
     required this.weeklyAnsweredQuestions,
+    this.avatarId = 'initials',
+    this.photoPath,
+    this.school,
+    this.stpmYear,
   }) : assert(totalXp >= 0),
        assert(weeklyXp >= 0),
        assert(monthlyXp >= 0),
@@ -36,6 +42,31 @@ class UserProgress {
   final String displayName;
   final String email;
   final String semesterLabel;
+  final String avatarId;
+  final String? photoPath;
+  final String? school;
+  final int? stpmYear;
+
+  UserProfileDetails get profileDetails => UserProfileDetails(
+    displayName: displayName,
+    semesterLabel: semesterLabel,
+    avatarId: avatarId,
+    photoPath: photoPath,
+    school: school,
+    stpmYear: stpmYear,
+  );
+
+  UserProgress withProfileDetails(UserProfileDetails details) => copyWith(
+    displayName: details.normalized.displayName,
+    semesterLabel: details.semesterLabel,
+    avatarId: details.avatarId,
+    photoPath: details.photoPath,
+    clearPhotoPath: details.photoPath == null,
+    school: details.normalized.school,
+    clearSchool: details.normalized.school == null,
+    stpmYear: details.stpmYear,
+    clearStpmYear: details.stpmYear == null,
+  );
   final DateTime joinedAt;
 
   final int totalXp;
@@ -81,6 +112,10 @@ class UserProgress {
       'displayName': displayName,
       'email': email,
       'semesterLabel': semesterLabel,
+      'avatarId': avatarId,
+      'photoPath': photoPath,
+      'school': school,
+      'stpmYear': stpmYear,
       'joinedAt': joinedAt.toIso8601String(),
       'totalXp': totalXp,
       'weeklyXp': weeklyXp,
@@ -119,6 +154,10 @@ class UserProgress {
       displayName: _readString(json, 'displayName'),
       email: _readString(json, 'email'),
       semesterLabel: _readString(json, 'semesterLabel'),
+      avatarId: json['avatarId'] as String? ?? 'initials',
+      photoPath: json['photoPath'] as String?,
+      school: json['school'] as String?,
+      stpmYear: json['stpmYear'] as int?,
       joinedAt: joinedAt,
       totalXp: _readInt(json, 'totalXp'),
       weeklyXp: _readInt(json, 'weeklyXp'),
@@ -142,6 +181,13 @@ class UserProgress {
     String? displayName,
     String? email,
     String? semesterLabel,
+    String? avatarId,
+    String? photoPath,
+    bool clearPhotoPath = false,
+    String? school,
+    int? stpmYear,
+    bool clearSchool = false,
+    bool clearStpmYear = false,
     DateTime? joinedAt,
     int? totalXp,
     int? weeklyXp,
@@ -161,6 +207,10 @@ class UserProgress {
       displayName: displayName ?? this.displayName,
       email: email ?? this.email,
       semesterLabel: semesterLabel ?? this.semesterLabel,
+      avatarId: avatarId ?? this.avatarId,
+      photoPath: clearPhotoPath ? null : photoPath ?? this.photoPath,
+      school: clearSchool ? null : school ?? this.school,
+      stpmYear: clearStpmYear ? null : stpmYear ?? this.stpmYear,
       joinedAt: joinedAt ?? this.joinedAt,
       totalXp: totalXp ?? this.totalXp,
       weeklyXp: weeklyXp ?? this.weeklyXp,

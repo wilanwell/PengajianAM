@@ -4,6 +4,7 @@ import 'package:pengajian_am_stpm_objektif/features/mistake_book/presentation/co
 import 'package:pengajian_am_stpm_objektif/features/mistake_book/presentation/controllers/mistake_book_state.dart';
 import 'package:pengajian_am_stpm_objektif/features/mistake_book/presentation/controllers/mistake_book_topic_controller.dart';
 import 'package:pengajian_am_stpm_objektif/features/mistake_book/presentation/controllers/mistake_book_topic_state.dart';
+import 'package:pengajian_am_stpm_objektif/features/progress/domain/entities/user_profile_details.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/domain/entities/user_progress.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/domain/repositories/user_progress_repository.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/presentation/controllers/user_progress_controller.dart';
@@ -142,6 +143,12 @@ class _SubmissionProgressRepository implements UserProgressRepository {
 
   @override
   Future<void> saveProgress(UserProgress progress) async {}
+
+  @override
+  Future<void> updateProfile({
+    required String userId,
+    required UserProfileDetails details,
+  }) async {}
 
   @override
   Future<void> clearProgress() async {}
@@ -594,7 +601,7 @@ UserProgress _createProgress() {
     displayName: 'Pelajar Test',
     email: 'student@example.com',
     semesterLabel: 'Semester 1',
-    joinedAt: DateTime.utc(2026, 1, 1),
+    joinedAt: DateTime.utc(2026),
     totalXp: 100,
     weeklyXp: 100,
     monthlyXp: 100,

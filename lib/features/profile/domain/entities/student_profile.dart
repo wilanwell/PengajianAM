@@ -16,6 +16,10 @@ class StudentProfile {
     required this.bestStreakDays,
     required this.weeklyAnsweredQuestions,
     required this.achievements,
+    this.avatarId = 'initials',
+    this.photoPath,
+    this.school,
+    this.stpmYear,
   }) : assert(totalXp >= 0),
        assert(completedQuizzes >= 0),
        assert(averageScore >= 0 && averageScore <= 100),
@@ -29,6 +33,10 @@ class StudentProfile {
   final String displayName;
   final String email;
   final String semesterLabel;
+  final String avatarId;
+  final String? photoPath;
+  final String? school;
+  final int? stpmYear;
   final DateTime joinedAt;
 
   final int totalXp;
@@ -81,6 +89,13 @@ class StudentProfile {
     String? displayName,
     String? email,
     String? semesterLabel,
+    String? avatarId,
+    String? photoPath,
+    bool clearPhotoPath = false,
+    String? school,
+    int? stpmYear,
+    bool clearSchool = false,
+    bool clearStpmYear = false,
     DateTime? joinedAt,
     int? totalXp,
     int? completedQuizzes,
@@ -97,6 +112,10 @@ class StudentProfile {
       displayName: displayName ?? this.displayName,
       email: email ?? this.email,
       semesterLabel: semesterLabel ?? this.semesterLabel,
+      avatarId: avatarId ?? this.avatarId,
+      photoPath: clearPhotoPath ? null : photoPath ?? this.photoPath,
+      school: clearSchool ? null : school ?? this.school,
+      stpmYear: clearStpmYear ? null : stpmYear ?? this.stpmYear,
       joinedAt: joinedAt ?? this.joinedAt,
       totalXp: totalXp ?? this.totalXp,
       completedQuizzes: completedQuizzes ?? this.completedQuizzes,
