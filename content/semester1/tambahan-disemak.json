@@ -1,0 +1,728 @@
+{
+  "questions": [
+    {
+      "id": "J26-S1-01",
+      "questionText": "Seorang pelajar mengetahui nama komponen tangki air. Apakah maksud kemahiran insaniah dalam konteks menyelesaikan masalah bekalan air di sekolahnya?",
+      "options": [
+        "Pengetahuan tentang nama komponen tangki mengikut urutan.",
+        "Keupayaan mengingat kapasiti tangki yang tertera pada label.",
+        "Keupayaan menggunakan pertimbangan dan bekerjasama untuk memilih tindakan.",
+        "Pengetahuan tentang istilah teknikal dalam manual tangki."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Kemahiran insaniah terserlah apabila pelajar menggunakan pertimbangan dan bekerjasama untuk mencapai keputusan. Tiga pilihan lain menunjukkan pengetahuan tentang tangki.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.1(a)",
+        "focus": "Konsep kemahiran insaniah",
+        "printedPage": "8",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 101
+    },
+    {
+      "id": "J26-S1-02",
+      "questionText": "Seorang calon mahir menilai bukti semasa menyelesaikan masalah di kelas. Bukti manakah menunjukkan bahawa kemahiran itu dapat digunakan dalam situasi lain?",
+      "options": [
+        "Dia menyemak alasan yang bercanggah sebelum memilih tapak projek komuniti.",
+        "Dia menyenaraikan semula contoh yang diberikan oleh guru di kelas.",
+        "Dia memperoleh markah penuh bagi hafalan istilah dalam nota.",
+        "Dia mengulangi keputusan terdahulu apabila maklumat baharu diterima."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Penilaian bukti digunakan pada tugas dan konteks baharu. Inilah ciri kemahiran yang boleh dipindahkan antara situasi.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.1(a)",
+        "focus": "Konsep kemahiran insaniah",
+        "printedPage": "8",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 102
+    },
+    {
+      "id": "J26-S1-03",
+      "questionText": "Salmah menyusun rekod aduan mengikut punca. Wei menggunakan dapatan itu untuk memilih satu tindakan dalam had peruntukan. Apakah pasangan kemahiran utama mereka mengikut urutan?",
+      "options": [
+        "Mencari maklumat dan menjana idea.",
+        "Membuat keputusan dan menganalisis data.",
+        "Menilai keputusan dan mencari maklumat.",
+        "Menganalisis data dan membuat keputusan."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Salmah mengolah rekod untuk mengesan pola. Wei memilih tindakan berdasarkan dapatan dan kekangan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.2(a)",
+        "focus": "Membezakan jenis kemahiran insaniah",
+        "printedPage": "8",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 103
+    },
+    {
+      "id": "J26-S1-04",
+      "questionText": "Dua murid sedang mengkaji sisa makanan di kantin. Aktiviti manakah merupakan peringkat mencari data?",
+      "options": [
+        "Membandingkan purata sisa bagi dua waktu rehat.",
+        "Mendapatkan rekod timbangan harian daripada pengusaha kantin.",
+        "Menafsir perbezaan antara hari Isnin dengan hari Jumaat.",
+        "Memilih kaedah yang akan diuji untuk mengurangkan sisa."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Mendapatkan rekod menghasilkan bahan yang akan dianalisis. Perbandingan dan tafsiran berlaku sesudah data diperoleh.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.2(a)",
+        "focus": "Membezakan jenis kemahiran insaniah",
+        "printedPage": "8",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 104
+    },
+    {
+      "id": "J26-S1-05",
+      "questionText": "Apakah tugas Suruhanjaya Reid dalam pembentukan Perlembagaan Persekutuan Tanah Melayu?",
+      "options": [
+        "Mengisytiharkan tarikh kuat kuasa perlembagaan.",
+        "Meluluskan rang undang-undang bagi pihak badan perundangan.",
+        "Mengkaji dan mengesyorkan perlembagaan bagi negara yang bakal merdeka.",
+        "Melaksanakan peruntukan perlembagaan melalui kementerian baharu."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Suruhanjaya menyediakan syor. Drafnya diteliti dan dipinda sebelum diluluskan oleh pihak berkuasa perundangan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.2.1(a)",
+        "focus": "Latar belakang dan matlamat Perlembagaan Persekutuan",
+        "printedPage": "10",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=20"
+      },
+      "asasJawapan": [
+        "Arkib Negara, Suruhanjaya Reid",
+        "https://pustakailmu.arkib.gov.my/index.php/ms/pustaka-ilmu/jendela-sejarah/suruhanjaya-perlembagaan-reid"
+      ],
+      "topicId": "topic-s1-03",
+      "shuffleOptions": true,
+      "sortOrder": 105
+    },
+    {
+      "id": "J26-S1-06",
+      "questionText": "Seorang pelajar menjumpai dua dokumen tahun 1957, iaitu laporan yang mengesyorkan perlembagaan dan teks yang kemudiannya diterima. Mengapakah kandungannya boleh berbeza?",
+      "options": [
+        "Dokumen pertama merekodkan pelaksanaan selepas merdeka.",
+        "Dokumen kedua disediakan sebelum suruhanjaya bersidang.",
+        "Setiap syor berkuat kuasa sewaktu laporan dikemukakan.",
+        "Syor suruhanjaya melalui pertimbangan dan pindaan sebelum kelulusan."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Syor ialah satu peringkat penggubalan. Arkib Negara merekodkan penerimaan draf dengan pindaan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.2.1(a)",
+        "focus": "Latar belakang dan matlamat Perlembagaan Persekutuan",
+        "printedPage": "10",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=20"
+      },
+      "asasJawapan": [
+        "Arkib Negara, Suruhanjaya Reid",
+        "https://pustakailmu.arkib.gov.my/index.php/ms/pustaka-ilmu/jendela-sejarah/suruhanjaya-perlembagaan-reid"
+      ],
+      "topicId": "topic-s1-03",
+      "shuffleOptions": true,
+      "sortOrder": 106
+    },
+    {
+      "id": "J26-S1-07",
+      "questionText": "Apakah matlamat menyediakan perlembagaan menjelang kemerdekaan Persekutuan Tanah Melayu?",
+      "options": [
+        "Menyediakan kerangka pemerintahan bagi sebuah negara yang merdeka.",
+        "Menentukan keputusan pilihan raya selepas kemerdekaan.",
+        "Memberi suruhanjaya penggubal kuasa mentadbir selepas merdeka.",
+        "Menetapkan perbelanjaan tahunan setiap kementerian selepas merdeka."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Perlembagaan menyediakan asas bagaimana negara ditadbir. Keputusan pilihan raya dan belanjawan tahunan dibuat melalui proses yang berasingan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.2.1(a)",
+        "focus": "Latar belakang dan matlamat Perlembagaan Persekutuan",
+        "printedPage": "10",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=20"
+      },
+      "asasJawapan": [
+        "Arkib Negara, perisytiharan kemerdekaan",
+        "https://pustakailmu.arkib.gov.my/index.php/ms/pustaka-ilmu/imbasan-fakta/dokumen-perisytiharan-kemerdekaan?page=1"
+      ],
+      "topicId": "topic-s1-03",
+      "shuffleOptions": true,
+      "sortOrder": 107
+    },
+    {
+      "id": "J26-S1-08",
+      "questionText": "Dua badan perundangan berselisih pendapat tentang pihak yang berkuasa menggubal undang-undang bagi suatu perkara. Apakah kepentingan Perlembagaan dalam keadaan ini?",
+      "options": [
+        "Menentukan keutamaan berdasarkan jumlah anggota setiap badan.",
+        "Memberikan asas untuk menyemak bidang kuasa setiap badan.",
+        "Menyerahkan keputusan kepada pihak yang mengemukakan usul dahulu.",
+        "Menjadikan keluasan wilayah sebagai ukuran kuasa menggubal."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Peruntukan pembahagian kuasa dan senarai perundangan menjadi ukuran untuk menentukan bidang kuasa.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.2.1(b)",
+        "focus": "Kepentingan Perlembagaan Persekutuan",
+        "printedPage": "10",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=20"
+      },
+      "asasJawapan": [
+        "Parlimen Malaysia, Perkara 74 dan Jadual Kesembilan",
+        "https://www.parlimen.gov.my/files/jindex/pdf/JDR26082026.pdf"
+      ],
+      "topicId": "topic-s1-03",
+      "shuffleOptions": true,
+      "sortOrder": 108
+    },
+    {
+      "id": "J26-S1-09",
+      "questionText": "Apabila membina garis masa sejarah, pelajar meletakkan MA63 antara rundingan pembentukan Malaysia dengan perubahan perlembagaan. Mengapakah perjanjian itu penting pada kedudukan tersebut?",
+      "options": [
+        "Ia merekodkan keputusan pilihan raya pertama selepas pembentukan.",
+        "Ia menamatkan peranan badan perundangan dalam pembentukan.",
+        "Ia menyatukan semua negeri di bawah satu perlembagaan negeri.",
+        "Ia menghubungkan persetujuan pembentukan dengan tindakan perundangan yang diperlukan."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Perkara I menyatakan persetujuan tentang pembentukan. Perkara II menetapkan langkah perundangan untuk memberikannya kesan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.3(b)",
+        "focus": "Menerangkan kepentingan MA63",
+        "printedPage": "11",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=21"
+      },
+      "asasJawapan": [
+        "Teks MA63, Perkara I dan II",
+        "https://treaties.un.org/doc/publication/unts/volume%20750/volume-750-i-10760-english.pdf"
+      ],
+      "topicId": "topic-s1-04",
+      "shuffleOptions": true,
+      "sortOrder": 109
+    },
+    {
+      "id": "J26-S1-10",
+      "questionText": "Sebuah pameran ingin menjelaskan kepentingan MA63 kepada pembentukan kerajaan negeri Sabah dan Sarawak. Kapsyen manakah paling tepat?",
+      "options": [
+        "Perjanjian menyediakan asas untuk memperkenalkan perlembagaan negeri masing-masing.",
+        "Perjanjian memindahkan tugas menggubal undang-undang negeri kepada satu majlis bersama.",
+        "Perjanjian memberikan kedua-dua negeri sebuah kabinet yang sama.",
+        "Perjanjian menjadikan tiap-tiap perlembagaan negeri salinan Perlembagaan Persekutuan."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Perkara III berserta Lampiran B dan C memperuntukkan perlembagaan berasingan bagi Sabah dan Sarawak. Kepentingannya ialah asas bagi institusi negeri masing-masing.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.3(b)",
+        "focus": "Menerangkan kepentingan MA63",
+        "printedPage": "11",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=21"
+      },
+      "asasJawapan": [
+        "Teks MA63, Perkara III dan Lampiran B/C",
+        "https://treaties.un.org/doc/publication/unts/volume%20750/volume-750-i-10760-english.pdf"
+      ],
+      "topicId": "topic-s1-04",
+      "shuffleOptions": true,
+      "sortOrder": 110
+    },
+    {
+      "id": "J26-S1-11",
+      "questionText": "Seorang penyelidik mahu menjelaskan kepentingan MA63 dalam menamatkan pemerintahan kolonial British di wilayah yang menyertai Malaysia. Perubahan manakah paling langsung menyokong penjelasannya?",
+      "options": [
+        "United Kingdom memperoleh kuasa baharu untuk melantik Jemaah Menteri Malaysia.",
+        "United Kingdom mengambil alih penggubalan undang-undang Persekutuan.",
+        "United Kingdom mengambil langkah untuk melepaskan kedaulatan dan bidang kuasanya menurut perjanjian.",
+        "Wilayah yang menyertai Malaysia mengekalkan pemerintahan kolonial yang terdahulu."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Perkara IV memperuntukkan langkah pihak British untuk melepaskan kedaulatan dan bidang kuasa pada Hari Malaysia mengikut syarat perjanjian.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.3(b)",
+        "focus": "Menerangkan kepentingan MA63",
+        "printedPage": "11",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=21"
+      },
+      "asasJawapan": [
+        "Teks MA63, Perkara IV",
+        "https://treaties.un.org/doc/publication/unts/volume%20750/volume-750-i-10760-english.pdf"
+      ],
+      "topicId": "topic-s1-04",
+      "shuffleOptions": true,
+      "sortOrder": 111
+    },
+    {
+      "id": "J26-S1-12",
+      "questionText": "Apakah kepentingan peruntukan imigresen negeri-negeri Borneo yang terkandung dalam MA63 dan Lampiran E?",
+      "options": [
+        "Pembentukan Malaysia mensyaratkan peraturan masuk yang seragam di setiap negeri.",
+        "Pembentukan Malaysia mengambil kira keperluan khusus negeri-negeri Borneo dalam urusan kemasukan.",
+        "Setiap negeri diberi kuasa yang sama untuk menetapkan dasar luar sendiri.",
+        "Semua urusan keluar masuk negara diserahkan kepada kerajaan negeri."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Perkara V dan Lampiran E menyediakan aturan imigresen tertentu bagi negeri-negeri Borneo. Peruntukan ini menunjukkan bahawa aturan khusus wilayah diambil kira dalam pembentukan Malaysia.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.3(b)",
+        "focus": "Menerangkan kepentingan MA63",
+        "printedPage": "11",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=21"
+      },
+      "asasJawapan": [
+        "Teks MA63, Perkara V dan Lampiran E",
+        "https://treaties.un.org/doc/publication/unts/volume%20750/volume-750-i-10760-english.pdf"
+      ],
+      "topicId": "topic-s1-04",
+      "shuffleOptions": true,
+      "sortOrder": 112
+    },
+    {
+      "id": "J26-S1-13",
+      "questionText": "Negara X mempunyai bendera, jata dan lagu kebangsaan yang digunakan dalam urusan rasmi. Ciri negara berdaulat manakah paling langsung ditunjukkan?",
+      "options": [
+        "Mempunyai sempadan.",
+        "Mempunyai identiti.",
+        "Mempunyai sistem perundangan.",
+        "Mempunyai kuasa percukaian."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Lambang kebangsaan memperlihatkan identiti negara. Maklumat itu sahaja belum menunjukkan cara wilayah, undang-undang atau hasil negara diurus.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.1.1(b)",
+        "focus": "Ciri negara berdaulat",
+        "printedPage": "9",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=19"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-02",
+      "shuffleOptions": true,
+      "sortOrder": 113
+    },
+    {
+      "id": "J26-S1-14",
+      "questionText": "Sebuah kerajaan dapat melaksanakan keputusan yang sah dan memperoleh kepercayaan rakyat terhadap pentadbirannya. Ciri manakah paling langsung digambarkan?",
+      "options": [
+        "Beridentiti.",
+        "Bersempadan.",
+        "Berideologi.",
+        "Berwibawa."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Keupayaan dan kepercayaan terhadap pemerintahan menunjukkan kewibawaan. Identiti dan ideologi merujuk aspek lain.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.1.1(b)",
+        "focus": "Ciri negara berdaulat",
+        "printedPage": "9",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=19"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-02",
+      "shuffleOptions": true,
+      "sortOrder": 114
+    },
+    {
+      "id": "J26-S1-15",
+      "questionText": "Persatuan mempunyai RM600. Projek mesti melibatkan sekurang-kurangnya 60 pelajar. Dalam had itu, persatuan mahu melibatkan peserta paling ramai. Projek manakah patut dipilih berdasarkan anggaran latihan ini?",
+      "options": [
+        "P: RM540 untuk 65 pelajar.",
+        "Q: RM610 untuk 95 pelajar.",
+        "R: RM590 untuk 80 pelajar.",
+        "S: RM400 untuk 55 pelajar."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "P dan R memenuhi kedua-dua syarat. R melibatkan 80 peserta berbanding 65. Q melebihi belanjawan dan S di bawah bilangan minimum.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.2(f)",
+        "focus": "Membuat keputusan dalam sesuatu situasi",
+        "printedPage": "9",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=19"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 115
+    },
+    {
+      "id": "J26-S1-16",
+      "questionText": "Pasukan perlu memilih lokasi bengkel yang boleh diakses pengguna kerusi roda dan tersedia pada Sabtu. Jika kedua-dua syarat dipenuhi, sewa terendah diberi keutamaan. Lokasi manakah memenuhi keputusan itu?",
+      "options": [
+        "M: akses sesuai, Sabtu, RM140.",
+        "N: akses sesuai, Ahad, RM100.",
+        "P: akses bertangga sahaja, Sabtu, RM90.",
+        "Q: akses sesuai, Sabtu, RM180."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "M dan Q melepasi dua syarat wajib. Sewa M lebih rendah daripada Q. Angka ialah data latihan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.2(f)",
+        "focus": "Membuat keputusan dalam sesuatu situasi",
+        "printedPage": "9",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=19"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 116
+    },
+    {
+      "id": "J26-S1-17",
+      "questionText": "Sebahagian kuasa menggubal undang-undang diperuntukkan kepada negeri. Pada masa yang sama, mahkamah mentafsir undang-undang yang diluluskan badan perundangan. Apakah pasangan konsep mengikut urutan?",
+      "options": [
+        "Pengasingan kuasa dan penyelarasan pentadbiran.",
+        "Penyelarasan pentadbiran dan pengagihan hasil.",
+        "Pengasingan kuasa dan pembahagian kuasa.",
+        "Pembahagian kuasa dan pengasingan kuasa."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Situasi pertama menyentuh pembahagian bidang kuasa antara peringkat kerajaan. Situasi kedua membezakan tugas badan kehakiman dan badan perundangan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.4.2(d)",
+        "focus": "Pengasingan dan pembahagian kuasa",
+        "printedPage": "12",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=22"
+      },
+      "asasJawapan": [
+        "Parlimen Malaysia, Perkara 74 dan Jadual Kesembilan",
+        "https://www.parlimen.gov.my/files/jindex/pdf/JDR26082026.pdf"
+      ],
+      "topicId": "topic-s1-06",
+      "shuffleOptions": true,
+      "sortOrder": 117
+    },
+    {
+      "id": "J26-S1-18",
+      "questionText": "Kerajaan Negeri Selangor mahu mengubah suatu enakmen melalui proses perundangan negeri. Di manakah rang pindaan itu dibahas oleh wakil rakyat negeri?",
+      "options": [
+        "Dewan Negara.",
+        "Dewan Negeri Selangor.",
+        "Majlis Mesyuarat Kerajaan Negeri.",
+        "Majlis Raja-Raja."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Dewan Negeri Selangor membahas dan menggubal undang-undang negeri. Majlis Mesyuarat Kerajaan Negeri menjalankan fungsi eksekutif.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.4.2(f)",
+        "focus": "Sistem, struktur dan fungsi badan perundangan",
+        "printedPage": "12",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=22"
+      },
+      "asasJawapan": [
+        "Dewan Negeri Selangor, fungsi badan perundangan",
+        "https://dewan.selangor.gov.my/pengenalan/"
+      ],
+      "topicId": "topic-s1-06",
+      "shuffleOptions": true,
+      "sortOrder": 118
+    },
+    {
+      "id": "J26-S1-19",
+      "questionText": "Semasa persidangan Dewan Negeri Selangor, seorang ahli meminta kerajaan negeri menjelaskan kelewatan projek perparitan. Apakah fungsi yang ditunjukkan oleh pertanyaan itu?",
+      "options": [
+        "Meneliti pelaksanaan program melalui pertanyaan kepada kerajaan negeri.",
+        "Mengadili pertikaian kontrak antara pembekal dengan kerajaan negeri.",
+        "Melantik kontraktor untuk melaksanakan kerja yang tertangguh.",
+        "Mengambil alih operasi penyelenggaraan daripada jabatan negeri."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Pertanyaan membolehkan wakil rakyat meneliti tindakan kerajaan dan mendapatkan penjelasan. Ia berbeza daripada pengurusan projek atau penghakiman.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.4.2(f)",
+        "focus": "Sistem, struktur dan fungsi badan perundangan",
+        "printedPage": "12",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=22"
+      },
+      "asasJawapan": [
+        "Dewan Negeri Selangor, pertanyaan kepada kerajaan semasa persidangan",
+        "https://dewan.selangor.gov.my/question/portal-dewan-selangor/"
+      ],
+      "topicId": "topic-s1-06",
+      "shuffleOptions": true,
+      "sortOrder": 119
+    },
+    {
+      "id": "J26-S1-20",
+      "questionText": "Dalam kes latihan, sebuah badan perundangan negeri bercadang menggubal undang-undang pertahanan bagi seluruh Malaysia. Apakah semakan perlembagaan yang menyelesaikan isu bidang kuasanya?",
+      "options": [
+        "Bandingkan keluasan negeri dengan negeri lain.",
+        "Tentukan jumlah kerusi kerajaan dalam dewan negeri.",
+        "Rujuk Perkara 74 dan senarai perundangan kerana pertahanan ialah perkara Persekutuan.",
+        "Rujuk peruntukan kelayakan pengundi kerana cadangan datang daripada wakil rakyat."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Perkara 74 bersama Jadual Kesembilan membezakan bidang kuasa. Pertahanan tersenarai dalam Senarai Persekutuan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.2.1(c)",
+        "focus": "Menggunakan peruntukan dalam situasi",
+        "printedPage": "10",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=20"
+      },
+      "asasJawapan": [
+        "Perlembagaan Persekutuan, Perkara 74 dan Jadual Kesembilan, Senarai I butiran 2",
+        "https://repositori.parlimen.gov.my/handle/123456789/5215"
+      ],
+      "topicId": "topic-s1-03",
+      "shuffleOptions": true,
+      "sortOrder": 120
+    },
+    {
+      "id": "J26-S1-21",
+      "questionText": "Di sebuah bandar di Malaysia, persatuan belia pelbagai kejiranan menjalankan kegiatan berasingan. Ahlinya jarang berinteraksi walaupun kemudahan dan peruntukan mencukupi. Apakah cabaran yang paling jelas?",
+      "options": [
+        "Jurang bekalan kemudahan rekreasi.",
+        "Kekurangan tenaga kerja mahir.",
+        "Kesukaran mendapatkan sumber kewangan.",
+        "Keterbatasan interaksi antara komuniti."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Petunjuk dalam situasi ini ialah peluang berinteraksi yang terhad. Kemudahan dan peruntukan telah dinyatakan mencukupi.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.5.1(a)",
+        "focus": "Mengenal pasti isu dan cabaran Malaysia",
+        "printedPage": "14",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=24"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-07",
+      "shuffleOptions": true,
+      "sortOrder": 121
+    },
+    {
+      "id": "J26-S1-22",
+      "questionText": "Dua komuniti di Malaysia mahu mengurangkan prasangka selepas salah faham tentang penggunaan dewan bersama. Tindakan manakah paling sesuai untuk mencapai tujuan itu?",
+      "options": [
+        "Mengatur dialog bersama dan menggubal jadual penggunaan yang dipersetujui.",
+        "Menerbitkan jadual sedia ada tanpa membincangkan punca pertikaian.",
+        "Menambah peruntukan penyelenggaraan tanpa melibatkan pengguna.",
+        "Membandingkan bilangan ahli bagi menentukan komuniti yang perlu mengalah."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Dialog menangani salah faham, manakala persetujuan tentang jadual memberi kedua-dua pihak peranan dalam penyelesaian.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.5.1(b)",
+        "focus": "Menilai strategi menangani isu dan cabaran Malaysia",
+        "printedPage": "14",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=24"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-07",
+      "shuffleOptions": true,
+      "sortOrder": 122
+    },
+    {
+      "id": "J26-S1-23",
+      "questionText": "Sebuah pasukan mula-mula menjana beberapa reka bentuk bekas kitar semula. Kemudian pasukan menguji andaian bahawa satu reka bentuk paling tahan. Apakah pasangan jenis pemikiran yang paling menonjol?",
+      "options": [
+        "Kritis diikuti kreatif.",
+        "Analitis diikuti kreatif.",
+        "Kreatif diikuti kritis.",
+        "Kritis diikuti inovatif."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Menjana pelbagai kemungkinan menunjukkan pemikiran kreatif. Menilai andaian melalui ujian menunjukkan pemikiran kritis.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.2(a)",
+        "focus": "Membezakan jenis kemahiran insaniah",
+        "printedPage": "8",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Penggunaan konsep MPM pada situasi rekaan dalam soalan",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 123
+    },
+    {
+      "id": "J26-S1-24",
+      "questionText": "Yang manakah contoh pembahagian kuasa antara peringkat kerajaan di Malaysia?\nI Parlimen menggubal undang-undang mengenai perkara dalam Senarai Persekutuan.\nII Mahkamah mentafsir undang-undang apabila mengadili pertikaian.\nIII Kabinet melaksanakan dasar selepas undang-undang diluluskan.\nIV Badan perundangan negeri menggubal undang-undang mengenai perkara dalam Senarai Negeri.",
+      "options": [
+        "I dan II.",
+        "I dan IV.",
+        "II dan III.",
+        "III dan IV."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "I dan IV membezakan kuasa antara Persekutuan dengan negeri. II dan III menggambarkan fungsi badan pemerintahan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.4.2(d)",
+        "focus": "Pengasingan dan pembahagian kuasa",
+        "printedPage": "12",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=22"
+      },
+      "asasJawapan": [
+        "Parlimen Malaysia, Perkara 74 dan Jadual Kesembilan",
+        "https://www.parlimen.gov.my/files/jindex/pdf/JDR26082026.pdf"
+      ],
+      "topicId": "topic-s1-06",
+      "shuffleOptions": false,
+      "sortOrder": 124
+    },
+    {
+      "id": "J26-S1-25",
+      "questionText": "Pemeriksaan mendapati 30 daripada 300 lampu di kawasan P rosak dan 24 daripada 120 lampu di kawasan Q rosak. Kawasan manakah mempunyai peratus lampu rosak lebih tinggi?",
+      "options": [
+        "P, kerana bilangan lampu rosaknya lebih besar.",
+        "Q, kerana peratus lampu rosaknya 20% berbanding 10% di P.",
+        "P, kerana peratus lampu rosaknya 20% berbanding 10% di Q.",
+        "Kedua-duanya sama kerana perbezaan bilangan lampu rosak hanya enam."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Peratus di P ialah 30/300 atau 10%, manakala di Q ialah 24/120 atau 20%. Data ini direka untuk latihan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.2(c)",
+        "printedPage": "8",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Situasi dan data latihan berdasarkan kemahiran dalam sukatan MPM",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 125
+    },
+    {
+      "id": "J26-S1-26",
+      "questionText": "Sebuah persatuan mesti memilih satu cadangan yang mengambil masa tidak lebih empat minggu dan melibatkan sekurang-kurangnya 40 orang. Jika lebih daripada satu cadangan layak, kos paling rendah dipilih. Cadangan manakah dipilih?",
+      "options": [
+        "A: tiga minggu, 45 orang, RM800.",
+        "B: empat minggu, 60 orang, RM700.",
+        "C: lima minggu, 70 orang, RM500.",
+        "D: dua minggu, 35 orang, RM400."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "A dan B memenuhi kedua-dua syarat. Kos B lebih rendah daripada A. Angka ini ialah data latihan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "1.2(f)",
+        "printedPage": "8",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Situasi dan data latihan berdasarkan kemahiran dalam sukatan MPM",
+        null
+      ],
+      "topicId": "topic-s1-01",
+      "shuffleOptions": true,
+      "sortOrder": 126
+    },
+    {
+      "id": "J26-S1-27",
+      "questionText": "Sebuah jabatan menerima aduan bahawa permohonan sama diproses mengikut kriteria berbeza tanpa alasan direkodkan. Langkah manakah paling sesuai?",
+      "options": [
+        "Gunakan kriteria bersama dan rekodkan alasan bagi setiap keputusan.",
+        "Hadkan bilangan permohonan tanpa memaklumkan kriteria.",
+        "Benarkan setiap pegawai menggunakan kaedah yang dirahsiakan.",
+        "Padam rekod keputusan selepas pemohon dimaklumkan."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Kriteria yang konsisten dan alasan yang direkodkan membolehkan keputusan disemak serta menyokong akauntabiliti.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.4.1(c)",
+        "printedPage": "11",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Situasi dan data latihan berdasarkan kemahiran dalam sukatan MPM",
+        null
+      ],
+      "topicId": "topic-s1-05",
+      "shuffleOptions": true,
+      "sortOrder": 127
+    },
+    {
+      "id": "J26-S1-28",
+      "questionText": "Sebuah agensi Malaysia mendapati usaha perusahaan kecil terlalu bergantung pada satu pasaran eksport. Strategi manakah paling langsung mengurangkan risiko gangguan apabila permintaan pasaran itu merosot?",
+      "options": [
+        "Menumpukan seluruh jualan pada pembeli yang sama.",
+        "Menghentikan pengumpulan maklumat mengenai pasaran lain.",
+        "Membantu perusahaan mencari beberapa pasaran dan pembeli baharu.",
+        "Mengehadkan latihan perusahaan kepada satu produk tanpa kajian permintaan."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Mempelbagaikan pasaran dan pembeli mengurangkan kebergantungan kepada satu sumber permintaan.",
+      "mpm": {
+        "paper": "900/1",
+        "outcome": "2.5.1(b)",
+        "printedPage": "14",
+        "url": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan?args%5B0%5D=d71bfa08091942de62a89f6f75a41c15&element=7bedb034-a982-4a7b-950c-ec33cea388fc&format=raw&item_id=283&method=download&task=callelement#page=18"
+      },
+      "asasJawapan": [
+        "Situasi dan data latihan berdasarkan kemahiran dalam sukatan MPM",
+        null
+      ],
+      "topicId": "topic-s1-07",
+      "shuffleOptions": true,
+      "sortOrder": 128
+    }
+  ]
+}

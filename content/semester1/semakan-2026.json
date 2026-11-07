@@ -1,0 +1,1550 @@
+{
+  "topics": [
+    {
+      "id": "topic-s1-08",
+      "code": "S1-08",
+      "semester": 1,
+      "title": "Demokrasi dan Pilihan Raya",
+      "description": "Demokrasi berparlimen, perwakilan, proses pilihan raya dan peranan pemilih.",
+      "sortOrder": 8
+    }
+  ],
+  "retired": [
+    "s1-01-q04",
+    "s1-01-q15",
+    "s1-03-q04",
+    "s1-03-q17",
+    "s1-03-q20",
+    "s1-04-q01",
+    "s1-04-q02",
+    "s1-04-q03",
+    "s1-04-q04",
+    "s1-04-q05",
+    "s1-04-q06",
+    "s1-04-q07",
+    "s1-04-q08",
+    "s1-04-q09",
+    "s1-04-q10",
+    "s1-04-q11",
+    "s1-04-q12",
+    "s1-04-q13",
+    "s1-04-q14",
+    "s1-04-q15",
+    "s1-04-q16",
+    "s1-04-q17",
+    "s1-04-q18",
+    "s1-04-q19",
+    "s1-04-q20",
+    "s1-05-q01",
+    "s1-05-q02",
+    "s1-05-q03",
+    "s1-05-q04",
+    "s1-05-q05",
+    "s1-05-q06",
+    "s1-05-q07",
+    "s1-05-q08",
+    "s1-05-q09",
+    "s1-05-q10",
+    "s1-05-q11",
+    "s1-05-q12",
+    "s1-05-q13",
+    "s1-05-q14",
+    "s1-05-q15",
+    "s1-05-q16",
+    "s1-05-q17",
+    "s1-05-q18",
+    "s1-05-q19",
+    "s1-05-q20",
+    "s1-06-q01",
+    "s1-06-q02",
+    "s1-06-q03",
+    "s1-06-q04",
+    "s1-06-q05",
+    "s1-06-q08",
+    "s1-06-q12",
+    "s1-06-q16",
+    "s1-06-q17",
+    "s1-06-q18",
+    "s1-06-q19",
+    "s1-06-q20",
+    "s1-07-q02",
+    "s1-07-q05",
+    "s1-07-q13",
+    "s1-07-q17",
+    "s1-07-q19"
+  ],
+  "questions": [
+    {
+      "id": "s1-01-q04-r2",
+      "topicId": "topic-s1-01",
+      "questionText": "Antara berikut, yang manakah perlu dipertimbangkan untuk menilai kebolehpercayaan sesuatu sumber?\n\nI Bilangan perkongsian dalam media sosial\nII Tarikh penerbitan\nIII Populariti penyampai semata-mata\nIV Kewibawaan penulis",
+      "options": [
+        "II dan IV",
+        "III dan IV",
+        "II dan III",
+        "I dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "II dan IV tepat. Kewibawaan penulis dan tarikh sumber boleh dinilai. Populariti dan bilangan perkongsian tidak mengesahkan ketepatan.",
+      "replaces": "s1-01-q04",
+      "sortOrder": 4
+    },
+    {
+      "id": "s1-01-q15-r2",
+      "topicId": "topic-s1-01",
+      "questionText": "Yang manakah merupakan ciri pembuatan keputusan yang baik?\n\nI Mempertimbangkan kesan terhadap pihak berkepentingan\nII Bergantung sepenuhnya pada tanggapan pertama\nIII Berdasarkan bukti yang relevan\nIV Membandingkan beberapa alternatif",
+      "options": [
+        "I, II dan IV",
+        "I, III dan IV",
+        "I, II dan III",
+        "II, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "I, III dan IV tepat. Keputusan yang baik menggunakan bukti, membandingkan alternatif dan mempertimbangkan kesan kepada pihak berkepentingan. Tanggapan pertama sahaja tidak mencukupi.",
+      "replaces": "s1-01-q15",
+      "sortOrder": 15
+    },
+    {
+      "id": "s1-03-q04-r2",
+      "topicId": "topic-s1-03",
+      "questionText": "Yang manakah terkandung dalam kebebasan asasi?\n\nI Kebebasan diri\nII Kebebasan mengingkari keputusan mahkamah\nIII Kesamarataan di sisi undang-undang\nIV Kebebasan mengenakan hukuman terhadap orang lain tanpa perbicaraan",
+      "options": [
+        "III dan IV",
+        "I dan IV",
+        "II dan III",
+        "I dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 3,
+      "explanation": "I dan III tepat. Kebebasan diri dan kesamarataan ialah kebebasan asasi. Mengingkari keputusan mahkamah atau menghukum orang lain tanpa perbicaraan bukan kebebasan asasi.",
+      "replaces": "s1-03-q04",
+      "sortOrder": 4
+    },
+    {
+      "id": "s1-03-q17-r2",
+      "topicId": "topic-s1-03",
+      "questionText": "Yang manakah merupakan cara memperoleh kewarganegaraan Malaysia?\n\nI Pemilikan pas kerja semata-mata\nII Kuat kuasa undang-undang\nIII Pendaftaran\nIV Pemilikan rumah semata-mata",
+      "options": [
+        "III dan IV",
+        "I dan III",
+        "I dan II",
+        "II dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 3,
+      "explanation": "II dan III tepat. Kuat kuasa undang-undang dan pendaftaran ialah cara yang sah. Memiliki rumah atau pas kerja semata-mata tidak memberikan kewarganegaraan.",
+      "replaces": "s1-03-q17",
+      "sortOrder": 17
+    },
+    {
+      "id": "s1-03-q20-r2",
+      "topicId": "topic-s1-03",
+      "questionText": "Yang manakah benar tentang pindaan Perlembagaan Persekutuan?\n\nI Kebanyakan pindaan memerlukan sokongan sekurang-kurangnya dua pertiga jumlah ahli setiap Majlis Parlimen\nII Pindaan tertentu berkaitan bahasa kebangsaan dan kedudukan istimewa memerlukan persetujuan Majlis Raja-Raja\nIII Semua pindaan mesti diluluskan melalui referendum kebangsaan\nIV Pindaan tertentu yang menyentuh perlindungan Sabah atau Sarawak memerlukan persetujuan Yang di-Pertua Negeri yang berkenaan",
+      "options": [
+        "I, II dan III",
+        "I, III dan IV",
+        "II, III dan IV",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 3,
+      "explanation": "I, II dan IV tepat. Pindaan tertentu memerlukan persetujuan tambahan daripada Majlis Raja-Raja atau Yang di-Pertua Negeri Sabah atau Sarawak. Referendum kebangsaan bukan syarat bagi semua pindaan.",
+      "replaces": "s1-03-q20",
+      "sortOrder": 20
+    },
+    {
+      "id": "s1-04-q01-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Apakah sistem pemerintahan yang diamalkan oleh Malaysia?",
+      "options": [
+        "Sistem republik berpresiden",
+        "Sistem monarki mutlak",
+        "Sistem demokrasi berparlimen di bawah Raja Berperlembagaan",
+        "Sistem pemerintahan tentera"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Malaysia mengamalkan demokrasi berparlimen di bawah Raja Berperlembagaan dengan Yang di-Pertuan Agong sebagai Ketua Negara.",
+      "replaces": "s1-04-q01",
+      "sortOrder": 1
+    },
+    {
+      "id": "s1-04-q02-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Pernyataan manakah yang paling tepat tentang kedudukan Yang di-Pertuan Agong dan Perdana Menteri?",
+      "options": [
+        "Yang di-Pertuan Agong ialah Ketua Kerajaan manakala Perdana Menteri ialah Ketua Negara",
+        "Yang di-Pertuan Agong ialah Ketua Negara manakala Perdana Menteri ialah Ketua Kerajaan",
+        "Kedua-duanya merupakan Ketua Negara",
+        "Perdana Menteri ialah Ketua Perundangan manakala Yang di-Pertuan Agong ialah Ketua Kehakiman"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Yang di-Pertuan Agong ialah Ketua Negara, manakala Perdana Menteri mengetuai kerajaan Persekutuan.",
+      "replaces": "s1-04-q02",
+      "sortOrder": 2
+    },
+    {
+      "id": "s1-04-q03-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Apakah tujuan utama pembahagian kuasa antara badan perundangan, eksekutif dan kehakiman?",
+      "options": [
+        "Memusatkan semua kuasa pada satu institusi",
+        "Mewujudkan semak dan imbang serta mengurangkan penyalahgunaan kuasa",
+        "Menghapuskan kerjasama antara institusi kerajaan",
+        "Memberikan kuasa menggubal undang-undang kepada mahkamah"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Pembahagian kuasa membantu mewujudkan semak dan imbang supaya kuasa kerajaan tidak tertumpu sepenuhnya pada satu badan.",
+      "replaces": "s1-04-q03",
+      "sortOrder": 3
+    },
+    {
+      "id": "s1-04-q04-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Yang manakah merupakan komponen Parlimen Malaysia?\n\nI Jemaah Menteri\nII Dewan Negara\nIII Dewan Rakyat\nIV Yang di-Pertuan Agong",
+      "options": [
+        "I, III dan IV",
+        "I, II dan IV",
+        "II, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 2,
+      "explanation": "II, III dan IV tepat. Parlimen Malaysia terdiri daripada Yang di-Pertuan Agong, Dewan Negara dan Dewan Rakyat. Jemaah Menteri ialah badan eksekutif.",
+      "replaces": "s1-04-q04",
+      "sortOrder": 4
+    },
+    {
+      "id": "s1-04-q05-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Ahli badan manakah dipilih secara langsung oleh rakyat melalui pilihan raya?",
+      "options": [
+        "Dewan Rakyat",
+        "Dewan Negara",
+        "Jemaah Menteri",
+        "Majlis Raja-Raja"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Ahli Dewan Rakyat dipilih oleh rakyat melalui pilihan raya untuk mewakili kawasan Parlimen masing-masing.",
+      "replaces": "s1-04-q05",
+      "sortOrder": 5
+    },
+    {
+      "id": "s1-04-q06-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Apakah fungsi utama Dewan Negara dalam proses perundangan?",
+      "options": [
+        "Melantik semua Ahli Dewan Rakyat",
+        "Menentukan keputusan mahkamah",
+        "Meneliti dan membahaskan rang undang-undang yang dikemukakan",
+        "Menjalankan pentadbiran kementerian"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Dewan Negara berperanan meneliti, membahaskan dan menyemak rang undang-undang dalam proses perundangan.",
+      "replaces": "s1-04-q06",
+      "sortOrder": 6
+    },
+    {
+      "id": "s1-04-q07-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Di manakah rang undang-undang berkaitan kewangan atau perbekalan mesti dimulakan?",
+      "options": [
+        "Dewan Negara",
+        "Dewan Rakyat",
+        "Majlis Raja-Raja",
+        "Mahkamah Persekutuan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Rang undang-undang yang berkaitan dengan kewangan atau perbekalan mesti dimulakan di Dewan Rakyat.",
+      "replaces": "s1-04-q07",
+      "sortOrder": 7
+    },
+    {
+      "id": "s1-04-q08-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Pilih urutan peringkat utama pembacaan sesuatu rang undang-undang dalam sesebuah Dewan.",
+      "options": [
+        "Bacaan Pertama, Bacaan Kedua, Peringkat Jawatankuasa, Bacaan Ketiga",
+        "Bacaan Kedua, Bacaan Pertama, Bacaan Ketiga, Peringkat Jawatankuasa",
+        "Peringkat Jawatankuasa, Bacaan Pertama, Bacaan Kedua, Bacaan Ketiga",
+        "Bacaan Pertama, Peringkat Jawatankuasa, Bacaan Ketiga, Bacaan Kedua"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "Urutan utamanya ialah Bacaan Pertama, Bacaan Kedua, Peringkat Jawatankuasa dan Bacaan Ketiga.",
+      "replaces": "s1-04-q08",
+      "sortOrder": 8
+    },
+    {
+      "id": "s1-04-q09-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Siapakah yang dilantik sebagai Perdana Menteri oleh Yang di-Pertuan Agong?",
+      "options": [
+        "Mana-mana anggota Dewan Negara yang paling lama berkhidmat",
+        "Ketua hakim yang paling kanan",
+        "Ketua parti yang memperoleh undi popular tertinggi tanpa mengambil kira sokongan Dewan Rakyat",
+        "Seorang anggota Dewan Rakyat yang pada hemat baginda mungkin mendapat kepercayaan majoriti ahli Dewan Rakyat"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Yang di-Pertuan Agong melantik seorang anggota Dewan Rakyat yang pada hemat baginda mungkin mendapat kepercayaan majoriti ahli Dewan Rakyat.",
+      "replaces": "s1-04-q09",
+      "sortOrder": 9
+    },
+    {
+      "id": "s1-04-q10-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Kepada siapakah Jemaah Menteri bertanggungjawab secara bersama?",
+      "options": [
+        "Majlis Raja-Raja",
+        "Mahkamah Persekutuan",
+        "Parlimen",
+        "Suruhanjaya Pilihan Raya"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Jemaah Menteri bertanggungjawab secara bersama kepada Parlimen terhadap dasar dan keputusan kerajaan.",
+      "replaces": "s1-04-q10",
+      "sortOrder": 10
+    },
+    {
+      "id": "s1-04-q11-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Yang manakah merupakan kuasa budi bicara Yang di-Pertuan Agong?\n\nI Tidak memperkenankan permintaan pembubaran Parlimen\nII Menetapkan sendiri tarikh pengundian pilihan raya umum\nIII Melantik Menteri Persekutuan tanpa nasihat Perdana Menteri\nIV Melantik Perdana Menteri",
+      "options": [
+        "II dan IV",
+        "I dan IV",
+        "III dan IV",
+        "I dan II"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "I dan IV tepat. Pelantikan Perdana Menteri dan keputusan untuk tidak memperkenankan permintaan pembubaran Parlimen termasuk kuasa budi bicara. Pelantikan menteri lain memerlukan nasihat Perdana Menteri. SPR menetapkan tarikh pengundian.",
+      "replaces": "s1-04-q11",
+      "sortOrder": 11
+    },
+    {
+      "id": "s1-04-q12-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Daripada kalangan siapakah anggota Jemaah Menteri Persekutuan dilantik?",
+      "options": [
+        "Pegawai kanan perkhidmatan awam sahaja",
+        "Ahli Dewan Rakyat sahaja",
+        "Ahli mana-mana satu Majlis Parlimen",
+        "Anggota Majlis Raja-Raja sahaja"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Menteri dilantik daripada kalangan ahli Dewan Rakyat atau Dewan Negara, manakala Perdana Menteri mestilah anggota Dewan Rakyat.",
+      "replaces": "s1-04-q12",
+      "sortOrder": 12
+    },
+    {
+      "id": "s1-04-q13-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Apakah fungsi Majlis Raja-Raja yang berkaitan dengan jawatan Ketua Utama Negara?",
+      "options": [
+        "Melantik semua Ahli Dewan Negara",
+        "Memilih Yang di-Pertuan Agong dan Timbalan Yang di-Pertuan Agong",
+        "Memilih Perdana Menteri selepas pilihan raya",
+        "Melantik Ketua Hakim Negara tanpa proses lain"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Majlis Raja-Raja memilih Yang di-Pertuan Agong dan Timbalan Yang di-Pertuan Agong mengikut peraturan yang ditetapkan.",
+      "replaces": "s1-04-q13",
+      "sortOrder": 13
+    },
+    {
+      "id": "s1-04-q14-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Siapakah Ketua Kerajaan pada peringkat negeri?",
+      "options": [
+        "Setiausaha Kerajaan Negeri",
+        "Sultan atau Yang di-Pertua Negeri",
+        "Yang Dipertua Dewan Undangan Negeri",
+        "Menteri Besar, Ketua Menteri atau Premier mengikut negeri"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Gelaran ketua kerajaan negeri bergantung pada negeri. Sarawak menggunakan gelaran Premier. Ketua kerajaan negeri berbeza daripada Ketua Negeri.",
+      "replaces": "s1-04-q14",
+      "sortOrder": 14
+    },
+    {
+      "id": "s1-04-q15-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Mahkamah manakah merupakan mahkamah tertinggi dalam hierarki kehakiman Malaysia?",
+      "options": [
+        "Mahkamah Persekutuan",
+        "Mahkamah Rayuan",
+        "Mahkamah Tinggi",
+        "Mahkamah Sesyen"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Mahkamah Persekutuan ialah mahkamah tertinggi dalam hierarki kehakiman Malaysia.",
+      "replaces": "s1-04-q15",
+      "sortOrder": 15
+    },
+    {
+      "id": "s1-04-q16-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Apakah fungsi utama Mahkamah Rayuan?",
+      "options": [
+        "Mendengar semua kes buat kali pertama",
+        "Mendengar rayuan terhadap keputusan Mahkamah Tinggi",
+        "Menggubal undang-undang berkaitan mahkamah",
+        "Menyelesaikan pertikaian antara Dewan Negara dengan Dewan Rakyat"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Mahkamah Rayuan mendengar rayuan terhadap keputusan Mahkamah Tinggi sebelum sesuatu perkara dibawa ke Mahkamah Persekutuan, jika dibenarkan.",
+      "replaces": "s1-04-q16",
+      "sortOrder": 16
+    },
+    {
+      "id": "s1-04-q17-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Pernyataan manakah yang tepat tentang Mahkamah Tinggi di Malaysia?",
+      "options": [
+        "Malaysia hanya mempunyai satu Mahkamah Tinggi",
+        "Mahkamah Tinggi merupakan sebahagian daripada Mahkamah Bawahan",
+        "Mahkamah Tinggi di Malaya dan Mahkamah Tinggi di Sabah dan Sarawak mempunyai kedudukan yang setara",
+        "Mahkamah Tinggi hanya mendengar kes yang berlaku di ibu negara"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Mahkamah Tinggi di Malaya dan Mahkamah Tinggi di Sabah dan Sarawak mempunyai kedudukan serta bidang kuasa yang setara dalam kawasan masing-masing.",
+      "replaces": "s1-04-q17",
+      "sortOrder": 17
+    },
+    {
+      "id": "s1-04-q18-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Yang manakah tergolong sebagai Mahkamah Bawahan?",
+      "options": [
+        "Mahkamah Sesyen dan Mahkamah Majistret",
+        "Mahkamah Persekutuan dan Mahkamah Rayuan",
+        "Mahkamah Tinggi dan Mahkamah Sesyen",
+        "Mahkamah Rayuan dan Mahkamah Majistret"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Mahkamah Sesyen dan Mahkamah Majistret merupakan Mahkamah Bawahan.",
+      "replaces": "s1-04-q18",
+      "sortOrder": 18
+    },
+    {
+      "id": "s1-04-q19-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Apakah peranan utama badan kehakiman dalam sistem pemerintahan?",
+      "options": [
+        "Membentuk Jemaah Menteri selepas pilihan raya",
+        "Mengurus kutipan hasil kerajaan",
+        "Menentukan dasar pentadbiran kementerian",
+        "Mentafsir dan mengaplikasikan undang-undang serta menyelesaikan pertikaian"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Badan kehakiman mentafsir dan mengaplikasikan undang-undang, menyelesaikan pertikaian serta menentukan kes menurut undang-undang.",
+      "replaces": "s1-04-q19",
+      "sortOrder": 19
+    },
+    {
+      "id": "s1-04-q20-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Yang manakah merupakan fungsi institusi negara yang tepat?\n\nI Peguam Negara memberikan nasihat undang-undang kepada kerajaan dan menjalankan fungsi pendakwaan\nII Suruhanjaya Pilihan Raya mengendalikan pilihan raya\nIII Ketua Audit Negara mengaudit akaun kerajaan\nIV Jemaah Menteri mendengar rayuan terhadap keputusan Mahkamah Rayuan",
+      "options": [
+        "I, II dan IV",
+        "I, II dan III",
+        "II, III dan IV",
+        "I, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "I, II dan III tepat. Ketua Audit Negara mengaudit akaun kerajaan, Peguam Negara menjalankan fungsi perundangan dan pendakwaan, manakala Suruhanjaya Pilihan Raya mengendalikan pilihan raya. Jemaah Menteri bukan mahkamah rayuan.",
+      "replaces": "s1-04-q20",
+      "sortOrder": 20
+    },
+    {
+      "id": "s1-05-q01-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Apakah ciri paling asas sesebuah negara yang mengamalkan demokrasi?",
+      "options": [
+        "Rakyat mempunyai hak memilih wakil melalui pilihan raya",
+        "Semua keputusan dibuat oleh sebuah parti sahaja",
+        "Kuasa pemerintahan diwarisi tanpa had",
+        "Rakyat tidak dibenarkan menyuarakan pandangan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Demokrasi memberikan rakyat hak untuk memilih wakil yang akan mewakili kepentingan mereka dalam pemerintahan.",
+      "replaces": "s1-05-q01",
+      "sortOrder": 1
+    },
+    {
+      "id": "s1-05-q02-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Mengapakah pilihan raya penting dalam sistem demokrasi?",
+      "options": [
+        "Membolehkan rakyat memilih wakil untuk menjalankan pemerintahan",
+        "Menghapuskan keperluan kepada badan perundangan",
+        "Memberikan kuasa tanpa had kepada calon yang menang",
+        "Membolehkan mahkamah menentukan semua dasar kerajaan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Pilihan raya membolehkan rakyat menentukan wakil yang akan menjalankan tanggungjawab perundangan dan pemerintahan.",
+      "replaces": "s1-05-q02",
+      "sortOrder": 2
+    },
+    {
+      "id": "s1-05-q03-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Yang manakah merupakan fungsi Suruhanjaya Pilihan Raya?\n\nI Menentukan keputusan petisyen pilihan raya\nII Membubarkan Dewan Rakyat\nIII Menjalankan pilihan raya umum dan pilihan raya kecil\nIV Mengurus pendaftaran pemilih",
+      "options": [
+        "I dan IV",
+        "III dan IV",
+        "I dan III",
+        "I dan II"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "III dan IV tepat. SPR mengurus pendaftaran pemilih dan menjalankan pilihan raya. Pembubaran Dewan dan keputusan petisyen bukan fungsi SPR.",
+      "replaces": "s1-05-q03",
+      "sortOrder": 3
+    },
+    {
+      "id": "s1-05-q04-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Apakah maksud sistem majoriti mudah atau First-Past-The-Post yang digunakan dalam pilihan raya Malaysia?",
+      "options": [
+        "Calon yang memperoleh undi terbanyak dalam bahagian pilihan raya diisytiharkan menang",
+        "Calon mesti memperoleh lebih daripada dua pertiga jumlah undi",
+        "Kerusi dibahagikan mengikut peratus undi setiap parti di seluruh negara",
+        "Calon yang mendapat undi kedua tertinggi turut diberikan kerusi"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Dalam sistem majoriti mudah, calon yang memperoleh undi paling banyak dalam sesuatu bahagian pilihan raya diisytiharkan sebagai pemenang.",
+      "replaces": "s1-05-q04",
+      "sortOrder": 4
+    },
+    {
+      "id": "s1-05-q05-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Bilakah Pilihan Raya Umum diadakan?",
+      "options": [
+        "Apabila berlaku kekosongan satu kerusi sahaja",
+        "Apabila Parlimen atau Dewan Undangan Negeri dibubarkan atau tamat tempohnya",
+        "Apabila sebuah parti politik menukar pemimpin",
+        "Apabila keputusan pilihan raya dicabar oleh seorang pemilih"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Pilihan Raya Umum diadakan apabila Parlimen atau Dewan Undangan Negeri dibubarkan atau terbubar selepas tamat tempohnya.",
+      "replaces": "s1-05-q05",
+      "sortOrder": 5
+    },
+    {
+      "id": "s1-05-q06-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Yang manakah boleh menyebabkan Pilihan Raya Kecil diadakan?\n\nI Perletakan jawatan wakil rakyat\nII Pembubaran seluruh Parlimen\nIII Kematian wakil rakyat\nIV Wakil rakyat hilang kelayakan",
+      "options": [
+        "I, III dan IV",
+        "II, III dan IV",
+        "I, II dan III",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "I, III dan IV tepat. Pilihan Raya Kecil boleh diadakan apabila berlaku kematian, perletakan jawatan atau kehilangan kelayakan wakil rakyat. Pembubaran seluruh Parlimen membawa kepada Pilihan Raya Umum.",
+      "replaces": "s1-05-q06",
+      "sortOrder": 6
+    },
+    {
+      "id": "s1-05-q07-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Yang manakah merupakan syarat asas untuk didaftarkan sebagai pemilih?",
+      "options": [
+        "Warganegara Malaysia, berumur sekurang-kurangnya 18 tahun, bermastautin dan tidak hilang kelayakan",
+        "Warganegara Malaysia, berumur sekurang-kurangnya 21 tahun dan memiliki pekerjaan tetap",
+        "Penduduk tetap, berumur sekurang-kurangnya 18 tahun dan membayar cukai",
+        "Mana-mana individu yang telah menetap di Malaysia melebihi lima tahun"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Pemilih mestilah warganegara Malaysia, berumur sekurang-kurangnya 18 tahun, bermastautin dalam sesuatu bahagian pilihan raya dan tidak hilang kelayakan.",
+      "replaces": "s1-05-q07",
+      "sortOrder": 7
+    },
+    {
+      "id": "s1-05-q08-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Pernyataan manakah yang tepat tentang pendaftaran pemilih baharu di Malaysia?",
+      "options": [
+        "Setiap pemilih mesti mengemukakan permohonan pada setiap pilihan raya",
+        "Pendaftaran hanya dilakukan selepas Parlimen dibubarkan",
+        "Warganegara yang mencapai umur 18 tahun dan memenuhi syarat didaftarkan secara automatik",
+        "Pendaftaran hanya dibenarkan kepada ahli parti politik"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Pendaftaran pemilih baharu dilaksanakan secara automatik bagi warganegara yang mencapai umur 18 tahun dan memenuhi syarat undang-undang.",
+      "replaces": "s1-05-q08",
+      "sortOrder": 8
+    },
+    {
+      "id": "s1-05-q09-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Apakah maklumat utama yang digunakan untuk menentukan bahagian pilihan raya seseorang pemilih?",
+      "options": [
+        "Alamat tempat kerja pemilih",
+        "Alamat mastautin yang direkodkan dengan Jabatan Pendaftaran Negara",
+        "Lokasi institusi pendidikan pemilih",
+        "Alamat ibu pejabat parti politik pilihannya"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Bahagian pilihan raya pemilih ditentukan berdasarkan alamat mastautin terkini yang direkodkan dengan Jabatan Pendaftaran Negara.",
+      "replaces": "s1-05-q09",
+      "sortOrder": 9
+    },
+    {
+      "id": "s1-05-q10-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Yang manakah merupakan jenis pengundian yang digunakan dalam pilihan raya Malaysia?\n\nI Pengundian biasa\nII Pengundian awal\nIII Pengundian melalui tinjauan pendapat media sosial\nIV Pengundian melalui wakil bebas",
+      "options": [
+        "I dan II",
+        "I dan III",
+        "I dan IV",
+        "II dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "I dan II tepat. Pengundian biasa dan awal ialah kaedah pengundian. Tinjauan media sosial dan pengundian melalui wakil bebas bukan kaedah tersebut.",
+      "replaces": "s1-05-q10",
+      "sortOrder": 10
+    },
+    {
+      "id": "s1-05-q11-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Siapakah yang lazimnya terlibat dalam pengundian awal?",
+      "options": [
+        "Semua pemilih yang berumur antara 18 hingga 21 tahun",
+        "Anggota tentera dan pasangan serta anggota polis dan pasangan tertentu yang layak",
+        "Semua kakitangan swasta yang bekerja pada hari mengundi",
+        "Semua calon dan ejen pilihan raya"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Pengundian awal disediakan kepada kategori tertentu seperti anggota tentera dan pasangan serta anggota polis dan pasangan tertentu yang layak.",
+      "replaces": "s1-05-q11",
+      "sortOrder": 11
+    },
+    {
+      "id": "s1-05-q12-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Yang manakah merupakan kelayakan asas untuk menjadi calon pilihan raya Dewan Rakyat?",
+      "options": [
+        "Warganegara Malaysia, bermastautin dalam Persekutuan dan berumur sekurang-kurangnya 18 tahun pada hari penamaan calon",
+        "Warganegara Malaysia yang berumur sekurang-kurangnya 25 tahun dan bekerja dalam sektor awam",
+        "Pemastautin tetap yang berumur sekurang-kurangnya 18 tahun",
+        "Mana-mana pemilih berdaftar yang mendapat sokongan sebuah kementerian"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Calon Dewan Rakyat mestilah warganegara Malaysia, bermastautin dalam Persekutuan dan berumur sekurang-kurangnya 18 tahun pada hari penamaan calon.",
+      "replaces": "s1-05-q12",
+      "sortOrder": 12
+    },
+    {
+      "id": "s1-05-q13-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Pilih urutan proses pilihan raya yang paling sesuai.",
+      "options": [
+        "Penamaan calon, pengundian, pembubaran, kempen, pengiraan undi dan pengeluaran writ",
+        "Kempen, pembubaran, pengiraan undi, penamaan calon, pengundian dan pengeluaran writ",
+        "Pembubaran atau kekosongan, pengeluaran writ, penamaan calon, kempen, pengundian, pengiraan undi dan pengisytiharan keputusan",
+        "Pengundian, penamaan calon, kempen, pembubaran, pengeluaran writ dan pengiraan undi"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 2,
+      "explanation": "Proses bermula dengan pembubaran atau kekosongan, diikuti writ, penamaan calon, kempen, pengundian, pengiraan undi dan pengisytiharan keputusan.",
+      "replaces": "s1-05-q13",
+      "sortOrder": 13
+    },
+    {
+      "id": "s1-05-q14-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Apakah tujuan utama kempen pilihan raya?",
+      "options": [
+        "Membolehkan calon dan parti menerangkan dasar serta mendapatkan sokongan pemilih",
+        "Membolehkan calon menentukan tempat mengundi setiap pemilih",
+        "Membolehkan parti mengubah daftar pemilih",
+        "Membolehkan calon mengisytiharkan keputusan sebelum pengundian"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Kempen memberikan ruang kepada calon dan parti untuk menerangkan dasar, manifesto serta mendapatkan sokongan pemilih.",
+      "replaces": "s1-05-q14",
+      "sortOrder": 14
+    },
+    {
+      "id": "s1-05-q15-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Mengapakah kerahsiaan undi perlu dipelihara?",
+      "options": [
+        "Supaya pemilih bebas membuat pilihan tanpa tekanan atau ancaman",
+        "Supaya keputusan pilihan raya tidak perlu diumumkan",
+        "Supaya hanya calon mengetahui jumlah undi",
+        "Supaya pemilih boleh mengundi lebih daripada sekali"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Kerahsiaan undi memastikan pemilih boleh membuat pilihan secara bebas tanpa tekanan, ancaman atau campur tangan pihak lain.",
+      "replaces": "s1-05-q15",
+      "sortOrder": 15
+    },
+    {
+      "id": "s1-05-q16-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Apakah tujuan ejen calon dibenarkan menyaksikan proses pengiraan undi?",
+      "options": [
+        "Untuk mengubah keputusan yang tidak memihak kepada calon mereka",
+        "Untuk memastikan proses pengiraan dilaksanakan secara telus dan mengikut peraturan",
+        "Untuk menentukan sama ada pilihan raya perlu ditangguhkan",
+        "Untuk menambah kertas undi yang dianggap tidak mencukupi"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Kehadiran ejen membantu memastikan proses pengiraan undi dapat diperhatikan dan dilaksanakan secara telus mengikut peraturan.",
+      "replaces": "s1-05-q16",
+      "sortOrder": 16
+    },
+    {
+      "id": "s1-05-q17-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Bagaimanakah keputusan sesuatu pilihan raya boleh dicabar secara sah?",
+      "options": [
+        "Melalui petisyen pilihan raya di Mahkamah Pilihan Raya",
+        "Melalui undian semula yang dianjurkan oleh parti politik",
+        "Melalui keputusan Jemaah Menteri",
+        "Melalui pungutan suara dalam media sosial"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Keputusan pilihan raya dicabar melalui petisyen pilihan raya yang dikemukakan kepada Mahkamah Pilihan Raya.",
+      "replaces": "s1-05-q17",
+      "sortOrder": 17
+    },
+    {
+      "id": "s1-05-q18-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Apakah tujuan utama kajian semula persempadanan bahagian pilihan raya?",
+      "options": [
+        "Menentukan sempadan dan susunan bahagian pilihan raya yang sesuai",
+        "Menentukan parti yang akan memenangi pilihan raya",
+        "Menghapuskan semua bahagian pilihan raya negeri",
+        "Menentukan calon yang layak menerima undi pos"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Kajian semula persempadanan bertujuan menyemak sempadan dan susunan bahagian pilihan raya supaya proses perwakilan dapat dilaksanakan dengan sesuai.",
+      "replaces": "s1-05-q18",
+      "sortOrder": 18
+    },
+    {
+      "id": "s1-05-q19-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Apakah maksud perwakilan wilayah seorang ahli bagi setiap bahagian pilihan raya?",
+      "options": [
+        "Setiap bahagian pilihan raya memilih seorang wakil untuk mewakili kawasan tersebut",
+        "Setiap calon boleh mewakili beberapa bahagian pilihan raya serentak",
+        "Setiap bahagian pilihan raya memilih semua anggota Jemaah Menteri",
+        "Setiap negeri hanya dibenarkan mempunyai seorang wakil rakyat"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Malaysia menggunakan perwakilan wilayah seorang ahli, iaitu setiap bahagian pilihan raya memilih seorang wakil.",
+      "replaces": "s1-05-q19",
+      "sortOrder": 19
+    },
+    {
+      "id": "s1-05-q20-r2",
+      "topicId": "topic-s1-08",
+      "questionText": "Yang manakah mencerminkan pelaksanaan pilihan raya yang demokratik?\n\nI Pemilih bebas memilih calon\nII Proses pengundian dan pengiraan dilaksanakan secara telus\nIII Pemilih dipaksa menyokong pihak tertentu\nIV Pilihan raya diadakan mengikut Perlembagaan dan undang-undang",
+      "options": [
+        "I, III dan IV",
+        "I, II dan IV",
+        "II, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "I, II dan IV tepat. Pilihan raya demokratik memberikan kebebasan memilih, dilaksanakan secara telus dan mematuhi Perlembagaan serta undang-undang. Paksaan bercanggah dengan prinsip demokrasi.",
+      "replaces": "s1-05-q20",
+      "sortOrder": 20
+    },
+    {
+      "id": "s1-06-q01-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Apakah maksud tadbir urus negara yang paling tepat?",
+      "options": [
+        "Proses mengurus dan mentadbir negara secara teratur untuk mencapai matlamat serta kepentingan rakyat",
+        "Proses menyerahkan semua urusan kerajaan kepada sektor swasta",
+        "Proses menggubal undang-undang oleh mahkamah",
+        "Proses membenarkan setiap agensi bertindak tanpa penyelarasan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Tadbir urus merujuk kepada proses dan kaedah sesebuah negara atau organisasi diurus, dikawal dan dipertanggungjawabkan untuk mencapai matlamat awam.",
+      "replaces": "s1-06-q01",
+      "sortOrder": 1
+    },
+    {
+      "id": "s1-06-q02-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Yang manakah merupakan ciri tadbir urus baik?\n\nI Penyalahgunaan kuasa\nII Ketelusan\nIII Akauntabiliti\nIV Penyembunyian alasan keputusan untuk mengelakkan semakan",
+      "options": [
+        "I dan IV",
+        "II dan III",
+        "I dan II",
+        "III dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "II dan III tepat. Ketelusan dan akauntabiliti menyokong tadbir urus. Menyembunyikan alasan untuk mengelakkan semakan dan menyalahgunakan kuasa bertentangan dengannya.",
+      "replaces": "s1-06-q02",
+      "sortOrder": 2
+    },
+    {
+      "id": "s1-06-q03-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Apakah yang dimaksudkan dengan akauntabiliti dalam pentadbiran awam?",
+      "options": [
+        "Pegawai bebas membuat keputusan tanpa memberikan penjelasan",
+        "Agensi hanya bertanggungjawab kepada pihak swasta",
+        "Pihak yang diberi kuasa bertanggungjawab menjelaskan tindakan dan penggunaan sumber",
+        "Semua keputusan pentadbiran mesti dirahsiakan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Akauntabiliti bermaksud individu atau agensi yang diberi kuasa perlu menjelaskan tindakan, keputusan dan penggunaan sumber di bawah tanggungjawabnya.",
+      "replaces": "s1-06-q03",
+      "sortOrder": 3
+    },
+    {
+      "id": "s1-06-q04-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Sebuah kementerian menerbitkan maklumat perbelanjaan, pencapaian program dan hasil audit kepada orang awam. Prinsip tadbir urus manakah yang diamalkan?",
+      "options": [
+        "Ketelusan",
+        "Pemusatan kuasa",
+        "Kerahsiaan pentadbiran",
+        "Pengasingan masyarakat"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Penerbitan maklumat perbelanjaan, pencapaian dan hasil audit membolehkan orang awam memahami serta menilai tindakan kerajaan, sekali gus meningkatkan ketelusan.",
+      "replaces": "s1-06-q04",
+      "sortOrder": 4
+    },
+    {
+      "id": "s1-06-q05-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Yang manakah menunjukkan pentadbiran yang berintegriti?",
+      "options": [
+        "Pegawai memberikan kontrak kepada syarikat milik ahli keluarganya tanpa pengisytiharan",
+        "Pegawai mengubah laporan prestasi supaya sasaran kelihatan tercapai",
+        "Pegawai merahsiakan kesalahan yang dilakukan oleh rakan sekerja",
+        "Pegawai melaksanakan tugas dengan jujur serta mengelakkan konflik kepentingan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Integriti melibatkan sikap jujur, amanah, beretika dan mengelakkan konflik kepentingan semasa melaksanakan tanggungjawab.",
+      "replaces": "s1-06-q05",
+      "sortOrder": 5
+    },
+    {
+      "id": "s1-06-q08-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Yang manakah benar tentang pentadbiran Kerajaan Persekutuan?\n\nI Mahkamah mengurus semua program kementerian\nII Kabinet menentukan dasar kerajaan\nIII Jabatan menjalankan fungsi operasi dan penyampaian perkhidmatan\nIV Kementerian melaksanakan dasar dalam bidang masing-masing",
+      "options": [
+        "II, III dan IV",
+        "I, III dan IV",
+        "I, II dan III",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "II, III dan IV tepat. Kabinet menentukan dasar, kementerian menyelaras pelaksanaannya dan jabatan menjalankan fungsi operasi. Mahkamah menjalankan fungsi kehakiman.",
+      "replaces": "s1-06-q08",
+      "sortOrder": 28
+    },
+    {
+      "id": "s1-06-q12-r2",
+      "topicId": "topic-s1-06",
+      "questionText": "Yang manakah merupakan majlis yang membantu penyelarasan antara Kerajaan Persekutuan dengan Kerajaan Negeri?\n\nI Majlis Tanah Negara\nII Majlis Peperiksaan Malaysia\nIII Majlis Kewangan Negara\nIV Majlis Sukan Negara",
+      "options": [
+        "I dan IV",
+        "III dan IV",
+        "I dan III",
+        "II dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 2,
+      "explanation": "I dan III tepat. Majlis Kewangan Negara dan Majlis Tanah Negara ialah majlis penyelarasan dalam konteks soalan. Majlis Sukan Negara dan Majlis Peperiksaan Malaysia mempunyai fungsi lain.",
+      "replaces": "s1-06-q12",
+      "sortOrder": 32
+    },
+    {
+      "id": "s1-06-q16-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Mengapakah tadbir urus baik penting dalam menghadapi globalisasi?",
+      "options": [
+        "Membolehkan negara menutup semua hubungan dengan negara luar",
+        "Mengurangkan keperluan kepada tenaga kerja berkemahiran",
+        "Membolehkan kerajaan mengabaikan perubahan ekonomi dunia",
+        "Meningkatkan keyakinan, kecekapan dan daya saing negara"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Tadbir urus yang cekap, telus dan stabil meningkatkan keyakinan pelabur, kualiti perkhidmatan serta daya saing negara dalam persekitaran global.",
+      "replaces": "s1-06-q16",
+      "sortOrder": 16
+    },
+    {
+      "id": "s1-06-q17-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Sebuah agensi menerima banyak aduan kerana proses permohonan terlalu panjang dan status permohonan sukar diketahui. Apakah penambahbaikan paling sesuai?",
+      "options": [
+        "Menambah lebih banyak borang tanpa menyemak proses kerja",
+        "Menyederhanakan prosedur, menetapkan tempoh perkhidmatan dan menyediakan semakan status",
+        "Menghentikan penerimaan aduan daripada pelanggan",
+        "Mengehadkan maklumat tentang prosedur kepada pegawai tertentu"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Prosedur yang ringkas, standard masa perkhidmatan dan semakan status dapat meningkatkan kecekapan, ketelusan dan pengalaman pelanggan.",
+      "replaces": "s1-06-q17",
+      "sortOrder": 17
+    },
+    {
+      "id": "s1-06-q18-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Yang manakah merupakan cabaran terhadap pelaksanaan tadbir urus baik?\n\nI Kelemahan integriti\nII Sistem penyampaian perkhidmatan yang tidak cekap\nIII Kekurangan modal insan yang kompeten\nIV Penggunaan sumber secara berhemah",
+      "options": [
+        "I, II dan III",
+        "II, III dan IV",
+        "I, II dan IV",
+        "I, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "I, II dan III tepat. Kelemahan integriti, ketidakcekapan penyampaian dan kekurangan modal insan kompeten ialah cabaran tadbir urus. Penggunaan sumber secara berhemah ialah amalan positif.",
+      "replaces": "s1-06-q18",
+      "sortOrder": 18
+    },
+    {
+      "id": "s1-06-q19-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Bagaimanakah pembangunan modal insan dapat memperkukuh tadbir urus negara?",
+      "options": [
+        "Dengan mengurangkan latihan dan pembangunan kemahiran pegawai",
+        "Dengan memastikan pegawai mempunyai kompetensi, etika dan keupayaan menyesuaikan diri",
+        "Dengan menghapuskan penilaian prestasi",
+        "Dengan mengehadkan penggunaan pengetahuan baharu"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Modal insan yang kompeten dan beretika membantu agensi melaksanakan dasar dengan cekap, membuat keputusan berkualiti dan menyesuaikan diri dengan perubahan.",
+      "replaces": "s1-06-q19",
+      "sortOrder": 19
+    },
+    {
+      "id": "s1-06-q20-r2",
+      "topicId": "topic-s1-05",
+      "questionText": "Yang manakah merupakan tindakan yang sesuai untuk memperkukuh tadbir urus digital?\n\nI Menyerahkan kata laluan pentadbir kepada semua pemohon\nII Mengabaikan risiko keselamatan siber\nIII Melindungi data dan sistem kerajaan\nIV Memperluas akses perkhidmatan dalam talian",
+      "options": [
+        "I dan IV",
+        "I dan III",
+        "III dan IV",
+        "II dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 2,
+      "explanation": "III dan IV tepat. Perlindungan sistem serta akses perkhidmatan menyokong tadbir urus digital. Pendedahan kata laluan dan pengabaian risiko siber melemahkan keselamatan.",
+      "replaces": "s1-06-q20",
+      "sortOrder": 20
+    },
+    {
+      "id": "s1-07-q02-r2",
+      "topicId": "topic-s1-07",
+      "questionText": "Yang manakah penting untuk mengekalkan kedaulatan negara?\n\nI Perpaduan rakyat\nII Kebergantungan mutlak kepada kuasa asing\nIII Pemerintahan yang berkesan\nIV Keutuhan wilayah",
+      "options": [
+        "II, III dan IV",
+        "I, II dan IV",
+        "I, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 2,
+      "explanation": "I, III dan IV tepat. Keutuhan wilayah, pemerintahan berkesan dan perpaduan rakyat membantu mengekalkan kedaulatan. Kebergantungan mutlak kepada kuasa asing boleh melemahkannya.",
+      "replaces": "s1-07-q02",
+      "sortOrder": 2
+    },
+    {
+      "id": "s1-07-q05-r2",
+      "topicId": "topic-s1-07",
+      "questionText": "Yang manakah boleh mengancam keselamatan dan kedaulatan negara dari dalam?\n\nI Perbincangan awam yang berasaskan fakta\nII Sabotaj terhadap kemudahan penting\nIII Semakan fakta secara terbuka sebelum berkongsi dakwaan\nIV Kegiatan ekstremisme",
+      "options": [
+        "III dan IV",
+        "II dan III",
+        "I dan IV",
+        "II dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 3,
+      "explanation": "II dan IV tepat. Ekstremisme dan sabotaj mengancam keselamatan. Semakan fakta dan perbincangan awam berasaskan fakta bukan ancaman yang dinyatakan.",
+      "replaces": "s1-07-q05",
+      "sortOrder": 5
+    },
+    {
+      "id": "s1-07-q13-r2",
+      "topicId": "topic-s1-07",
+      "questionText": "Yang manakah dapat memperkukuh keselamatan siber negara?\n\nI Meningkatkan kesedaran serta kemahiran digital\nII Mengemas kini sistem dan perisian keselamatan\nIII Berkongsi kata laluan dengan pihak lain\nIV Melindungi data dan sistem kritikal",
+      "options": [
+        "I, II dan IV",
+        "II, III dan IV",
+        "I, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "I, II dan IV tepat. Perlindungan sistem, pengemaskinian keselamatan dan peningkatan literasi digital mengurangkan risiko siber. Kata laluan tidak patut dikongsi.",
+      "replaces": "s1-07-q13",
+      "sortOrder": 13
+    },
+    {
+      "id": "s1-07-q17-r2",
+      "topicId": "topic-s1-07",
+      "questionText": "Yang manakah merupakan ancaman keselamatan bukan tradisional?\n\nI Bencana alam\nII Pencerobohan tentera asing\nIII Serangan ketenteraan oleh tentera asing\nIV Wabak penyakit",
+      "options": [
+        "I dan II",
+        "I dan III",
+        "III dan IV",
+        "I dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 3,
+      "explanation": "I dan IV tepat. Wabak dan bencana ialah ancaman bukan tradisional. Serangan serta pencerobohan tentera tergolong dalam ancaman tradisional.",
+      "replaces": "s1-07-q17",
+      "sortOrder": 17
+    },
+    {
+      "id": "s1-07-q19-r2",
+      "topicId": "topic-s1-07",
+      "questionText": "Yang manakah merupakan tanggungjawab rakyat dalam memelihara kedaulatan Malaysia?\n\nI Menyebarkan maklumat sulit negara\nII Melaporkan kegiatan yang mengancam keselamatan\nIII Menjaga perpaduan\nIV Mematuhi undang-undang",
+      "options": [
+        "I, II dan III",
+        "I, II dan IV",
+        "II, III dan IV",
+        "I, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 2,
+      "explanation": "II, III dan IV tepat. Rakyat membantu memelihara kedaulatan dengan mematuhi undang-undang, menjaga perpaduan dan melaporkan ancaman. Maklumat sulit tidak boleh disebarkan.",
+      "replaces": "s1-07-q19",
+      "sortOrder": 19
+    },
+    {
+      "id": "s1-04-n01",
+      "topicId": "topic-s1-04",
+      "questionText": "Pameran sejarah memaparkan dua kapsyen: “9 Julai 1963, London” dan “16 September 1963, Malaysia”. Apakah padanan peristiwa yang tepat mengikut turutan?",
+      "options": [
+        "Pemasyhuran Malaysia; pendaftaran perjanjian di PBB.",
+        "Pemeteraian perjanjian; pemasyhuran Malaysia.",
+        "Pendaftaran perjanjian di PBB; pemeteraian perjanjian.",
+        "Kemerdekaan Persekutuan Tanah Melayu; pemasyhuran Malaysia."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Pemeteraian MA63 mendahului pemasyhuran. Kedua-duanya peristiwa berasingan.",
+      "shuffleOptions": true,
+      "sortOrder": 1,
+      "origin": "D26-S1-001"
+    },
+    {
+      "id": "s1-04-n02",
+      "topicId": "topic-s1-04",
+      "questionText": "Seorang pelajar tidak menyenaraikan Singapura sebagai pihak kepada MA63 kerana Singapura kini negara berasingan. Apakah pembetulan yang tepat?",
+      "options": [
+        "Senaraikan pihak yang menandatangani MA63 pada 1963.",
+        "Gunakan kedudukan Singapura ketika pemasyhuran pada 1963 sebagai bukti bahawa Singapura hanya pemerhati.",
+        "Gunakan senarai negeri Malaysia hari ini sebagai senarai penandatangan.",
+        "Gantikan Singapura dengan Brunei dalam senarai penandatangan."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Pihak pada 1963 ditentukan daripada dokumen pada tarikh itu, bukan keanggotaan Persekutuan hari ini.",
+      "shuffleOptions": true,
+      "sortOrder": 2,
+      "origin": "D26-S1-002"
+    },
+    {
+      "id": "s1-04-n03",
+      "topicId": "topic-s1-04",
+      "questionText": "Antara dokumen berikut, yang manakah sumber primer paling langsung untuk menentukan tanggungjawab yang dipersetujui dalam MA63?",
+      "options": [
+        "Pidato ulang tahun pembentukan Malaysia.",
+        "Teks MA63 beserta lampiran berkaitan.",
+        "Laporan kemudian yang menghuraikan rundingan tetapi tidak memetik peruntukan perjanjian.",
+        "Catatan pengunjung tentang pameran MA63."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Teks asal menetapkan obligasi; ulasan dan ingatan kemudian membantu konteks tetapi tidak menggantikan dokumen.",
+      "shuffleOptions": true,
+      "sortOrder": 3,
+      "origin": "D26-S1-003"
+    },
+    {
+      "id": "s1-04-n04",
+      "topicId": "topic-s1-04",
+      "questionText": "Perkara VIII MA63 merujuk kepada bahagian tertentu laporan Jawatankuasa Antara Kerajaan. Apakah implikasinya apabila suatu aku janji yang dirujuk belum dilaksanakan melalui peruntukan nyata Perlembagaan?",
+      "options": [
+        "Aku janji tersebut dengan sendirinya tidak lagi berkuat kuasa.",
+        "Semua perenggan laporan itu secara automatik menjadi teks Perlembagaan.",
+        "Pelaksanaannya menjadi tanggungjawab sekretariat PBB.",
+        "Ambil tindakan yang perlu untuk melaksanakan aku janji itu."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Perkara VIII menetapkan tindakan perundangan, eksekutif atau tindakan lain bagi aku janji yang diliputinya.",
+      "shuffleOptions": true,
+      "sortOrder": 4,
+      "origin": "D26-S1-004"
+    },
+    {
+      "id": "s1-04-n05",
+      "topicId": "topic-s1-04",
+      "questionText": "Seorang pembentang menyatakan bahawa pendaftaran MA63 di PBB membuktikan PBB ialah pihak penandatangan. Di manakah silap hujah ini?",
+      "options": [
+        "Tarikh pendaftaran mesti sama dengan tarikh tandatangan.",
+        "Pendaftaran tidak menjadikan PBB pihak penandatangan.",
+        "Dokumen yang didaftarkan tidak lagi mempunyai penandatangan.",
+        "Semua pihak kepada MA63 ialah badan antarabangsa."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Rekod pendaftaran tidak menambah PBB kepada pihak yang menandatangani MA63.",
+      "shuffleOptions": true,
+      "sortOrder": 5,
+      "origin": "D26-S1-005"
+    },
+    {
+      "id": "s1-04-n06",
+      "topicId": "topic-s1-04",
+      "questionText": "Yang manakah tepat tentang MA63?\n\nI Ditandatangani di London.\nII Semua lampiran ditulis dalam dua bahasa.\nIII Singapura ialah salah satu pihak.\nIV Pendaftaran di PBB mendahului pemeteraiannya.",
+      "options": [
+        "I dan III",
+        "III dan IV",
+        "II dan IV",
+        "I dan II"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "I dan III benar. Perkara XI membezakan bahasa perjanjian daripada lampiran; pendaftaran berlaku selepas pemeteraian.",
+      "shuffleOptions": false,
+      "sortOrder": 6,
+      "origin": "D26-S1-006"
+    },
+    {
+      "id": "s1-04-n07",
+      "topicId": "topic-s1-04",
+      "questionText": "Petikan A ialah teks MA63; petikan B ialah kenyataan bahawa satu program telah dilaksanakan tahun lalu. Apakah bukti tambahan paling sesuai untuk menilai kenyataan B?",
+      "options": [
+        "Bilangan halaman teks MA63.",
+        "Nama tempat perjanjian ditandatangani.",
+        "Rekod bertarikh tentang tindakan pelaksanaan program.",
+        "Teks ucapan yang menyatakan bahawa semua peruntukan wajar dilaksanakan secepat mungkin."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Teks perjanjian membuktikan apa yang dipersetujui; tindakan sebenar memerlukan bukti pelaksanaan berasingan.",
+      "shuffleOptions": true,
+      "sortOrder": 7,
+      "origin": "D26-S1-007"
+    },
+    {
+      "id": "s1-04-n08",
+      "topicId": "topic-s1-04",
+      "questionText": "Dalam dokumen pembentukan Malaysia, istilah “Borneo Utara” muncul bersama nama “Sabah”. Apakah cara membaca kedua-dua nama itu dalam kronologi pembentukan?",
+      "options": [
+        "Borneo Utara merupakan nama awal bagi Negeri Sarawak.",
+        "Sabah menggantikan Singapura sebagai penandatangan.",
+        "Sabah dan Borneo Utara ialah dua negeri yang masuk serentak.",
+        "Borneo Utara menyertai Persekutuan sebagai negeri Sabah."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Perkara I mengaitkan Borneo Utara dengan nama negeri Sabah dalam Persekutuan yang dibentuk.",
+      "shuffleOptions": true,
+      "sortOrder": 8,
+      "origin": "D26-S1-008"
+    },
+    {
+      "id": "s1-04-n09",
+      "topicId": "topic-s1-04",
+      "questionText": "Dalam menyemak terjemahan suatu peruntukan MA63, seorang pelajar merujuk Perkara XI. Kaedah manakah menepati peruntukan itu jika timbul keraguan makna?",
+      "options": [
+        "Utamakan teks Inggeris jika timbul keraguan.",
+        "Pilih teks yang mempunyai perenggan paling panjang.",
+        "Utamakan lampiran terjemahan terkini walaupun tidak rasmi.",
+        "Gunakan rumusan media menggantikan kedua-dua teks."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Perkara XI menentukan kaedah menyelesaikan keraguan antara teks; ini bukan peraturan umum bagi semua perjanjian.",
+      "shuffleOptions": true,
+      "sortOrder": 9,
+      "origin": "D26-S1-009"
+    },
+    {
+      "id": "s1-04-n10",
+      "topicId": "topic-s1-04",
+      "questionText": "Catatan pameran menggambarkan MA63 sebagai perjanjian antara Kerajaan Persekutuan dan dua negeri Malaysia yang sudah wujud dalam bentuk hari ini. Apakah kelemahan utamanya?",
+      "options": [
+        "Ia mengabaikan pihak asal dan kedudukan mereka pada 1963.",
+        "Ia tidak menyebut tarikh perpisahan Singapura, sedangkan tarikh itulah yang menentukan senarai pihak asal.",
+        "Ia patut disahkan dengan bilangan negeri Malaysia sekarang sahaja.",
+        "Ia hanya salah dari segi ejaan nama tempat."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Pihak asal termasuk United Kingdom, Persekutuan Tanah Melayu, Borneo Utara, Sarawak dan Singapura.",
+      "shuffleOptions": true,
+      "sortOrder": 10,
+      "origin": "D26-S1-010"
+    },
+    {
+      "id": "s1-05-n01",
+      "topicId": "topic-s1-05",
+      "questionText": "Agensi sudah mengumumkan keputusan projek. Penduduk mahu mengetahui mengapa cadangan mereka ditolak dan siapa yang bertanggungjawab. Tindakan manakah paling langsung menjawab permintaan itu?",
+      "options": [
+        "Paparkan jumlah pengunjung majlis pelancaran.",
+        "Jelaskan kriteria, alasan dan pihak yang bertanggungjawab.",
+        "Tambah poster tanpa maklumat tentang proses pemilihan.",
+        "Umumkan keputusan yang sama melalui lebih banyak saluran."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Menjawab tentang alasan serta tanggungjawab melengkapi pengumuman keputusan dengan akauntabiliti.",
+      "shuffleOptions": true,
+      "sortOrder": 21,
+      "origin": "D26-S1-016"
+    },
+    {
+      "id": "s1-05-n02",
+      "topicId": "topic-s1-05",
+      "questionText": "Syarikat milik saudara seorang penilai menyertai tender. Langkah manakah paling sesuai menjaga integriti penilaian?",
+      "options": [
+        "Benarkan beliau menilai tetapi rahsiakan hubungan keluarga.",
+        "Hentikan semua tender agensi tanpa menilai jenis konflik.",
+        "Isytiharkan hubungan itu dan gunakan penilai bebas.",
+        "Beri markah purata tanpa membaca tender syarikat itu."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Pengisytiharan dan pengasingan peranan mengurangkan risiko keputusan dipengaruhi kepentingan peribadi.",
+      "shuffleOptions": true,
+      "sortOrder": 22,
+      "origin": "D26-S1-017"
+    },
+    {
+      "id": "s1-05-n03",
+      "topicId": "topic-s1-05",
+      "questionText": "Kaunter A menutup 100 kes dan kaunter B 80 kes. Kes di B lebih rumit. Apakah kelemahan menilai kecekapan berdasarkan bilangan kes ditutup sahaja?",
+      "options": [
+        "Kerumitan kes dan sumber kaunter tidak diambil kira.",
+        "Semua kes sepatutnya mengambil masa yang sama.",
+        "Kaunter dengan kurang kes mesti lebih cepat.",
+        "Dua kaunter tidak boleh dinilai dengan sebarang ukuran."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Bilangan keluaran memerlukan konteks input dan beban kerja untuk perbandingan kecekapan.",
+      "shuffleOptions": true,
+      "sortOrder": 23,
+      "origin": "D26-S1-018"
+    },
+    {
+      "id": "s1-05-n04",
+      "topicId": "topic-s1-05",
+      "questionText": "Agensi menawarkan perkhidmatan baharu secara dalam talian. Sebahagian pemohon tidak mempunyai capaian internet. Apakah langkah paling sesuai untuk mengekalkan akses?",
+      "options": [
+        "Terima permohonan hanya melalui telefon pintar terkini.",
+        "Hantar arahan menggunakan pautan dalam talian sahaja.",
+        "Pendekkan tempoh permohonan bagi semua pemohon.",
+        "Sediakan kaunter bantuan untuk sistem yang sama."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Saluran dibantu mengekalkan akses kepada perkhidmatan sambil menggunakan proses yang seragam.",
+      "shuffleOptions": true,
+      "sortOrder": 24,
+      "origin": "D26-S1-019"
+    },
+    {
+      "id": "s1-05-n05",
+      "topicId": "topic-s1-05",
+      "questionText": "Semakan mendapati beberapa bayaran telah diluluskan oleh orang yang juga menyediakan tuntutan. Apakah perubahan kawalan yang paling tepat?",
+      "options": [
+        "Benarkan semakan hanya selepas dokumen dimusnahkan.",
+        "Pisahkan penyedia tuntutan daripada pelulusnya.",
+        "Tukar warna borang tetapi kekalkan aliran kelulusan.",
+        "Tambah jumlah borang yang diisi oleh orang yang sama."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Pemisahan tugas mewujudkan semakan bebas pada peringkat kelulusan.",
+      "shuffleOptions": true,
+      "sortOrder": 25,
+      "origin": "D26-S1-020"
+    },
+    {
+      "id": "s1-04-n11",
+      "topicId": "topic-s1-04",
+      "questionText": "Yang manakah padanan bahan dengan perkara yang boleh dibuktikan secara langsung?",
+      "options": [
+        "Rekod pendaftaran PBB — kadar persetujuan penduduk wilayah.",
+        "Ucapan ulang tahun — tarikh siap setiap projek pelaksanaan.",
+        "Foto majlis — kandungan setiap aku janji undang-undang.",
+        "Teks MA63 — pihak yang menandatangani perjanjian."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Teks perjanjian menamakan pihak. Pilihan lain meminta kesimpulan di luar maklumat yang boleh dibuktikan oleh bahan itu sendiri.",
+      "shuffleOptions": true,
+      "sortOrder": 11,
+      "origin": "D26-S1-026"
+    },
+    {
+      "id": "s1-04-n12",
+      "topicId": "topic-s1-04",
+      "questionText": "Pilih dua pernyataan yang tepat.\n\nI Pemasyhuran Malaysia berlaku sebelum pemeteraian MA63.\nII Borneo Utara ialah salah satu pihak yang dinamakan.\nIII Brunei menandatangani MA63 bagi pihak Sarawak.\nIV United Kingdom juga ialah pihak kepada MA63.",
+      "options": [
+        "I dan III",
+        "II dan IV",
+        "I dan II",
+        "III dan IV"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "II dan IV sepadan dengan senarai pihak. Pemasyhuran berlaku kemudian dan Brunei bukan penandatangan.",
+      "shuffleOptions": false,
+      "sortOrder": 12,
+      "origin": "D26-S1-027"
+    },
+    {
+      "id": "s1-05-n06",
+      "topicId": "topic-s1-05",
+      "questionText": "Yang manakah membantu mengesahkan bahawa tindakan pembetulan audit sudah dilaksanakan?\n\nI Janji pengurusan semasa taklimat.\nII Rekod perubahan prosedur.\nIII Ujian sampel selepas perubahan.\nIV Jumlah tetamu pada majlis penutupan.",
+      "options": [
+        "II dan III",
+        "I dan II",
+        "III dan IV",
+        "I dan IV"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Perubahan yang direkodkan dan ujian pelaksanaan memberikan bukti; janji dan kehadiran tidak menunjukkan perubahan berfungsi.",
+      "shuffleOptions": false,
+      "sortOrder": 26,
+      "origin": "D26-S1-028"
+    },
+    {
+      "id": "s1-05-n07",
+      "topicId": "topic-s1-05",
+      "questionText": "Sebuah agensi mahu membuktikan permohonan diproses dengan adil. Yang manakah paling berguna?\n\nI Nama pemohon diumumkan tanpa tujuan.\nII Kriteria dikongsi sebelum tarikh tutup.\nIII Alasan keputusan direkod mengikut kriteria.\nIV Semua pemohon diberi markah yang sama.",
+      "options": [
+        "III dan IV",
+        "I dan II",
+        "I dan IV",
+        "II dan III"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Ketelusan kriteria dan rekod alasan membolehkan proses disemak. Markah sama tidak semestinya adil apabila bukti berbeza.",
+      "shuffleOptions": false,
+      "sortOrder": 27,
+      "origin": "D26-S1-032"
+    },
+    {
+      "id": "s1-04-n13",
+      "topicId": "topic-s1-04",
+      "questionText": "Dalam Perkara I MA63, perubahan manakah melibatkan nama Persekutuan?",
+      "options": [
+        "Borneo Utara menjadi nama baharu bagi seluruh Persekutuan.",
+        "Persekutuan yang terbentuk dikenali sebagai Malaysia.",
+        "Sarawak mengambil nama Persekutuan Tanah Melayu.",
+        "Singapura mengambil nama Malaysia bagi wilayahnya sendiri."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Perkara I memperuntukkan penyertaan negeri yang dinamakan dan nama Malaysia bagi Persekutuan selepas pembentukan.",
+      "shuffleOptions": true,
+      "sortOrder": 13,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-04-n14",
+      "topicId": "topic-s1-04",
+      "questionText": "Apakah peranan pindaan yang ditandatangani pada 28 Ogos 1963 dalam kronologi pembentukan Malaysia?",
+      "options": [
+        "Menukar tempat pemeteraian perjanjian asal ke Singapura.",
+        "Mengubah tarikh Hari Malaysia yang ditetapkan dalam perjanjian.",
+        "Mendaftarkan perjanjian di sekretariat PBB.",
+        "Mengeluarkan Sarawak daripada perjanjian asal."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Perjanjian pindaan mengubah tarikh 31 Ogos kepada 16 September 1963. Tempat pemeteraian perjanjian asal kekal di London.",
+      "shuffleOptions": true,
+      "sortOrder": 14,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-04-n15",
+      "topicId": "topic-s1-04",
+      "questionText": "Mengapakah MA63 perlu dibaca bersama lampirannya untuk memahami aturan imigresen bagi negeri-negeri Borneo?",
+      "options": [
+        "Lampiran E memperincikan rang undang-undang imigresen yang dirujuk.",
+        "Lampiran E menyenaraikan tarikh pendaftaran perjanjian di PBB sahaja.",
+        "Semua aturan imigresen hanya dinyatakan dalam senarai penandatangan.",
+        "Setiap lampiran ditulis khusus untuk menentukan sempadan laut."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Perkara V dan Lampiran E menghubungkan perjanjian dengan langkah perundangan imigresen serta peruntukan khas bagi negeri-negeri Borneo.",
+      "shuffleOptions": true,
+      "sortOrder": 15,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-04-n16",
+      "topicId": "topic-s1-04",
+      "questionText": "Seorang murid mencari teks perlembagaan negeri bagi Sabah dan Sarawak sewaktu pembentukan Malaysia. Bahagian manakah paling langsung membantunya?",
+      "options": [
+        "Lampiran J tentang pasaran bersama.",
+        "Rekod pendaftaran di PBB sahaja.",
+        "Lampiran B dan C MA63.",
+        "Senarai saksi pemeteraian sahaja."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Lampiran B dan C memperuntukkan perlembagaan negeri Sabah dan Sarawak masing-masing.",
+      "shuffleOptions": true,
+      "sortOrder": 16,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-04-n17",
+      "topicId": "topic-s1-04",
+      "questionText": "Yang manakah padanan tepat bagi peruntukan MA63?",
+      "options": [
+        "Perkara V — penyediaan laporan tahunan oleh setiap negeri.",
+        "Perkara XI — pembentukan satu pasaran bersama bagi seluruh Asia Tenggara.",
+        "Perkara VIII — pelaksanaan aku janji tertentu dalam laporan Jawatankuasa Antara Kerajaan.",
+        "Perkara I — tarikh pendaftaran perjanjian di sekretariat PBB."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Perkara VIII merujuk aku janji dan syor tertentu dalam laporan jawatankuasa serta tindakan bagi melaksanakannya.",
+      "shuffleOptions": true,
+      "sortOrder": 17,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-04-n18",
+      "topicId": "topic-s1-04",
+      "questionText": "Seorang penyelidik membandingkan naskhah perjanjian Julai dengan instrumen pindaan Ogos 1963. Mengapakah kedua-duanya diperlukan?",
+      "options": [
+        "Untuk menentukan pendapat peribadi setiap penandatangan.",
+        "Untuk memilih tarikh yang paling kerap disebut dalam buku teks.",
+        "Untuk membezakan ketetapan asal daripada perubahan yang dipersetujui kemudian.",
+        "Untuk menggantikan semua lampiran asal dengan teks pindaan ringkas."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Pindaan mesti dibaca bersama perjanjian asal supaya perubahan tertentu tidak dianggap menggantikan keseluruhan perjanjian.",
+      "shuffleOptions": true,
+      "sortOrder": 18,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-04-n19",
+      "topicId": "topic-s1-04",
+      "questionText": "Di bawah MA63, apakah kaitan antara Lampiran A dengan pelaksanaan pembentukan Malaysia?",
+      "options": [
+        "Lampiran A mengandungi rang undang-undang Malaysia untuk tindakan perundangan Persekutuan Tanah Melayu.",
+        "Lampiran A mendaftarkan Malaysia sebagai anggota PBB.",
+        "Lampiran A menentukan teks bahasa Inggeris bagi semua perjanjian antarabangsa.",
+        "Lampiran A merekod kandungan setiap ucapan semasa pemasyhuran."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Perkara II merujuk rang undang-undang di Lampiran A dan tindakan kerajaan Persekutuan Tanah Melayu untuk mendapatkan penggubalannya.",
+      "shuffleOptions": true,
+      "sortOrder": 19,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-04-n20",
+      "topicId": "topic-s1-04",
+      "questionText": "Seorang pelajar membaca peruntukan khas bagi negeri-negeri Borneo dalam Lampiran E. Kesimpulan sejarah manakah paling tepat?",
+      "options": [
+        "Lampiran itu membubarkan kuasa Persekutuan dalam semua urusan imigresen.",
+        "Semua negeri mempunyai kuasa imigresen yang sama dalam setiap keadaan.",
+        "Pembentukan Persekutuan turut memperuntukkan aturan imigresen khusus bagi negeri-negeri berkenaan.",
+        "Sebarang perjalanan masuk ke Sabah dan Sarawak dilarang sepenuhnya."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Lampiran E mengandungi aturan khas dan pengecualian. Soalan menyentuh reka bentuk ketika pembentukan, bukan syarat perjalanan semasa.",
+      "shuffleOptions": true,
+      "sortOrder": 20,
+      "origin": "MA63, UNTS 10760"
+    },
+    {
+      "id": "s1-05-n08",
+      "topicId": "topic-s1-05",
+      "questionText": "Piagam pelanggan sebuah jabatan menetapkan permohonan lengkap dijawab dalam lima hari bekerja. Petunjuk manakah paling tepat untuk menilai pematuhan?",
+      "options": [
+        "Jumlah permohonan yang sedang diproses pada hari terakhir.",
+        "Jumlah aduan diterima bagi semua jenis perkhidmatan.",
+        "Bilangan kakitangan yang bertugas sepanjang bulan.",
+        "Peratus permohonan lengkap yang dijawab dalam tempoh tersebut."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Petunjuk perlu mengukur kumpulan permohonan dan had masa yang dinyatakan dalam piagam.",
+      "shuffleOptions": true,
+      "sortOrder": 28,
+      "origin": "Gubahan asal, tadbir urus"
+    },
+    {
+      "id": "s1-05-n09",
+      "topicId": "topic-s1-05",
+      "questionText": "Penduduk mahu terlibat sebelum majlis memilih tapak pasar baharu. Langkah manakah menunjukkan penyertaan awam dalam keputusan itu?",
+      "options": [
+        "Tambah bilangan pegawai di tapak yang telah dipilih.",
+        "Maklumkan jadual pembinaan kepada penduduk selepas kerja bermula.",
+        "Terbitkan gambar tapak selepas kontrak ditandatangani.",
+        "Buka pilihan tapak kepada ulasan penduduk sebelum keputusan dibuat."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Ulasan sebelum keputusan membolehkan pandangan penduduk dipertimbangkan semasa memilih tapak.",
+      "shuffleOptions": true,
+      "sortOrder": 29,
+      "origin": "Gubahan asal, tadbir urus"
+    },
+    {
+      "id": "s1-05-n10",
+      "topicId": "topic-s1-05",
+      "questionText": "Agensi mahu memendekkan tempoh permohonan tanpa mengabaikan semakan kelayakan. Tindakan manakah paling sesuai?",
+      "options": [
+        "Hapuskan pengisian maklumat berulang sambil mengekalkan semakan kelayakan.",
+        "Kurangkan tempoh memohon tanpa mengubah aliran kerja.",
+        "Hadkan kaunter kepada pelanggan yang biasa menggunakan perkhidmatan.",
+        "Luluskan semua permohonan yang diterima pada hari pertama."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Mengurangkan pertindihan proses meningkatkan kecekapan sambil memelihara kawalan kelayakan.",
+      "shuffleOptions": true,
+      "sortOrder": 30,
+      "origin": "Gubahan asal, tadbir urus"
+    }
+  ]
+}

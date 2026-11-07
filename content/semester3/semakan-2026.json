@@ -1,0 +1,1055 @@
+{
+  "excludedExamTopicIds": ["topic-s3-06"],
+  "topics": [
+    {
+      "id": "topic-s3-06",
+      "code": "S3-06",
+      "semester": 3,
+      "title": "Alih Bentuk Komunikasi: Tafsiran Data",
+      "description": "Latihan membaca jadual dan memilih huraian berdasarkan data latihan.",
+      "sortOrder": 6
+    }
+  ],
+  "questions": [
+    {
+      "id": "s3-01-q06-r2",
+      "topicId": "topic-s3-01",
+      "questionText": "Yang manakah selaras dengan prinsip hubungan luar Malaysia?\n\nI Menghormati kedaulatan negara lain\nII Menentukan dasar dalaman rakan kerjasama sebagai syarat persahabatan\nIII Mengusahakan manfaat bersama dalam kerjasama\nIV Mengutamakan penyelesaian pertikaian secara aman",
+      "options": [
+        "II, III dan IV",
+        "I, II dan IV",
+        "I, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 6,
+      "correctOptionIndex": 2,
+      "explanation": "I, III dan IV tepat. Penghormatan terhadap kedaulatan, penyelesaian aman dan manfaat bersama menyokong hubungan baik. Pernyataan II bercanggah dengan prinsip tidak mencampuri urusan dalaman negara lain.",
+      "replaces": "s3-01-q06",
+      "mpm": "900/3 §9.1(a), hlm. 23"
+    },
+    {
+      "id": "s3-01-q09-r2",
+      "topicId": "topic-s3-01",
+      "questionText": "Malaysia dan sebuah negara jiran berbeza pandangan tentang pengurusan sumber bersama. Langkah manakah menyokong penyelesaian diplomatik yang menghormati kedua-dua pihak?\n\nI Menyerahkan keputusan dasar dalaman satu pihak kepada pihak yang lain\nII Membentuk kumpulan teknikal bersama\nIII Mengadakan rundingan berdasarkan bukti\nIV Memilih kaedah penyelesaian yang dipersetujui bersama",
+      "options": [
+        "II, III dan IV",
+        "I, II dan IV",
+        "I, II dan III",
+        "I, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 9,
+      "correctOptionIndex": 0,
+      "explanation": "II, III dan IV tepat. Rundingan, penelitian teknikal dan kaedah yang dipersetujui bersama membolehkan perbezaan diurus secara aman. Kerjasama tersebut tidak memerlukan penyerahan kuasa menentukan dasar dalaman kepada negara rakan.",
+      "replaces": "s3-01-q09",
+      "mpm": "900/3 §9.2(a), hlm. 23"
+    },
+    {
+      "id": "s3-01-q11-r2",
+      "topicId": "topic-s3-01",
+      "questionText": "Seorang pelajar Malaysia kehilangan pasport di luar negara dan telah membuat laporan kepada pihak tempatan. Saluran manakah paling sesuai bagi permohonan dokumen perjalanan Malaysia?",
+      "options": [
+        "Pejabat imigresen negara penerima yang meluluskan visa tempatan",
+        "Pejabat perwakilan Malaysia yang menyediakan perkhidmatan konsular",
+        "Kaunter syarikat penerbangan yang menyemak dokumen menaiki pesawat",
+        "Pejabat antarabangsa universiti yang mengurus pendaftaran pelajar"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 11,
+      "correctOptionIndex": 1,
+      "explanation": "Pejabat perwakilan Malaysia boleh membantu urusan dokumen perjalanan kecemasan mengikut prosedur yang berkenaan. Persatuan pelajar boleh memberi sokongan praktikal, tetapi tidak mempunyai kuasa mengeluarkan dokumen perjalanan Malaysia.",
+      "replaces": "s3-01-q11",
+      "mpm": "900/3 §9.1(a), hlm. 23"
+    },
+    {
+      "id": "s3-01-q16-r2",
+      "topicId": "topic-s3-01",
+      "questionText": "Yang manakah selaras dengan fungsi perwakilan diplomatik Malaysia di negara penerima?\n\nI Merundingkan perkara rasmi dengan kerajaan negara penerima\nII Memajukan hubungan ekonomi dan kebudayaan kedua-dua negara\nIII Menentukan undang-undang domestik negara penerima secara sepihak\nIV Mendapatkan maklumat perkembangan negara penerima melalui cara yang sah",
+      "options": [
+        "II, III dan IV",
+        "I, II dan III",
+        "I, III dan IV",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 16,
+      "correctOptionIndex": 3,
+      "explanation": "I, II dan IV tepat. Rundingan, pemajuan hubungan dan pelaporan perkembangan melalui cara yang sah termasuk fungsi diplomatik. Perwakilan Malaysia tidak mempunyai kuasa menentukan undang-undang domestik negara penerima secara sepihak.",
+      "replaces": "s3-01-q16",
+      "mpm": "900/3 §9.1(a), hlm. 23"
+    },
+    {
+      "id": "s3-01-q19-r2",
+      "topicId": "topic-s3-01",
+      "questionText": "Apakah penilaian yang tepat tentang bantuan perwakilan Malaysia kepada rakyat di luar negara?\n\nI Bantuan perlu dilaksanakan dengan menghormati peraturan dan bidang kuasa yang berkaitan\nII Bantuan dokumen perjalanan tertakluk pada prosedur yang berkenaan\nIII Maklumat dan saluran bantuan tempatan boleh membantu rakyat membuat tindakan susulan\nIV Bantuan konsular memberikan pengecualian automatik daripada syarat negara penerima",
+      "options": [
+        "II, III dan IV",
+        "I, II dan III",
+        "I, II dan IV",
+        "I, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 19,
+      "correctOptionIndex": 1,
+      "explanation": "I, II dan III tepat. Perwakilan membantu rakyat melalui prosedur dan saluran yang dibenarkan. Bantuan itu tidak memberi pengecualian automatik daripada syarat atau bidang kuasa negara penerima, maka pernyataan IV tidak tepat.",
+      "replaces": "s3-01-q19",
+      "mpm": "900/3 §9.1(a), hlm. 23"
+    },
+    {
+      "id": "s3-02-q06-r2",
+      "topicId": "topic-s3-02",
+      "questionText": "Yang manakah menggambarkan hubungan Malaysia dengan ASEAN?\n\nI Malaysia bekerjasama dengan kerajaan negara anggota\nII Penyertaan ASEAN menukar negara anggota kepada negeri dalam satu persekutuan\nIII Malaysia mengekalkan kedaulatannya sebagai sebuah negara\nIV Kerjasama serantau merangkumi bidang ekonomi dan sosial",
+      "options": [
+        "I, III dan IV",
+        "II, III dan IV",
+        "I, II dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 6,
+      "correctOptionIndex": 0,
+      "explanation": "I, III dan IV tepat. ASEAN membolehkan negara berdaulat bekerjasama dalam pelbagai bidang. Ia bukan sebuah persekutuan; oleh itu, pernyataan II tidak menggambarkan kedudukan Malaysia sebagai negara anggota.",
+      "replaces": "s3-02-q06",
+      "mpm": "900/3 §9.2(a), hlm. 23"
+    },
+    {
+      "id": "s3-02-q09-r2",
+      "topicId": "topic-s3-02",
+      "questionText": "Yang manakah merupakan manfaat munasabah integrasi ekonomi ASEAN kepada Malaysia?\n\nI Penghapusan automatik semua perbezaan peraturan domestik negara anggota\nII Penyertaan dalam rantaian pengeluaran serantau\nIII Pengurangan kos urusan apabila prosedur perdagangan dipermudah\nIV Peluang pasaran serantau yang lebih luas",
+      "options": [
+        "I, II dan III",
+        "I, III dan IV",
+        "II, III dan IV",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 9,
+      "correctOptionIndex": 2,
+      "explanation": "II, III dan IV tepat. Akses pasaran, hubungan pengeluaran dan pemudahan perdagangan boleh meningkatkan kecekapan. Integrasi tidak menghapuskan semua perbezaan peraturan domestik secara automatik; penyesuaian masih memerlukan langkah khusus.",
+      "replaces": "s3-02-q09",
+      "mpm": "900/3 §9.2(b), hlm. 23"
+    },
+    {
+      "id": "s3-02-q16-r2",
+      "topicId": "topic-s3-02",
+      "questionText": "Yang manakah boleh menjadi bentuk kerjasama pembangunan antarabangsa Malaysia?\n\nI Perkongsian kepakaran kesihatan dengan negara lain\nII Program pendidikan bersama negara rakan\nIII Penyerahan kuasa mentadbir semua negara peserta kepada satu negara penyumbang\nIV Latihan teknikal untuk peserta negara membangun",
+      "options": [
+        "II, III dan IV",
+        "I, II dan III",
+        "I, III dan IV",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 16,
+      "correctOptionIndex": 3,
+      "explanation": "I, II dan IV tepat. Kerjasama pembangunan boleh melibatkan kesihatan, pendidikan dan latihan teknikal. Bantuan pembangunan tidak bermaksud negara penerima perlu menyerahkan kuasa pentadbirannya kepada negara penyumbang.",
+      "replaces": "s3-02-q16",
+      "mpm": "900/3 §9.2(a), hlm. 23"
+    },
+    {
+      "id": "s3-02-q19-r2",
+      "topicId": "topic-s3-02",
+      "questionText": "Yang manakah padanan tepat tentang wadah hubungan luar Malaysia?\n\nI ASEAN — kerjasama serantau\nII PBB — kerjasama pelbagai hala global\nIII Komanwel — persatuan sukarela negara berdaulat\nIV OIC — kesatuan kastam yang mewajibkan satu kadar tarif luar",
+      "options": [
+        "I, III dan IV",
+        "I, II dan III",
+        "II, III dan IV",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 19,
+      "correctOptionIndex": 1,
+      "explanation": "I, II dan III tepat. ASEAN bersifat serantau, PBB menyediakan wadah global dan Komanwel ialah persatuan sukarela. OIC menggalakkan kerjasama dalam pelbagai bidang; ia bukan kesatuan kastam dengan satu kadar tarif luar wajib.",
+      "replaces": "s3-02-q19",
+      "mpm": "900/3 §9.2(a), hlm. 23"
+    },
+    {
+      "id": "s3-03-q02-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Malaysia mahu menarik pelaburan yang membina kapasiti pengeluaran tempatan. Tawaran manakah daripada syarikat negara rakan merupakan pelaburan langsung asing?",
+      "options": [
+        "Syarikat negara rakan membina dan mengendalikan kilang di Malaysia.",
+        "Syarikat asing membeli barangan siap daripada pengeksport Malaysia",
+        "Pelancong asing menukar wang untuk membayar penginapan",
+        "Pengimport Malaysia mendapatkan pinjaman perdagangan jangka pendek"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 2,
+      "correctOptionIndex": 0,
+      "explanation": "Pemilikan dan operasi kilang membentuk kepentingan berkekalan dalam pengeluaran tempatan. Pembelian barang atau perkhidmatan sahaja ialah urus niaga perdagangan.",
+      "replaces": "s3-03-q02",
+      "mpm": "900/3 §9.2(a), hlm. 23"
+    },
+    {
+      "id": "s3-03-q04-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Yang manakah membantu perusahaan Malaysia menembusi pasaran eksport secara berterusan?\n\nI Memenuhi piawaian produk negara pengimport\nII Menganggap semua produk layak mendapat tarif keutamaan\nIII Mengkaji permintaan pengguna di pasaran sasaran\nIV Meningkatkan kemahiran pengeluaran dan pengurusan mutu",
+      "options": [
+        "I, II dan III",
+        "II, III dan IV",
+        "I, III dan IV",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 4,
+      "correctOptionIndex": 2,
+      "explanation": "I, III dan IV tepat. Piawaian, pengetahuan pasaran dan keupayaan pengeluaran menyokong daya saing eksport. Pernyataan II tidak tepat kerana kelayakan tarif bergantung pada produk serta syarat perjanjian, termasuk peraturan asal.",
+      "replaces": "s3-03-q04",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-03-q08-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Malaysia menilai limpahan sebenar projek pelaburan asing selepas kilangnya mula beroperasi. Yang manakah petunjuk paling relevan?\n\nI Pertambahan pekerja tempatan yang menguasai kemahiran teknikal baharu\nII Peningkatan pembelian daripada vendor tempatan yang memenuhi piawaian\nIII Peningkatan jumlah jemputan kepada majlis promosi projek\nIV Pertambahan liputan media semasa majlis pelancaran",
+      "options": [
+        "II dan IV",
+        "III dan IV",
+        "I dan II",
+        "II dan III"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 8,
+      "correctOptionIndex": 2,
+      "explanation": "I dan II tepat. Pembelian tempatan dan penguasaan kemahiran menunjukkan hubungan ekonomi serta pemindahan keupayaan yang telah berlaku. Liputan media dan jemputan promosi mengukur publisiti, bukannya limpahan operasi kepada ekonomi tempatan.",
+      "replaces": "s3-03-q08",
+      "mpm": "900/3 §9.2(b), hlm. 23"
+    },
+    {
+      "id": "s3-03-q12-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Pengeksport Malaysia menerima USD1,000 daripada pelanggan asing. Jika kadar berubah daripada RM4.50 kepada RM4.00 bagi USD1 dan kos dalam ringgit kekal, apakah kesan langsung ke atas penerimaan eksportnya? Abaikan fi dan lindung nilai.",
+      "options": [
+        "Penerimaan turun daripada RM4,500 kepada RM4,000 bagi invois yang sama.",
+        "Nilai penerimaan naik daripada RM4,000 kepada RM4,500",
+        "Nilai penerimaan kekal RM4,500 kerana invois dalam dolar AS",
+        "Jumlah penerimaan dolar AS meningkat kepada USD1,500"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 12,
+      "correctOptionIndex": 0,
+      "explanation": "USD1,000 × RM4.50 menghasilkan RM4,500. Pada kadar baharu penerimaan ialah RM4,000. Nilai invois dalam dolar tidak berubah.",
+      "replaces": "s3-03-q12",
+      "mpm": "900/3 §9.3(a), hlm. 24"
+    },
+    {
+      "id": "s3-03-q15-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Firma Malaysia membeli input dari negara rakan dan menerima hasil eksport dalam mata wang asing yang sama. Mengapakah pemadanan pembayaran dengan penerimaan boleh membantu mengekalkan hubungan perdagangan ketika kadar pertukaran berubah?",
+      "options": [
+        "Ia menghapuskan semua kos input import",
+        "Ia menjamin kadar pertukaran kekal pada paras yang sama",
+        "Ia menukar setiap urus niaga perdagangan menjadi pelaburan langsung",
+        "Sebahagian bayaran import boleh dibiayai terus daripada penerimaan eksport dalam mata wang yang sama."
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 15,
+      "correctOptionIndex": 3,
+      "explanation": "Hanya baki yang tidak sepadan perlu ditukar. Ini mengurangkan pendedahan pertukaran bagi bahagian yang dipadankan.",
+      "replaces": "s3-03-q15",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-03-q16-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Yang manakah menunjukkan pembekalan perkhidmatan Malaysia kepada pelanggan asing?\n\nI Pengilang Malaysia mengeksport komponen elektronik fizikal\nII Pelancong Malaysia membeli perkhidmatan hotel ketika berada di luar negara\nIII Firma Malaysia memberi perundingan dalam talian kepada syarikat luar negara\nIV Pelancong asing membeli perkhidmatan penginapan di hotel Malaysia",
+      "options": [
+        "III dan IV",
+        "II dan III",
+        "II dan IV",
+        "I dan II"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 16,
+      "correctOptionIndex": 0,
+      "explanation": "III dan IV tepat. III membekalkan perkhidmatan merentas sempadan dan IV melibatkan pelanggan asing menggunakan perkhidmatan di Malaysia. I ialah eksport barangan; II pula pembelian perkhidmatan asing oleh pelanggan Malaysia.",
+      "replaces": "s3-03-q16",
+      "mpm": "900/3 §9.2(a), hlm. 23"
+    },
+    {
+      "id": "s3-03-q18-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Malaysia membandingkan dua projek eksport bersama rakan luar yang nilai jualan kasarnya sama. Projek Y menggunakan lebih banyak nilai yang dihasilkan di Malaysia. Mengapakah jumlah eksport kasar sahaja tidak memadai untuk menilai manfaat kepada Malaysia?",
+      "options": [
+        "Ia membuktikan kedua-dua kegiatan memberikan nilai ditambah domestik yang sama",
+        "Nilai jualan yang setara boleh mengandungi sumbangan nilai ditambah domestik yang berlainan.",
+        "Ia membuktikan semua input asing ialah kerugian kepada ekonomi Malaysia",
+        "Ia menunjukkan bahawa kegiatan X tidak termasuk dalam statistik eksport"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 18,
+      "correctOptionIndex": 1,
+      "explanation": "Nilai kasar merangkumi input tempatan dan import. Bahagian nilai yang dihasilkan di Malaysia menjelaskan manfaat pengeluaran domestik dengan lebih tepat.",
+      "replaces": "s3-03-q18",
+      "mpm": "900/3 §9.3(a), hlm. 24"
+    },
+    {
+      "id": "s3-03-q19-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Ringgit menyusut berbanding dolar AS. Andaikan jumlah dolar AS bagi setiap invois dan kuantiti urus niaga tidak berubah, tanpa lindung nilai atau fi. Yang manakah tepat?\n\nI Keuntungan bersih setiap pengeksport Malaysia pasti meningkat\nII Kesan kepada firma bergantung juga pada mata wang hasil dan kosnya\nIII Bayaran import dalam dolar AS memerlukan lebih banyak ringgit\nIV Hasil eksport dalam dolar AS menghasilkan lebih banyak ringgit apabila ditukar",
+      "options": [
+        "I, II dan IV",
+        "I, II dan III",
+        "I, III dan IV",
+        "II, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 19,
+      "correctOptionIndex": 3,
+      "explanation": "II, III dan IV tepat. Penyusutan ringgit meningkatkan nilai ringgit bagi bayaran dan penerimaan dolar AS yang tetap. Keuntungan tidak pasti meningkat kerana kos import dan struktur perbelanjaan firma juga boleh berubah, maka I tidak tepat.",
+      "replaces": "s3-03-q19",
+      "mpm": "900/3 §9.3(a), hlm. 24"
+    },
+    {
+      "id": "s3-03-q20-r2",
+      "topicId": "topic-s3-03",
+      "questionText": "Malaysia dan negara pembeli mahu mengurangkan penolakan eksport makanan segar. Pembeli mensyaratkan suhu 2 hingga 8 °C sepanjang penghantaran dan ketibaan dalam 48 jam. Pelan bersama manakah memenuhi kedua-dua syarat?",
+      "options": [
+        "Penghantaran 36 jam dengan pemantauan rantaian sejuk 2 hingga 8 °C sepanjang laluan di kedua-dua negara.",
+        "Penghantaran 24 jam dengan suhu penyimpanan 12 darjah Celsius",
+        "Penghantaran 60 jam dengan rantaian sejuk 2 hingga 8 darjah Celsius yang berterusan",
+        "Penghantaran 48 jam dengan suhu terkawal hanya di gudang asal"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 20,
+      "correctOptionIndex": 0,
+      "explanation": "Pelan ini memenuhi had masa dan suhu sepanjang perjalanan. Pemeriksaan di gudang asal sahaja tidak membuktikan rantaian sejuk terpelihara selepas melintasi sempadan.",
+      "replaces": "s3-03-q20",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q04-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Malaysia dan sebuah negara rakan berkongsi kos projek penyelidikan. Apakah persetujuan awal yang dapat mengurangkan pertikaian antara institusi kedua-dua negara tentang sumbangan dan penggunaan hasil?\n\nI Hak penggunaan serta pemilikan hasil penyelidikan\nII Hak rakan pembiaya mengubah data untuk meningkatkan prestasi projek\nIII Pembahagian tugas dan sumbangan penyelidik\nIV Penggunaan bebas hasil projek oleh pihak luar tanpa syarat",
+      "options": [
+        "I dan III",
+        "I dan IV",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 4,
+      "correctOptionIndex": 0,
+      "explanation": "I dan III tepat. Tanggungjawab dan hak terhadap hasil perlu jelas supaya kerjasama dapat dilaksanakan secara adil. Pembiayaan tidak memberi hak untuk mengubah data; akses pihak luar juga bergantung pada lesen dan persetujuan yang berkenaan.",
+      "replaces": "s3-04-q04",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q08-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Malaysia mahu berkongsi dapatan penyelidikan dengan negara rakan tanpa menjejaskan hak peserta. Ketetapan bersama manakah menyokong matlamat itu?\n\nI Menentukan lesen dan syarat penggunaan hasil\nII Mengiktiraf sumbangan penyelidik dan sumber pengetahuan\nIII Membuka maklumat peribadi peserta tanpa menilai hak mereka\nIV Menyediakan data yang sesuai dikongsi dengan dokumentasi yang jelas",
+      "options": [
+        "I, II dan IV",
+        "II, III dan IV",
+        "I, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 8,
+      "correctOptionIndex": 0,
+      "explanation": "I, II dan IV tepat. Sains terbuka menyokong akses dan penggunaan semula pengetahuan dengan menghormati hak yang berkaitan. Pernyataan III tidak memenuhi syarat itu; keterbukaan tidak menghapuskan tanggungjawab terhadap maklumat peribadi peserta.",
+      "replaces": "s3-04-q08",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q11-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Bagi memudahkan mobiliti graduan antara Malaysia dan negara rakan, agensi kedua-dua negara mahu menyemak kelayakan secara adil. Apakah maklumat yang paling sesuai dipertukarkan?",
+      "options": [
+        "Tahap kelayakan, status institusi dan hasil pembelajaran yang boleh disahkan di negara asal.",
+        "Jumlah pengikut media sosial universiti yang mengeluarkannya",
+        "Jarak negara asal pemohon dari Malaysia",
+        "Bilangan ahli keluarga pemohon yang pernah belajar di Malaysia"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 11,
+      "correctOptionIndex": 0,
+      "explanation": "Maklumat yang boleh disahkan membolehkan Malaysia menilai kelayakan asing secara setara dan menerangkan asas keputusannya kepada negara rakan.",
+      "replaces": "s3-04-q11",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q13-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Malaysia dan negara jiran mahu menggunakan data penyelidikan bersama untuk menetapkan sasaran serantau. Bacaan kedua-dua negara menggunakan unit berlainan. Apakah sebab kedua-duanya perlu menyepakati kaedah penukaran sebelum memilih sasaran?",
+      "options": [
+        "Supaya kedua-dua pasukan memperoleh keputusan yang sama",
+        "Supaya saiz sampel tidak lagi perlu dinyatakan dalam laporan",
+        "Supaya perbezaan unit tidak disalah tafsir sebagai perbezaan prestasi antara negara.",
+        "Supaya proses semakan oleh penyelidik lain dapat digantikan"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 13,
+      "correctOptionIndex": 2,
+      "explanation": "Sasaran serantau perlu berpandukan ukuran yang setara. Penukaran unit mengelakkan keputusan kerjasama dibuat atas perbandingan yang mengelirukan.",
+      "replaces": "s3-04-q13",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q14-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Malaysia dan negara rakan mahu mengurangkan pertikaian tentang pengiktirafan kelayakan rentas sempadan. Amalan bersama manakah meningkatkan ketelusan keputusan?\n\nI Menggunakan maklumat institusi dan kelayakan yang boleh disahkan\nII Menjelaskan alasan bagi keputusan penilaian\nIII Menggunakan kriteria akademik yang relevan secara konsisten\nIV Menganggap nama kursus yang sama membuktikan kandungannya setara",
+      "options": [
+        "I, III dan IV",
+        "I, II dan IV",
+        "II, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 14,
+      "correctOptionIndex": 3,
+      "explanation": "I, II dan III tepat. Maklumat yang sah, alasan yang jelas dan kriteria konsisten menyokong penilaian yang boleh difahami pemohon. Nama kursus sahaja tidak membuktikan persamaan tahap atau kandungan pembelajaran.",
+      "replaces": "s3-04-q14",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q15-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Agensi Malaysia dan negara rakan memberikan tafsiran berlainan kepada istilah dalam persetujuan teknologi. Apakah tindakan bersama yang paling langsung dapat mengelakkan pelaksanaan yang bercanggah?",
+      "options": [
+        "Menyepakati maksud istilah bersama negara rakan dan merekod contoh penggunaannya dalam panduan bersama.",
+        "Mengekalkan setiap tafsiran tanpa merekod perbezaannya",
+        "Memilih tafsiran pasukan yang menghantar laporan paling awal",
+        "Menambah bilangan mesyuarat tanpa meneliti istilah yang dipertikaikan"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 15,
+      "correctOptionIndex": 0,
+      "explanation": "Takrif yang disepakati membantu kedua-dua negara melaksanakan persetujuan dengan maksud yang sama.",
+      "replaces": "s3-04-q15",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q16-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Penyelidik Malaysia dan negara rakan mempertikaikan pembahagian penghargaan bagi laporan bersama. Kaedah manakah melindungi kepentingan kedua-dua pihak sambil mengekalkan kerjasama?",
+      "options": [
+        "Mendahulukan penyelidik daripada negara yang paling ramai penduduknya",
+        "Menyepakati penghargaan berdasarkan peranan sebenar setiap pasukan serta merekod asas keputusan bersama.",
+        "Menggunakan jumlah pengikut institusi sebagai ukuran sumbangan",
+        "Mengecualikan pasukan kecil walaupun analisisnya digunakan"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 16,
+      "correctOptionIndex": 1,
+      "explanation": "Kriteria yang dipersetujui membolehkan kedua-dua pasukan menyemak sumbangan masing-masing dan menyelesaikan pertikaian tanpa mengutamakan kewarganegaraan.",
+      "replaces": "s3-04-q16",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q18-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Malaysia dan negara rakan mahu dapatan makmal bersama diterima sebagai asas persetujuan serantau. Apakah yang perlu disepakati supaya kedua-dua pihak boleh meneliti kebolehpercayaan bukti?\n\nI Pelaporan kaedah supaya dapatan dapat diteliti semula\nII Pemilihan data yang menyokong hasil yang dikehendaki sahaja\nIII Penentukuran peralatan mengikut kaedah yang dipersetujui\nIV Dokumentasi cara data diperoleh dan diproses",
+      "options": [
+        "I, II dan IV",
+        "II, III dan IV",
+        "I, II dan III",
+        "I, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 18,
+      "correctOptionIndex": 3,
+      "explanation": "I, III dan IV tepat. Dokumentasi, pengukuran yang terkawal dan keterbukaan kaedah membantu semakan dapatan. Memilih hanya data yang menyokong hasil tertentu boleh memesongkan kesimpulan walaupun kerjasama melibatkan institusi terkenal.",
+      "replaces": "s3-04-q18",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-04-q20-r2",
+      "topicId": "topic-s3-04",
+      "questionText": "Dapatan pasukan Malaysia dan negara rakan bercanggah sebelum kedua-dua negara memilih langkah bersama. Apakah tindakan terbaik untuk mengekalkan kerjasama serta memperoleh asas keputusan yang kukuh?",
+      "options": [
+        "Memilih dapatan pasukan yang mempunyai peruntukan paling besar",
+        "Menjalankan semakan bersama terhadap kaedah, mutu data dan sampel sebelum memilih langkah yang disokong bukti.",
+        "Mengambil purata kesimpulan kedua-dua pasukan tanpa memeriksa data",
+        "Menentukan dapatan melalui undian mengikut bilangan penyelidik"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 20,
+      "correctOptionIndex": 1,
+      "explanation": "Semakan bersama membezakan kesan kaedah daripada perbezaan keadaan sebenar. Kedua-dua negara kemudian boleh bersetuju tentang tindakan yang sesuai.",
+      "replaces": "s3-04-q20",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q04-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Yang manakah langkah kerjasama serantau yang membantu Malaysia menangani jerebu secara berkesan?\n\nI Penangguhan pertukaran maklumat sehingga semua negara terjejas\nII Perkongsian data pemantauan titik panas\nIII Pembangunan keupayaan teknikal untuk pengurusan kawasan berisiko\nIV Penyelarasan usaha mencegah dan mengawal punca pencemaran",
+      "options": [
+        "I, II dan IV",
+        "I, III dan IV",
+        "I, II dan III",
+        "II, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 4,
+      "correctOptionIndex": 3,
+      "explanation": "II, III dan IV tepat. Pemantauan, pencegahan dan keupayaan teknikal membolehkan tindakan lebih awal serta terselaras. Menunggu semua negara terjejas melambatkan pengurusan masalah dan tidak menyokong pencegahan.",
+      "replaces": "s3-05-q04",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q08-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Malaysia mahu menilai keberkesanan kerjasama antarabangsa dalam pengurusan bencana. Yang manakah petunjuk hasil paling sesuai?\n\nI Lebih banyak ucapan disampaikan tanpa perubahan prosedur\nII Bantuan dipadankan dengan keperluan yang disahkan negara penerima\nIII Lebih banyak logo penaja dicetak pada bahan promosi\nIV Amaran sampai kepada komuniti berisiko sebelum kejadian",
+      "options": [
+        "II dan III",
+        "I dan II",
+        "I dan III",
+        "II dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 8,
+      "correctOptionIndex": 3,
+      "explanation": "II dan IV tepat. Amaran yang berguna dan bantuan yang menepati keperluan menunjukkan hasil operasi. Bahan promosi dan ucapan boleh merekod aktiviti, tetapi tidak membuktikan kesiapsiagaan atau penyampaian bantuan bertambah baik.",
+      "replaces": "s3-05-q08",
+      "mpm": "900/3 §9.2(b), hlm. 23"
+    },
+    {
+      "id": "s3-05-q14-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Malaysia dan negara rakan membandingkan kemajuan pengurangan pelepasan sebelum menyepakati sasaran bersama. Maklumat manakah perlu dikongsi supaya perbandingan antara negara adil?\n\nI Menyatakan batasan dan ketidakpastian data\nII Menjelaskan kaedah pengiraan yang digunakan\nIII Melaporkan hanya tempoh yang menunjukkan pencapaian baik\nIV Menjelaskan perubahan skop atau kaedah antara laporan",
+      "options": [
+        "II, III dan IV",
+        "I, II dan IV",
+        "I, III dan IV",
+        "I, II dan III"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 14,
+      "correctOptionIndex": 1,
+      "explanation": "I, II dan IV tepat. Kaedah, batasan data dan perubahan skop perlu jelas supaya kemajuan dapat ditafsirkan secara wajar. Memilih tempoh yang baik sahaja boleh memberikan gambaran mengelirukan tentang prestasi keseluruhan.",
+      "replaces": "s3-05-q14",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q15-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Malaysia dan negara jiran berkongsi data hujan untuk mengeluarkan amaran banjir kepada komuniti di kedua-dua belah sempadan. Maklumat manakah perlu dipertukarkan supaya kedua-dua pihak boleh menyelaraskan amaran?",
+      "options": [
+        "Warna logo agensi yang menerbitkan bacaan",
+        "Bilangan pegawai yang hadir ketika alat dibeli",
+        "Lokasi, masa, unit dan mutu bacaan yang dipersetujui oleh kedua-dua perkhidmatan cuaca.",
+        "Kedudukan agensi dalam senarai populariti media sosial"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 15,
+      "correctOptionIndex": 2,
+      "explanation": "Maklumat setara membantu Malaysia dan negara jiran menafsir bacaan dengan betul dan menyelaraskan amaran bagi kawasan terjejas.",
+      "replaces": "s3-05-q15",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q16-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Malaysia mengubah laluan pelayaran buat sementara waktu. Apakah maklumat yang perlu disampaikan kepada pihak berkuasa negara pengguna supaya kapal mereka dapat belayar dengan selamat?",
+      "options": [
+        "Senarai tetamu yang menghadiri mesyuarat penyelarasan pelabuhan",
+        "Ringkasan promosi destinasi pelancongan berhampiran laluan",
+        "Anggaran nilai semua barangan yang dihantar melalui laluan itu",
+        "Notis rasmi yang menyatakan lokasi, tempoh perubahan dan saluran kemas kini kepada negara pengguna."
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 16,
+      "correctOptionIndex": 3,
+      "explanation": "Maklumat lokasi dan tempoh membolehkan negara pengguna memaklumkan kapal mereka dan menyelaraskan pelayaran dengan negara pantai.",
+      "replaces": "s3-05-q16",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q17-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Pelayan di negara rakan digunakan dalam serangan siber ke atas organisasi Malaysia. Apakah tindakan kerjasama yang membolehkan kedua-dua negara menyekat serangan sambil melindungi maklumat mangsa?",
+      "options": [
+        "Bertukar petunjuk teknikal yang diperlukan melalui saluran pasukan tindak balas sambil mengehadkan data mangsa.",
+        "Menerbitkan semua maklumat mangsa secara terbuka supaya mudah dicari",
+        "Menghantar keseluruhan pangkalan data pelanggan walaupun tidak berkaitan",
+        "Menggantikan petunjuk teknikal dengan jumlah tontonan hantaran media sosial"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 17,
+      "correctOptionIndex": 0,
+      "explanation": "Petunjuk relevan membantu negara rakan menjejaki infrastruktur serangan. Mengehadkan butiran mangsa melindungi individu semasa kerjasama dijalankan.",
+      "replaces": "s3-05-q17",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q18-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Malaysia dan negara rakan mahu mengelakkan kerjasama ekonomi kitaran daripada sekadar memindahkan masalah sisa. Yang manakah menyokong tujuan itu?\n\nI Berkongsi amalan pengasingan dan pemulihan bahan yang sesuai\nII Mengutamakan reka bentuk yang memudahkan pembaikan\nIII Menilai pengurusan bahan pada akhir hayat produk\nIV Menganggap penghantaran semua produk terpakai ke negara rakan sebagai kejayaan",
+      "options": [
+        "I, III dan IV",
+        "I, II dan III",
+        "II, III dan IV",
+        "I, II dan IV"
+      ],
+      "shuffleOptions": false,
+      "sortOrder": 18,
+      "correctOptionIndex": 1,
+      "explanation": "I, II dan III tepat. Reka bentuk, pemulihan bahan dan pengurusan akhir hayat menilai keseluruhan kitaran sumber. Peningkatan penghantaran produk terpakai tidak dengan sendirinya membuktikan manfaat jika pengurusan selepas penghantaran tidak diketahui.",
+      "replaces": "s3-05-q18",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q19-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Malaysia dan negara jiran mencatat bacaan pencemaran yang berbeza di sungai sempadan. Sebelum bersetuju tentang tindakan kawalan bersama, apakah langkah yang dapat mengelakkan satu pihak dipersalahkan tanpa bukti yang setara?",
+      "options": [
+        "Mengambil bacaan yang lebih rendah supaya keputusan cepat dicapai",
+        "Memilih keputusan makmal yang mempunyai bangunan lebih besar",
+        "Menjalankan pensampelan bersama dengan lokasi, masa dan kaedah yang disepakati serta membandingkan keputusan.",
+        "Menganggap setiap perbezaan bacaan membuktikan satu pihak menyembunyikan maklumat"
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 19,
+      "correctOptionIndex": 2,
+      "explanation": "Bukti yang setara membolehkan kedua-dua negara menentukan sama ada perbezaan berpunca daripada keadaan sungai atau kaedah pengukuran.",
+      "replaces": "s3-05-q19",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-05-q20-r2",
+      "topicId": "topic-s3-05",
+      "questionText": "Malaysia dan negara rakan menilai projek iklim bersama. Angka pelepasan terkini lebih rendah, tetapi beberapa kegiatan yang dahulu dikira telah dikecualikan. Apakah syarat sebelum kedua-duanya mengumumkan kejayaan projek?",
+      "options": [
+        "Penurunan angka sahaja mencukupi untuk membuktikan kejayaan projek",
+        "Perubahan skop tidak penting jika laporan diterbitkan oleh institusi terkenal",
+        "Semua kegiatan yang dikecualikan semestinya sudah tiada pelepasan",
+        "Bandingkan pelepasan bagi skop kegiatan yang setara dan jelaskan kesan pengecualian kepada kedua-dua pihak."
+      ],
+      "shuffleOptions": true,
+      "sortOrder": 20,
+      "correctOptionIndex": 3,
+      "explanation": "Jumlah boleh turun hanya kerana skop berubah. Perbandingan setara membolehkan kedua-dua negara membezakan kemajuan sebenar daripada perubahan pelaporan.",
+      "replaces": "s3-05-q20",
+      "mpm": "900/3 §9.3(b), hlm. 24"
+    },
+    {
+      "id": "s3-06-n01",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nEksport Malaysia (RM juta)\nDestinasi | 2022 | 2023\nNegara P | 80 | 100\nNegara Q | 60 | 54\nNegara R | 40 | 50\n\nDestinasi manakah mencatat pertambahan nilai eksport terbesar dalam RM juta?",
+      "options": [
+        "Negara P, sebanyak RM20 juta",
+        "Negara R, sebanyak RM10 juta",
+        "Negara Q, sebanyak RM6 juta",
+        "Negara P, sebanyak RM25 juta"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "P bertambah 20, Q berkurang 6 dan R bertambah 10. Ukurannya ialah nilai mutlak.",
+      "shuffleOptions": true,
+      "sortOrder": 1,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n02",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nEksport Malaysia (RM juta)\nDestinasi | 2022 | 2023\nNegara P | 80 | 100\nNegara Q | 60 | 54\nNegara R | 40 | 50\n\nApakah perubahan peratus eksport ke Q dari 2022 hingga 2023?",
+      "options": [
+        "Menurun 10%",
+        "Menurun 6%",
+        "Meningkat 10%",
+        "Menurun 11.1%"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Pengurangan ialah 6 daripada asas 60. Maka 6 ÷ 60 × 100 = 10%.",
+      "shuffleOptions": true,
+      "sortOrder": 2,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n03",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nEksport Malaysia (RM juta)\nDestinasi | 2022 | 2023\nNegara P | 80 | 100\nNegara Q | 60 | 54\nNegara R | 40 | 50\n\nPilih huraian yang tepat bagi keseluruhan tiga destinasi.",
+      "options": [
+        "Jumlah meningkat kerana setiap destinasi mencatat kenaikan.",
+        "Jumlah meningkat daripada RM180 juta kepada RM204 juta walaupun eksport ke Q menurun.",
+        "Jumlah menurun sebanyak RM24 juta kerana eksport ke Q menurun.",
+        "Jumlah meningkat daripada RM180 juta kepada RM210 juta."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Jumlah ialah 80 + 60 + 40 = 180 dan 100 + 54 + 50 = 204. Q merupakan pengecualian kepada arah keseluruhan.",
+      "shuffleOptions": true,
+      "sortOrder": 3,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n04",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nEksport Malaysia (RM juta)\nDestinasi | 2022 | 2023\nNegara P | 80 | 100\nNegara Q | 60 | 54\nNegara R | 40 | 50\n\nApakah kesimpulan yang boleh dibuat tentang P dan R?",
+      "options": [
+        "P meningkat dua kali ganda lebih pantas daripada R dalam peratus.",
+        "Tambahan nilai ke R melebihi tambahan nilai ke P.",
+        "Eksport ke P dan R bertambah RM20 juta setiap satu.",
+        "Eksport ke kedua-duanya meningkat 25% walaupun pertambahan nilainya berbeza."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "P meningkat 20 ÷ 80 dan R meningkat 10 ÷ 40. Kedua-duanya bersamaan 25%.",
+      "shuffleOptions": true,
+      "sortOrder": 4,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n05",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPelajar antarabangsa di institusi Malaysia (orang)\nNegara asal | 2021 | 2022 | 2023\nJ | 200 | 250 | 240\nK | 100 | 120 | 150\n\nHuraian manakah tepat bagi J sepanjang tiga tahun?",
+      "options": [
+        "Meningkat secara berterusan setiap tahun.",
+        "Meningkat pada 2022 dan menurun pada 2023, tetapi nilai akhir melebihi nilai awal.",
+        "Menurun setiap tahun hingga di bawah paras 2021.",
+        "Kekal kerana perubahan tahunan saling menghapuskan."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "J bergerak dari 200 kepada 250 dan kemudian 240. Nilai akhir masih 40 orang lebih tinggi daripada nilai awal.",
+      "shuffleOptions": true,
+      "sortOrder": 5,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n06",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPelajar antarabangsa di institusi Malaysia (orang)\nNegara asal | 2021 | 2022 | 2023\nJ | 200 | 250 | 240\nK | 100 | 120 | 150\n\nBerapakah bahagian pelajar dari K dalam jumlah kedua-dua negara pada 2023, dibundarkan kepada satu tempat perpuluhan?",
+      "options": [
+        "62.5%",
+        "50.0%",
+        "60.0%",
+        "38.5%"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Jumlah 2023 ialah 390 orang. Bahagian K ialah 150 ÷ 390 × 100 = 38.5%.",
+      "shuffleOptions": true,
+      "sortOrder": 6,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n07",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPelajar antarabangsa di institusi Malaysia (orang)\nNegara asal | 2021 | 2022 | 2023\nJ | 200 | 250 | 240\nK | 100 | 120 | 150\n\nBagaimanakah jurang bilangan pelajar J berbanding K berubah dari 2022 ke 2023?",
+      "options": [
+        "Membesar daripada 90 kepada 130 orang",
+        "Mengecil daripada 130 kepada 90 orang",
+        "Mengecil daripada 150 kepada 120 orang",
+        "Kekal pada 100 orang"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Jurang pada 2022 ialah 250 − 120 = 130. Jurang pada 2023 ialah 240 − 150 = 90.",
+      "shuffleOptions": true,
+      "sortOrder": 7,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n08",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPelajar antarabangsa di institusi Malaysia (orang)\nNegara asal | 2021 | 2022 | 2023\nJ | 200 | 250 | 240\nK | 100 | 120 | 150\n\nPernyataan manakah disokong oleh jadual sahaja?",
+      "options": [
+        "Kenaikan dari K pasti berpunca daripada biasiswa Malaysia.",
+        "Penurunan J pada 2023 membuktikan mutu institusi merosot.",
+        "Bilangan pelajar K meningkat dalam kedua-dua selang tahun.",
+        "Semua negara lain menghantar lebih sedikit pelajar daripada K."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Angka K ialah 100, 120 dan 150. Jadual tidak menunjukkan sebab perubahan atau kedudukan negara lain.",
+      "shuffleOptions": true,
+      "sortOrder": 8,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n09",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nKadar pengangguran (%)\nNegara | 2022 | 2023\nMalaysia | 4.0 | 3.5\nNegara T | 5.0 | 4.0\nNegara U | 3.0 | 3.3\n\nBerapakah penurunan kadar pengangguran Malaysia dalam mata peratus?",
+      "options": [
+        "12.5 mata peratus",
+        "3.5 mata peratus",
+        "0.5 mata peratus",
+        "0.125 mata peratus"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Beza langsung ialah 4.0 − 3.5 = 0.5 mata peratus.",
+      "shuffleOptions": true,
+      "sortOrder": 9,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n10",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nKadar pengangguran (%)\nNegara | 2022 | 2023\nMalaysia | 4.0 | 3.5\nNegara T | 5.0 | 4.0\nNegara U | 3.0 | 3.3\n\nNegara manakah mencatat penurunan terbesar dalam mata peratus?",
+      "options": [
+        "Malaysia",
+        "Negara T",
+        "Negara U",
+        "Malaysia dan negara U bersama-sama"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "T menurun 1.0 mata peratus, Malaysia menurun 0.5 manakala U meningkat 0.3.",
+      "shuffleOptions": true,
+      "sortOrder": 10,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n11",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nKadar pengangguran (%)\nNegara | 2022 | 2023\nMalaysia | 4.0 | 3.5\nNegara T | 5.0 | 4.0\nNegara U | 3.0 | 3.3\n\nMengapakah jadual ini tidak mencukupi untuk menentukan negara yang mempunyai bilangan penganggur paling ramai?",
+      "options": [
+        "Tahun pemerhatian berbeza bagi setiap negara.",
+        "Semua kadar diukur dalam ringgit.",
+        "Saiz tenaga buruh setiap negara tidak diberikan.",
+        "Kadar pengangguran sentiasa sama dengan bilangan penganggur."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Bilangan penganggur memerlukan kadar dan bilangan tenaga buruh yang menjadi penyebut.",
+      "shuffleOptions": true,
+      "sortOrder": 11,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n12",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nKadar pengangguran (%)\nNegara | 2022 | 2023\nMalaysia | 4.0 | 3.5\nNegara T | 5.0 | 4.0\nNegara U | 3.0 | 3.3\n\nPilih ayat yang tepat tentang kedudukan pada tahun 2023.",
+      "options": [
+        "Malaysia terendah kerana mencatat penurunan.",
+        "U tertinggi kerana kadarnya meningkat.",
+        "Kadar T tertinggi, diikuti Malaysia dan kemudian U.",
+        "T dan Malaysia mempunyai kadar yang sama."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Pada 2023 kadarnya ialah 4.0%, 3.5% dan 3.3%. Arah perubahan berbeza daripada kedudukan.",
+      "shuffleOptions": true,
+      "sortOrder": 12,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n13",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPerdagangan Malaysia dengan negara V (RM juta)\nTahun | Eksport | Import\n2021 | 45 | 60\n2022 | 70 | 65\n2023 | 75 | 80\n\nPilih huraian imbangan dagangan pada 2021.",
+      "options": [
+        "Lebihan RM15 juta",
+        "Defisit RM105 juta",
+        "Lebihan RM105 juta",
+        "Defisit RM15 juta"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Imbangan ialah eksport tolak import, iaitu 45 − 60 = −15.",
+      "shuffleOptions": true,
+      "sortOrder": 13,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n14",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPerdagangan Malaysia dengan negara V (RM juta)\nTahun | Eksport | Import\n2021 | 45 | 60\n2022 | 70 | 65\n2023 | 75 | 80\n\nPada tahun manakah Malaysia mencatat lebihan dagangan?",
+      "options": [
+        "2021 sahaja",
+        "2022 dan 2023",
+        "Ketiga-tiga tahun",
+        "2022 sahaja"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Hanya pada 2022 eksport 70 melebihi import 65, menghasilkan lebihan 5.",
+      "shuffleOptions": true,
+      "sortOrder": 14,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n15",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPerdagangan Malaysia dengan negara V (RM juta)\nTahun | Eksport | Import\n2021 | 45 | 60\n2022 | 70 | 65\n2023 | 75 | 80\n\nBerapakah jumlah perdagangan dua hala pada 2023?",
+      "options": [
+        "RM155 juta",
+        "RM5 juta",
+        "RM80 juta",
+        "RM150 juta"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Jumlah perdagangan ialah eksport tambah import, iaitu 75 + 80 = 155.",
+      "shuffleOptions": true,
+      "sortOrder": 15,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n16",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPerdagangan Malaysia dengan negara V (RM juta)\nTahun | Eksport | Import\n2021 | 45 | 60\n2022 | 70 | 65\n2023 | 75 | 80\n\nPilih huraian yang tepat tentang perubahan dari 2022 ke 2023.",
+      "options": [
+        "Eksport meningkat, tetapi pertambahan import lebih besar sehingga lebihan bertukar menjadi defisit.",
+        "Eksport menurun sehingga imbangan menjadi negatif.",
+        "Import berkurang walaupun jumlah perdagangan meningkat.",
+        "Lebihan meningkat kerana eksport 2023 lebih tinggi daripada 2022."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Eksport naik 5 dan import naik 15. Imbangan berubah daripada +5 kepada −5.",
+      "shuffleOptions": true,
+      "sortOrder": 16,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n17",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPenghantaran bantuan Malaysia (tan)\nNegara penerima | Makanan | Peralatan\nL | 24 | 6\nM | 12 | 8\nN | 4 | 6\n\nNegara manakah menerima jumlah bantuan paling sedikit?",
+      "options": [
+        "M, sebanyak 8 tan",
+        "N, sebanyak 10 tan",
+        "L, sebanyak 6 tan",
+        "N, sebanyak 4 tan"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Jumlah L ialah 30 tan, M 20 tan dan N 10 tan. Setiap jumlah merangkumi kedua-dua jenis bantuan.",
+      "shuffleOptions": true,
+      "sortOrder": 17,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n18",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPenghantaran bantuan Malaysia (tan)\nNegara penerima | Makanan | Peralatan\nL | 24 | 6\nM | 12 | 8\nN | 4 | 6\n\nBerapakah bahagian makanan daripada jumlah bantuan ke L?",
+      "options": [
+        "80%",
+        "60%",
+        "40%",
+        "20%"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Makanan 24 tan daripada jumlah 30 tan. Maka 24 ÷ 30 × 100 = 80%.",
+      "shuffleOptions": true,
+      "sortOrder": 18,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n19",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPenghantaran bantuan Malaysia (tan)\nNegara penerima | Makanan | Peralatan\nL | 24 | 6\nM | 12 | 8\nN | 4 | 6\n\nPilih perbandingan yang tepat antara M dengan N.",
+      "options": [
+        "N menerima lebih banyak peralatan daripada M.",
+        "Jumlah makanan ke N sama dengan jumlah makanan ke M.",
+        "M menerima dua kali jumlah bantuan yang diterima N.",
+        "M dan N menerima jumlah bantuan yang sama."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Jumlah M ialah 20 tan, berbanding 10 tan ke N. Nilai bagi satu kategori tidak mewakili jumlah kedua-duanya.",
+      "shuffleOptions": true,
+      "sortOrder": 19,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-06-n20",
+      "topicId": "topic-s3-06",
+      "questionText": "Jadual latihan (data rekaan)\nPenghantaran bantuan Malaysia (tan)\nNegara penerima | Makanan | Peralatan\nL | 24 | 6\nM | 12 | 8\nN | 4 | 6\n\nApakah batasan utama jika jadual digunakan untuk menentukan sama ada bantuan mencukupi?",
+      "options": [
+        "Berat bantuan tidak diberikan dalam unit yang sama.",
+        "Negara penerima tidak dapat dikenal pasti walaupun menggunakan label.",
+        "Jumlah bantuan setiap negara tidak dapat dihitung.",
+        "Keperluan sebenar setiap negara penerima tidak dinyatakan."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Kecukupan memerlukan perbandingan antara bantuan diterima dengan keperluan. Jadual menunjukkan kuantiti penghantaran sahaja.",
+      "shuffleOptions": true,
+      "sortOrder": 20,
+      "mpm": "900/3 §8.1(a)–(c), hlm. 22–23"
+    },
+    {
+      "id": "s3-02-n01",
+      "topicId": "topic-s3-02",
+      "questionText": "Malaysia menawarkan kursus teknikal melalui MTCP kepada pegawai negara membangun. Ukuran manakah paling sesuai untuk menilai sumbangan kursus kepada negara peserta selepas mereka pulang?",
+      "options": [
+        "Jumlah cenderamata yang dibawa pulang",
+        "Bilangan gambar yang diambil ketika kursus",
+        "Peserta menggunakan kemahiran itu untuk memperbaik perkhidmatan di negara asal",
+        "Panjang ucapan penutup"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Perkongsian kepakaran mencapai tujuan pembangunan kapasiti apabila peserta dapat menggunakan pengetahuan dalam keadaan tempatan.",
+      "shuffleOptions": true,
+      "sortOrder": 21,
+      "mpm": "900/3 §9.2–9.3, hlm. 23–24"
+    },
+    {
+      "id": "s3-02-n02",
+      "topicId": "topic-s3-02",
+      "questionText": "Negara rakan meminta bantuan Malaysia melatih tenaga pengajar tempatan supaya kursus boleh diteruskan selepas pakar Malaysia pulang. Langkah manakah paling menepati kerjasama Selatan–Selatan?",
+      "options": [
+        "Latih jurulatih negara rakan dan bangunkan bahan bersama mengikut keperluannya",
+        "Wajibkan peserta menggunakan keseluruhan sistem Malaysia",
+        "Rahsiakan kaedah supaya latihan sentiasa memerlukan pakar luar",
+        "Hadkan bantuan kepada majlis pelancaran"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Pendekatan ini berkongsi kepakaran dan membolehkan negara penerima membangunkan keupayaannya sendiri.",
+      "shuffleOptions": true,
+      "sortOrder": 22,
+      "mpm": "900/3 §9.2–9.3, hlm. 23–24"
+    },
+    {
+      "id": "s3-02-n03",
+      "topicId": "topic-s3-02",
+      "questionText": "Malaysia dan negara jiran mahu mengurangkan risiko salah faham apabila kapal penguat kuasa bertemu di perairan yang dipertikaikan. Langkah diplomatik manakah paling langsung mengurangkan risiko kejadian memuncak?",
+      "options": [
+        "Hentikan semua hubungan diplomatik ketika kapal bertemu",
+        "Serahkan semua keputusan kepada syarikat perkapalan",
+        "Umumkan tuntutan baharu setiap kali kapal berselisih",
+        "Persetujui saluran komunikasi kecemasan dan tatacara mengurus insiden"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Saluran terus dan tatacara dipersetujui membantu kedua-dua pihak menjelaskan kejadian serta mengelakkan tindak balas berlebihan.",
+      "shuffleOptions": true,
+      "sortOrder": 23,
+      "mpm": "900/3 §9.2–9.3, hlm. 23–24"
+    },
+    {
+      "id": "s3-02-n04",
+      "topicId": "topic-s3-02",
+      "questionText": "Rangkaian penyeludupan beroperasi di Malaysia dan sebuah negara jiran. Mengapakah perkongsian maklumat antara pihak berkuasa kedua-dua negara penting?",
+      "options": [
+        "Semua undang-undang kedua-dua negara adalah sama",
+        "Bukti dan pergerakan suspek merentasi dua bidang kuasa",
+        "Satu negara boleh mengambil alih semua siasatan negara jiran",
+        "Perkongsian maklumat menggantikan semua prosedur siasatan"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Penyelarasan membantu menghubungkan maklumat di dua negara sambil menghormati bidang kuasa masing-masing.",
+      "shuffleOptions": true,
+      "sortOrder": 24,
+      "mpm": "900/3 §9.2–9.3, hlm. 23–24"
+    }
+  ],
+  "retired": [
+    "s3-01-q06",
+    "s3-01-q09",
+    "s3-01-q11",
+    "s3-01-q16",
+    "s3-01-q19",
+    "s3-02-q06",
+    "s3-02-q09",
+    "s3-02-q16",
+    "s3-02-q19",
+    "s3-03-q02",
+    "s3-03-q04",
+    "s3-03-q08",
+    "s3-03-q12",
+    "s3-03-q15",
+    "s3-03-q16",
+    "s3-03-q18",
+    "s3-03-q19",
+    "s3-03-q20",
+    "s3-04-q04",
+    "s3-04-q08",
+    "s3-04-q11",
+    "s3-04-q13",
+    "s3-04-q14",
+    "s3-04-q15",
+    "s3-04-q16",
+    "s3-04-q18",
+    "s3-04-q20",
+    "s3-05-q04",
+    "s3-05-q08",
+    "s3-05-q14",
+    "s3-05-q15",
+    "s3-05-q16",
+    "s3-05-q17",
+    "s3-05-q18",
+    "s3-05-q19",
+    "s3-05-q20"
+  ],
+  "originalFingerprint": "15aa56457590a340bb753bfa62367702",
+  "activeFingerprint": "66167473a4e0a69f365696fc145d00e2",
+  "references": {
+    "mpm": "https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2",
+    "mtcp": "https://mtcp.kln.gov.my/more"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "questionCount": 100,
+  "topicCount": 1,
+  "mediaCoverage": {
+    "pyramid_stack": 5,
+    "area": 10,
+    "pies": 3,
+    "diverge": 5,
+    "stack": 10,
+    "pie": 4,
+    "single_bar": 2,
+    "single_line": 2,
+    "pyramid": 10,
+    "combo": 10,
+    "combo_stack": 10,
+    "bar": 8,
+    "age": 5,
+    "tier": 3,
+    "diverge_line": 5,
+    "line": 8
+  },
+  "answerPositions": {
+    "1": 25,
+    "0": 25,
+    "3": 25,
+    "2": 25
+  },
+  "equivalentDistractorConflicts": 0,
+  "originalDirectives": true,
+  "allQuestionsHaveExplanationsAndSourceKeys": true
+}

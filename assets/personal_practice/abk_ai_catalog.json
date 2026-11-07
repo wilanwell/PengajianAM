@@ -1,0 +1,125 @@
+{
+  "version": "abk-ai-evidence-2026-10-29-v1",
+  "entries": [
+    {
+      "questionId": "s2-01-q007",
+      "selectedAnswer": "Graf bar kompaun",
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang sesuai untuk membandingkan kadar penyertaan kursus digital bagi tiga daerah pada tahun 2024. Kadar setiap daerah dikira daripada jumlah penduduk daerah masing-masing.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar mudah (tunggal)"
+    },
+    {
+      "questionId": "s2-01-q025",
+      "selectedAnswer": "Carta pai berbanding",
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi membandingkan peratus rumah yang mempunyai internet di enam negeri pada tahun 2023. Penyebut peratus ialah jumlah rumah dalam negeri masing-masing.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar mudah (tunggal)"
+    },
+    {
+      "questionId": "s2-01-q002",
+      "selectedAnswer": "Graf garis kompaun",
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan petikan, sediakan graf bagi menunjukkan perubahan jumlah penumpang pengangkutan awam dari tahun 2017 hingga tahun 2023 dengan pecahan bas, rel dan feri. Setiap perjalanan hanya dimasukkan dalam satu mod.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf garis komponen"
+    },
+    {
+      "questionId": "s2-01-q091",
+      "selectedAnswer": "Graf bar kompaun",
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf yang menunjukkan jumlah peruntukan setiap daerah bagi tahun 2024, dipecahkan kepada tiga projek yang saling berasingan. Arahan meminta nilai mutlak RM juta, bukan komposisi peratus.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar komponen"
+    },
+    {
+      "questionId": "s2-01-q010",
+      "selectedAnswer": "Graf gabungan bar komponen dan garis",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bagi membandingkan kuantiti pengeluaran buah mengikut tiga jenis dalam unit tan metrik serta menunjukkan aliran jumlah nilai jualannya dalam RM juta dari tahun 2018 hingga tahun 2023. Kuantiti setiap jenis dibandingkan secara berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf gabungan bar kompaun dan garis"
+    },
+    {
+      "questionId": "s2-01-q077",
+      "selectedAnswer": "Graf bar mudah (tunggal)",
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan menggunakan petikan, sediakan graf yang membandingkan kuantiti penghantaran melalui jalan raya dan rel dalam tan serta aliran kos purata penghantaran dalam RM setan dari tahun 2018 hingga tahun 2023.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf gabungan bar kompaun dan garis"
+    },
+    {
+      "questionId": "s2-01-q001",
+      "selectedAnswer": "Graf bar piramid kompaun",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf yang menunjukkan jumlah pekerja lelaki dan jumlah pekerja perempuan mengikut sektor ekonomi bagi tahun 2020 dan tahun 2023. Setiap jumlah jantina hendaklah dipaparkan bersama pecahan sektor yang saling berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar piramid komponen"
+    },
+    {
+      "questionId": "s2-01-q018",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan bilangan peserta latihan bandar dan luar bandar mengikut jenis kursus di Malaysia pada tahun 2020 dan tahun 2023. Bilangan setiap jenis kursus hendaklah dibandingkan secara berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar piramid kompaun"
+    },
+    {
+      "questionId": "s2-01-q013",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bilangan penduduk lelaki dan perempuan pada tahun 2023 mengikut selang umur 20–24, 25–29, 30–34, 35–39 dan 40–44 tahun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf histogram piramid"
+    },
+    {
+      "questionId": "s2-01-q031",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf bilangan peserta lelaki dan perempuan mengikut kelas umur 30–34 hingga 55–59 tahun, dengan setiap kelas merangkumi lima tahun dan tiada jurang kelas, bagi tahun 2024.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf histogram piramid"
+    },
+    {
+      "questionId": "s2-01-q004",
+      "selectedAnswer": "Graf bar kompaun",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf peratus perubahan pengeluaran komoditi terpilih antara tahun 2020 dengan tahun 2021. Terdapat komoditi yang meningkat dan komoditi yang menurun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar memesong"
+    },
+    {
+      "questionId": "s2-01-q034",
+      "selectedAnswer": "Graf garis kompaun",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf pola kadar pertumbuhan tiga sektor pada setiap suku tahun 2022 hingga 2024. Sebahagian kadar positif dan sebahagian negatif.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf garis memesong"
+    },
+    {
+      "questionId": "s2-01-q003",
+      "selectedAnswer": "Carta pai bertingkat (tong/silinder)",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan carta untuk membandingkan komposisi jumlah guna tenaga mengikut tiga sektor ekonomi pada tahun 2018 dan tahun 2023. Setiap tahun membentuk keseluruhan tersendiri.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Carta pai berbanding"
+    },
+    {
+      "questionId": "s2-01-q014",
+      "selectedAnswer": "Carta pai berbanding",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan carta yang menunjukkan semua peserta kursus pada tahun 2024 mengikut bidang latihan dan juga mengikut jantina. Kedua-dua pengelasan merujuk kumpulan peserta dan jumlah keseluruhan yang sama.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Carta pai bertingkat (tong/silinder)"
+    },
+    {
+      "questionId": "s2-01-q005",
+      "selectedAnswer": "Graf bar kompaun",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat dalam petikan, sediakan graf yang menunjukkan jumlah perbelanjaan pembangunan mengikut sektor pendidikan, kesihatan dan pengangkutan bagi tahun 2018, 2020 dan 2022. Ketiga-tiga sektor meliputi keseluruhan perbelanjaan dalam latihan ini.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar komponen"
+    },
+    {
+      "questionId": "s2-01-q011",
+      "selectedAnswer": "Graf gabungan bar kompaun dan garis",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan petikan, sediakan graf yang menunjukkan jumlah kuantiti eksport produk makanan mengikut tiga jenis dalam tan serta aliran jumlah pendapatan eksport dalam RM juta dari tahun 2018 hingga tahun 2023.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf gabungan bar komponen dan garis"
+    },
+    {
+      "questionId": "s2-01-q009",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "questionText": "Baca arahan latihan berikut:\n\n“Berdasarkan maklumat dalam petikan, sediakan graf yang sesuai untuk menunjukkan bilangan pekerja sektor formal swasta mengikut jantina dan sektor ekonomi di Malaysia pada tahun 2018 dan tahun 2022. Bilangan bagi setiap sektor hendaklah dibandingkan secara berasingan.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar piramid kompaun"
+    },
+    {
+      "questionId": "s2-01-q041",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "questionText": "Baca arahan latihan berikut:\n\n“Dengan merujuk petikan, sediakan graf bilangan pekerja tempatan dan pekerja asing pada tahun 2022 mengikut selang umur 20–24, 25–29, 30–34 dan 35–39 tahun.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf histogram piramid"
+    },
+    {
+      "questionId": "s2-01-q022",
+      "selectedAnswer": "Graf bar komponen",
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan graf bagi menunjukkan peratus perubahan bilangan peserta mengikut kolej antara tempoh 2018–2019 dengan tempoh 2020–2021. Terdapat kenaikan serta penurunan dalam kedua-dua tempoh.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Graf bar memesong"
+    },
+    {
+      "questionId": "s2-01-q019",
+      "selectedAnswer": "Carta pai berbanding",
+      "questionText": "Baca arahan latihan berikut:\n\n“Sediakan carta yang menunjukkan bahagian sumbangan empat sumber kepada keseluruhan dana perpustakaan pada tahun 2023. Jumlah peratus sumbangan keempat-empat sumber ialah 100%.”\n\nAntara pilihan berikut, apakah jenis media yang sesuai?",
+      "correctAnswer": "Carta pai mudah"
+    }
+  ]
+}
