@@ -1,0 +1,519 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "abk-2026-11-07-v2",
+  "topicId": "topic-s2-01",
+  "concepts": [
+    {
+      "id": "series",
+      "title": "Siri dan kategori",
+      "media": [
+        "single_bar",
+        "single_line",
+        "bar",
+        "line"
+      ],
+      "summary": "Bezakan satu siri nilai dengan beberapa siri yang dibandingkan secara berasingan.",
+      "cues": [
+        "Kenal pasti bilangan siri yang perlu ditunjukkan.",
+        "Nilai siri berasingan tidak semestinya membentuk satu jumlah.",
+        "Bagi arahan umum tertentu, bar dan garis kompaun boleh menjadi alternatif yang sah."
+      ]
+    },
+    {
+      "id": "parts",
+      "title": "Jumlah dan pecahan",
+      "media": [
+        "stack",
+        "area"
+      ],
+      "summary": "Kenal pasti bahagian yang saling melengkapi untuk membina jumlah keseluruhan.",
+      "cues": [
+        "Pastikan bahagian menggunakan unit yang sama dan tidak bertindih.",
+        "Baca sama ada jumlah dan pecahannya diminta bersama.",
+        "Perkataan jumlah sahaja belum menentukan komponen; struktur data mesti diperiksa."
+      ]
+    },
+    {
+      "id": "units",
+      "title": "Gabungan ukuran",
+      "media": [
+        "combo",
+        "combo_stack"
+      ],
+      "summary": "Padankan dua ukuran berlainan sambil mengekalkan tugas perbandingan atau pecahan.",
+      "cues": [
+        "Kenal pasti setiap ukuran dan unitnya.",
+        "Semak sama ada bahagian bar membandingkan siri atau membina satu jumlah.",
+        "Ukuran kedua perlu diwakili dengan skala yang sesuai."
+      ]
+    },
+    {
+      "id": "pairs",
+      "title": "Pasangan kumpulan",
+      "media": [
+        "pyramid",
+        "pyramid_stack"
+      ],
+      "summary": "Baca struktur dua kumpulan berpasangan bersama kategori, masa dan pecahannya.",
+      "cues": [
+        "Cari dua kumpulan utama yang menggunakan unit sama.",
+        "Bezakan perbandingan berasingan daripada jumlah bersama pecahan.",
+        "Jantina sahaja belum menentukan jenis piramid; kategori dan masa juga penting."
+      ]
+    },
+    {
+      "id": "age",
+      "title": "Selang kelas umur",
+      "media": [
+        "age"
+      ],
+      "summary": "Kenal pasti selang umur berurutan yang sama lebar pada dua kumpulan.",
+      "cues": [
+        "Semak bahawa kelas umur berurutan dan sama lebar.",
+        "Bandingkan dua kumpulan dalam kelas yang sama.",
+        "Nama negeri, sektor atau bidang ialah kategori diskret, bukan selang umur."
+      ]
+    },
+    {
+      "id": "change",
+      "title": "Perubahan bertanda",
+      "media": [
+        "diverge",
+        "diverge_line"
+      ],
+      "summary": "Bezakan kadar biasa daripada perubahan yang boleh berada di atas atau di bawah sifar.",
+      "cues": [
+        "Periksa tanda positif dan negatif serta makna aras sifar.",
+        "Bezakan kategori perbandingan daripada siri masa berkala.",
+        "Peratus perubahan bukan semestinya bahagian satu jumlah 100%."
+      ]
+    },
+    {
+      "id": "composition",
+      "title": "Komposisi carta pai",
+      "media": [
+        "pie",
+        "pies",
+        "tier"
+      ],
+      "summary": "Bezakan satu keseluruhan, dua keseluruhan dan dua pengelasan terhadap keseluruhan sama.",
+      "cues": [
+        "Pastikan bahagian meliputi keseluruhan dan tidak bertindih.",
+        "Dua tahun atau kumpulan keseluruhan boleh dibandingkan menggunakan pai berasingan.",
+        "Dua pengelasan pada satu populasi dan masa memerlukan pembacaan yang berbeza."
+      ]
+    }
+  ],
+  "excludedQuestionIds": [
+    "s2-01-n01",
+    "s2-01-n02",
+    "s2-01-n03",
+    "s2-01-n04",
+    "s2-01-n05",
+    "s2-01-n06",
+    "s2-01-n07",
+    "s2-01-n08"
+  ],
+  "questions": {
+    "s2-01-q001-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q002-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q003": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-q004-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q005": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q006": {
+      "conceptId": "composition",
+      "mediaKind": "pie"
+    },
+    "s2-01-q007": {
+      "conceptId": "series",
+      "mediaKind": "single_bar"
+    },
+    "s2-01-q008": {
+      "conceptId": "series",
+      "mediaKind": "single_line"
+    },
+    "s2-01-q009-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q010": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q011-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q012": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q013": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q014": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-q015": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q016": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q017": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-q018": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q019": {
+      "conceptId": "composition",
+      "mediaKind": "pie"
+    },
+    "s2-01-q020": {
+      "conceptId": "series",
+      "mediaKind": "single_line"
+    },
+    "s2-01-q021": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q022": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q023": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q024": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q025": {
+      "conceptId": "series",
+      "mediaKind": "single_bar"
+    },
+    "s2-01-q026": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-q027": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q028": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q029": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q030": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q031": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q032-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q033": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q034-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q035": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q036": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q037-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q038": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q039": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q040": {
+      "conceptId": "composition",
+      "mediaKind": "pie"
+    },
+    "s2-01-q041": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q042": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q043": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q044": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-q045": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q046": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-q047": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q048": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q049": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q050": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q051-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q052": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q053": {
+      "conceptId": "composition",
+      "mediaKind": "pie"
+    },
+    "s2-01-q054": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q055": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q056-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q057-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q058": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q059": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q060": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q061-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q062-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q063": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q064": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q065": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q066": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q067": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q068": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q069": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q070": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q071-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q072": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q073": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q074": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q075": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q076": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q077-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q078": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q079": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q080-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q081": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q082": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q083": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q084-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q085": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q086": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q087-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q088": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q089-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q090-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q091": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q092-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q093": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q094": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q095": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q096-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q097": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q098": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q099": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q100": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    }
+  }
+}

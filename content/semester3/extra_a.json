@@ -1,0 +1,183 @@
+{
+  "sources": {
+    "gov_passport_abroad":"https://www.malaysia.gov.my/en/categories/personal-identification/passport-application/passport-lossdamage-abroad",
+    "wisma_services":"https://www.kln.gov.my/",
+    "wisma_consular":"https://www.kln.gov.my/web/guest/assistance-abroad",
+    "vienna_diplomatic":"https://legal.un.org/ilc/texts/instruments/english/conventions/9_1_1961.pdf",
+    "wisma_public_diplomacy":"https://www.kln.gov.my/documents/8390448/8414662/Digital.pdf/aa7f4264-2160-402a-b749-643fc0967050?version=1.0",
+    "wisma_protocol_reciprocity":"https://protocol.kln.gov.my/faq",
+    "wisma_policy":"https://www.kln.gov.my/web/guest/foreign-policy",
+    "un_peaceful_settlement":"https://www.un.org/en/about-us/un-charter/chapter-6",
+    "un_mediation":"https://peacemaker.un.org/en/areas-of-work/mediation-process-design",
+    "wto_services_modes":"https://www.wto.org/english/tratop_e/serv_e/cbt_course_e/c1s3p1_e.htm",
+    "bnm_ringgit":"https://www.bnm.gov.my/monetary-stability/ringgit",
+    "bnm_natural_hedge":"https://www.bnm.gov.my/-/liberalisation-of-foreign-exchange-policy",
+    "wto_tbt":"https://www.wto.org/english/tratop_e/tbt_e/tbt_info_e.htm",
+    "oecd_import_content":"https://www.oecd.org/en/data/indicators/import-content-of-exports.html",
+    "wto_value_added":"https://www.wto.org/english/news_e/sppl_e/sppl267_e.htm",
+    "matrade_fta":"https://www.matrade.gov.my/documents/ebook/fta-2023-eng/",
+    "mida_logistics":"https://www.mida.gov.my/keeping-cool-while-transporting-goods/"
+  },
+  "questions": [
+    {
+      "id":"s3-extra-policy-q01","topicId":"topic-s3-extra-policy","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Seorang pelajar Malaysia kehilangan pasport semasa mengikuti pertukaran akademik di luar negara. Selepas membuat laporan kepada pihak tempatan, perwakilan manakah paling sesuai dihubungi untuk mendapatkan bantuan dokumen perjalanan Malaysia?",
+      "options":["Sekretariat pertubuhan serantau yang terdekat","Pejabat perwakilan Malaysia yang berkenaan di negara itu","Persatuan pelajar antarabangsa di universiti tersebut","Pejabat pelancongan negara lain di bandar berkenaan"],
+      "correctOptionIndex":1,
+      "explanation":"Pejabat perwakilan Malaysia boleh membantu urusan dokumen perjalanan kecemasan mengikut prosedur yang berkenaan. Persatuan pelajar boleh memberi sokongan praktikal, tetapi tidak mempunyai kuasa mengeluarkan dokumen perjalanan Malaysia.",
+      "sourceKeys":["gov_passport_abroad"]
+    },
+    {
+      "id":"s3-extra-policy-q02","topicId":"topic-s3-extra-policy","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Apakah tujuan utama rakyat Malaysia mengemas kini maklumat hubungan dengan perwakilan Malaysia semasa berada di luar negara?",
+      "options":["Menggantikan semua syarat kemasukan negara yang dilawati","Menjadikan semua urusan perjalanan tanggungjawab perwakilan","Mendapatkan jaminan bahawa perubahan jadual penerbangan tidak berlaku","Memudahkan komunikasi dan penyampaian maklumat konsular apabila diperlukan"],
+      "correctOptionIndex":3,
+      "explanation":"Maklumat hubungan membantu perwakilan menyampaikan maklumat dan menghubungi rakyat apabila bantuan diperlukan. Pendaftaran dengan perwakilan tidak menggantikan syarat imigresen negara yang dilawati atau menjamin jadual perjalanan.",
+      "sourceKeys":["wisma_services","wisma_consular"]
+    },
+    {
+      "id":"s3-extra-policy-q03","topicId":"topic-s3-extra-policy","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Duta Malaysia menghadiri pertemuan rasmi untuk menyampaikan pendirian kerajaan Malaysia kepada kerajaan negara penerima. Fungsi diplomatik yang paling jelas ialah",
+      "options":["mewakili negara pengirim dalam hubungan rasmi","mengendalikan pemilihan kerajaan negara penerima","menggantikan pegawai awam negara penerima","menetapkan dasar semua negara dalam pertubuhan serantau"],
+      "correctOptionIndex":0,
+      "explanation":"Mewakili negara pengirim ialah fungsi asas sesuatu perwakilan diplomatik. Menyampaikan pendirian Malaysia tidak memberi kuasa kepada duta menentukan pentadbiran atau dasar negara penerima.",
+      "sourceKeys":["vienna_diplomatic"]
+    },
+    {
+      "id":"s3-extra-policy-q04","topicId":"topic-s3-extra-policy","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia dan sebuah negara rakan saling memberikan kemudahan tertentu kepada perwakilan diplomatik masing-masing berdasarkan layanan setara yang dipersetujui. Konsep manakah paling berkaitan?",
+      "options":["Pengasingan diplomatik","Integrasi wilayah","Timbal balik dalam hubungan diplomatik","Penyeragaman dasar ekonomi"],
+      "correctOptionIndex":2,
+      "explanation":"Timbal balik merujuk kepada layanan yang saling diberikan oleh pihak negara dalam hubungan mereka. Layanan setara kepada perwakilan tidak bermaksud wilayah atau dasar ekonomi kedua-dua negara disatukan.",
+      "sourceKeys":["wisma_protocol_reciprocity"]
+    },
+    {
+      "id":"s3-extra-policy-q05","topicId":"topic-s3-extra-policy","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia mengadakan sesi penerangan terbuka kepada media dan masyarakat negara rakan bagi menjelaskan dasar Malaysia serta membetulkan tanggapan yang tidak tepat. Apakah pendekatan yang paling jelas digunakan?",
+      "options":["Perundingan tarif untuk mengehadkan import","Diplomasi awam untuk membina kefahaman terhadap Malaysia","Pentadbiran konsular untuk mengeluarkan dokumen perjalanan","Penyelarasan statistik bagi menentukan kadar pertukaran wang"],
+      "correctOptionIndex":1,
+      "explanation":"Diplomasi awam melibatkan komunikasi dengan khalayak untuk menjelaskan pendirian dan membina kefahaman. Ia berbeza daripada perkhidmatan konsular yang membantu urusan rakyat seperti dokumen perjalanan.",
+      "sourceKeys":["wisma_public_diplomacy"]
+    },
+    {
+      "id":"s3-extra-policy-q06","topicId":"topic-s3-extra-policy","difficulty":"medium","shuffleOptions":false,
+      "questionText":"Yang manakah selaras dengan fungsi perwakilan diplomatik Malaysia di negara penerima?\n\nI Merundingkan perkara rasmi dengan kerajaan negara penerima\nII Memajukan hubungan ekonomi dan kebudayaan kedua-dua negara\nIII Menentukan undang-undang domestik negara penerima secara sepihak\nIV Mendapatkan maklumat perkembangan negara penerima melalui cara yang sah",
+      "options":["I dan III","II dan III","II, III dan IV","I, II dan IV"],
+      "correctOptionIndex":3,
+      "explanation":"Rundingan, pemajuan hubungan dan pelaporan perkembangan melalui cara yang sah termasuk fungsi diplomatik. Perwakilan Malaysia tidak mempunyai kuasa menentukan undang-undang domestik negara penerima secara sepihak.",
+      "sourceKeys":["vienna_diplomatic"]
+    },
+    {
+      "id":"s3-extra-policy-q07","topicId":"topic-s3-extra-policy","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia menyertai perbincangan tentang isu yang sama melalui saluran dua hala dan pertubuhan antarabangsa. Mengapakah penyelarasan pendirian antara agensi Malaysia penting?",
+      "options":["Supaya komitmen dan mesej Malaysia tidak bercanggah antara saluran rundingan","Supaya setiap saluran mesti menggunakan bilangan wakil yang sama","Supaya saluran dua hala tidak lagi perlu digunakan selepas sidang antarabangsa","Supaya pertubuhan antarabangsa menentukan semua keutamaan domestik Malaysia"],
+      "correctOptionIndex":0,
+      "explanation":"Pendirian yang diselaraskan menjaga ketekalan dan kebolehpercayaan Malaysia apabila berurusan dengan rakan berlainan. Penyelarasan tidak memerlukan bilangan wakil yang sama atau penamatan hubungan dua hala.",
+      "sourceKeys":["wisma_policy"]
+    },
+    {
+      "id":"s3-extra-policy-q08","topicId":"topic-s3-extra-policy","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Malaysia dan negara rakan masih berbeza pandangan tentang pelaksanaan projek bersama. Kedua-duanya mahu pihak ketiga membantu mereka mencari persetujuan, tanpa pihak ketiga menetapkan keputusan yang mengikat. Kaedah manakah paling sesuai?",
+      "options":["Pihak ketiga mengambil alih pentadbiran projek secara tetap","Kedua-dua pihak menerima sahaja tuntutan awal negara yang lebih besar","Pengantaraan yang membantu pihak-pihak merundingkan persetujuan","Pihak ketiga menguatkuasakan syarat baharu tanpa persetujuan pihak terlibat"],
+      "correctOptionIndex":2,
+      "explanation":"Pengantaraan membantu pihak yang berbeza pandangan mencari penyelesaian yang dipersetujui. Peranannya berbeza daripada suatu proses yang memberikan pihak ketiga kuasa membuat keputusan mengikat.",
+      "sourceKeys":["un_peaceful_settlement","un_mediation"]
+    },
+    {
+      "id":"s3-extra-policy-q09","topicId":"topic-s3-extra-policy","difficulty":"hard","shuffleOptions":false,
+      "questionText":"Apakah penilaian yang tepat tentang bantuan perwakilan Malaysia kepada rakyat di luar negara?\n\nI Bantuan dokumen perjalanan tertakluk pada prosedur yang berkenaan\nII Maklumat dan saluran bantuan tempatan boleh membantu rakyat membuat tindakan susulan\nIII Bantuan konsular memberikan pengecualian automatik daripada syarat negara penerima\nIV Bantuan perlu dilaksanakan dengan menghormati peraturan dan bidang kuasa yang berkaitan",
+      "options":["I dan III","I, II dan IV","II dan III","II, III dan IV"],
+      "correctOptionIndex":1,
+      "explanation":"Perwakilan membantu rakyat melalui prosedur dan saluran yang dibenarkan. Bantuan itu tidak memberi pengecualian automatik daripada syarat atau bidang kuasa negara penerima, maka pernyataan III tidak tepat.",
+      "sourceKeys":["gov_passport_abroad","wisma_consular"]
+    },
+    {
+      "id":"s3-extra-policy-q10","topicId":"topic-s3-extra-policy","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Malaysia memulakan rundingan dua hala tentang pengurusan laluan pengangkutan. Kajian kemudian menunjukkan bahawa pelaksanaannya turut memerlukan persetujuan beberapa negara lain yang menggunakan laluan itu. Apakah langkah diplomatik paling menepati skop masalah?",
+      "options":["Mengekalkan rundingan asal dan menganggap negara lain telah bersetuju","Menyerahkan semua keputusan kepada syarikat pengangkutan terbesar","Melengkapkan rundingan dua hala dengan libat urus negara lain yang berkaitan","Mengumumkan bahawa isu teknikal tidak memerlukan hubungan antara kerajaan"],
+      "correctOptionIndex":2,
+      "explanation":"Apabila pelaksanaan melibatkan kepentingan dan persetujuan beberapa negara, libat urus perlu diperluas kepada pihak berkaitan. Saluran dua hala boleh diteruskan, tetapi tidak boleh dianggap mewakili persetujuan negara lain.",
+      "sourceKeys":["wisma_policy"]
+    },
+    {
+      "id":"s3-extra-economy-q01","topicId":"topic-s3-extra-economy","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Sebuah firma Malaysia menyediakan khidmat reka bentuk kepada pelanggan di Singapura melalui internet, tanpa penghantaran barangan fizikal. Urus niaga ini paling tepat dikategorikan sebagai",
+      "options":["import barangan pengguna oleh Malaysia","pelaburan kilang asing di Malaysia","perdagangan transit barangan melalui Malaysia","eksport perkhidmatan merentas sempadan"],
+      "correctOptionIndex":3,
+      "explanation":"Khidmat dibekalkan dari Malaysia kepada pelanggan di negara lain tanpa perpindahan pembekal atau pelanggan. Ini ialah perdagangan perkhidmatan merentas sempadan, bukan penghantaran barangan atau pelaburan kilang.",
+      "sourceKeys":["wto_services_modes"]
+    },
+    {
+      "id":"s3-extra-economy-q02","topicId":"topic-s3-extra-economy","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Pengeksport Malaysia menerima USD1,000. Kadar pertukaran berubah daripada RM4.50 kepada RM4.00 bagi USD1. Jika semua penerimaan itu ditukar kepada ringgit tanpa fi atau lindung nilai, apakah kesannya?",
+      "options":["Nilai penerimaan turun daripada RM4,500 kepada RM4,000","Nilai penerimaan naik daripada RM4,000 kepada RM4,500","Nilai penerimaan kekal RM4,500 kerana invois dalam dolar AS","Jumlah penerimaan dolar AS meningkat kepada USD1,500"],
+      "correctOptionIndex":0,
+      "explanation":"USD1,000 didarab dengan RM4.50 menghasilkan RM4,500, manakala pada RM4.00 hasilnya RM4,000. Jumlah dolar AS tidak berubah; yang berubah ialah nilainya apabila ditukar kepada ringgit.",
+      "sourceKeys":["bnm_ringgit"]
+    },
+    {
+      "id":"s3-extra-economy-q03","topicId":"topic-s3-extra-economy","difficulty":"easy","shuffleOptions":true,
+      "questionText":"Sebahagian besar jualan eksport sebuah firma Malaysia bergantung pada satu negara pembeli. Mengapakah firma itu berusaha mendapatkan pelanggan di negara lain?",
+      "options":["Untuk memastikan permintaan semua negara berubah pada kadar yang sama","Untuk menggantikan keperluan mematuhi syarat setiap negara pengimport","Untuk mengurangkan kebergantungan terhadap perubahan permintaan satu pasaran","Untuk memastikan semua produk memperoleh harga tertinggi secara automatik"],
+      "correctOptionIndex":2,
+      "explanation":"Kepelbagaian pasaran mengurangkan tumpuan risiko kepada satu negara pembeli. Ia tidak menjamin harga tertinggi atau mengecualikan firma daripada keperluan pasaran yang baharu.",
+      "sourceKeys":["matrade_fta"]
+    },
+    {
+      "id":"s3-extra-economy-q04","topicId":"topic-s3-extra-economy","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Malaysia dan negara rakan bersetuju mengiktiraf keputusan ujian produk daripada makmal yang memenuhi syarat bersama. Apakah manfaat paling langsung kepada pengeksport Malaysia?",
+      "options":["Semua peraturan produk negara pengimport terhapus","Pengurangan ujian berulang bagi penilaian yang diliputi persetujuan","Semua produk Malaysia diterima tanpa sebarang bukti pematuhan","Harga jualan barangan diseragamkan di kedua-dua negara"],
+      "correctOptionIndex":1,
+      "explanation":"Pengiktirafan keputusan penilaian boleh mengurangkan pengulangan ujian dalam skop yang dipersetujui. Ia tidak bermaksud peraturan produk dihapuskan atau semua produk diterima tanpa bukti pematuhan.",
+      "sourceKeys":["wto_tbt"]
+    },
+    {
+      "id":"s3-extra-economy-q05","topicId":"topic-s3-extra-economy","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Sebuah firma Malaysia menerima hasil eksport dan membayar sebahagian input import dalam mata wang asing yang sama. Apakah potensi manfaat pemadanan aliran tunai tersebut?",
+      "options":["Ia menghapuskan semua kos input import","Ia menjamin kadar pertukaran kekal pada paras yang sama","Ia menukar setiap urus niaga perdagangan menjadi pelaburan langsung","Ia mengurangkan pendedahan bersih terhadap perubahan mata wang bagi aliran yang dipadankan"],
+      "correctOptionIndex":3,
+      "explanation":"Penerimaan dan pembayaran dalam mata wang yang sama boleh saling mengimbangi sebahagian pendedahan, iaitu lindung nilai semula jadi. Pendedahan yang tidak dipadankan masih wujud dan kadar pertukaran tidak dijamin kekal.",
+      "sourceKeys":["bnm_natural_hedge"]
+    },
+    {
+      "id":"s3-extra-economy-q06","topicId":"topic-s3-extra-economy","difficulty":"medium","shuffleOptions":false,
+      "questionText":"Yang manakah menunjukkan pembekalan perkhidmatan Malaysia kepada pelanggan asing?\n\nI Firma Malaysia memberi perundingan dalam talian kepada syarikat luar negara\nII Pelancong asing membeli perkhidmatan penginapan di hotel Malaysia\nIII Pengilang Malaysia mengeksport komponen elektronik fizikal\nIV Pelancong Malaysia membeli perkhidmatan hotel ketika berada di luar negara",
+      "options":["I dan II","I dan III","II dan IV","III dan IV"],
+      "correctOptionIndex":0,
+      "explanation":"I membekalkan perkhidmatan merentas sempadan dan II melibatkan pelanggan asing menggunakan perkhidmatan di Malaysia. III ialah eksport barangan; IV pula pembelian perkhidmatan asing oleh pelanggan Malaysia.",
+      "sourceKeys":["wto_services_modes"]
+    },
+    {
+      "id":"s3-extra-economy-q07","topicId":"topic-s3-extra-economy","difficulty":"medium","shuffleOptions":true,
+      "questionText":"Produk Malaysia memenuhi peraturan teknikal mandatori negara pengimport tetapi belum memperoleh suatu pensijilan mutu sukarela yang disukai pelanggan. Apakah penilaian paling tepat?",
+      "options":["Pensijilan sukarela dan peraturan mandatori mempunyai kesan undang-undang yang sama","Pematuhan mandatori menjamin produk itu mendapat semua pesanan pelanggan","Produk masih boleh menghadapi cabaran pasaran walaupun memenuhi syarat mandatori tersebut","Pensijilan sukarela secara automatik menggantikan semua peraturan teknikal mandatori"],
+      "correctOptionIndex":2,
+      "explanation":"Keperluan mandatori berbeza daripada piawaian atau pensijilan sukarela yang mempengaruhi pilihan pelanggan. Memenuhi peraturan teknikal tidak dengan sendirinya menjamin permintaan atau kejayaan komersial.",
+      "sourceKeys":["wto_tbt"]
+    },
+    {
+      "id":"s3-extra-economy-q08","topicId":"topic-s3-extra-economy","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Dua kegiatan eksport Malaysia mencatat nilai kasar yang sama. Kegiatan X menggunakan lebih banyak nilai input asing, manakala kegiatan Y menggunakan lebih banyak nilai yang dihasilkan dalam negara. Apakah kesimpulan paling tepat tentang ukuran nilai kasar itu sahaja?",
+      "options":["Ia membuktikan kedua-dua kegiatan memberikan nilai ditambah domestik yang sama","Ia belum menunjukkan perbezaan sumbangan nilai ditambah domestik antara X dengan Y","Ia membuktikan semua input asing ialah kerugian kepada ekonomi Malaysia","Ia menunjukkan bahawa kegiatan X tidak termasuk dalam statistik eksport"],
+      "correctOptionIndex":1,
+      "explanation":"Eksport kasar boleh merangkumi nilai input asing dan domestik. Nilai kasar yang sama tidak bermaksud nilai ditambah domestik yang sama; penggunaan input asing juga tidak boleh terus dianggap sebagai kerugian.",
+      "sourceKeys":["oecd_import_content","wto_value_added"]
+    },
+    {
+      "id":"s3-extra-economy-q09","topicId":"topic-s3-extra-economy","difficulty":"hard","shuffleOptions":false,
+      "questionText":"Ringgit menyusut berbanding dolar AS. Andaikan jumlah dolar AS bagi setiap invois dan kuantiti urus niaga tidak berubah, tanpa lindung nilai atau fi. Yang manakah tepat?\n\nI Bayaran import dalam dolar AS memerlukan lebih banyak ringgit\nII Hasil eksport dalam dolar AS menghasilkan lebih banyak ringgit apabila ditukar\nIII Keuntungan bersih setiap pengeksport Malaysia pasti meningkat\nIV Kesan kepada firma bergantung juga pada mata wang hasil dan kosnya",
+      "options":["I dan III","II dan III","II, III dan IV","I, II dan IV"],
+      "correctOptionIndex":3,
+      "explanation":"Penyusutan ringgit meningkatkan nilai ringgit bagi bayaran dan penerimaan dolar AS yang tetap. Keuntungan tidak pasti meningkat kerana kos import dan struktur perbelanjaan firma juga boleh berubah, maka III tidak tepat.",
+      "sourceKeys":["bnm_ringgit","bnm_natural_hedge"]
+    },
+    {
+      "id":"s3-extra-economy-q10","topicId":"topic-s3-extra-economy","difficulty":"hard","shuffleOptions":true,
+      "questionText":"Pengeksport makanan segar Malaysia perlu menghantar produk kepada pembeli asing dalam masa tidak melebihi 48 jam sambil mengekalkan suhu 2 hingga 8 darjah Celsius sepanjang perjalanan. Pilihan manakah memenuhi kedua-dua syarat?",
+      "options":["Penghantaran 36 jam dengan rantaian sejuk 2 hingga 8 darjah Celsius yang berterusan","Penghantaran 24 jam dengan suhu penyimpanan 12 darjah Celsius","Penghantaran 60 jam dengan rantaian sejuk 2 hingga 8 darjah Celsius yang berterusan","Penghantaran 48 jam dengan suhu terkawal hanya di gudang asal"],
+      "correctOptionIndex":0,
+      "explanation":"Pilihan pertama memenuhi had masa serta kesinambungan suhu yang ditetapkan dalam situasi. Penghantaran lebih cepat tetapi terlalu panas, atau suhu sesuai dengan masa melebihi had, tidak memenuhi kedua-dua syarat pembeli.",
+      "sourceKeys":["mida_logistics"]
+    }
+  ]
+}

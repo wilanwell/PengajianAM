@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-01",
+  "registered_sources": 26,
+  "matching_sha256": 26,
+  "missing_files": 0,
+  "hash_mismatches": 0,
+  "full_chat_exports_imported": 3,
+  "prior_review": "10 past-year papers and 8 selected trial sets; review scoped to ABK, not all questions or figures.",
+  "authenticity_reverified_in_setup": false,
+  "cohort_2026_alignment": "pending_item_level_review",
+  "teacher_review": "pending",
+  "register": "private/existing-sources.json",
+  "telegram_import_checked_on": "2026-11-02",
+  "telegram_messages_indexed": 7015,
+  "telegram_selected_attachments_pending": 0,
+  "telegram_export_cleanup_status": "main_archives_removed_two_residual_files_remain",
+  "original_sources_verified_at_utc": "2026-11-02T06:52:35.018362+00:00",
+  "telegram_catalog_updated_at_utc": "2026-11-05T13:21:25.306426+00:00"
+}
