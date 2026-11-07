@@ -1,0 +1,76 @@
+PANDUAN CLOSED TESTING — PENGAJIAN AM STPM OBJEKTIF
+Dikemas kini: 27 Oktober 2026
+
+Alpha 1.3.0 (6) sudah aktif dan tersedia kepada penguji terpilih.
+Semak Play Console untuk bilangan penguji dan kemajuan tempoh ujian terkini.
+Akses melalui Google Group Testers Community:
+testers-community@googlegroups.com
+
+PILIHAN KOMUNITI PERCUMA
+Pemilik sudah memasang dan log masuk dalam Testers Community. Ikut aliran
+percuma Quick Apps/Packs di telefon; kredit dan tugasan menguji aplikasi
+lain perlu dilengkapkan sendiri. Penerangan dan arahan bahasa Inggeris untuk
+disalin tersedia dalam community-submission-en.txt dan tester-guide-en.txt.
+Closed testing sudah aktif dan aplikasi boleh disediakan untuk penyenaraian
+komuniti. Google Group telah dikonfigurasi, jadi senarai e-mel individu tidak
+diperlukan untuk laluan komuniti ini. Jika memilih laluan senarai e-mel pada
+masa lain, gunakan e-mel akaun Google Play Store, satu setiap baris.
+Sasaran praktikal: 15–20 orang sebenar supaya sekurang-kurangnya 12 boleh
+kekal menyertai selama 14 hari berturut-turut. 15–20 ialah cadangan, bukan
+syarat tambahan Google. Kata laluan, nombor telefon dan nombor pengenalan
+tidak diperlukan. Jangan gunakan akaun penyemak Google sebagai pengganti
+penguji sebenar.
+
+SELEPAS KELUARAN DILULUSKAN DAN PAUTAN UJIAN AKTIF
+1. Buka pautan Closed testing yang diberikan menggunakan akaun Google
+   yang menjadi ahli kumpulan komuniti. Pautan kini tersedia dalam Console:
+   https://play.google.com/apps/testing/com.welljoel.pengajian_am_stpm_objektif
+2. Jika masih menyertai Internal testing, keluar daripada ujian dalaman dahulu,
+   kemudian sertai Closed testing. Jangan padam akaun aplikasi atau sejarah
+   pembelajaran semata-mata untuk menukar trek ujian.
+3. Tekan pilihan untuk menyertai ujian dan pasang/kemas kini dari Play Store.
+   Gunakan akaun Google yang sama dalam pelayar dan Play Store.
+4. Pada halaman Log Masuk, tekan "Cuba tanpa akaun". Pendaftaran dan pengesahan
+   e-mel tidak diperlukan untuk menguji topik, kuiz, keputusan, Buku Kesilapan
+   serta analitik. Kemajuan tetamu disimpan pada telefon. Jangan padam data
+   aplikasi atau nyahpasang sebelum memindahkan kemajuan.
+   Pendaftaran ialah pilihan untuk ranking/foto profil dan pemindahan kemajuan.
+   Jika menguji akaun, gunakan e-mel sendiri yang boleh disahkan; jangan kongsi
+   kata laluan. Akaun aplikasi berasingan daripada akaun Google Play.
+5. Gunakan aplikasi sepanjang tempoh ujian, cuba fungsi di bawah dan laporkan
+   masalah. Kekal menyertai ujian; keluar dan menyertai semula memulakan
+   semula kiraan penyertaan berterusan bagi penguji itu.
+
+CADANGAN SESI UJIAN
+- Permulaan: buka aplikasi, tekan Cuba tanpa akaun dan semak Utama.
+- Pilihan akaun: daftar, sahkan e-mel dan semak kemajuan tetamu dipindahkan.
+- Pembelajaran: topik, kuiz, keputusan, XP, Buku Kesilapan dan analitik.
+- Latihan Peribadi: buka Utama > Buku Kesilapan > Latihan Peribadi, lengkapkan
+  lima soalan dan semak markah serta penerangan. Uji Sambung latihan selepas
+  aplikasi dibuka semula. Rekod disimpan pada telefon dan tidak memberi XP Ranking.
+- Profil: simpan nama/avatar/foto; buka semula dan semak perubahan kekal.
+- Semester: tukar semester dan pastikan sejarah pembelajaran masih ada.
+- Pemulihan: cuba rangkaian lemah/offline, sambung semula dan semak cubaan kuiz.
+- Privasi: pilihan ranking, lapor/sekat foto dan tetapan akaun yang berkaitan.
+- Paparan: cuba saiz teks besar dan perhatikan teks terpotong atau butang gagal.
+Pemadaman akaun memadam data sebenar; gunakan akaun ujian berasingan jika
+menguji fungsi tersebut. Tiada keperluan memberi rating atau ulasan awam.
+
+MAKLUM BALAS
+Hantar kepada joelwelljoelwaltervia@gmail.com.
+Sertakan model telefon, versi Android, versi aplikasi, langkah untuk mengulangi
+masalah, hasil yang dijangka dan hasil sebenar. Sertakan screenshot jika perlu;
+sembunyikan data peribadi dan jangan sertakan kata laluan atau token.
+
+CATATAN UNTUK PEMILIK
+Catat tarikh penyertaan sebenar, penglibatan, masalah dilaporkan, pembaikan dan
+ujian semula. Kiraan kelayakan berdasarkan sekurang-kurangnya 12 penguji yang
+kekal opt-in selama 14 hari berterusan sebelum permohonan akses production.
+Tarikh draf atau tarikh menghantar jemputan tidak memulakan kiraan ini.
+Selepas tempoh itu, permohonan production masih memerlukan maklumat ujian
+dan penilaian Google; kelulusan tidak automatik. Jangan rekod keputusan ujian
+yang belum berlaku.
+
+Rujukan rasmi (disemak 19 Oktober 2026):
+https://support.google.com/googleplay/android-developer/answer/14151465?hl=en
+https://support.google.com/googleplay/android-developer/answer/9845334?hl=en

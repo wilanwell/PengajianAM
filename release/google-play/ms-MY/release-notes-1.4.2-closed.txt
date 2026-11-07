@@ -1,0 +1,5 @@
+Penerangan rujukan ABK dalam Latihan Peribadi kini merangkumi petunjuk soalan, perbandingan jenis graf dan semakan kendiri, serta boleh dibaca tanpa internet.
+
+Memperbaiki pemisahan rekod latihan antara akaun dan kemas kini Ranking Mingguan di Utama selepas mencuba semula. Akaun yang belum menyertai ranking dipaparkan sebagai “Sertai”.
+
+Bantuan AI masih dalam pilot untuk akaun ujian yang diluluskan sahaja.

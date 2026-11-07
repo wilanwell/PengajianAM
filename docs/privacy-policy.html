@@ -17,6 +17,8 @@
       Dasar Privasi | Pengajian AM STPM Objektif
     </title>
 
+    <link rel="icon" type="image/png" href="assets/app-logo.png">
+
     <link
       rel="stylesheet"
       href="styles.css"
@@ -38,12 +40,13 @@
           href="index.html"
           aria-label="Halaman utama Pengajian AM STPM Objektif"
         >
-          <span
+          <img
             class="brand-mark"
-            aria-hidden="true"
+            src="assets/app-logo.png"
+            alt="Logo rasmi Pengajian AM STPM Objektif"
+            width="48"
+            height="48"
           >
-            PA
-          </span>
 
           <span class="brand-text">
             Pengajian AM STPM Objektif
@@ -93,11 +96,11 @@
           <div class="meta">
             <span>
               Berkuat kuasa:
-              21 Julai 2026
+              17 Oktober 2026
             </span>
 
             <span>
-              Versi dasar: 1.0
+              Versi dasar: 1.1
             </span>
 
             <span>
@@ -152,10 +155,12 @@
               </li>
 
               <li>
-                Nama paparan yang diberikan
-                oleh pengguna.
+                Nama paparan, avatar pilihan dan foto profil pilihan yang diberikan oleh pengguna.
               </li>
 
+              <li>
+                Semester semasa, sekolah dan tahun peperiksaan STPM yang diberikan dalam profil. Semester ialah maklumat profil dan tidak memadam sejarah pembelajaran.
+              </li>
               <li>
                 ID pengguna yang dijana oleh
                 sistem authentication.
@@ -326,11 +331,16 @@
               6. Perkongsian dan penjualan data
             </h2>
 
+            <p>Laporan pengguna/foto, sebab, maklumat tambahan, senarai sekatan dan keputusan moderator disimpan untuk keselamatan komuniti. Moderator yang diberi akses boleh menyemak laporan serta foto berkaitan walaupun foto ditukar atau penyertaan ranking dihentikan, selagi fail masih tersedia. Identiti pelapor tidak dipaparkan kepada pengguna yang dilaporkan. Rekod laporan dan tindakan dipadam apabila akaun yang dilaporkan dipadam. Jika pelapor memadam akaun terlebih dahulu, pautan identiti pelapor dibuang tetapi laporan kekal untuk semakan. Elakkan data peribadi yang tidak diperlukan dalam laporan. Senarai sekatan dipadam bersama akaun. Pautan foto yang sudah dikeluarkan boleh berfungsi sehingga lima minit selepas sekatan atau tindakan moderator.</p>
+
             <p>
               Developer tidak menjual data
               peribadi pengguna.
             </p>
 
+            <p>
+              Apabila anda memilih menyertai leaderboard, pengguna lain yang log masuk boleh melihat nama samaran, ranking, XP serta avatar atau foto profil pilihan anda. Foto boleh mengenal pasti anda. Anda boleh berhenti menyertai pada bila-bila masa. Pautan foto sementara yang telah dikeluarkan boleh terus berfungsi sehingga lima minit.
+            </p>
             <p>
               Data tidak dikongsi dengan pihak
               lain untuk tujuan pengiklanan atau
@@ -374,6 +384,9 @@
               </li>
             </ul>
 
+            <p>
+              Foto profil hanya diambil daripada imej yang anda pilih melalui pemilih foto sistem. Aplikasi tidak meminta akses menyeluruh kepada galeri.
+            </p>
             <p>
               Pengguna tidak sepatutnya
               memasukkan maklumat sensitif yang
@@ -420,7 +433,7 @@
             <p>
               Apabila akaun dipadam, data yang
               dikaitkan dengan akaun akan
-              dipadam, termasuk profil, progress,
+              dipadam, termasuk semua foto profil dan foto lama, profil, Buku Kesilapan, progress,
               sejarah kuiz dan sesi kuiz,
               tertakluk kepada keperluan
               keselamatan atau undang-undang yang
@@ -446,8 +459,7 @@
 
             <ul>
               <li>
-                Melihat dan mengemas kini nama
-                paparan.
+                Melihat dan mengemas kini nama paparan, semester, sekolah, tahun STPM serta mengganti atau membuang foto profil.
               </li>
 
               <li>

@@ -1,0 +1,4 @@
+Paparan pembelajaran tanpa akaun kini lebih kemas tanpa banner di bahagian atas.
+Pilihan Daftar dan Log Masuk diletakkan dalam Profil serta fungsi yang memerlukan akaun.
+Reka bentuk Profil dan Ranking diselaraskan dengan tema aplikasi.
+Pilihan cuba semula pemindahan kemajuan tersedia dalam Profil.

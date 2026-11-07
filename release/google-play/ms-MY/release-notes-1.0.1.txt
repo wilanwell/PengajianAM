@@ -1,0 +1,3 @@
+Selepas pengesahan e-mel, aplikasi membuka Utama jika sesi log masuk tersedia, atau Log Masuk jika belum.
+Pautan pengesahan kini menyokong pembukaan aplikasi, dengan halaman web jika aplikasi tidak dapat dibuka.
+Aliran reset kata laluan dikekalkan.
