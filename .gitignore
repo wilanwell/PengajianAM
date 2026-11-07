@@ -64,3 +64,6 @@ node_modules/
 
 # Generated store-asset bundles (rebuilt from release/google-play/source).
 /release/**/*.zip
+
+# Separate git repository for the hosted legal site; not part of this repo.
+/sites/pengajianam-legal/
