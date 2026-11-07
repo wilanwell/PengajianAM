@@ -1,28 +1,30 @@
-# This file configures the analyzer, which statically analyzes Dart code to
-# check for errors, warnings, and lints.
-#
-# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
-# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
-# invoked from the command line by running `flutter analyze`.
-
-# The following line activates a set of recommended lints for Flutter apps,
-# packages, and plugins designed to encourage good coding practices.
+# Static analysis for the app. `flutter analyze` runs in CI on every push.
 include: package:flutter_lints/flutter.yaml
 
-linter:
-  # The lint rules applied to this project can be customized in the
-  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
-  # included above or to enable additional rules. A list of all available lints
-  # and their documentation is published at https://dart.dev/lints.
-  #
-  # Instead of disabling a lint rule for the entire project in the
-  # section below, it can also be suppressed for a single line of code
-  # or a specific dart file by using the `// ignore: name_of_lint` and
-  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
-  # producing the lint.
-  rules:
-    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
-    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+analyzer:
+  exclude:
+    # Generated output, local scratch projects and web sites are not app code.
+    - build/**
+    - node_modules/**
+    - tmp/**
+    - sites/**
 
-# Additional information about this file can be found at
-# https://dart.dev/guides/language/analysis-options
+linter:
+  rules:
+    # Async correctness: forgotten awaits and unclosed resources.
+    - unawaited_futures
+    - avoid_void_async
+    - close_sinks
+    - unnecessary_await_in_return
+    # Errors must be real Exception/Error types.
+    - only_throw_errors
+    - test_types_in_equals
+    # Consistency (all auto-fixable with `dart fix --apply`).
+    - always_declare_return_types
+    - prefer_single_quotes
+    - prefer_final_locals
+    - prefer_const_constructors
+    - directives_ordering
+    - avoid_redundant_argument_values
+    - use_super_parameters
+    - unnecessary_lambdas
