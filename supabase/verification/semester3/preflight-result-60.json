@@ -1,0 +1,92 @@
+{
+  "runs": [
+    {
+      "mode": "practice",
+      "topicId": "topic-s3-01",
+      "sessionId": "7e267e62-5725-42af-abdb-2f497ed368b5",
+      "questionCount": 10,
+      "correctAnswers": 3
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s3-01",
+      "sessionId": "ca39c985-7c34-45fd-a4ac-33c9666eb638",
+      "questionCount": 10,
+      "correctAnswers": 1
+    },
+    {
+      "mode": "practice",
+      "topicId": "topic-s3-01",
+      "sessionId": "c36b402a-2bb9-42d8-bf4b-d869b625b042",
+      "questionCount": 20,
+      "correctAnswers": 5
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s3-01",
+      "sessionId": "85abe126-abf5-4abd-b93a-3f050d3c3d41",
+      "questionCount": 20,
+      "correctAnswers": 3
+    },
+    {
+      "mode": "practice",
+      "topicId": "topic-s3-02",
+      "sessionId": "d164f75f-96cc-4634-b6fa-58efabc318ce",
+      "questionCount": 10,
+      "correctAnswers": 4
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s3-02",
+      "sessionId": "2c87e110-2d1c-4600-bf07-deae9f80b998",
+      "questionCount": 10,
+      "correctAnswers": 3
+    },
+    {
+      "mode": "practice",
+      "topicId": "topic-s3-02",
+      "sessionId": "9134bf9e-f26d-44e9-a585-a5583d2a97bb",
+      "questionCount": 20,
+      "correctAnswers": 4
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s3-02",
+      "sessionId": "fe6fcffc-5b81-437a-bf8e-f4d46367d098",
+      "questionCount": 20,
+      "correctAnswers": 3
+    },
+    {
+      "mode": "practice",
+      "topicId": "topic-s3-03",
+      "sessionId": "10901369-684e-4918-ac8f-ffb37b1ff114",
+      "questionCount": 10,
+      "correctAnswers": 2
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s3-03",
+      "sessionId": "d583e839-849c-421e-a59b-2fc602898601",
+      "questionCount": 10,
+      "correctAnswers": 2
+    },
+    {
+      "mode": "practice",
+      "topicId": "topic-s3-03",
+      "sessionId": "26afeb36-2e3f-4e72-b7ad-857fbcbd6433",
+      "questionCount": 20,
+      "correctAnswers": 8
+    },
+    {
+      "mode": "exam",
+      "topicId": "topic-s3-03",
+      "sessionId": "2d12a7e2-6249-4c8f-ab64-7739e61715dd",
+      "questionCount": 20,
+      "correctAnswers": 7
+    }
+  ],
+  "status": "PASS",
+  "sessions": 12,
+  "rolledBack": true,
+  "scoredResponses": 180
+}
