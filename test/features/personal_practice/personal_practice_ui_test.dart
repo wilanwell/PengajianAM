@@ -253,7 +253,7 @@ void main() {
       expect(find.textContaining('Dalam 3 soalan'), findsOneWidget);
       await screenshot(tester, 'personal-practice-dashboard');
       final draft = await start(tester);
-      expect(find.text('Penerangan rujukan'), findsNothing);
+      expect(find.text('Penerangan'), findsNothing);
       final catalog = loadCatalog();
       for (var i = 0; i < 5; i++) {
         final q = catalog.questions[draft.questionIds[i]]!;

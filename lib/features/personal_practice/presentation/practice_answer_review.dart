@@ -59,13 +59,18 @@ class PracticeAnswerReview extends StatelessWidget {
                 Text(question.questionText, style: text.bodyLarge),
                 const SizedBox(height: AppSpacing.md),
                 Text('Jawapan anda: $selectedAnswer', style: text.bodyMedium),
-                if (!correct) ...[
-                  const SizedBox(height: AppSpacing.sm),
-                  Text(
-                    'Jawapan rujukan: ${question.correctAnswerText}',
-                    style: text.titleSmall?.copyWith(color: AppColors.primary),
+                const SizedBox(height: AppSpacing.sm),
+                // Name the answer key plainly; when the learner was right,
+                // say so instead of repeating the same option.
+                Text(
+                  correct
+                      ? 'Jawapan anda betul.'
+                      : 'Jawapan betul: ${question.correctAnswerText}',
+                  key: const Key('practice-answer-verdict'),
+                  style: text.titleSmall?.copyWith(
+                    color: correct ? AppColors.success : AppColors.primary,
                   ),
-                ],
+                ),
               ],
             ),
           ),
@@ -79,7 +84,7 @@ class PracticeAnswerReview extends StatelessWidget {
             collapsedShape: const Border(),
             iconColor: AppColors.primary,
             textColor: AppColors.primary,
-            title: Text('Penerangan rujukan', style: text.titleMedium),
+            title: Text('Penerangan', style: text.titleMedium),
             children: [
               if (!correct && notes?.selectedDefinition != null) ...[
                 _Section(
@@ -90,7 +95,9 @@ class PracticeAnswerReview extends StatelessWidget {
                 const SizedBox(height: AppSpacing.lg),
               ],
               _Section(
-                title: 'Mengapa jawapan rujukan sesuai?',
+                title: correct
+                    ? 'Mengapa jawapan anda betul?'
+                    : 'Mengapa jawapan betul itu sesuai?',
                 body: question.explanation,
               ),
               if (notes != null) ...[

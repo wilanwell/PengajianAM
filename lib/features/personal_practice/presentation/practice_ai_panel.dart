@@ -30,7 +30,7 @@ class _PracticeAiPanelState extends ConsumerState<PracticeAiPanel> {
       builder: (context) => AlertDialog(
         title: const Text('Kenal pasti petunjuk dengan AI'),
         content: const Text(
-          'Teks soalan dan pilihan jawapan dihantar kepada OpenAI melalui pelayan aplikasi. Nama, e-mel dan sejarah pembelajaran tidak dihantar. AI boleh tersilap; bandingkan petunjuk dengan penerangan rujukan.',
+          'Teks soalan dan pilihan jawapan dihantar kepada OpenAI melalui pelayan aplikasi. Nama, e-mel dan sejarah pembelajaran tidak dihantar. AI boleh tersilap; bandingkan petunjuk dengan penerangan dalam aplikasi.',
         ),
         actions: [
           TextButton(
@@ -106,14 +106,14 @@ class _PracticeAiPanelState extends ConsumerState<PracticeAiPanel> {
                 ),
               const SizedBox(height: AppSpacing.sm),
               const Text(
-                'AI boleh tersilap. Semak semula dengan penerangan rujukan.',
+                'AI boleh tersilap. Semak semula dengan penerangan di atas.',
                 style: TextStyle(color: AppColors.secondaryText),
               ),
             ] else if (result != null)
               Text(
                 result.code == 'daily_limit'
-                    ? 'Had bantuan AI hari ini telah dicapai. Teruskan menggunakan penerangan rujukan.'
-                    : 'Bantuan AI belum tersedia untuk soalan ini sekarang. Penerangan rujukan kekal tersedia.',
+                    ? 'Had bantuan AI hari ini telah dicapai. Teruskan menggunakan penerangan di atas.'
+                    : 'Bantuan AI belum tersedia untuk soalan ini sekarang. Penerangan di atas kekal tersedia.',
               ),
             if (result == null)
               OutlinedButton.icon(
