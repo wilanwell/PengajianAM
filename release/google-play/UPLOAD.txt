@@ -1,0 +1,40 @@
+PAKEJ PENYENARAIAN GOOGLE PLAY — Pengajian AM STPM Objektif
+Disediakan: 17 Oktober 2026. Status: belum dihantar ke Google Play.
+
+FAIL UNTUK DIMUAT NAIK
+1. App icon: graphics/app-icon-512.png (512 x 512, PNG RGBA, di bawah 1 MB).
+2. Feature graphic: graphics/feature-graphic-1024x500.png (1024 x 500, PNG RGB tanpa alpha).
+3. Phone screenshots: enam fail mengikut urutan 01–06 dalam graphics/screenshots/
+   (1080 x 1920 setiap satu, PNG RGB tanpa alpha).
+4. Teks Bahasa Melayu: ms-MY/title.txt, short-description.txt, full-description.txt.
+5. Nota keluaran: ms-MY/release-notes.txt.
+
+ASAL SCREENSHOT
+Screenshot dirender terus daripada halaman Flutter production, tema dan navigation shell aplikasi.
+Data demonstrasi disuntik melalui provider override dalam utiliti tools/render_store_assets_test.dart.
+Tiada permintaan kepada backend, akaun sebenar, token, e-mel sebenar atau foto pengguna digunakan.
+Ini bukan tangkapan skrin telefon Android; telefon tidak disambungkan ketika eksport.
+Utiliti mengekalkan saiz UI dan fon Android Roboto; bar sistem/telefon tiruan tidak ditambah.
+Angka kuiz, topik dan prestasi ialah contoh demonstrasi, bukan dakwaan jumlah kandungan semasa.
+Semak semula screenshot apabila UI atau kandungan release berubah.
+preview-sheet.png ialah contact sheet untuk semakan sahaja, bukan screenshot tambahan untuk Play.
+
+ASAL GRAFIK
+Ikon rasmi dieksport daripada assets/icons/app_icon.png tanpa menukar reka bentuknya.
+Ilustrasi dekoratif grafik utama dijana menggunakan built-in imagegen, kemudian tajuk Melayu
+serta warna tema dikomposisi secara deterministik dengan Flutter. Logo rasmi tidak dijana semula.
+Ilustrasi ini bukan UI aplikasi. Prompt dan artwork asal disimpan dalam source/ di workspace.
+
+SEMAKAN
+Semua 8 PNG lulus saiz, jenis warna dan had saiz fail. Rujuk graphics/validation.json.
+Semua 6 paparan berjaya dirender tanpa exception/layout overflow.
+Sumber ilustrasi: source/feature-artwork.png; prompt: source/feature-artwork-prompt.txt.
+Untuk eksport semula: flutter test tools/render_store_assets_test.dart --no-pub --reporter expanded
+Roboto/Material Icons menggunakan material_fonts SDK Flutter tempatan.
+
+URL AWAM
+Privasi: https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/privacy-policy
+Pemadaman akaun: https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/delete-account
+Sokongan: joelwelljoelwaltervia@gmail.com
+
+Tiada penerbitan/pendaftaran/akaun pembayaran Google dibuat oleh utiliti ini.

@@ -1,0 +1,11 @@
+1. Update the app to version 1.3.0 (6) from Play Store.
+
+2. If the login screen appears, tap "Cuba tanpa akaun" (Try without an account). No account or email confirmation is needed to test.
+
+3. Open Utama > Buku Kesilapan > Latihan Peribadi. Complete the five-question practice and check the score and answer explanations.
+
+4. Start another practice and answer one question. Close and reopen the app, return to Latihan Peribadi, then tap "Sambung Latihan" to check your saved answers.
+
+5. Also try Topik, quizzes and Analitik. Registration is optional to transfer guest progress on this phone or use Ranking/profile photos. Do not uninstall or clear app data.
+
+6. Report bugs with your phone model and app version. No public rating is required.

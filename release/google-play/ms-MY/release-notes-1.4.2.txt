@@ -1,0 +1,3 @@
+Memperbaiki kemas kini ringkasan Ranking Mingguan di Utama selepas memuat semula halaman Ranking. Akaun yang belum menyertai ranking dipaparkan sebagai “Sertai” selepas data berjaya dimuatkan.
+
+Menghalang respons lama daripada menggantikan ranking terkini. Pembaikan Latihan Peribadi dan pilot Bantuan AI terhad dikekalkan.

@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "404.html: one H1, unique anchors, internal links/assets resolved",
+    "delete-account.html: one H1, unique anchors, internal links/assets resolved",
+    "index.html: one H1, unique anchors, internal links/assets resolved",
+    "privacy-policy.html: one H1, unique anchors, internal links/assets resolved",
+    "terms-of-use.html: one H1, unique anchors, internal links/assets resolved",
+    "privacy-policy.html: original policy content preserved exactly after whitespace normalization",
+    "delete-account.html: original policy content preserved exactly after whitespace normalization",
+    "terms-of-use.html: all 13 in-app sections included",
+    "Old email confirmation HTML, JS and verified App Links certificates unchanged",
+    "Cloudflare upload ZIP contains only public site assets, rooted at index.html"
+  ],
+  "status": "passed"
+}

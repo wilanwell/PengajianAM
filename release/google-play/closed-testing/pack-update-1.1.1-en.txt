@@ -1,0 +1,10 @@
+Hi Pack! Pengajian AM STPM Objektif v1.1.1 (4) is now available on Google Play.
+
+1. Update the existing installation from Google Play.
+2. Tap "Cuba tanpa akaun" (Try without an account). Registration and email confirmation are optional.
+3. Try Topics, a quiz, Results, Mistake Book and Analytics. The app interface is in Malay.
+4. Please share any bugs or confusing screens here, including your phone model and steps to reproduce.
+
+This update removes the persistent guest/signup banner. Registration and login are available in Profile and features that require an account, such as Ranking.
+
+Please keep the app installed and avoid clearing its data to preserve local learning progress. Thank you for testing!
