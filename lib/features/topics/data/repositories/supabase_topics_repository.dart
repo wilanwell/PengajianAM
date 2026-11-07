@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/study_topic.dart';
@@ -62,7 +63,8 @@ class SupabaseTopicsRepository implements TopicsRepository {
       throw TopicsFailure(error.message);
     } on PostgrestException catch (error) {
       throw TopicsFailure(_mapPostgrestErrorMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const TopicsFailure(
         'Topik dan progress tidak dapat '
         'dimuatkan. Semak sambungan '

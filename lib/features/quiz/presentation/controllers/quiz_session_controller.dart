@@ -2,8 +2,10 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
 import '../../../../core/services/supabase_client_provider.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../../mistake_book/presentation/controllers/mistake_book_controller.dart';
 import '../../../mistake_book/presentation/controllers/mistake_book_topic_controller.dart';
 import '../../../progress/presentation/controllers/user_progress_controller.dart';
@@ -16,17 +18,20 @@ import '../../domain/entities/quiz_session_source.dart';
 import '../../domain/exceptions/quiz_failure.dart';
 import '../../domain/repositories/quiz_draft_repository.dart';
 import '../../domain/repositories/quiz_repository.dart';
-import '../coordinators/quiz_draft_recovery_coordinator.dart';
 import '../coordinators/quiz_draft_persistence_coordinator.dart';
+import '../coordinators/quiz_draft_recovery_coordinator.dart';
 import '../coordinators/quiz_session_draft_coordinator.dart';
 import '../coordinators/quiz_session_start_coordinator.dart';
-import '../coordinators/quiz_session_timing_coordinator.dart';
 import '../coordinators/quiz_session_timer_coordinator.dart';
+import '../coordinators/quiz_session_timing_coordinator.dart';
 import '../coordinators/quiz_submission_sync_coordinator.dart';
 import 'quiz_history_controller.dart';
 import 'quiz_session_state.dart';
 
 final quizRepositoryProvider = Provider<QuizRepository>((ref) {
+  if (ref.watch(guestModeProvider)) {
+    return ref.read(guestLearningRepositoryProvider);
+  }
   return SupabaseQuizRepository(
     ref.read(supabaseClientProvider),
     ref.read(networkRequestExecutorProvider),
@@ -48,6 +53,9 @@ final quizDraftRepositoryProvider = Provider<QuizDraftRepository>((ref) {
  */
 final quizDraftOwnerIdProvider = Provider<String?>((ref) {
   try {
+    if (ref.read(guestModeProvider)) {
+      return 'local-guest';
+    }
     final userId = ref.read(supabaseClientProvider).auth.currentUser?.id;
 
     if (userId == null || userId.trim().isEmpty) {
@@ -55,7 +63,8 @@ final quizDraftOwnerIdProvider = Provider<String?>((ref) {
     }
 
     return userId.trim();
-  } catch (_) {
+  } catch (error, stackTrace) {
+    reportError(error, stackTrace);
     /*
        * Supabase mungkin belum dimulakan
        * dalam sesetengah unit atau widget test.
@@ -117,7 +126,8 @@ class QuizSessionController extends Notifier<QuizSessionState> {
       }
 
       return userId.trim();
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       return null;
     }
   }
@@ -285,7 +295,8 @@ class QuizSessionController extends Notifier<QuizSessionState> {
         requestedQuestionCount: questionCount,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = QuizSessionState(
         status: QuizSessionStatus.failure,
         topicId: topicId,
@@ -567,7 +578,8 @@ class QuizSessionController extends Notifier<QuizSessionState> {
 
       _queueDraftSave();
       _restartTimerWhenNeeded();
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = state.copyWith(
         status: QuizSessionStatus.ready,
         errorMessage:

@@ -6,6 +6,8 @@ import 'package:pengajian_am_stpm_objektif/features/authentication/domain/entiti
 import 'package:pengajian_am_stpm_objektif/features/authentication/domain/entities/auth_session.dart';
 import 'package:pengajian_am_stpm_objektif/features/authentication/domain/repositories/auth_session_repository.dart';
 import 'package:pengajian_am_stpm_objektif/features/authentication/presentation/controllers/auth_session_controller.dart';
+import 'package:pengajian_am_stpm_objektif/features/authentication/presentation/widgets/auth_callback_navigation_listener.dart';
+import 'package:pengajian_am_stpm_objektif/features/progress/domain/entities/user_profile_details.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/domain/entities/user_progress.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/domain/repositories/user_progress_repository.dart';
 import 'package:pengajian_am_stpm_objektif/features/progress/presentation/controllers/user_progress_controller.dart';
@@ -13,6 +15,7 @@ import 'package:pengajian_am_stpm_objektif/features/topics/domain/entities/study
 import 'package:pengajian_am_stpm_objektif/features/topics/domain/repositories/topics_repository.dart';
 import 'package:pengajian_am_stpm_objektif/features/topics/presentation/controllers/topics_controller.dart';
 import 'package:pengajian_am_stpm_objektif/features/topics/presentation/widgets/topic_card.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class _FakeAuthSessionRepository implements AuthSessionRepository {
   AuthSession? storedSession;
@@ -149,6 +152,14 @@ class _FakeUserProgressRepository implements UserProgressRepository {
   }
 
   @override
+  Future<void> updateProfile({
+    required String userId,
+    required UserProfileDetails details,
+  }) async {
+    progress = progress.withProfileDetails(details);
+  }
+
+  @override
   Future<void> clearProgress() async {
     progress = progress.copyWith(
       displayName: 'PelajarPA',
@@ -183,6 +194,10 @@ Widget _buildTestApp({AuthSession? initialSession}) {
   return ProviderScope(
     overrides: [
       authSessionRepositoryProvider.overrideWithValue(authRepository),
+      authCallbackInitialLinkProvider.overrideWithValue(() async => null),
+      authCallbackLinkStreamProvider.overrideWithValue(
+        const Stream<Uri>.empty(),
+      ),
       topicsRepositoryProvider.overrideWithValue(const _FakeTopicsRepository()),
       userProgressRepositoryProvider.overrideWithValue(progressRepository),
     ],
@@ -201,6 +216,7 @@ Finder _findTopicCard(String topicTitle, {bool skipOffstage = true}) {
 }
 
 void main() {
+  setUp(() => SharedPreferences.setMockInitialValues({}));
   testWidgets('splash membawa pengguna tanpa sesi ke login', (tester) async {
     await tester.pumpWidget(_buildTestApp());
 
@@ -323,9 +339,16 @@ void main() {
 
     expect(firstTopic, findsOneWidget);
 
-    expect(secondTopic, findsOneWidget);
-
-    await tester.ensureVisible(secondTopic);
+    await tester.scrollUntilVisible(
+      secondTopic,
+      200,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const PageStorageKey<String>('topics-page-content')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
 
     await tester.pumpAndSettle();
 

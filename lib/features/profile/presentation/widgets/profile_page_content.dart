@@ -25,10 +25,16 @@ class ProfilePageContent extends StatelessWidget {
     required this.onOpenSettings,
     required this.onShowAbout,
     required this.onLogout,
+    this.accountHeader,
+    this.accountNotice,
+    this.isGuest = false,
     super.key,
   });
 
   final StudentProfile profile;
+  final Widget? accountHeader;
+  final Widget? accountNotice;
+  final bool isGuest;
 
   final MistakeBookState mistakeBookState;
 
@@ -72,7 +78,9 @@ class ProfilePageContent extends StatelessWidget {
         physics: const AlwaysScrollableScrollPhysics(),
         padding: AppSpacing.screenPadding,
         children: [
-          ProfileHeaderCard(profile: profile, onEditName: onEditName),
+          ?accountNotice,
+          accountHeader ??
+              ProfileHeaderCard(profile: profile, onEditName: onEditName),
           const SizedBox(height: AppSpacing.lg),
           ProfileProgressCard(profile: profile),
           const SizedBox(height: AppSpacing.lg),
@@ -149,11 +157,16 @@ class ProfilePageContent extends StatelessWidget {
             icon: isLoggingOut
                 ? Icons.hourglass_top_rounded
                 : Icons.logout_rounded,
-            title: isLoggingOut ? 'Sedang Log Keluar...' : 'Log Keluar',
+            title: isLoggingOut
+                ? 'Sedang Log Keluar...'
+                : isGuest
+                ? 'Kembali ke Log Masuk'
+                : 'Log Keluar',
             subtitle: isLoggingOut
                 ? 'Sila tunggu sebentar'
-                : 'Keluar daripada '
-                      'akaun semasa',
+                : isGuest
+                ? 'Pembelajaran pada telefon ini dikekalkan'
+                : 'Keluar daripada akaun semasa',
             foregroundColor: AppColors.error,
             onTap: isLoggingOut ? () {} : onLogout,
           ),

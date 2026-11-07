@@ -2,14 +2,20 @@ import 'dart:math' as math;
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
 import '../../../../core/services/supabase_client_provider.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../../quiz/domain/entities/quiz_result.dart';
 import '../../data/repositories/supabase_user_progress_repository.dart';
+import '../../domain/entities/user_profile_details.dart';
 import '../../domain/entities/user_progress.dart';
 import '../../domain/repositories/user_progress_repository.dart';
 
 final userProgressRepositoryProvider = Provider<UserProgressRepository>((ref) {
+  if (ref.watch(guestModeProvider)) {
+    return ref.read(guestLearningRepositoryProvider);
+  }
   return SupabaseUserProgressRepository(
     ref.read(supabaseClientProvider),
     ref.read(networkRequestExecutorProvider),
@@ -23,6 +29,8 @@ final userProgressControllerProvider =
 
 class UserProgressController extends Notifier<UserProgress> {
   Future<void>? _initializationFuture;
+  int _sessionGeneration = 0;
+  int _initializationGeneration = 0;
 
   UserProgressRepository get _repository {
     return ref.read(userProgressRepositoryProvider);
@@ -30,6 +38,12 @@ class UserProgressController extends Notifier<UserProgress> {
 
   @override
   UserProgress build() {
+    _initializationFuture = null;
+    ref.onDispose(() {
+      _sessionGeneration++;
+      _initializationGeneration++;
+      _initializationFuture = null;
+    });
     return _emptyProgress();
   }
 
@@ -38,24 +52,35 @@ class UserProgressController extends Notifier<UserProgress> {
       _initializationFuture = null;
     }
 
-    return _initializationFuture ??= _initializeInternal();
+    return _initializationFuture ??= _initializeInternal(
+      _sessionGeneration,
+      ++_initializationGeneration,
+    );
   }
 
   Future<void> refresh() {
     return initialize(forceRefresh: true);
   }
 
-  Future<void> _initializeInternal() async {
+  Future<void> _initializeInternal(int session, int initialization) async {
     try {
       final progress = await _repository.loadProgress();
+      if (session != _sessionGeneration ||
+          initialization != _initializationGeneration) {
+        return;
+      }
 
       if (progress == null) {
         throw StateError('Progress pengguna tidak tersedia.');
       }
 
       state = progress;
-    } catch (_) {
-      _initializationFuture = null;
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
+      if (session == _sessionGeneration &&
+          initialization == _initializationGeneration) {
+        _initializationFuture = null;
+      }
       rethrow;
     }
   }
@@ -163,6 +188,40 @@ class UserProgressController extends Notifier<UserProgress> {
     }
   }
 
+  Future<String?> updateProfile(
+    UserProfileDetails details, {
+    required String expectedUserId,
+  }) async {
+    final generation = _sessionGeneration;
+    try {
+      await initialize();
+      if (generation != _sessionGeneration ||
+          state.userId != expectedUserId ||
+          expectedUserId.isEmpty) {
+        return 'Sesi pengguna telah berubah. Sila buka semula profil.';
+      }
+      final normalized = details.normalized;
+      final validationMessage = normalized.validationMessage;
+      if (validationMessage != null) return validationMessage;
+
+      await _repository.updateProfile(
+        userId: expectedUserId,
+        details: normalized,
+      );
+      if (generation != _sessionGeneration || state.userId != expectedUserId) {
+        return 'Sesi pengguna telah berubah. Sila buka semula profil.';
+      }
+      // Apply to the latest state, preserving any concurrent quiz results.
+      state = state.withProfileDetails(normalized);
+      return null;
+    } catch (error) {
+      final message = error.toString().trim();
+      return message.isEmpty
+          ? 'Profil tidak dapat disimpan. Sila cuba semula.'
+          : message;
+    }
+  }
+
   Future<void> resetToDefaults() {
     return clearLocalProgress();
   }
@@ -176,6 +235,7 @@ class UserProgressController extends Notifier<UserProgress> {
   }
 
   void resetState() {
+    _sessionGeneration++;
     _initializationFuture = null;
     state = _emptyProgress();
   }
@@ -187,7 +247,8 @@ class UserProgressController extends Notifier<UserProgress> {
   Future<void> _saveSafely() async {
     try {
       await _repository.saveProgress(state);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       // State kekal untuk sesi semasa.
     }
   }
@@ -198,7 +259,7 @@ class UserProgressController extends Notifier<UserProgress> {
       displayName: 'Pelajar',
       email: '',
       semesterLabel: 'Semester 1',
-      joinedAt: DateTime(2026, 1, 1),
+      joinedAt: DateTime(2026),
       totalXp: 0,
       weeklyXp: 0,
       monthlyXp: 0,

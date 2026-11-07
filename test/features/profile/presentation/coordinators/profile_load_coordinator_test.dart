@@ -80,10 +80,7 @@ void main() {
     test('synchronization reset dan memuatkan semula Profile', () async {
       final calls = <String>[];
 
-      final coordinator = _createCoordinator(
-        calls: calls,
-        profileStatus: ProfileStatus.success,
-      );
+      final coordinator = _createCoordinator(calls: calls);
 
       await coordinator.synchronizeAfterProgressChange(isLoggingOut: false);
 

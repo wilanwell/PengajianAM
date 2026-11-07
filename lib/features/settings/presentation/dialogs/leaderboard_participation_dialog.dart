@@ -19,25 +19,26 @@ Future<bool> showLeaderboardParticipationDialog(
             size: 44,
           ),
           title: const Text('Sertai Leaderboard?'),
-          content: const Text(
-            'Apabila anda menyertai '
-            'leaderboard:\n\n'
-            '\u2022 XP mingguan dan bulanan '
-            'anda akan digunakan untuk '
-            'menentukan ranking.\n'
-            '\u2022 Pengguna lain hanya akan '
-            'melihat nama samaran seperti '
-            'Pelajar-A1B2.\n'
-            '\u2022 Nama paparan sebenar anda '
-            'hanya ditunjukkan kepada anda '
-            'sendiri.\n'
-            '\u2022 Anda boleh berhenti '
-            'menyertai pada bila-bila masa.\n\n'
-            'Dengan memilih “Saya Setuju & '
-            'Sertai”, anda memberikan '
-            'persetujuan untuk XP tempoh '
-            'semasa digunakan dalam '
-            'leaderboard.',
+          content: const SingleChildScrollView(
+            child: Text(
+              'Apabila anda menyertai '
+              'leaderboard:\n\n'
+              '\u2022 XP mingguan dan bulanan '
+              'anda akan digunakan untuk '
+              'menentukan ranking.\n'
+              '\u2022 Pengguna lain yang log masuk akan '
+              'melihat nama samaran seperti '
+              'Pelajar-A1B2, ranking, XP serta avatar atau foto profil pilihan anda. Foto boleh mengenal pasti anda.\n'
+              '\u2022 Nama paparan sebenar anda '
+              'hanya ditunjukkan kepada anda '
+              'sendiri.\n'
+              '\u2022 Anda boleh berhenti '
+              'menyertai pada bila-bila masa.\n\n'
+              'Dengan memilih “Saya Setuju & '
+              'Sertai”, anda memberikan '
+              'persetujuan untuk XP tempoh '
+              'semasa, ranking dan avatar atau foto profil pilihan dikongsi dalam leaderboard.',
+            ),
           ),
           actions: [
             TextButton(

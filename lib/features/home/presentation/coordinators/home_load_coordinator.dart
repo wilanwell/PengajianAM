@@ -7,8 +7,6 @@ typedef HomeLoadAction = Future<void> Function(bool forceRefresh);
 
 typedef HomeStatusReader = HomeStatus Function();
 
-typedef HomeResetAction = void Function();
-
 final homeLoadCoordinatorProvider = Provider<HomeLoadCoordinator>((ref) {
   return HomeLoadCoordinator(
     loadDashboardAction: (forceRefresh) {
@@ -23,9 +21,6 @@ final homeLoadCoordinatorProvider = Provider<HomeLoadCoordinator>((ref) {
     readHomeStatus: () {
       return ref.read(homeControllerProvider).status;
     },
-    resetHome: () {
-      ref.read(homeControllerProvider.notifier).reset();
-    },
   );
 });
 
@@ -33,14 +28,11 @@ class HomeLoadCoordinator {
   const HomeLoadCoordinator({
     required this.loadDashboardAction,
     required this.readHomeStatus,
-    required this.resetHome,
   });
 
   final HomeLoadAction loadDashboardAction;
 
   final HomeStatusReader readHomeStatus;
-
-  final HomeResetAction resetHome;
 
   Future<void> loadInitial() {
     return loadDashboardAction(true);
@@ -65,9 +57,7 @@ class HomeLoadCoordinator {
       return;
     }
 
-    resetHome();
-
-    await loadDashboardAction(false);
+    await loadDashboardAction(true);
   }
 
   Future<void> ensureLoadedAfterInvalidation({

@@ -96,13 +96,7 @@ void main() {
       final coordinator = _createCoordinator(calls: calls);
 
       coordinator.synchronizeSettings(
-        previous: const AppSettingsState(
-          status: AppSettingsStatus.success,
-          settings: AppSettings(
-            defaultQuizMode: QuizMode.practice,
-            defaultQuestionCount: 10,
-          ),
-        ),
+        previous: const AppSettingsState(status: AppSettingsStatus.success),
         next: const AppSettingsState(
           status: AppSettingsStatus.success,
           settings: AppSettings(

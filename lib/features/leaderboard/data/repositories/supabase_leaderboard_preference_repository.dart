@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/leaderboard_preference.dart';
@@ -35,7 +36,8 @@ class SupabaseLeaderboardPreferenceRepository
       throw LeaderboardPreferenceFailure(error.message);
     } on PostgrestException catch (error) {
       throw LeaderboardPreferenceFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const LeaderboardPreferenceFailure(
         'Tetapan leaderboard tidak dapat '
         'dimuatkan. Semak sambungan '
@@ -90,7 +92,8 @@ class SupabaseLeaderboardPreferenceRepository
       throw LeaderboardPreferenceFailure(error.message);
     } on PostgrestException catch (error) {
       throw LeaderboardPreferenceFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const LeaderboardPreferenceFailure(
         'Tetapan leaderboard tidak dapat '
         'dikemas kini. Semak sambungan '

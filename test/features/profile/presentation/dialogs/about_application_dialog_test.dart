@@ -1,8 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 import 'package:pengajian_am_stpm_objektif/features/profile/presentation/dialogs/about_application_dialog.dart';
 
 void main() {
+  setUp(() {
+    PackageInfo.setMockInitialValues(
+      appName: 'Pengajian AM STPM Objektif',
+      packageName: 'com.welljoel.pengajian_am_stpm_objektif',
+      version: '1.4.2',
+      buildNumber: '9',
+      buildSignature: '',
+    );
+  });
+
   testWidgets('memaparkan maklumat Tentang Aplikasi', (tester) async {
     await tester.binding.setSurfaceSize(const Size(800, 1200));
 
@@ -48,6 +59,9 @@ void main() {
     expect(find.text('Terma Penggunaan'), findsOneWidget);
 
     expect(find.text('Dasar Privasi'), findsOneWidget);
+
+    // Version is read from the installed build, not a hard-coded constant.
+    expect(find.text('Versi 1.4.2 (Build 9)'), findsOneWidget);
   });
 
   testWidgets('menutup dialog dan menjalankan callback Terma Penggunaan', (

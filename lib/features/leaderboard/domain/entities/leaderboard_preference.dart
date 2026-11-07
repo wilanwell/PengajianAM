@@ -7,7 +7,7 @@ class LeaderboardPreference {
     this.consentVersion,
   });
 
-  static const String fallbackConsentVersion = '1.0';
+  static const String fallbackConsentVersion = '1.1';
 
   /// True apabila pengguna memilih untuk
   /// muncul dalam leaderboard.

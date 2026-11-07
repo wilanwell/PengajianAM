@@ -9,11 +9,11 @@ import 'package:pengajian_am_stpm_objektif/features/quiz/presentation/coordinato
 void main() {
   group('resolveNewSessionTiming', () {
     test('Practice menggunakan createdAt server tanpa exam deadline', () {
-      final createdAt = DateTime.utc(2026, 8, 9, 4, 0);
+      final createdAt = DateTime.utc(2026, 8, 9, 4);
 
       final serverTime = DateTime.utc(2026, 8, 9, 4, 1);
 
-      final expiresAt = DateTime.utc(2026, 8, 9, 5, 0);
+      final expiresAt = DateTime.utc(2026, 8, 9, 5);
 
       final session = QuizSession(
         sessionId: 'session-practice',
@@ -42,7 +42,7 @@ void main() {
     });
 
     test('Exam mengutamakan exam deadline daripada server', () {
-      final createdAt = DateTime.utc(2026, 8, 9, 4, 0);
+      final createdAt = DateTime.utc(2026, 8, 9, 4);
 
       final serverTime = DateTime.utc(2026, 8, 9, 4, 2);
 
@@ -76,7 +76,7 @@ void main() {
     });
 
     test('Exam fallback lama menggunakan 90 saat setiap soalan', () {
-      final localNow = DateTime.utc(2026, 8, 9, 7, 0);
+      final localNow = DateTime.utc(2026, 8, 9, 7);
 
       final session = QuizSession(
         sessionId: 'legacy-exam',
@@ -103,7 +103,7 @@ void main() {
 
   group('remainingSecondsBetween', () {
     test('membulatkan baki milisaat ke atas', () {
-      final currentTime = DateTime.utc(2026, 8, 9, 8, 0);
+      final currentTime = DateTime.utc(2026, 8, 9, 8);
 
       final deadline = currentTime.add(const Duration(milliseconds: 1));
 
@@ -116,7 +116,7 @@ void main() {
     });
 
     test('mengembalikan sifar apabila deadline telah tamat', () {
-      final currentTime = DateTime.utc(2026, 8, 9, 8, 0);
+      final currentTime = DateTime.utc(2026, 8, 9, 8);
 
       final remaining = QuizSessionTimingCoordinator.remainingSecondsBetween(
         deadline: currentTime.subtract(const Duration(seconds: 1)),
@@ -129,7 +129,7 @@ void main() {
 
   group('resolveRestoredSessionTiming', () {
     test('Exam tidak membenarkan draft memanjangkan server expiry', () {
-      final serverTime = DateTime.utc(2026, 8, 9, 9, 0);
+      final serverTime = DateTime.utc(2026, 8, 9, 9);
 
       final serverExpiresAt = DateTime.utc(2026, 8, 9, 9, 4);
 
@@ -169,7 +169,7 @@ void main() {
     });
 
     test('Exam mengekalkan deadline draft yang lebih awal', () {
-      final serverTime = DateTime.utc(2026, 8, 9, 10, 0);
+      final serverTime = DateTime.utc(2026, 8, 9, 10);
 
       final serverExpiresAt = DateTime.utc(2026, 8, 9, 10, 10);
 

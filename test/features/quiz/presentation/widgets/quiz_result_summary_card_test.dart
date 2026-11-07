@@ -100,7 +100,6 @@ QuizResult _buildResult({
     selectedAnswers: const {},
     correctAnswers: correctAnswers,
     answeredQuestions: answeredQuestions,
-    earnedXp: 0,
     elapsedTime: const Duration(seconds: 30),
     autoSubmitted: autoSubmitted,
   );

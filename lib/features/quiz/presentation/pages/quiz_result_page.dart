@@ -54,6 +54,7 @@ class QuizResultPage extends ConsumerWidget {
       onReturnToTopics: () {
         _returnToTopics(context);
       },
+      onPersonalPractice: () => context.pushNamed(RouteNames.personalPractice),
     );
   }
 }

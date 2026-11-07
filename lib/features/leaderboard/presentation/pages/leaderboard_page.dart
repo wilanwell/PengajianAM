@@ -6,6 +6,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../core/errors/error_reporter.dart';
+import '../../../guest/presentation/guest_account_page.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../../home/presentation/controllers/home_controller.dart';
 import '../../../home/presentation/controllers/home_state.dart';
 import '../../../progress/domain/entities/user_progress.dart';
@@ -15,9 +18,11 @@ import '../../domain/entities/leaderboard_period.dart';
 import '../controllers/leaderboard_controller.dart';
 import '../controllers/leaderboard_preference_controller.dart';
 import '../controllers/leaderboard_state.dart';
+import '../widgets/leaderboard_avatar.dart';
 import '../widgets/leaderboard_period_selector.dart';
 import '../widgets/leaderboard_podium.dart';
 import '../widgets/leaderboard_rank_tile.dart';
+import 'community_safety_page.dart';
 
 class LeaderboardPage extends ConsumerStatefulWidget {
   const LeaderboardPage({super.key});
@@ -63,26 +68,27 @@ class _LeaderboardPageState extends ConsumerState<LeaderboardPage> {
             size: 44,
           ),
           title: const Text('Sertai Leaderboard?'),
-          content: const Text(
-            'Apabila anda menyertai '
-            'leaderboard:\n\n'
-            '\u2022 XP mingguan dan bulanan '
-            'anda akan digunakan untuk '
-            'menentukan ranking.\n'
-            '\u2022 Pengguna lain hanya akan '
-            'melihat nama samaran seperti '
-            'Pelajar-A1B2.\n'
-            '\u2022 Nama paparan sebenar anda '
-            'hanya ditunjukkan kepada anda '
-            'sendiri.\n'
-            '\u2022 Anda boleh berhenti '
-            'menyertai pada bila-bila masa '
-            'melalui halaman Tetapan.\n\n'
-            'Dengan memilih “Saya Setuju & '
-            'Sertai”, anda memberikan '
-            'persetujuan untuk XP tempoh '
-            'semasa digunakan dalam '
-            'leaderboard.',
+          content: const SingleChildScrollView(
+            child: Text(
+              'Apabila anda menyertai '
+              'leaderboard:\n\n'
+              '\u2022 XP mingguan dan bulanan '
+              'anda akan digunakan untuk '
+              'menentukan ranking.\n'
+              '\u2022 Pengguna lain yang log masuk akan '
+              'melihat nama samaran seperti '
+              'Pelajar-A1B2, ranking, XP serta avatar atau foto profil pilihan anda. Foto boleh mengenal pasti anda.\n'
+              '\u2022 Nama paparan sebenar anda '
+              'hanya ditunjukkan kepada anda '
+              'sendiri.\n'
+              '\u2022 Anda boleh berhenti '
+              'menyertai pada bila-bila masa '
+              'melalui halaman Tetapan.\n\n'
+              'Dengan memilih “Saya Setuju & '
+              'Sertai”, anda memberikan '
+              'persetujuan untuk XP tempoh '
+              'semasa, ranking dan avatar atau foto profil pilihan dikongsi dalam leaderboard.',
+            ),
           ),
           actions: [
             TextButton(
@@ -191,7 +197,8 @@ class _LeaderboardPageState extends ConsumerState<LeaderboardPage> {
           }
         }
       }
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       errorMessage ??=
           'Penyertaan leaderboard tidak dapat '
           'diselesaikan. Semak sambungan '
@@ -226,6 +233,9 @@ class _LeaderboardPageState extends ConsumerState<LeaderboardPage> {
 
   @override
   Widget build(BuildContext context) {
+    if (ref.watch(guestModeProvider)) {
+      return const GuestAccountPage(feature: GuestAccountFeature.ranking);
+    }
     /*
      * Apabila progress berubah selepas kuiz,
      * leaderboard dimuatkan semula.
@@ -263,7 +273,20 @@ class _LeaderboardPageState extends ConsumerState<LeaderboardPage> {
     final isJoining = _isJoiningLeaderboard || preferenceState.isBusy;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Leaderboard')),
+      appBar: AppBar(
+        title: const Text('Leaderboard'),
+        actions: [
+          IconButton(
+            tooltip: 'Keselamatan komuniti',
+            icon: const Icon(Icons.shield_outlined),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => const CommunitySafetyPage(),
+              ),
+            ),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: switch (state.status) {
           LeaderboardStatus.initial || LeaderboardStatus.loading =>
@@ -345,6 +368,11 @@ class _LeaderboardContent extends StatelessWidget {
             onPeriodSelected: onPeriodSelected,
           ),
           const SizedBox(height: AppSpacing.sm),
+
+          const Text(
+            'Tekan ••• pada peserta untuk melapor atau menyekat. Sekatan menyembunyikan peserta; nombor ranking asal dikekalkan.',
+            textAlign: TextAlign.center,
+          ),
 
           Text(
             state.period.description,
@@ -524,7 +552,7 @@ class _LeaderboardOptOutCard extends StatelessWidget {
                 Expanded(
                   child: Text(
                     'Pengguna lain hanya '
-                    'melihat nama samaran. '
+                    'melihat nama samaran dan avatar pilihan anda. '
                     'Nama paparan sebenar '
                     'anda tidak ditunjukkan '
                     'kepada mereka.',
@@ -626,12 +654,7 @@ class _CurrentUserSummaryCard extends StatelessWidget {
       ),
       child: Row(
         children: [
-          CircleAvatar(
-            radius: 28,
-            backgroundColor: AppColors.accentGold,
-            foregroundColor: AppColors.primaryText,
-            child: Text(entry.initials, style: textTheme.titleMedium),
-          ),
+          LeaderboardAvatar(entry: entry, radius: 28),
           const SizedBox(width: AppSpacing.md),
           Expanded(
             child: Column(

@@ -9,11 +9,8 @@ import 'app_typography.dart';
 /// Provides the application-wide Material theme.
 abstract final class AppTheme {
   static ThemeData get light {
-    final colorScheme =
-        ColorScheme.fromSeed(
-          seedColor: AppColors.primary,
-          brightness: Brightness.light,
-        ).copyWith(
+    final colorScheme = ColorScheme.fromSeed(seedColor: AppColors.primary)
+        .copyWith(
           primary: AppColors.primary,
           onPrimary: AppColors.textOnPrimary,
           primaryContainer: AppColors.softBlue,

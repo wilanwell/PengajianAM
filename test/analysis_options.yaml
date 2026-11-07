@@ -1,0 +1,6 @@
+include: ../analysis_options.yaml
+
+linter:
+  rules:
+    # Test fakes deliberately inject arbitrary thrown objects.
+    only_throw_errors: false

@@ -1,0 +1,213 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:pengajian_am_stpm_objektif/core/config/auth_callback_links.dart';
+import 'package:pengajian_am_stpm_objektif/features/authentication/data/services/auth_callback_service.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+
+class _Storage extends GotrueAsyncStorage {
+  final values = <String, String>{};
+  @override
+  Future<String?> getItem({required String key}) async => values[key];
+  @override
+  Future<void> setItem({required String key, required String value}) async {
+    values[key] = value;
+  }
+
+  @override
+  Future<void> removeItem({required String key}) async {
+    values.remove(key);
+  }
+}
+
+void main() {
+  late HttpServer server;
+  late SupabaseClient client;
+  late SupabaseAuthCallbackService service;
+  late _Storage storage;
+  late List<({Uri uri, Map<String, dynamic> body})> requests;
+  var rejectUser = false;
+  final confirmation = Uri.parse(AuthCallbackLinks.confirmationUrl);
+
+  Map<String, dynamic> user({bool confirmed = true}) => {
+    'id': 'callback-user',
+    'aud': 'authenticated',
+    'email': 'test@example.com',
+    'created_at': '2026-10-20T00:00:00Z',
+    if (confirmed) 'email_confirmed_at': '2026-10-20T00:00:00Z',
+    'app_metadata': <String, dynamic>{},
+    'user_metadata': <String, dynamic>{},
+  };
+  Map<String, dynamic> session() {
+    final exp =
+        DateTime.now().add(const Duration(hours: 1)).millisecondsSinceEpoch ~/
+        1000;
+    final payload = base64Url
+        .encode(utf8.encode(jsonEncode({'sub': 'callback-user', 'exp': exp})))
+        .replaceAll('=', '');
+    return {
+      'access_token': 'e30.$payload.test',
+      'refresh_token': 'test-refresh',
+      'token_type': 'bearer',
+      'expires_in': 3600,
+      'user': user(),
+    };
+  }
+
+  setUp(() async {
+    requests = [];
+    rejectUser = false;
+    server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
+    server.listen((request) async {
+      final rawBody = await utf8.decoder.bind(request).join();
+      requests.add((
+        uri: request.uri,
+        body: rawBody.isEmpty
+            ? <String, dynamic>{}
+            : jsonDecode(rawBody) as Map<String, dynamic>,
+      ));
+      Object response;
+      if (request.uri.path.endsWith('/token')) {
+        response = session();
+      } else if (request.uri.path.endsWith('/user')) {
+        if (rejectUser) {
+          request.response.statusCode = 401;
+          response = {'message': 'Invalid token', 'code': 'bad_jwt'};
+        } else {
+          response = user();
+        }
+      } else if (request.uri.path.endsWith('/signup')) {
+        response = user(confirmed: false);
+      } else {
+        response = <String, dynamic>{};
+      }
+      request.response.headers.contentType = ContentType.json;
+      request.response.write(jsonEncode(response));
+      await request.response.close();
+    });
+    storage = _Storage();
+    client = SupabaseClient(
+      'http://127.0.0.1:${server.port}',
+      'test-publishable-key',
+      authOptions: AuthClientOptions(
+        autoRefreshToken: false,
+        pkceAsyncStorage: storage,
+      ),
+    );
+    service = SupabaseAuthCallbackService(client);
+  });
+  tearDown(() async {
+    await client.dispose();
+    await server.close(force: true);
+  });
+
+  test('plain app link without a session goes to login', () async {
+    expect(
+      (await service.resolve(confirmation)).destination,
+      AuthCallbackDestination.login,
+    );
+    expect(requests, isEmpty);
+  });
+  test('existing session is checked with Auth before dashboard', () async {
+    await client.auth.setInitialSession(jsonEncode(session()));
+    expect(
+      (await service.resolve(confirmation)).destination,
+      AuthCallbackDestination.home,
+    );
+    expect(requests.single.uri.path, '/auth/v1/user');
+  });
+  test('revoked session falls back to login', () async {
+    await client.auth.setInitialSession(jsonEncode(session()));
+    rejectUser = true;
+    expect(
+      (await service.resolve(confirmation)).destination,
+      AuthCallbackDestination.login,
+    );
+  });
+  test('PKCE confirmation exchanges once and opens dashboard', () async {
+    await client.auth.signUp(
+      email: 'test@example.com',
+      password: 'test-password-only',
+    );
+    final result = await service.resolve(
+      confirmation.replace(queryParameters: {'code': 'test-code'}),
+    );
+    expect(result.destination, AuthCallbackDestination.home);
+    final exchange = requests
+        .where((r) => r.uri.path.endsWith('/token'))
+        .single;
+    expect(exchange.uri.queryParameters['grant_type'], 'pkce');
+    expect(exchange.body['auth_code'], 'test-code');
+    expect(exchange.body['code_verifier'], isNotEmpty);
+    expect(storage.values, isEmpty);
+  });
+  test(
+    'missing verifier on another device goes to login, even with old session',
+    () async {
+      await client.auth.setInitialSession(jsonEncode(session()));
+      final result = await service.resolve(
+        confirmation.replace(queryParameters: {'code': 'test-code'}),
+      );
+      expect(result.destination, AuthCallbackDestination.login);
+      expect(requests, isEmpty);
+    },
+  );
+  test('recovery PKCE opens reset password instead of dashboard', () async {
+    await client.auth.resetPasswordForEmail('test@example.com');
+    final result = await service.resolve(
+      Uri.parse(
+        'com.welljoel.pengajianam://reset-password/?code=recovery-code',
+      ),
+    );
+    expect(result.destination, AuthCallbackDestination.resetPassword);
+  });
+  test(
+    'plain recovery link cannot use an ordinary session to reset password',
+    () async {
+      await client.auth.setInitialSession(jsonEncode(session()));
+      expect(
+        (await service.resolve(
+          Uri.parse('com.welljoel.pengajianam://reset-password/'),
+        )).destination,
+        AuthCallbackDestination.login,
+      );
+      expect(requests, isEmpty);
+    },
+  );
+  test(
+    'link error takes precedence over code and never exposes its description',
+    () async {
+      final result = await service.resolve(
+        confirmation.replace(
+          fragment:
+              'error=denied&error_code=otp_expired&error_description=secret-text&code=test-code',
+        ),
+      );
+      expect(result.destination, AuthCallbackDestination.login);
+      expect(result.message, isNot(contains('secret-text')));
+      expect(requests, isEmpty);
+    },
+  );
+  test('only exact owned callback links are accepted', () async {
+    for (final text in [
+      'https://evil.example/email-confirmed?code=test',
+      'https://${AuthCallbackLinks.host}.evil.example/email-confirmed',
+      'http://${AuthCallbackLinks.host}/email-confirmed',
+      'https://${AuthCallbackLinks.host}:444/email-confirmed',
+      'https://user@${AuthCallbackLinks.host}/email-confirmed',
+      'https://${AuthCallbackLinks.host}/email-confirmed/extra',
+      'com.welljoel.pengajianam://email-confirmed/extra',
+    ]) {
+      expect(AuthCallbackLinks.accepts(Uri.parse(text)), isFalse, reason: text);
+    }
+    expect(
+      AuthCallbackLinks.accepts(
+        Uri.parse('com.welljoel.pengajianam://email-confirmed/?code=test'),
+      ),
+      isTrue,
+    );
+    expect(AuthCallbackLinks.accepts(confirmation), isTrue);
+    expect(requests, isEmpty);
+  });
+}

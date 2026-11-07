@@ -6,7 +6,7 @@ import '../../../../app/theme/app_spacing.dart';
 
 class SemesterOverviewCard extends StatelessWidget {
   const SemesterOverviewCard({
-    required this.semesterLabel,
+    required this.title,
     required this.currentTopic,
     required this.progress,
     required this.completedTopics,
@@ -15,7 +15,7 @@ class SemesterOverviewCard extends StatelessWidget {
     super.key,
   });
 
-  final String semesterLabel;
+  final String title;
   final String currentTopic;
   final double progress;
   final int completedTopics;
@@ -58,7 +58,7 @@ class SemesterOverviewCard extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          semesterLabel,
+                          title,
                           style: textTheme.headlineSmall?.copyWith(
                             color: AppColors.textOnPrimary,
                           ),

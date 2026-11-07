@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/leaderboard_entry.dart';
@@ -186,7 +187,8 @@ class SupabaseLeaderboardRepository implements LeaderboardRepository {
       throw LeaderboardFailure(error.message);
     } on PostgrestException catch (error) {
       throw LeaderboardFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const LeaderboardFailure(
         'Leaderboard tidak dapat '
         'dimuatkan. Semak sambungan '
@@ -210,6 +212,10 @@ class SupabaseLeaderboardRepository implements LeaderboardRepository {
     return LeaderboardEntry(
       userId: _readRequiredString(json, 'entryId'),
       nickname: _readRequiredString(json, 'nickname'),
+      photoPath: json['photoPath'] as String?,
+      avatarId: json['avatarId'] == null
+          ? 'initials'
+          : _readRequiredString(json, 'avatarId'),
       rank: _readInteger(json, 'rank', minimum: 1),
       xp: _readInteger(json, 'xp', minimum: 0),
       previousRank: _readOptionalInteger(json, 'previousRank', minimum: 1),

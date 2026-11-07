@@ -1,7 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
 import '../../../../core/services/supabase_client_provider.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../data/repositories/supabase_leaderboard_repository.dart';
 import '../../domain/entities/leaderboard_period.dart';
 import '../../domain/exceptions/leaderboard_failure.dart';
@@ -9,6 +11,9 @@ import '../../domain/repositories/leaderboard_repository.dart';
 import 'leaderboard_state.dart';
 
 final leaderboardRepositoryProvider = Provider<LeaderboardRepository>((ref) {
+  if (ref.watch(guestModeProvider)) {
+    return ref.read(guestLearningRepositoryProvider);
+  }
   return SupabaseLeaderboardRepository(
     ref.read(supabaseClientProvider),
     ref.read(networkRequestExecutorProvider),
@@ -120,7 +125,6 @@ class LeaderboardController extends Notifier<LeaderboardState> {
     try {
       final snapshot = await _repository.fetchLeaderboard(
         period: selectedPeriod,
-        limit: 100,
       );
 
       resultState = LeaderboardState(
@@ -141,7 +145,8 @@ class LeaderboardController extends Notifier<LeaderboardState> {
         period: selectedPeriod,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       resultState = LeaderboardState(
         status: LeaderboardStatus.failure,
         period: selectedPeriod,

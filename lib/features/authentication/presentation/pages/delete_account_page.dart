@@ -6,6 +6,7 @@ import '../../../../app/router/route_names.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/widgets/app_text_field.dart';
 import '../../../analytics/presentation/controllers/topic_analytics_controller.dart';
 import '../../../home/presentation/controllers/home_controller.dart';
@@ -176,13 +177,15 @@ class _DeleteAccountPageState extends ConsumerState<DeleteAccountPage> {
      */
     try {
       await ref.read(quizSessionControllerProvider.notifier).discardDraft();
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       // Teruskan pembersihan yang lain.
     }
 
     try {
       await ref.read(appSettingsControllerProvider.notifier).resetToDefaults();
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       // Tetapan tempatan boleh dibina semula.
     }
 

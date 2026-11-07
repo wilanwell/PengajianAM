@@ -8,33 +8,60 @@ class TopicsState {
   const TopicsState({
     this.status = TopicsStatus.initial,
     this.topics = const [],
+    this.selectedSemester = 1,
     this.searchQuery = '',
     this.filter = TopicProgressFilter.all,
     this.errorMessage,
-  });
+  }) : assert(
+         selectedSemester >= 1 && selectedSemester <= 3,
+         'Semester mestilah antara 1 hingga 3.',
+       );
+
+  static const supportedSemesters = <int>[1, 2, 3];
 
   final TopicsStatus status;
+
+  /// Semua topik yang diterima daripada server.
   final List<StudyTopic> topics;
+
+  /// Semester yang sedang dilihat pengguna.
+  final int selectedSemester;
+
   final String searchQuery;
+
   final TopicProgressFilter filter;
+
   final String? errorMessage;
 
   bool get isLoading {
     return status == TopicsStatus.loading;
   }
 
+  String get semesterLabel {
+    return 'Semester $selectedSemester';
+  }
+
+  List<StudyTopic> get semesterTopics {
+    return topics
+        .where((topic) => topic.semester == selectedSemester)
+        .toList(growable: false);
+  }
+
   int get totalQuestions {
-    return topics.fold<int>(0, (total, topic) => total + topic.questionCount);
+    return semesterTopics.fold<int>(
+      0,
+      (total, topic) => total + topic.questionCount,
+    );
   }
 
   int get completedTopics {
-    return topics.where((topic) => topic.isCompleted).length;
+    return semesterTopics.where((topic) => topic.isCompleted).length;
   }
 
   List<StudyTopic> get visibleTopics {
     final normalizedQuery = searchQuery.trim().toLowerCase();
 
-    return topics
+    return semesterTopics
         .where((topic) {
           final matchesSearch =
               normalizedQuery.isEmpty ||
@@ -57,6 +84,7 @@ class TopicsState {
   TopicsState copyWith({
     TopicsStatus? status,
     List<StudyTopic>? topics,
+    int? selectedSemester,
     String? searchQuery,
     TopicProgressFilter? filter,
     String? errorMessage,
@@ -65,6 +93,7 @@ class TopicsState {
     return TopicsState(
       status: status ?? this.status,
       topics: topics ?? this.topics,
+      selectedSemester: selectedSemester ?? this.selectedSemester,
       searchQuery: searchQuery ?? this.searchQuery,
       filter: filter ?? this.filter,
       errorMessage: clearErrorMessage

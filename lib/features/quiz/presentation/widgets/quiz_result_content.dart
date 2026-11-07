@@ -14,6 +14,7 @@ class QuizResultContent extends StatelessWidget {
     required this.onRetryQuiz,
     required this.onReturnToMistakeBookTopic,
     required this.onReturnToTopics,
+    this.onPersonalPractice,
     super.key,
   });
 
@@ -26,6 +27,7 @@ class QuizResultContent extends StatelessWidget {
   final VoidCallback onReturnToMistakeBookTopic;
 
   final VoidCallback onReturnToTopics;
+  final VoidCallback? onPersonalPractice;
 
   bool get _isMistakeReview {
     return result.sessionSource == QuizSessionSource.mistakeReview;
@@ -66,6 +68,16 @@ class QuizResultContent extends StatelessWidget {
               label: const Text('Semak Jawapan'),
             ),
             const SizedBox(height: AppSpacing.sm),
+            if (result.topicId == 'topic-s2-01' &&
+                onPersonalPractice != null) ...[
+              OutlinedButton.icon(
+                key: const Key('quiz-result-personal-practice'),
+                onPressed: onPersonalPractice,
+                icon: const Icon(Icons.psychology_outlined),
+                label: const Text('Latihan ikut konsep anda'),
+              ),
+              const SizedBox(height: AppSpacing.sm),
+            ],
             if (_isMistakeReview)
               OutlinedButton.icon(
                 key: const Key('quiz-result-mistake-book-button'),

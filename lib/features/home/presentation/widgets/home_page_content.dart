@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../../../../app/theme/app_colors.dart';
+import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
 import '../../domain/entities/home_summary.dart';
+import '../controllers/home_state.dart';
 import 'home_header.dart';
 import 'home_stat_card.dart';
 import 'quick_action_card.dart';
@@ -16,10 +18,16 @@ class HomePageContent extends StatelessWidget {
     required this.onStartQuiz,
     required this.onOpenLeaderboard,
     required this.onOpenMistakeBook,
+    this.rankingStatus = HomeRankingStatus.success,
+    this.refreshError,
+    this.onRetry,
     super.key,
   });
 
   final HomeSummary summary;
+  final HomeRankingStatus rankingStatus;
+  final String? refreshError;
+  final VoidCallback? onRetry;
 
   final Future<void> Function() onRefresh;
 
@@ -42,14 +50,45 @@ class HomePageContent extends StatelessWidget {
         physics: const AlwaysScrollableScrollPhysics(),
         padding: AppSpacing.screenPadding,
         children: [
+          if (refreshError != null) ...[
+            Semantics(
+              liveRegion: true,
+              child: Container(
+                key: const Key('home-refresh-error'),
+                padding: AppSpacing.cardPadding,
+                decoration: const BoxDecoration(
+                  color: AppColors.errorBackground,
+                  borderRadius: AppRadius.medium,
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Maklumat terakhir dipaparkan. $refreshError',
+                      style: textTheme.bodySmall?.copyWith(
+                        color: AppColors.error,
+                      ),
+                    ),
+                    TextButton(
+                      onPressed: onRetry,
+                      child: const Text('Cuba Semula'),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: AppSpacing.md),
+          ],
           HomeHeader(
             displayName: summary.displayName,
+            avatarId: summary.avatarId,
+            photoPath: summary.photoPath,
             semesterLabel: summary.semesterLabel,
           ),
           const SizedBox(height: AppSpacing.lg),
           SemesterOverviewCard(
             key: const Key('home-semester-overview'),
-            semesterLabel: summary.semesterLabel,
+            title: 'Pembelajaran Anda',
             currentTopic: summary.currentTopic,
             progress: summary.currentTopicProgress,
             completedTopics: summary.completedTopics,
@@ -61,6 +100,7 @@ class HomePageContent extends StatelessWidget {
           const SizedBox(height: AppSpacing.sm),
           _PerformanceSummaryGrid(
             summary: summary,
+            rankingStatus: rankingStatus,
             onOpenLeaderboard: onOpenLeaderboard,
           ),
           const SizedBox(height: AppSpacing.lg),
@@ -83,9 +123,11 @@ class _PerformanceSummaryGrid extends StatelessWidget {
   const _PerformanceSummaryGrid({
     required this.summary,
     required this.onOpenLeaderboard,
+    required this.rankingStatus,
   });
 
   final HomeSummary summary;
+  final HomeRankingStatus rankingStatus;
 
   final VoidCallback onOpenLeaderboard;
 
@@ -146,10 +188,20 @@ class _PerformanceSummaryGrid extends StatelessWidget {
                 key: const Key('home-weekly-ranking-card'),
                 icon: Icons.emoji_events_outlined,
                 label: 'Ranking Mingguan',
-                value: weeklyRank == null ? 'Sertai' : '#$weeklyRank',
+                value: switch (rankingStatus) {
+                  HomeRankingStatus.loading => '…',
+                  HomeRankingStatus.failure => 'Cuba semula',
+                  HomeRankingStatus.success =>
+                    weeklyRank == null ? 'Sertai' : '#$weeklyRank',
+                },
+                loading: rankingStatus == HomeRankingStatus.loading,
                 iconColor: AppColors.bronze,
                 iconBackgroundColor: AppColors.warningBackground,
-                semanticLabel: weeklyRank == null
+                semanticLabel: rankingStatus == HomeRankingStatus.loading
+                    ? 'Ranking mingguan sedang dimuatkan. Buka ranking.'
+                    : rankingStatus == HomeRankingStatus.failure
+                    ? 'Ranking mingguan tidak dapat dimuatkan. Buka ranking untuk mencuba semula.'
+                    : weeklyRank == null
                     ? 'Sertai leaderboard '
                           'untuk mendapatkan '
                           'ranking mingguan'

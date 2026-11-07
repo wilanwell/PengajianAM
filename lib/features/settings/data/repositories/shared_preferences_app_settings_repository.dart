@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/entities/app_settings.dart';
 import '../../domain/repositories/app_settings_repository.dart';
 
@@ -30,7 +31,8 @@ class SharedPreferencesAppSettingsRepository implements AppSettingsRepository {
       }
 
       return AppSettings.fromJson(Map<String, dynamic>.from(decodedValue));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       await _removeInvalidData();
       return null;
     }
@@ -51,7 +53,8 @@ class SharedPreferencesAppSettingsRepository implements AppSettingsRepository {
   Future<void> _removeInvalidData() async {
     try {
       await _preferences.remove(_storageKey);
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       // Data rosak diabaikan jika proses remove gagal.
     }
   }

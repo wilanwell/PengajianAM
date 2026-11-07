@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../core/presentation/widgets/user_avatar.dart';
 import '../../domain/entities/student_profile.dart';
 
 class ProfileHeaderCard extends StatelessWidget {
@@ -49,16 +50,11 @@ class ProfileHeaderCard extends StatelessWidget {
       ),
       child: Column(
         children: [
-          CircleAvatar(
+          UserAvatar(
+            displayName: profile.displayName,
+            avatarId: profile.avatarId,
+            photoPath: profile.photoPath,
             radius: 44,
-            backgroundColor: AppColors.accentGold,
-            foregroundColor: AppColors.primaryText,
-            child: Text(
-              profile.initials,
-              style: textTheme.headlineMedium?.copyWith(
-                color: AppColors.primaryText,
-              ),
-            ),
           ),
           const SizedBox(height: AppSpacing.md),
           Text(
@@ -88,7 +84,7 @@ class ProfileHeaderCard extends StatelessWidget {
               backgroundColor: Colors.white.withAlpha(28),
             ),
             icon: const Icon(Icons.edit_outlined),
-            label: const Text('Edit Nama Paparan'),
+            label: const Text('Edit Profil'),
           ),
         ],
       ),

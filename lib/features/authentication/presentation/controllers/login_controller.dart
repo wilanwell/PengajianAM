@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../domain/exceptions/authentication_failure.dart';
 import 'auth_session_controller.dart';
 import 'login_state.dart';
@@ -61,7 +62,8 @@ class LoginController extends Notifier<LoginState> {
         status: LoginStatus.failure,
         errorMessage: error.message,
       );
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       state = state.copyWith(
         status: LoginStatus.failure,
         errorMessage: 'Log masuk tidak dapat diselesaikan.',

@@ -61,7 +61,7 @@ class PrivacyPolicyPage extends StatelessWidget {
                     'Versi '
                     '${SupportInformation.privacyPolicyVersion} '
                     '| Berkuat kuasa '
-                    '${SupportInformation.effectiveDate}',
+                    '${SupportInformation.privacyEffectiveDate}',
                     textAlign: TextAlign.center,
                     style: textTheme.bodySmall?.copyWith(
                       color: AppColors.secondaryText,
@@ -97,6 +97,9 @@ class PrivacyPolicyPage extends StatelessWidget {
               number: '2',
               title: 'Data yang Dikumpul',
               children: [
+                LegalParagraph(
+                  'Mod “Cuba tanpa akaun” tidak memerlukan e-mel. Sejarah latihan, keputusan, Buku Kesilapan dan draft tetamu disimpan pada telefon ini. Apabila anda mendaftar atau log masuk untuk menyimpan kemajuan, kuiz yang selesai dipindahkan ke akaun selepas pengesahan sesi. Jika pemindahan gagal, salinan tempatan dikekalkan untuk dicuba semula. Data tetamu boleh hilang jika data aplikasi dibersihkan atau aplikasi dinyahpasang sebelum pemindahan. Gunakan reset data pembelajaran untuk memadam kemajuan tetamu.',
+                ),
                 LegalBullet(
                   text:
                       'Alamat e-mel untuk pendaftaran, '
@@ -105,8 +108,11 @@ class PrivacyPolicyPage extends StatelessWidget {
                 ),
                 LegalBullet(
                   text:
-                      'Nama paparan dan ID akaun '
-                      'dalaman.',
+                      'Nama paparan, avatar pilihan, foto profil pilihan dan ID akaun dalaman.',
+                ),
+                LegalBullet(
+                  text:
+                      'Semester semasa, sekolah dan tahun peperiksaan STPM yang diberikan dalam profil. Semester ialah maklumat profil dan tidak memadam sejarah pembelajaran.',
                 ),
                 LegalBullet(
                   text:
@@ -128,7 +134,7 @@ class PrivacyPolicyPage extends StatelessWidget {
                 ),
                 LegalBullet(
                   text:
-                      'Nama samaran, ranking dan XP '
+                      'Nama samaran, avatar atau foto profil pilihan, ranking dan XP '
                       'tempoh semasa bagi pengguna '
                       'yang memilih untuk menyertai '
                       'leaderboard.',
@@ -155,8 +161,7 @@ class PrivacyPolicyPage extends StatelessWidget {
                 LegalParagraph(
                   'Versi semasa aplikasi tidak '
                   'meminta akses kepada lokasi tepat, '
-                  'senarai kenalan, kamera, mikrofon, '
-                  'SMS atau fail peribadi pengguna.',
+                  'senarai kenalan, kamera, mikrofon atau SMS. Foto profil hanya diambil daripada imej yang anda pilih melalui pemilih foto sistem; aplikasi tidak meminta akses menyeluruh kepada galeri.',
                 ),
                 LegalParagraph(
                   'Status sambungan Internet boleh '
@@ -282,6 +287,9 @@ class PrivacyPolicyPage extends StatelessWidget {
               title: 'Leaderboard dan Persetujuan',
               children: [
                 LegalParagraph(
+                  'Laporan pengguna/foto, sebab laporan, maklumat tambahan, senarai sekatan dan keputusan moderator disimpan untuk keselamatan komuniti. Moderator yang diberi akses boleh menyemak laporan dan foto berkaitan, termasuk selepas foto ditukar atau penyertaan ranking dihentikan, selagi fail masih tersedia. Identiti pelapor tidak dipaparkan kepada pengguna yang dilaporkan. Rekod laporan dan tindakan berkaitan dipadam apabila akaun yang dilaporkan dipadam; jika pelapor memadam akaun terlebih dahulu, pautan identiti pelapor dibuang tetapi laporan kekal untuk semakan. Elakkan memasukkan data peribadi yang tidak diperlukan dalam laporan. Senarai sekatan dipadam bersama akaun. Pautan foto yang sudah dikeluarkan boleh berfungsi sehingga lima minit selepas sekatan atau tindakan moderator.',
+                ),
+                LegalParagraph(
                   'Penyertaan leaderboard adalah '
                   'pilihan. Pengguna tidak dimasukkan '
                   'ke dalam ranking secara '
@@ -299,8 +307,7 @@ class PrivacyPolicyPage extends StatelessWidget {
                   'ranking.',
                 ),
                 LegalParagraph(
-                  'Pengguna lain hanya melihat nama '
-                  'samaran seperti Pelajar-A1B2. '
+                  'Pengguna lain yang log masuk melihat nama samaran seperti Pelajar-A1B2, ranking, XP serta avatar atau foto profil pilihan anda. Foto boleh mengenal pasti anda. '
                   'Nama paparan sebenar hanya '
                   'ditunjukkan kepada pemilik akaun '
                   'sendiri.',
@@ -378,15 +385,14 @@ class PrivacyPolicyPage extends StatelessWidget {
                   'memadam akaun authentication.',
                 ),
                 LegalParagraph(
-                  'Reset Data Pembelajaran tidak '
+                  'Foto tidak dipaparkan kepada peserta lain apabila anda berhenti menyertai ranking. Pautan sementara yang telah dikeluarkan boleh terus berfungsi sehingga lima minit. Reset Data Pembelajaran tidak '
                   'mengubah pilihan privasi '
                   'leaderboard kerana pilihan '
                   'tersebut diurus secara '
                   'berasingan.',
                 ),
                 LegalParagraph(
-                  'Penghapusan akaun akan memadam '
-                  'profil, progress, sejarah kuiz, '
+                  'Penghapusan akaun akan memadam foto profil termasuk foto lama, profil, progress, Buku Kesilapan, sejarah kuiz, '
                   'sesi kuiz, preference '
                   'leaderboard dan rekod '
                   'persetujuan yang dikaitkan dengan '
@@ -400,7 +406,10 @@ class PrivacyPolicyPage extends StatelessWidget {
               number: '10',
               title: 'Pilihan dan Hak Pengguna',
               children: [
-                LegalBullet(text: 'Mengemas kini nama paparan.'),
+                LegalBullet(
+                  text:
+                      'Mengemas kini nama paparan, semester, sekolah, tahun STPM serta mengganti atau membuang foto profil.',
+                ),
                 LegalBullet(text: 'Mereset data pembelajaran.'),
                 LegalBullet(
                   text:
@@ -479,10 +488,10 @@ class PrivacyPolicyPage extends StatelessWidget {
             ),
             const SizedBox(height: AppSpacing.md),
 
-            LegalSectionCard(
+            const LegalSectionCard(
               number: '13',
               title: 'Hubungi Kami',
-              children: const [
+              children: [
                 LegalParagraph(
                   'Pertanyaan privasi, permintaan '
                   'akses atau permintaan '

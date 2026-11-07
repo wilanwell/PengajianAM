@@ -5,18 +5,19 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../../app/router/route_names.dart';
+import '../../../guest/presentation/guest_account_page.dart';
+import '../../../guest/presentation/guest_providers.dart';
 import '../../../leaderboard/presentation/controllers/leaderboard_preference_controller.dart';
+import '../../../leaderboard/presentation/pages/community_safety_page.dart';
 import '../../../quiz/domain/entities/quiz_mode.dart';
+import '../controllers/app_settings_controller.dart';
+import '../controllers/app_settings_state.dart';
 import '../coordinators/settings_data_reset_coordinator.dart';
 import '../coordinators/settings_leaderboard_participation_coordinator.dart';
 import '../coordinators/settings_load_coordinator.dart';
 import '../dialogs/leaderboard_participation_dialog.dart';
 import '../dialogs/reset_learning_data_dialog.dart';
-import '../controllers/app_settings_controller.dart';
-import '../controllers/app_settings_state.dart';
-
 import '../widgets/settings_error_view.dart';
-
 import '../widgets/settings_page_content.dart';
 
 class SettingsPage extends ConsumerStatefulWidget {
@@ -85,6 +86,15 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
   }
 
   Future<void> _updateLeaderboardParticipation(bool optIn) async {
+    if (ref.read(guestModeProvider)) {
+      await Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          builder: (_) =>
+              const GuestAccountPage(feature: GuestAccountFeature.ranking),
+        ),
+      );
+      return;
+    }
     final preferenceState = ref.read(leaderboardPreferenceControllerProvider);
 
     if (preferenceState.isBusy) {
@@ -161,7 +171,24 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
       leaderboardPreferenceControllerProvider,
     );
     return Scaffold(
-      appBar: AppBar(title: const Text('Tetapan')),
+      appBar: AppBar(
+        title: const Text('Tetapan'),
+        actions: [
+          IconButton(
+            tooltip: 'Keselamatan komuniti',
+            icon: const Icon(Icons.shield_outlined),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => ref.read(guestModeProvider)
+                    ? const GuestAccountPage(
+                        feature: GuestAccountFeature.community,
+                      )
+                    : const CommunitySafetyPage(),
+              ),
+            ),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: switch (state.status) {
           AppSettingsStatus.initial || AppSettingsStatus.loading =>
@@ -176,6 +203,7 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
             },
           ),
           AppSettingsStatus.success => SettingsPageContent(
+            hasAccount: !ref.watch(guestModeProvider),
             settings: state.settings,
             leaderboardPreferenceState: leaderboardPreferenceState,
             isResettingData: _isResettingData,
@@ -198,7 +226,15 @@ class _SettingsPageState extends ConsumerState<SettingsPage> {
               context.pushNamed(RouteNames.privacyPolicy);
             },
             onDeleteAccountTap: () {
-              context.pushNamed(RouteNames.deleteAccount);
+              if (ref.read(guestModeProvider)) {
+                Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => const GuestAccountPage(),
+                  ),
+                );
+              } else {
+                context.pushNamed(RouteNames.deleteAccount);
+              }
             },
           ),
         },

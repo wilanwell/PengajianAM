@@ -336,7 +336,6 @@ QuizDraft _createDraft() {
     sessionId: '00000000-0000-0000-0000-000000003001',
     topicId: 'topic-draft-recovery',
     mode: QuizMode.practice,
-    source: QuizSessionSource.standard,
     questionCount: 2,
     questions: _createQuestions(),
     currentQuestionIndex: 1,

@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../domain/entities/mistake_book_question_item.dart';
@@ -126,7 +127,8 @@ class SupabaseMistakeBookRepository implements MistakeBookRepository {
       throw MistakeBookFailure(error.message);
     } on PostgrestException catch (error) {
       throw MistakeBookFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const MistakeBookFailure(
         'Buku Kesilapan tidak dapat dimuatkan. '
         'Semak sambungan Internet anda.',
@@ -257,7 +259,8 @@ class SupabaseMistakeBookRepository implements MistakeBookRepository {
       throw MistakeBookFailure(error.message);
     } on PostgrestException catch (error) {
       throw MistakeBookFailure(_mapPostgrestMessage(error.message));
-    } catch (_) {
+    } catch (error, stackTrace) {
+      reportError(error, stackTrace);
       throw const MistakeBookFailure(
         'Butiran topik Buku Kesilapan tidak dapat dimuatkan. '
         'Semak sambungan Internet anda.',
