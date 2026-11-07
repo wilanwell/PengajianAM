@@ -1,0 +1,8 @@
+{
+  "nodeModulesDir": "auto",
+  "compilerOptions": { "strict": true },
+  "tasks": {
+    "check": "deno check delete-account/index.ts practice-ai/index.ts profile-photo-cleanup/index.ts profile-photo-upload/index.ts",
+    "test": "deno test --allow-env"
+  }
+}
