@@ -9,7 +9,9 @@ tests passed on this code; analysis clean. Signed AAB SHA-256
 (58,810,932 bytes); upload certificate matches 1.4.3 (10), SDK 24/36, bundled
 question and ABK assets match source, single-account AI pilot define kept.
 1.4.3 (10) was approved and published to Closed testing on 7 November 2026.
-Not yet uploaded or verified on a physical device.
+Uploaded to Closed testing - Alpha as "1.4.4 (11) - Label Ringkasan Latihan"
+(100%, ms-MY notes, no supported devices lost) and sent for review on
+7 November 2026. Not yet verified on a physical device.
 
 ## Hardening build — 1.4.3 (10), 7 November 2026
 
