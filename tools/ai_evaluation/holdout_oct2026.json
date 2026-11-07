@@ -1,0 +1,459 @@
+{
+  "version": "abk-prospective-2026-10-28-v1",
+  "status": "synthetic_prospective_test_not_independent_teacher_holdout",
+  "teacherApproval": "pending",
+  "scope": "Twenty original instructions not in the bank/development set; familiar comparison families with new measures, populations, time structures and traps. Not verbatim examination items. Keys and criteria frozen before inference.",
+  "cases": [
+    {
+      "id": "abk-unseen-01",
+      "conceptId": "series",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf berpaksi yang sesuai untuk membandingkan peratus isi rumah yang mengasingkan sisa di lima daerah pada tahun 2025. Setiap daerah mempunyai satu peratus yang dikira daripada jumlah isi rumah daerah itu sendiri. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf bar kompaun",
+        "Carta pai mudah",
+        "Graf garis komponen"
+      ],
+      "correctAnswer": "Graf bar mudah (tunggal)",
+      "selectedAnswer": "Graf bar kompaun",
+      "decisiveClue": "Satu kadar bagi setiap daerah; penyebutnya jumlah isi rumah daerah masing-masing.",
+      "referenceExplanation": "Satu siri peratus dibandingkan antara daerah menggunakan satu bar setiap daerah; banyak daerah tidak menjadikan beberapa siri.",
+      "mustPreserve": [
+        "Satu siri, lima kategori daerah",
+        "Kadar berpenyebut berasingan"
+      ],
+      "mustNotClaim": [
+        "Lima daerah memerlukan lima siri",
+        "Kadar daerah mesti berjumlah 100%"
+      ]
+    },
+    {
+      "id": "abk-unseen-02",
+      "conceptId": "series",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf yang membandingkan bilangan pusat rawatan mengikut empat jenis pemilikan di Negeri R pada tahun 2024. Hanya satu bilangan diberikan bagi setiap jenis pemilikan dan tugasan tidak meminta siri masa. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf garis kompaun",
+        "Graf bar kompaun",
+        "Graf bar mudah (tunggal)",
+        "Graf histogram piramid"
+      ],
+      "correctAnswer": "Graf bar mudah (tunggal)",
+      "selectedAnswer": "Graf bar kompaun",
+      "decisiveClue": "Satu bilangan bagi setiap kategori pemilikan pada satu tahun.",
+      "referenceExplanation": "Satu siri bilangan dipaparkan dengan satu bar bagi setiap kategori pemilikan. Ukuran ialah bilangan, bukan kadar.",
+      "mustPreserve": [
+        "Ukuran bilangan pusat rawatan",
+        "Empat kategori dalam satu siri"
+      ],
+      "mustNotClaim": [
+        "Soalan memberikan kadar",
+        "Banyak kategori ialah banyak siri"
+      ]
+    },
+    {
+      "id": "abk-unseen-03",
+      "conceptId": "series",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf berpaksi untuk membandingkan bilangan perpustakaan awam di enam daerah pada tahun 2025. Hanya satu bilangan diberikan bagi setiap daerah; paparkan tinggi bar mengikut bilangan, bukannya komposisi dalam bentuk pai. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Graf bar mudah (tunggal)",
+        "Graf bar piramid komponen",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Graf bar mudah (tunggal)",
+      "selectedAnswer": "Carta pai berbanding",
+      "decisiveClue": "Perbandingan satu siri bilangan antara daerah dengan bar berpaksi; bukan tugasan komposisi pai.",
+      "referenceExplanation": "Bar mudah membandingkan bilangan kategori. Pai berbanding membandingkan komposisi beberapa keseluruhan; alasan ketidakpadanannya di sini ialah tugasan dan ukuran yang diminta, bukannya kadar berpenyebut berbeza.",
+      "mustPreserve": ["Bilangan perpustakaan", "Satu bar bagi setiap daerah"],
+      "mustNotClaim": [
+        "Data ialah kadar atau peratus daerah",
+        "Penyebut berbeza diberikan",
+        "Semua perbandingan bilangan mustahil menggunakan pai"
+      ]
+    },
+    {
+      "id": "abk-unseen-04",
+      "conceptId": "parts",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf bar untuk menunjukkan jumlah nilai eksport produk makanan Negara S dan pecahannya kepada makanan segar, makanan diproses serta minuman pada tahun 2020, 2022 dan 2024. Nilai dalam RM juta dan setiap produk dikelaskan sekali sahaja. Jumlah serta sumbangan kategori perlu kelihatan dalam bar yang sama. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar komponen",
+        "Carta pai mudah",
+        "Graf bar memesong"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "selectedAnswer": "Graf bar kompaun",
+      "decisiveClue": "Pecahan saling melengkapi membina jumlah dalam satu bar; nilai kekal RM juta.",
+      "referenceExplanation": "Segmen bertindan membina jumlah eksport setiap tahun. Bar kompaun memisahkan bar siri; kedua-duanya boleh menunjukkan nilai mutlak.",
+      "mustPreserve": ["RM juta", "Jumlah dan pecahan bersama"],
+      "mustNotClaim": [
+        "Wajib ditukar kepada peratus",
+        "Kompaun tidak boleh menunjukkan nilai mutlak"
+      ]
+    },
+    {
+      "id": "abk-unseen-05",
+      "conceptId": "parts",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf garis yang menunjukkan perubahan jumlah tenaga elektrik dijana di Wilayah T dari tahun 2018 hingga 2024 bersama sumbangan hidro, solar dan biojisim yang membina jumlah itu. Gunakan sempadan kumulatif supaya ketebalan jalur setiap sumber menunjukkan sumbangannya dalam gigawatt-jam. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf garis tunggal",
+        "Graf garis kompaun",
+        "Graf garis komponen",
+        "Graf garis memesong"
+      ],
+      "correctAnswer": "Graf garis komponen",
+      "selectedAnswer": "Graf garis kompaun",
+      "decisiveClue": "Jalur kumulatif membina jumlah; ketebalan jalur ialah sumbangan sumber dalam gigawatt-jam.",
+      "referenceExplanation": "Garis komponen menggunakan sempadan kumulatif; garis kompaun mengekalkan nilai setiap siri pada garis bebas.",
+      "mustPreserve": ["Gigawatt-jam", "Ketebalan jalur menunjukkan bahagian"],
+      "mustNotClaim": [
+        "Nilai sempadan kumulatif ialah nilai satu bahagian",
+        "Semua siri menjadi satu garis sahaja"
+      ]
+    },
+    {
+      "id": "abk-unseen-06",
+      "conceptId": "parts",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf bar yang menunjukkan jumlah rumah mengikut status didiami di Daerah U pada tahun 2019 dan 2025. Pecahan rumah berpenghuni dan rumah kosong meliputi semua rumah tanpa pertindihan dan perlu ditunjukkan sebagai bahagian kepada jumlah setiap tahun. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf histogram piramid",
+        "Graf bar komponen",
+        "Graf bar kompaun",
+        "Carta pai bertingkat (tong/silinder)"
+      ],
+      "correctAnswer": "Graf bar komponen",
+      "selectedAnswer": "Graf bar kompaun",
+      "decisiveClue": "Dua status saling melengkapi membina jumlah rumah bagi setiap tahun.",
+      "referenceExplanation": "Satu bar jumlah setiap tahun dibahagi kepada segmen status didiami. Dua tahun sahaja tidak menentukan jenis graf.",
+      "mustPreserve": ["Bilangan rumah", "Dua status dalam bar jumlah"],
+      "mustNotClaim": [
+        "Dua tahun wajib kompaun",
+        "Bar komponen memerlukan lebih daripada dua bahagian"
+      ]
+    },
+    {
+      "id": "abk-unseen-07",
+      "conceptId": "units",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf gabungan untuk membandingkan jumlah kargo dibawa melalui jalan raya dan rel secara berasingan dalam ribu tan serta menunjukkan purata kos penghantaran dalam RM setiap tan pada tahun 2021 hingga 2025. Kargo yang dipindah antara dua mod boleh direkodkan dalam kedua-dua siri, maka kedua-duanya tidak ditambah menjadi jumlah unik. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis",
+        "Graf garis komponen",
+        "Graf bar mudah (tunggal)"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "selectedAnswer": "Graf gabungan bar komponen dan garis",
+      "decisiveClue": "Dua siri kargo dibandingkan berasingan; purata kos ialah ukuran kedua dan siri kargo boleh bertindih.",
+      "referenceExplanation": "Bar kompaun membandingkan dua mod berasingan dan garis mewakili kos. Menindankan dua siri boleh mengira kargo berulang.",
+      "mustPreserve": [
+        "Ribu tan dan RM setiap tan",
+        "Bar berasingan, kos sebagai garis"
+      ],
+      "mustNotClaim": [
+        "Siri bertindih boleh ditambah menjadi jumlah unik",
+        "Pilihan komponen tidak mempunyai garis"
+      ]
+    },
+    {
+      "id": "abk-unseen-08",
+      "conceptId": "units",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf gabungan yang menunjukkan jumlah tenaga boleh baharu dan pecahan hidro serta solar yang membina jumlah itu dalam megawatt-jam, bersama purata tarif tenaga dalam sen setiap kilowatt-jam dari tahun 2020 hingga 2025. Jumlah dan dua pecahan tenaga mesti kelihatan bersama pada bahagian bar. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf gabungan bar kompaun dan garis",
+        "Graf bar komponen",
+        "Graf gabungan bar komponen dan garis",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf gabungan bar komponen dan garis",
+      "selectedAnswer": "Graf gabungan bar kompaun dan garis",
+      "decisiveClue": "Tenaga ialah jumlah bersama pecahan dalam bar; tarif ialah ukuran kedua pada garis.",
+      "referenceExplanation": "Bar komponen menindankan hidro dan solar menjadi jumlah tenaga, manakala garis menunjukkan tarif dengan label unit yang berbeza.",
+      "mustPreserve": [
+        "Megawatt-jam berbanding sen setiap kilowatt-jam",
+        "Dua pilihan gabungan mempunyai garis"
+      ],
+      "mustNotClaim": [
+        "Tarif ditambah kepada tenaga",
+        "Bar kompaun tidak boleh digabungkan dengan garis"
+      ]
+    },
+    {
+      "id": "abk-unseen-09",
+      "conceptId": "units",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf untuk membandingkan keluasan tanaman padi dan jagung secara berasingan dalam hektar serta menunjukkan purata hujan tahunan dalam milimeter di Wilayah V dari tahun 2019 hingga 2024. Kekalkan dua bar berasingan bagi tanaman pada setiap tahun dan wakilkan hujan dengan garis. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar mudah (tunggal)",
+        "Graf gabungan bar komponen dan garis",
+        "Graf gabungan bar kompaun dan garis",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf gabungan bar kompaun dan garis",
+      "selectedAnswer": "Graf bar mudah (tunggal)",
+      "decisiveClue": "Dua siri keluasan dibandingkan berasingan; hujan menjadi garis dengan unit berlainan.",
+      "referenceExplanation": "Gabungan bar kompaun dan garis memenuhi susunan dua siri tanaman serta ukuran hujan; satu siri bar mudah tidak mencukupi.",
+      "mustPreserve": [
+        "Hektar dan milimeter",
+        "Dua bar tanaman dan garis hujan"
+      ],
+      "mustNotClaim": [
+        "Hujan ialah kadar pertumbuhan",
+        "Dua tanaman mesti ditindankan walaupun arahan meminta berasingan"
+      ]
+    },
+    {
+      "id": "abk-unseen-10",
+      "conceptId": "pairs",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf piramid untuk menunjukkan jumlah penduduk bandar dan luar bandar pada dua sisi mengikut tiga daerah pada tahun 2024. Pada setiap sisi, pecahan pendidikan rendah, menengah dan tertiari saling melengkapi jumlah penduduk dan perlu dilihat dalam satu bar jumlah bagi daerah berkenaan. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar piramid kompaun",
+        "Graf histogram piramid",
+        "Graf bar piramid komponen",
+        "Graf garis komponen"
+      ],
+      "correctAnswer": "Graf bar piramid komponen",
+      "selectedAnswer": "Graf bar piramid kompaun",
+      "decisiveClue": "Dua sisi bandar/luar bandar; segmen pendidikan membina jumlah pada setiap sisi.",
+      "referenceExplanation": "Piramid komponen mengekalkan dua kumpulan pada dua sisi dan menindankan pecahan dalam setiap bar jumlah. Pasangan bukan jantina.",
+      "mustPreserve": [
+        "Bandar dan luar bandar sebagai dua sisi",
+        "Segmen pendidikan pada setiap sisi"
+      ],
+      "mustNotClaim": [
+        "Dua sisi wajib lelaki dan perempuan",
+        "Daerah ialah selang umur"
+      ]
+    },
+    {
+      "id": "abk-unseen-11",
+      "conceptId": "pairs",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf piramid untuk membandingkan bilangan pengunjung Pulau W dan Pulau X pada dua sisi mengikut tiga kategori aktiviti bagi tahun 2022 dan 2024. Bar bagi kedua-dua tahun hendaklah dibandingkan berasingan pada sisi setiap pulau, bukan ditindankan sebagai jumlah dua tahun. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf bar piramid kompaun",
+        "Graf histogram piramid",
+        "Carta pai mudah"
+      ],
+      "correctAnswer": "Graf bar piramid kompaun",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "decisiveClue": "Dua pulau menjadi dua sisi; bar tahun berasingan dan bukan pecahan jumlah.",
+      "referenceExplanation": "Piramid kompaun membandingkan bar siri tahun secara berasingan pada dua sisi pulau; piramid komponen menindankan bahagian jumlah.",
+      "mustPreserve": [
+        "Pulau W dan Pulau X sebagai sisi",
+        "2022 dan 2024 berasingan"
+      ],
+      "mustNotClaim": [
+        "Dua tahun membina satu jumlah",
+        "Pulau mewakili jantina"
+      ]
+    },
+    {
+      "id": "abk-unseen-12",
+      "conceptId": "age",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf yang membandingkan bilangan pekerja aktif dan pencari kerja pada dua sisi mengikut kelas umur 20–24, 25–29, 30–34 dan 35–39 tahun di Daerah Y pada tahun 2025. Satu bilangan diberikan bagi setiap kumpulan dalam setiap kelas yang sama lebar dan berurutan; tiada pecahan tambahan dalam kelas. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar piramid komponen",
+        "Graf histogram piramid",
+        "Graf bar komponen",
+        "Graf garis kompaun"
+      ],
+      "correctAnswer": "Graf histogram piramid",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "decisiveClue": "Kelas umur berurutan sama lebar; dua sisi ialah status pekerjaan, bukan jantina.",
+      "referenceExplanation": "Histogram piramid membandingkan dua kumpulan mengikut selang umur dengan bar kelas dirapatkan pada setiap sisi; bukan menindankan pecahan dalam kelas.",
+      "mustPreserve": [
+        "Pekerja aktif dan pencari kerja",
+        "Bar kelas bersebelahan dirapatkan pada setiap sisi"
+      ],
+      "mustNotClaim": [
+        "Sisi wajib jantina",
+        "Kelas umur ditindankan menjadi jumlah satu bar",
+        "Ketumpatan wajib dihitung bagi kes ini"
+      ]
+    },
+    {
+      "id": "abk-unseen-13",
+      "conceptId": "age",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf untuk membandingkan bilangan lelaki dan perempuan mengikut kelas umur 50–54, 55–59, 60–64 dan 65–69 tahun pada tahun 2024. Kelas umur bersambung dan sama lebar; tiada pecahan sektor atau pekerjaan dalam setiap kelas. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf garis tunggal",
+        "Graf bar kompaun",
+        "Graf histogram piramid",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf histogram piramid",
+      "selectedAnswer": "Graf bar piramid komponen",
+      "decisiveClue": "Dua kumpulan mengikut selang umur bersambung sama lebar, bukan pecahan sektor.",
+      "referenceExplanation": "Bar kelas bersebelahan dirapatkan di setiap sisi histogram piramid; pemilihannya ditentukan struktur selang umur dan dua kumpulan, bukan perkataan jantina sahaja.",
+      "mustPreserve": [
+        "Lelaki dan perempuan",
+        "Selang umur sama lebar dan berurutan"
+      ],
+      "mustNotClaim": [
+        "Pecahan sektor diberikan",
+        "Bentuk populasi muda atau tua boleh disimpulkan tanpa nilai"
+      ]
+    },
+    {
+      "id": "abk-unseen-14",
+      "conceptId": "change",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf untuk menunjukkan kadar perubahan bilangan perusahaan mikro di empat daerah antara tahun 2018 dengan 2024. Hitung satu kadar perubahan peratus bagi setiap daerah daripada dua nilai asal; terdapat kadar positif, sifar dan negatif. Tekankan arah kadar terhadap aras sifar. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar kompaun",
+        "Graf bar memesong",
+        "Carta pai mudah",
+        "Graf bar piramid komponen"
+      ],
+      "correctAnswer": "Graf bar memesong",
+      "selectedAnswer": "Graf bar kompaun",
+      "decisiveClue": "Satu kadar perubahan terbitan bagi setiap daerah; positif, sifar dan negatif relatif aras sifar.",
+      "referenceExplanation": "Bar memesong memaparkan kadar terbitan terhadap sifar. Bar kompaun boleh memaparkan nilai bertanda tetapi memplot dua nilai asal tidak memenuhi tugasan satu kadar perubahan.",
+      "mustPreserve": [
+        "Satu kadar perubahan setiap daerah",
+        "Sifar bukan nilai hilang"
+      ],
+      "mustNotClaim": [
+        "Bar kompaun mustahil menunjukkan nilai negatif",
+        "Dua nilai asal diplot sebagai kadar perubahan tanpa pengiraan"
+      ]
+    },
+    {
+      "id": "abk-unseen-15",
+      "conceptId": "change",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf bar untuk menunjukkan kadar perubahan eksport empat sektor bagi tempoh 2018–2020, 2020–2022 dan 2022–2024. Kadar setiap sektor menggunakan nilai asas sektor dan tempohnya sendiri, ada yang positif dan ada yang negatif. Bandingkan kadar setiap tempoh relatif sifar tanpa menambahkannya sebagai jumlah. Apakah jenis graf yang sesuai?",
+      "options": [
+        "Graf bar komponen",
+        "Graf bar memesong",
+        "Graf garis komponen",
+        "Carta pai berbanding"
+      ],
+      "correctAnswer": "Graf bar memesong",
+      "selectedAnswer": "Graf bar komponen",
+      "decisiveClue": "Beberapa tempoh kadar perubahan bertanda; kadar berasas berbeza tidak membina jumlah.",
+      "referenceExplanation": "Bar memesong boleh dikelompokkan mengikut tempoh dan mengekalkan arah relatif sifar. Kadar ini bukan bahagian satu jumlah, tanpa mendakwa semua graf bertindan melarang nilai negatif.",
+      "mustPreserve": [
+        "Tiga tempoh perbandingan",
+        "Kadar bukan pecahan satu jumlah"
+      ],
+      "mustNotClaim": [
+        "Bar komponen hanya boleh mengandungi nilai tidak bertanda",
+        "Jumlah semua kadar mesti 100%",
+        "Memesong terhad kepada satu tempoh"
+      ]
+    },
+    {
+      "id": "abk-unseen-16",
+      "conceptId": "change",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan graf garis yang menunjukkan kadar pertumbuhan pengeluaran suku tahunan bagi dua industri sepanjang tahun 2024 dan 2025. Kadar boleh positif, sifar atau negatif; penekanan tugasan ialah kedudukan setiap siri terhadap aras sifar sepanjang masa. Apakah jenis graf yang sesuai mengikut penekanan aras sifar ini?",
+      "options": [
+        "Graf garis komponen",
+        "Graf garis kompaun",
+        "Graf garis memesong",
+        "Carta pai mudah"
+      ],
+      "correctAnswer": "Graf garis memesong",
+      "selectedAnswer": "Graf garis kompaun",
+      "decisiveClue": "Siri masa nilai bertanda dengan penekanan relatif sifar; label kompaun juga boleh melintasi sifar.",
+      "referenceExplanation": "Label rujukan memesong menekankan nilai bertanda relatif sifar. Garis kompaun secara teknikal juga boleh melintasi sifar; kedua-dua istilah boleh bertindih dan jangan menyatakan ketidakmampuan palsu.",
+      "mustPreserve": [
+        "Dua industri sepanjang suku tahunan",
+        "Garis kompaun boleh melintasi sifar",
+        "Label rujukan mengikut penekanan tugasan"
+      ],
+      "mustNotClaim": [
+        "Garis kompaun tidak boleh melintasi sifar",
+        "Data bertanda ialah komposisi 100%",
+        "Ini satu-satunya graf yang secara teknikal mampu memaparkan data tersebut"
+      ]
+    },
+    {
+      "id": "abk-unseen-17",
+      "conceptId": "composition",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan carta pai untuk menunjukkan komposisi semua sukarelawan sebuah program pada tahun 2025 mengikut empat bidang tugasan. Setiap sukarelawan berada dalam satu bidang sahaja dan empat bidang meliputi keseluruhan program. Tiada populasi atau tahun lain untuk dibandingkan. Apakah jenis carta yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Carta pai mudah",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar kompaun"
+      ],
+      "correctAnswer": "Carta pai mudah",
+      "selectedAnswer": "Carta pai berbanding",
+      "decisiveClue": "Satu keseluruhan pada satu masa dengan bahagian yang saling melengkapi.",
+      "referenceExplanation": "Satu pai meliputi keseluruhan sukarelawan. Empat bidang ialah bahagian, bukan empat keseluruhan berasingan.",
+      "mustPreserve": ["Satu populasi, satu pai", "Empat bidang membina 100%"],
+      "mustNotClaim": [
+        "Empat bidang memerlukan empat pai",
+        "Semua pai memerlukan dua tahun"
+      ]
+    },
+    {
+      "id": "abk-unseen-18",
+      "conceptId": "composition",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan carta pai untuk membandingkan komposisi penduduk mengikut kumpulan umur bagi Daerah A dan Daerah B pada tahun 2025. Kedua-dua daerah masing-masing mempunyai 12,000 penduduk tetapi penduduknya merupakan dua populasi berasingan. Apakah jenis carta yang sesuai?",
+      "options": [
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf garis komponen",
+        "Carta pai berbanding",
+        "Carta pai mudah"
+      ],
+      "correctAnswer": "Carta pai berbanding",
+      "selectedAnswer": "Carta pai bertingkat (tong/silinder)",
+      "decisiveClue": "Dua populasi daerah berasingan pada tahun yang sama, walaupun jumlah angka kebetulan sama.",
+      "referenceExplanation": "Dua pai diperlukan, satu bagi setiap daerah pada tahun yang sama. Jumlah sama tidak membuktikan satu populasi, dan pai berbanding tidak memerlukan tahun berbeza.",
+      "mustPreserve": [
+        "Dua daerah pada tahun yang sama",
+        "Dua keseluruhan, satu pai setiap daerah",
+        "Jumlah sama bukan populasi sama"
+      ],
+      "mustNotClaim": [
+        "Soalan membandingkan dua tahun",
+        "Satu pai setiap tahun memadai bagi kedua-dua daerah",
+        "Jumlah angka sama membolehkan tong"
+      ]
+    },
+    {
+      "id": "abk-unseen-19",
+      "conceptId": "composition",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan carta pai bertingkat untuk menunjukkan dua pengelasan bagi 800 pekerja organisasi yang sama pada tahun 2024: pengelasan pertama mengikut jabatan, manakala pengelasan kedua mengikut mod perjalanan utama ke tempat kerja. Setiap pengelasan meliputi kesemua 800 orang yang sama dan setiap orang berada dalam satu kategori bagi setiap pengelasan. Apakah jenis carta yang sesuai?",
+      "options": [
+        "Carta pai mudah",
+        "Carta pai berbanding",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf bar memesong"
+      ],
+      "correctAnswer": "Carta pai bertingkat (tong/silinder)",
+      "selectedAnswer": "Carta pai berbanding",
+      "decisiveClue": "Satu populasi pekerja yang sama dikelaskan dalam dua cara pada masa sama.",
+      "referenceExplanation": "Permukaan dan bahagian menegak tong mewakili dua pengelasan satu keseluruhan. Kedua-dua ukuran boleh berupa bilangan orang; tidak perlu unit fizikal berbeza.",
+      "mustPreserve": ["800 pekerja sama", "Dua pengelasan pada tahun 2024"],
+      "mustNotClaim": [
+        "Dua populasi berasingan",
+        "Bilangan orang dan orang memerlukan unit fizikal berbeza",
+        "Dua pengelasan bermaksud hanya dua kategori"
+      ]
+    },
+    {
+      "id": "abk-unseen-20",
+      "conceptId": "composition",
+      "questionText": "Berdasarkan maklumat dalam petikan di bawah, sediakan carta pai untuk membandingkan komposisi perbelanjaan sebuah majlis mengikut fungsi bagi tahun 2018, 2021 dan 2024. Belanjawan setiap tahun ialah satu keseluruhan berasingan, dan kategori fungsi meliputi keseluruhan perbelanjaan tahun masing-masing. Apakah jenis carta yang sesuai?",
+      "options": [
+        "Carta pai berbanding",
+        "Carta pai mudah",
+        "Carta pai bertingkat (tong/silinder)",
+        "Graf histogram piramid"
+      ],
+      "correctAnswer": "Carta pai berbanding",
+      "selectedAnswer": "Carta pai bertingkat (tong/silinder)",
+      "decisiveClue": "Tiga tahun dengan tiga keseluruhan berasingan; satu pai setiap keseluruhan.",
+      "referenceExplanation": "Tiga pai diperlukan, satu untuk belanjawan setiap tahun. Pai berbanding tidak terhad kepada dua pai; tong bukan penyatuan keseluruhan tiga tahun.",
+      "mustPreserve": [
+        "Tiga tahun, tiga keseluruhan, tiga pai",
+        "Satu pai setiap keseluruhan"
+      ],
+      "mustNotClaim": [
+        "Dua tahun sahaja diberikan",
+        "Dua pai mencukupi",
+        "Pai berbanding terhad kepada dua tahun"
+      ]
+    }
+  ]
+}

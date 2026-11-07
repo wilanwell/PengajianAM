@@ -1,0 +1,10 @@
+{
+  "compilerOptions": { "strict": true },
+  "lock": false,
+  "tasks": {
+    "check": "deno check run.ts evaluation_test.ts",
+    "test": "deno test --allow-read=../../content/semester2/question-bank.json,../../assets/personal_practice/abk_metadata.json,cases.json evaluation_test.ts",
+    "preview": "deno run --allow-read=../../content/semester2/question-bank.json,../../assets/personal_practice/abk_metadata.json,cases.json run.ts",
+    "live": "deno run --allow-read=../../content/semester2/question-bank.json,../../assets/personal_practice/abk_metadata.json,cases.json --allow-write=../../build/ai-evaluation --allow-env=GROQ_API_KEY --allow-net=api.groq.com run.ts --live"
+  }
+}
