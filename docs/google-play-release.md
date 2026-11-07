@@ -1,5 +1,19 @@
 # Google Play release preparation
 
+## Hardening build — 1.4.3 (10), 7 November 2026
+
+Built from `chore/project-hardening` (PR #1): Latihan Peribadi catalog fix,
+5/10/15-question practice, Bahagian C selection count, installed-version label,
+route guard and error reporting. 598 Flutter tests passed; analysis clean.
+Signed AAB SHA-256
+`d88073ab77719a54f80ed865720d1a1db723e09ed1ed13f096ddc1fe651e08c7`; upload
+certificate matches 1.4.2 (9), SDK 24/36, 410 bundled questions and ABK assets
+match source, and the single-account `PRACTICE_AI_PILOT_USER_IDS` define is kept.
+
+Uploaded to Closed testing - Alpha as "1.4.3 (10) - Pengukuhan Aplikasi" (100%,
+ms-MY notes) and sent for Google review the same day; no supported devices lost.
+Not yet verified on a physical device. Production release not yet created.
+
 ## Pilot follow-up — 1.4.1 (8), 30 October 2026
 
 Fixes the false unavailable-analysis warning when an account has no ABK
