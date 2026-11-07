@@ -1,5 +1,16 @@
 # Google Play release preparation
 
+## Label build — 1.4.4 (11), 7 November 2026
+
+Adds clearer Ringkasan Latihan labels ("Jawapan betul: ..." for wrong answers,
+"Jawapan anda betul." for correct ones; "Jawapan rujukan" removed). 598 Flutter
+tests passed on this code; analysis clean. Signed AAB SHA-256
+`8153a5cae2d0716e14ff8657d8bb61d86b68c87bf0d6d57384203169542035b3`
+(58,810,932 bytes); upload certificate matches 1.4.3 (10), SDK 24/36, bundled
+question and ABK assets match source, single-account AI pilot define kept.
+1.4.3 (10) was approved and published to Closed testing on 7 November 2026.
+Not yet uploaded or verified on a physical device.
+
 ## Hardening build — 1.4.3 (10), 7 November 2026
 
 Built from `chore/project-hardening` (PR #1): Latihan Peribadi catalog fix,
