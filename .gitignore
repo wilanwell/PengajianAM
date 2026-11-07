@@ -44,6 +44,23 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-# Local project archive
-PengajianAM.zip
+# Local project archives and scratch output
+/*.zip
+/tmp/
+/hs_err_pid*.log
+/replay_pid*.log
+# Verification screenshots kept locally, not shipped with the source.
+/*.png
 node_modules/
+
+# Production signing credentials stay on the developer's computer.
+/android/key.properties
+*.jks
+*.keystore
+
+# Any optional local AI evaluation credentials must remain untracked.
+/tools/ai_evaluation/.env*
+/tools/ai_evaluation/*.env
+
+# Generated store-asset bundles (rebuilt from release/google-play/source).
+/release/**/*.zip
