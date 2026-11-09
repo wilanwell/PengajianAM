@@ -1,5 +1,22 @@
 # Google Play release preparation
 
+## Edge-to-edge build — 1.4.5 (12), 9 November 2026
+
+Addresses the Play Console recommendation "Edge-to-edge may not display for all
+users" on production 1.4.4 (11): edge-to-edge on every Android version, both
+system bars transparent, status icons light over the primary app bar/splash and
+dark on login, callback and startup screens. 602 Flutter tests passed; analysis
+clean. Signed AAB SHA-256
+`786097c706a2b0e69232f498faf44db1fbc1b6771780dd9c94cd640dd0498493`
+(58,812,829 bytes); upload certificate matches 1.4.4 (11), SDK 24/36, bundled
+question and ABK assets match source, single-account AI pilot define kept.
+1.4.4 (11) went live in Production (Malaysia) on 9 November 2026.
+Not yet uploaded or verified on a physical device.
+
+Build note: the first attempts failed when Windows ran out of memory (an 8 GB
+Gradle heap on an 8 GB machine, plus a separate Kotlin daemon). Gradle now uses
+a 3 GB heap and compiles Kotlin in-process; the build took 145 s.
+
 ## Production submission — 1.4.4 (11), 7 November 2026
 
 1.4.4 (11) was approved for Closed testing (available 7 Nov 22:13). Production
