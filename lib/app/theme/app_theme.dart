@@ -8,6 +8,33 @@ import 'app_typography.dart';
 
 /// Provides the application-wide Material theme.
 abstract final class AppTheme {
+  /// System bars for an edge-to-edge layout, over the primary colour (app bar,
+  /// splash).
+  ///
+  /// Android 15+ always draws the app behind the status and navigation bars
+  /// and ignores bar colours (the APIs that set them are deprecated). The bars
+  /// are therefore transparent everywhere: the app bar paints behind the
+  /// status bar and SafeArea keeps content clear of the navigation bar. Only
+  /// icon brightness differs between the two styles.
+  static const SystemUiOverlayStyle overlayOnPrimary = SystemUiOverlayStyle(
+    statusBarColor: Colors.transparent,
+    // Light status icons (Android); iOS names the background instead.
+    statusBarIconBrightness: Brightness.light,
+    statusBarBrightness: Brightness.dark,
+    systemNavigationBarColor: Colors.transparent,
+    systemNavigationBarDividerColor: Colors.transparent,
+    // Dark navigation icons over the light app surfaces.
+    systemNavigationBarIconBrightness: Brightness.dark,
+    systemNavigationBarContrastEnforced: false,
+  );
+
+  /// Same as [overlayOnPrimary] for screens with a light top and no app bar
+  /// (login, loading), so the status icons stay visible.
+  static final SystemUiOverlayStyle overlayOnLight = overlayOnPrimary.copyWith(
+    statusBarIconBrightness: Brightness.dark,
+    statusBarBrightness: Brightness.light,
+  );
+
   static ThemeData get light {
     final colorScheme = ColorScheme.fromSeed(seedColor: AppColors.primary)
         .copyWith(
@@ -49,25 +76,7 @@ abstract final class AppTheme {
         ),
         iconTheme: const IconThemeData(color: AppColors.textOnPrimary),
 
-        // Controls the Android status bar and system navigation bar.
-        systemOverlayStyle: const SystemUiOverlayStyle(
-          // Status bar at the top of the phone.
-          statusBarColor: AppColors.primary,
-          statusBarIconBrightness: Brightness.light,
-
-          // Used mainly for iOS status-bar appearance.
-          statusBarBrightness: Brightness.dark,
-
-          // Android navigation area at the bottom of the phone.
-          systemNavigationBarColor: AppColors.surfaceMuted,
-          systemNavigationBarDividerColor: AppColors.border,
-
-          // Requests dark/grey system navigation icons.
-          systemNavigationBarIconBrightness: Brightness.dark,
-
-          // Prevent Android from adding an automatic contrast layer.
-          systemNavigationBarContrastEnforced: false,
-        ),
+        systemOverlayStyle: overlayOnPrimary,
       ),
 
       // Primary filled button

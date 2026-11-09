@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -7,6 +8,7 @@ import '../../../../app/session/app_authenticated_session_controller.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../app/theme/app_theme.dart';
 import '../../../../core/errors/error_reporter.dart';
 import '../../../guest/presentation/guest_providers.dart';
 import '../controllers/auth_session_controller.dart';
@@ -103,68 +105,73 @@ class _SplashPageState extends ConsumerState<SplashPage> {
 
     final logoSize = screenHeight < 650 ? 205.0 : 245.0;
 
-    return Scaffold(
-      backgroundColor: AppColors.primary,
-      body: SafeArea(
-        child: Center(
-          child: SingleChildScrollView(
-            padding: AppSpacing.screenPadding,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Container(
-                  width: logoSize,
-                  height: logoSize,
-                  padding: const EdgeInsets.all(AppSpacing.md),
-                  decoration: const BoxDecoration(
-                    color: AppColors.surface,
-                    borderRadius: AppRadius.extraLarge,
-                  ),
-                  child: Semantics(
-                    image: true,
-                    label:
-                        'Logo Pengajian AM '
-                        'STPM Objektif',
-                    child: Image.asset(
-                      'assets/branding/'
-                      'app_logo_full.png',
-                      fit: BoxFit.contain,
-                      filterQuality: FilterQuality.high,
-                      errorBuilder: (context, error, stackTrace) {
-                        return const Icon(
-                          Icons.school_rounded,
-                          size: 88,
-                          color: AppColors.primary,
-                        );
-                      },
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: AppTheme.overlayOnPrimary,
+      child: Scaffold(
+        backgroundColor: AppColors.primary,
+        body: SafeArea(
+          child: Center(
+            child: SingleChildScrollView(
+              padding: AppSpacing.screenPadding,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Container(
+                    width: logoSize,
+                    height: logoSize,
+                    padding: const EdgeInsets.all(AppSpacing.md),
+                    decoration: const BoxDecoration(
+                      color: AppColors.surface,
+                      borderRadius: AppRadius.extraLarge,
+                    ),
+                    child: Semantics(
+                      image: true,
+                      label:
+                          'Logo Pengajian AM '
+                          'STPM Objektif',
+                      child: Image.asset(
+                        'assets/branding/'
+                        'app_logo_full.png',
+                        fit: BoxFit.contain,
+                        filterQuality: FilterQuality.high,
+                        errorBuilder: (context, error, stackTrace) {
+                          return const Icon(
+                            Icons.school_rounded,
+                            size: 88,
+                            color: AppColors.primary,
+                          );
+                        },
+                      ),
                     ),
                   ),
-                ),
-                const SizedBox(height: AppSpacing.lg),
-                Text(
-                  'Belajar, Berlatih '
-                  'dan Berjaya',
-                  textAlign: TextAlign.center,
-                  style: textTheme.titleMedium?.copyWith(
-                    color: AppColors.textOnPrimary,
-                    fontWeight: FontWeight.w600,
+                  const SizedBox(height: AppSpacing.lg),
+                  Text(
+                    'Belajar, Berlatih '
+                    'dan Berjaya',
+                    textAlign: TextAlign.center,
+                    style: textTheme.titleMedium?.copyWith(
+                      color: AppColors.textOnPrimary,
+                      fontWeight: FontWeight.w600,
+                    ),
                   ),
-                ),
-                const SizedBox(height: AppSpacing.xl),
-                const SizedBox(
-                  width: 28,
-                  height: 28,
-                  child: CircularProgressIndicator(
-                    strokeWidth: 3,
-                    color: AppColors.accentGold,
+                  const SizedBox(height: AppSpacing.xl),
+                  const SizedBox(
+                    width: 28,
+                    height: 28,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 3,
+                      color: AppColors.accentGold,
+                    ),
                   ),
-                ),
-                const SizedBox(height: AppSpacing.md),
-                Text(
-                  'Memuatkan aplikasi...',
-                  style: textTheme.bodyMedium?.copyWith(color: Colors.white70),
-                ),
-              ],
+                  const SizedBox(height: AppSpacing.md),
+                  Text(
+                    'Memuatkan aplikasi...',
+                    style: textTheme.bodyMedium?.copyWith(
+                      color: Colors.white70,
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
