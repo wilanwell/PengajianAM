@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../core/errors/error_reporter.dart';
 import 'theme/app_colors.dart';
@@ -60,47 +61,50 @@ class _AppStartupState extends State<AppStartup> {
           debugShowCheckedModeBanner: false,
           title: 'Pengajian AM STPM Objektif',
           theme: AppTheme.light,
-          home: Scaffold(
-            body: SafeArea(
-              child: Center(
-                child: SingleChildScrollView(
-                  padding: AppSpacing.screenPadding,
-                  child: ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 420),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        if (snapshot.hasError) ...[
-                          const Icon(
-                            Icons.error_outline_rounded,
-                            color: AppColors.error,
-                            size: 48,
-                          ),
-                          const SizedBox(height: AppSpacing.md),
-                          const Text(
-                            'Aplikasi tidak dapat dimulakan',
-                            textAlign: TextAlign.center,
-                          ),
-                          const SizedBox(height: AppSpacing.sm),
-                          const Text(
-                            'Sila cuba semula. Jika masalah berterusan, '
-                            'kemas kini aplikasi atau hubungi sokongan.',
-                            textAlign: TextAlign.center,
-                          ),
-                          const SizedBox(height: AppSpacing.lg),
-                          FilledButton(
-                            key: const Key('app-startup-retry'),
-                            onPressed: () => setState(() {
-                              _initialization = _startInitialization();
-                            }),
-                            child: const Text('Cuba Semula'),
-                          ),
-                        ] else ...[
-                          const CircularProgressIndicator(),
-                          const SizedBox(height: AppSpacing.md),
-                          const Text('Menyediakan aplikasi...'),
+          home: AnnotatedRegion<SystemUiOverlayStyle>(
+            value: AppTheme.overlayOnLight,
+            child: Scaffold(
+              body: SafeArea(
+                child: Center(
+                  child: SingleChildScrollView(
+                    padding: AppSpacing.screenPadding,
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 420),
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          if (snapshot.hasError) ...[
+                            const Icon(
+                              Icons.error_outline_rounded,
+                              color: AppColors.error,
+                              size: 48,
+                            ),
+                            const SizedBox(height: AppSpacing.md),
+                            const Text(
+                              'Aplikasi tidak dapat dimulakan',
+                              textAlign: TextAlign.center,
+                            ),
+                            const SizedBox(height: AppSpacing.sm),
+                            const Text(
+                              'Sila cuba semula. Jika masalah berterusan, '
+                              'kemas kini aplikasi atau hubungi sokongan.',
+                              textAlign: TextAlign.center,
+                            ),
+                            const SizedBox(height: AppSpacing.lg),
+                            FilledButton(
+                              key: const Key('app-startup-retry'),
+                              onPressed: () => setState(() {
+                                _initialization = _startInitialization();
+                              }),
+                              child: const Text('Cuba Semula'),
+                            ),
+                          ] else ...[
+                            const CircularProgressIndicator(),
+                            const SizedBox(height: AppSpacing.md),
+                            const Text('Menyediakan aplikasi...'),
+                          ],
                         ],
-                      ],
+                      ),
                     ),
                   ),
                 ),

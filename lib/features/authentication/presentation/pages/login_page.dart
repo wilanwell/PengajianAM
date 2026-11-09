@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -9,6 +10,7 @@ import '../../../../app/session/app_authenticated_session_controller.dart';
 import '../../../../app/theme/app_colors.dart';
 import '../../../../app/theme/app_radius.dart';
 import '../../../../app/theme/app_spacing.dart';
+import '../../../../app/theme/app_theme.dart';
 import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/widgets/app_text_field.dart';
 import '../../../guest/presentation/guest_providers.dart';
@@ -111,289 +113,301 @@ class _LoginPageState extends ConsumerState<LoginPage> {
       }
     });
 
-    return Scaffold(
-      body: SafeArea(
-        child: Center(
-          child: SingleChildScrollView(
-            padding: AppSpacing.screenPadding,
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 440),
-              child: AutofillGroup(
-                child: Form(
-                  key: _formKey,
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      Semantics(
-                        image: true,
-                        label: 'Logo Pengajian AM STPM Objektif',
-                        child: Image.asset(
-                          'assets/branding/app_logo_full.png',
-                          height: logoHeight,
-                          fit: BoxFit.contain,
-                          filterQuality: FilterQuality.high,
-                          errorBuilder: (context, error, stackTrace) {
-                            return Align(
-                              child: Container(
-                                width: 96,
-                                height: 96,
-                                decoration: const BoxDecoration(
-                                  color: AppColors.softBlue,
-                                  borderRadius: AppRadius.extraLarge,
-                                ),
-                                child: const Icon(
-                                  Icons.menu_book_rounded,
-                                  size: 52,
-                                  color: AppColors.primary,
-                                ),
-                              ),
-                            );
-                          },
-                        ),
-                      ),
-                      const SizedBox(height: AppSpacing.md),
-                      Text(
-                        'Belajar dengan fokus, '
-                        'skor dengan yakin.',
-                        textAlign: TextAlign.center,
-                        style: textTheme.bodyMedium?.copyWith(
-                          color: AppColors.secondaryText,
-                        ),
-                      ),
-                      const SizedBox(height: AppSpacing.xl),
-                      if (widget.notice != null) ...[
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: AppTheme.overlayOnLight,
+      child: Scaffold(
+        body: SafeArea(
+          child: Center(
+            child: SingleChildScrollView(
+              padding: AppSpacing.screenPadding,
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 440),
+                child: AutofillGroup(
+                  child: Form(
+                    key: _formKey,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
                         Semantics(
-                          liveRegion: true,
-                          child: Container(
-                            padding: AppSpacing.cardPadding,
-                            decoration: const BoxDecoration(
-                              color: AppColors.softBlue,
-                              borderRadius: AppRadius.medium,
-                            ),
-                            child: Text(
-                              widget.notice!,
-                              style: textTheme.bodyMedium,
-                            ),
+                          image: true,
+                          label: 'Logo Pengajian AM STPM Objektif',
+                          child: Image.asset(
+                            'assets/branding/app_logo_full.png',
+                            height: logoHeight,
+                            fit: BoxFit.contain,
+                            filterQuality: FilterQuality.high,
+                            errorBuilder: (context, error, stackTrace) {
+                              return Align(
+                                child: Container(
+                                  width: 96,
+                                  height: 96,
+                                  decoration: const BoxDecoration(
+                                    color: AppColors.softBlue,
+                                    borderRadius: AppRadius.extraLarge,
+                                  ),
+                                  child: const Icon(
+                                    Icons.menu_book_rounded,
+                                    size: 52,
+                                    color: AppColors.primary,
+                                  ),
+                                ),
+                              );
+                            },
                           ),
                         ),
                         const SizedBox(height: AppSpacing.md),
-                      ],
-                      Container(
-                        padding: AppSpacing.largeCardPadding,
-                        decoration: BoxDecoration(
-                          color: AppColors.surface,
-                          borderRadius: AppRadius.extraLarge,
-                          border: Border.all(color: AppColors.border),
+                        Text(
+                          'Belajar dengan fokus, '
+                          'skor dengan yakin.',
+                          textAlign: TextAlign.center,
+                          style: textTheme.bodyMedium?.copyWith(
+                            color: AppColors.secondaryText,
+                          ),
                         ),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.stretch,
-                          children: [
-                            Text(
-                              'Selamat Datang',
-                              style: textTheme.headlineSmall,
-                            ),
-                            const SizedBox(height: AppSpacing.xs),
-                            Text(
-                              'Log masuk untuk '
-                              'meneruskan pembelajaran '
-                              'anda.',
-                              style: textTheme.bodyMedium?.copyWith(
-                                color: AppColors.secondaryText,
+                        const SizedBox(height: AppSpacing.xl),
+                        if (widget.notice != null) ...[
+                          Semantics(
+                            liveRegion: true,
+                            child: Container(
+                              padding: AppSpacing.cardPadding,
+                              decoration: const BoxDecoration(
+                                color: AppColors.softBlue,
+                                borderRadius: AppRadius.medium,
+                              ),
+                              child: Text(
+                                widget.notice!,
+                                style: textTheme.bodyMedium,
                               ),
                             ),
-                            const SizedBox(height: AppSpacing.lg),
-                            AppTextField(
-                              label: 'E-mel',
-                              hint: 'Masukkan e-mel anda',
-                              keyboardType: TextInputType.emailAddress,
-                              textInputAction: TextInputAction.next,
-                              autofillHints: const [AutofillHints.email],
-                              enabled:
-                                  !loginState.isLoading && !_isCompletingLogin,
-                              prefixIcon: const Icon(Icons.email_outlined),
-                              validator: AuthValidators.email,
-                              onChanged: loginController.emailChanged,
-                            ),
-                            const SizedBox(height: AppSpacing.md),
-                            AppTextField(
-                              label: 'Kata laluan',
-                              hint: 'Masukkan kata laluan anda',
-                              textInputAction: TextInputAction.done,
-                              autofillHints: const [AutofillHints.password],
-                              enabled:
-                                  !loginState.isLoading && !_isCompletingLogin,
-                              obscureText: !loginState.isPasswordVisible,
-                              prefixIcon: const Icon(
-                                Icons.lock_outline_rounded,
+                          ),
+                          const SizedBox(height: AppSpacing.md),
+                        ],
+                        Container(
+                          padding: AppSpacing.largeCardPadding,
+                          decoration: BoxDecoration(
+                            color: AppColors.surface,
+                            borderRadius: AppRadius.extraLarge,
+                            border: Border.all(color: AppColors.border),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Text(
+                                'Selamat Datang',
+                                style: textTheme.headlineSmall,
                               ),
-                              suffixIcon: IconButton(
-                                tooltip: loginState.isPasswordVisible
-                                    ? 'Sembunyikan kata laluan'
-                                    : 'Paparkan kata laluan',
+                              const SizedBox(height: AppSpacing.xs),
+                              Text(
+                                'Log masuk untuk '
+                                'meneruskan pembelajaran '
+                                'anda.',
+                                style: textTheme.bodyMedium?.copyWith(
+                                  color: AppColors.secondaryText,
+                                ),
+                              ),
+                              const SizedBox(height: AppSpacing.lg),
+                              AppTextField(
+                                label: 'E-mel',
+                                hint: 'Masukkan e-mel anda',
+                                keyboardType: TextInputType.emailAddress,
+                                textInputAction: TextInputAction.next,
+                                autofillHints: const [AutofillHints.email],
+                                enabled:
+                                    !loginState.isLoading &&
+                                    !_isCompletingLogin,
+                                prefixIcon: const Icon(Icons.email_outlined),
+                                validator: AuthValidators.email,
+                                onChanged: loginController.emailChanged,
+                              ),
+                              const SizedBox(height: AppSpacing.md),
+                              AppTextField(
+                                label: 'Kata laluan',
+                                hint: 'Masukkan kata laluan anda',
+                                textInputAction: TextInputAction.done,
+                                autofillHints: const [AutofillHints.password],
+                                enabled:
+                                    !loginState.isLoading &&
+                                    !_isCompletingLogin,
+                                obscureText: !loginState.isPasswordVisible,
+                                prefixIcon: const Icon(
+                                  Icons.lock_outline_rounded,
+                                ),
+                                suffixIcon: IconButton(
+                                  tooltip: loginState.isPasswordVisible
+                                      ? 'Sembunyikan kata laluan'
+                                      : 'Paparkan kata laluan',
+                                  onPressed:
+                                      loginState.isLoading || _isCompletingLogin
+                                      ? null
+                                      : loginController
+                                            .togglePasswordVisibility,
+                                  icon: Icon(
+                                    loginState.isPasswordVisible
+                                        ? Icons.visibility_off_outlined
+                                        : Icons.visibility_outlined,
+                                  ),
+                                ),
+                                validator: AuthValidators.password,
+                                onChanged: loginController.passwordChanged,
+                                onFieldSubmitted: (_) {
+                                  if (!loginState.isLoading &&
+                                      !_isCompletingLogin) {
+                                    _submit();
+                                  }
+                                },
+                              ),
+                              Align(
+                                alignment: Alignment.centerRight,
+                                child: TextButton(
+                                  onPressed:
+                                      loginState.isLoading || _isCompletingLogin
+                                      ? null
+                                      : () {
+                                          context.pushNamed(
+                                            RouteNames.forgotPassword,
+                                            queryParameters: {
+                                              'email': loginState.email.trim(),
+                                            },
+                                          );
+                                        },
+                                  child: const Text('Lupa kata laluan?'),
+                                ),
+                              ),
+                              if (loginState.status == LoginStatus.failure &&
+                                  loginState.errorMessage != null) ...[
+                                Container(
+                                  padding: AppSpacing.cardPadding,
+                                  decoration: const BoxDecoration(
+                                    color: AppColors.errorBackground,
+                                    borderRadius: AppRadius.medium,
+                                  ),
+                                  child: Row(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: [
+                                      const Icon(
+                                        Icons.error_outline_rounded,
+                                        color: AppColors.error,
+                                      ),
+                                      const SizedBox(width: AppSpacing.sm),
+                                      Expanded(
+                                        child: Text(
+                                          loginState.errorMessage!,
+                                          style: textTheme.bodyMedium?.copyWith(
+                                            color: AppColors.error,
+                                          ),
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                                const SizedBox(height: AppSpacing.md),
+                              ],
+                              FilledButton(
                                 onPressed:
                                     loginState.isLoading || _isCompletingLogin
                                     ? null
-                                    : loginController.togglePasswordVisibility,
-                                icon: Icon(
-                                  loginState.isPasswordVisible
-                                      ? Icons.visibility_off_outlined
-                                      : Icons.visibility_outlined,
-                                ),
+                                    : _submit,
+                                child:
+                                    loginState.isLoading || _isCompletingLogin
+                                    ? const SizedBox(
+                                        width: 22,
+                                        height: 22,
+                                        child: CircularProgressIndicator(
+                                          strokeWidth: 2,
+                                          color: AppColors.textOnPrimary,
+                                        ),
+                                      )
+                                    : const Row(
+                                        mainAxisAlignment:
+                                            MainAxisAlignment.center,
+                                        children: [
+                                          Icon(Icons.login_rounded),
+                                          SizedBox(width: AppSpacing.xs),
+                                          Text('Log Masuk'),
+                                        ],
+                                      ),
                               ),
-                              validator: AuthValidators.password,
-                              onChanged: loginController.passwordChanged,
-                              onFieldSubmitted: (_) {
-                                if (!loginState.isLoading &&
-                                    !_isCompletingLogin) {
-                                  _submit();
-                                }
-                              },
-                            ),
-                            Align(
-                              alignment: Alignment.centerRight,
-                              child: TextButton(
+                              const SizedBox(height: AppSpacing.sm),
+                              OutlinedButton.icon(
                                 onPressed:
                                     loginState.isLoading || _isCompletingLogin
                                     ? null
                                     : () {
-                                        context.pushNamed(
-                                          RouteNames.forgotPassword,
-                                          queryParameters: {
-                                            'email': loginState.email.trim(),
-                                          },
-                                        );
-                                      },
-                                child: const Text('Lupa kata laluan?'),
-                              ),
-                            ),
-                            if (loginState.status == LoginStatus.failure &&
-                                loginState.errorMessage != null) ...[
-                              Container(
-                                padding: AppSpacing.cardPadding,
-                                decoration: const BoxDecoration(
-                                  color: AppColors.errorBackground,
-                                  borderRadius: AppRadius.medium,
-                                ),
-                                child: Row(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    const Icon(
-                                      Icons.error_outline_rounded,
-                                      color: AppColors.error,
-                                    ),
-                                    const SizedBox(width: AppSpacing.sm),
-                                    Expanded(
-                                      child: Text(
-                                        loginState.errorMessage!,
-                                        style: textTheme.bodyMedium?.copyWith(
-                                          color: AppColors.error,
-                                        ),
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                              const SizedBox(height: AppSpacing.md),
-                            ],
-                            FilledButton(
-                              onPressed:
-                                  loginState.isLoading || _isCompletingLogin
-                                  ? null
-                                  : _submit,
-                              child: loginState.isLoading || _isCompletingLogin
-                                  ? const SizedBox(
-                                      width: 22,
-                                      height: 22,
-                                      child: CircularProgressIndicator(
-                                        strokeWidth: 2,
-                                        color: AppColors.textOnPrimary,
-                                      ),
-                                    )
-                                  : const Row(
-                                      mainAxisAlignment:
-                                          MainAxisAlignment.center,
-                                      children: [
-                                        Icon(Icons.login_rounded),
-                                        SizedBox(width: AppSpacing.xs),
-                                        Text('Log Masuk'),
-                                      ],
-                                    ),
-                            ),
-                            const SizedBox(height: AppSpacing.sm),
-                            OutlinedButton.icon(
-                              onPressed:
-                                  loginState.isLoading || _isCompletingLogin
-                                  ? null
-                                  : () {
-                                      loginController.reset();
+                                        loginController.reset();
 
-                                      context.pushNamed(RouteNames.register);
-                                    },
-                              icon: const Icon(Icons.person_add_alt_1_outlined),
-                              label: const Text('Daftar Akaun'),
-                            ),
-                            const SizedBox(height: AppSpacing.sm),
-                            TextButton.icon(
-                              onPressed:
-                                  loginState.isLoading || _isCompletingLogin
-                                  ? null
-                                  : () async {
-                                      setState(() => _isCompletingLogin = true);
-                                      try {
-                                        await ref
-                                            .read(guestModeProvider.notifier)
-                                            .enter();
-                                        ref
-                                            .read(
-                                              appAuthenticatedSessionControllerProvider
-                                                  .notifier,
-                                            )
-                                            .prepareGuestSession();
-                                        if (context.mounted) {
-                                          context.goNamed(RouteNames.home);
-                                        }
-                                      } catch (error, stackTrace) {
-                                        reportError(error, stackTrace);
-                                        if (context.mounted) {
-                                          ScaffoldMessenger.of(
-                                            context,
-                                          ).showSnackBar(
-                                            const SnackBar(
-                                              content: Text(
-                                                'Mod tetamu tidak dapat dibuka. Sila cuba semula.',
+                                        context.pushNamed(RouteNames.register);
+                                      },
+                                icon: const Icon(
+                                  Icons.person_add_alt_1_outlined,
+                                ),
+                                label: const Text('Daftar Akaun'),
+                              ),
+                              const SizedBox(height: AppSpacing.sm),
+                              TextButton.icon(
+                                onPressed:
+                                    loginState.isLoading || _isCompletingLogin
+                                    ? null
+                                    : () async {
+                                        setState(
+                                          () => _isCompletingLogin = true,
+                                        );
+                                        try {
+                                          await ref
+                                              .read(guestModeProvider.notifier)
+                                              .enter();
+                                          ref
+                                              .read(
+                                                appAuthenticatedSessionControllerProvider
+                                                    .notifier,
+                                              )
+                                              .prepareGuestSession();
+                                          if (context.mounted) {
+                                            context.goNamed(RouteNames.home);
+                                          }
+                                        } catch (error, stackTrace) {
+                                          reportError(error, stackTrace);
+                                          if (context.mounted) {
+                                            ScaffoldMessenger.of(
+                                              context,
+                                            ).showSnackBar(
+                                              const SnackBar(
+                                                content: Text(
+                                                  'Mod tetamu tidak dapat dibuka. Sila cuba semula.',
+                                                ),
                                               ),
-                                            ),
-                                          );
+                                            );
+                                          }
+                                        } finally {
+                                          if (mounted) {
+                                            setState(
+                                              () => _isCompletingLogin = false,
+                                            );
+                                          }
                                         }
-                                      } finally {
-                                        if (mounted) {
-                                          setState(
-                                            () => _isCompletingLogin = false,
-                                          );
-                                        }
-                                      }
-                                    },
-                              icon: const Icon(Icons.explore_outlined),
-                              label: const Text('Cuba tanpa akaun'),
-                            ),
-                            Text(
-                              'Kemajuan tetamu disimpan pada telefon ini. Daftar kemudian untuk memindahkannya ke akaun.',
-                              textAlign: TextAlign.center,
-                              style: textTheme.bodySmall,
-                            ),
-                          ],
+                                      },
+                                icon: const Icon(Icons.explore_outlined),
+                                label: const Text('Cuba tanpa akaun'),
+                              ),
+                              Text(
+                                'Kemajuan tetamu disimpan pada telefon ini. Daftar kemudian untuk memindahkannya ke akaun.',
+                                textAlign: TextAlign.center,
+                                style: textTheme.bodySmall,
+                              ),
+                            ],
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: AppSpacing.lg),
-                      _LegalAgreementText(
-                        onOpenTerms: () {
-                          context.pushNamed(RouteNames.termsOfUse);
-                        },
-                        onOpenPrivacy: () {
-                          context.pushNamed(RouteNames.privacyPolicy);
-                        },
-                      ),
-                    ],
+                        const SizedBox(height: AppSpacing.lg),
+                        _LegalAgreementText(
+                          onOpenTerms: () {
+                            context.pushNamed(RouteNames.termsOfUse);
+                          },
+                          onOpenPrivacy: () {
+                            context.pushNamed(RouteNames.privacyPolicy);
+                          },
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               ),
