@@ -13,7 +13,10 @@ question and ABK assets match source, single-account AI pilot define kept.
 1.4.4 (11) went live in Production (Malaysia) on 9 November 2026.
 Uploaded to Closed testing - Alpha as "1.4.5 (12) - Paparan Skrin Penuh"
 (100%, ms-MY notes, no supported devices lost) and sent for review.
-Not yet verified on a physical device; not yet promoted to Production.
+Approved for Closed testing (available 10 Nov 01:11). Promoted to Production
+(Malaysia, 100% of 11 installs, same ms-MY notes, no supported devices lost)
+and sent for review on 10 November 2026. Not verified on a physical device
+before promotion.
 
 Build note: the first attempts failed when Windows ran out of memory (an 8 GB
 Gradle heap on an 8 GB machine, plus a separate Kotlin daemon). Gradle now uses
