@@ -11,6 +11,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STRING = r"E?'(?:''|[^'])*'"
 
+# Topics temporarily withheld from learners. Keep in step with the server
+# migrations that set `is_active = false` for the same topics; remove an id to
+# bring the topic back.
+HELD_TOPIC_IDS = {
+    'topic-s1-01',  # Kemahiran Insaniah (20261110130000)
+}
+
 def unquote(value):
     if value.startswith('E'):
         value = value[1:]
@@ -98,6 +105,10 @@ def build(*, include_semester_one_revision=True):
                 'id', 'topicId', 'questionText', 'options', 'shuffleOptions',
                 'correctOptionIndex', 'explanation')}
     assert all(t['semester'] in [1, 2, 3] for t in topics.values())
+    assert HELD_TOPIC_IDS <= topics.keys(), HELD_TOPIC_IDS - topics.keys()
+    for topic_id in HELD_TOPIC_IDS:
+        del topics[topic_id]
+    questions = {k: q for k, q in questions.items() if q['topicId'] not in HELD_TOPIC_IDS}
     return dict(schemaVersion=1, topics=list(topics.values()), questions=list(questions.values()))
 
 if __name__ == '__main__':
