@@ -178,6 +178,65 @@ void main() {
   });
 
   test(
+    'a superseded load waits for the newer one instead of leaving the profile empty',
+    () async {
+      final oldResponse = Completer<UserProgress?>();
+      final newResponse = Completer<UserProgress?>();
+      final repository = _FakeUserProgressRepository(
+        progress: _createProgress(),
+      )..pendingLoad = oldResponse.future;
+      final container = ProviderContainer(
+        overrides: [
+          userProgressRepositoryProvider.overrideWithValue(repository),
+        ],
+      );
+      addTearDown(container.dispose);
+      final controller = container.read(
+        userProgressControllerProvider.notifier,
+      );
+      final oldLoad = controller.initialize();
+      repository.pendingLoad = newResponse.future;
+      final newLoad = controller.initialize(forceRefresh: true);
+
+      // The old request answers first, while the newer one is still pending.
+      var oldDone = false;
+      unawaited(oldLoad.then((_) => oldDone = true));
+      oldResponse.complete(_createProgress());
+      await Future<void>.delayed(Duration.zero);
+      expect(oldDone, isFalse);
+
+      newResponse.complete(_createProgress(totalXp: 2400));
+      await oldLoad;
+      // Before the fix the old caller returned here with an empty profile
+      // (userId ''), which Home reported as "Dashboard tidak dapat dikemas
+      // kini".
+      expect(container.read(userProgressControllerProvider).userId, 'user-1');
+      expect(container.read(userProgressControllerProvider).totalXp, 2400);
+      await newLoad;
+    },
+  );
+
+  test('a superseded load reports the newer load failure', () async {
+    final oldResponse = Completer<UserProgress?>();
+    final newResponse = Completer<UserProgress?>();
+    final repository = _FakeUserProgressRepository(progress: _createProgress())
+      ..pendingLoad = oldResponse.future;
+    final container = ProviderContainer(
+      overrides: [userProgressRepositoryProvider.overrideWithValue(repository)],
+    );
+    addTearDown(container.dispose);
+    final controller = container.read(userProgressControllerProvider.notifier);
+    final oldLoad = controller.initialize();
+    repository.pendingLoad = newResponse.future;
+    final newLoad = controller.initialize(forceRefresh: true);
+    oldResponse.complete(_createProgress());
+    newResponse.completeError(StateError('offline'));
+    await expectLater(oldLoad, throwsStateError);
+    await expectLater(newLoad, throwsStateError);
+    expect(container.read(userProgressControllerProvider).userId, isEmpty);
+  });
+
+  test(
     'profile save and semester round trip retain every learning statistic',
     () async {
       final original = _createProgress();
