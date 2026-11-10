@@ -18,7 +18,13 @@ replacing 1.4.6 (13) while that was still in review, and sent for review on
 10 November 2026. Approved for Closed testing (available 10 Nov 09:45), then
 promoted to Production (Malaysia, 100% of 11 installs, same ms-MY notes, no
 supported devices lost) and sent for review on 10 November 2026. Not verified
-on a physical device before promotion.
+on a physical device before promotion. Live in Production on 10 November
+2026. Play Console then showed two recommendations: the original "Edge-to-edge
+may not display for all users" and "Your app uses deprecated APIs or
+parameters for edge-to-edge" (setStatusBarColor, setNavigationBarColor,
+LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES). The mapping shows every flagged
+location is inside AndroidX itself (androidx.activity.EdgeToEdgeApi23/26/28/
+29/35, called by enableEdgeToEdge()), not app code. Policy status: no issues.
 
 ## AndroidX edge-to-edge build — 1.4.6 (13), 10 November 2026
 
