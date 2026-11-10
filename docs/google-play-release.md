@@ -15,8 +15,10 @@ permissions identical to 1.4.6 (13), bundled assets match source, AI pilot
 define kept. Uploaded to Closed testing - Alpha as "1.4.7 (14) - Pembaikan
 Dashboard" (100%, ms-MY notes, no supported devices lost, 1.02 MB update),
 replacing 1.4.6 (13) while that was still in review, and sent for review on
-10 November 2026. Not yet verified on a physical device; Production still
-serves 1.4.5 (12).
+10 November 2026. Approved for Closed testing (available 10 Nov 09:45), then
+promoted to Production (Malaysia, 100% of 11 installs, same ms-MY notes, no
+supported devices lost) and sent for review on 10 November 2026. Not verified
+on a physical device before promotion.
 
 ## AndroidX edge-to-edge build — 1.4.6 (13), 10 November 2026
 
