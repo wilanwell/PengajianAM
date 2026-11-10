@@ -20,6 +20,11 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
       'com.welljoel.pengajianam://'
       'reset-password/';
 
+  /// One email, one account: shown when sign-up meets an existing account.
+  static const String duplicateEmailMessage =
+      'E-mel ini telah didaftarkan. Sila log masuk, atau gunakan '
+      '"Lupa kata laluan" jika anda terlupa kata laluan.';
+
   final SupabaseClient _client;
   final NetworkRequestExecutor _requestExecutor;
 
@@ -98,6 +103,15 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
 
       if (user == null) {
         throw const AuthenticationFailure('Akaun tidak dapat dicipta.');
+      }
+
+      // With email confirmation on, Supabase answers a sign-up for an email
+      // that already has an account with a stand-in user that has no
+      // identities, instead of an error. No account is created; treating it
+      // as success told the learner to check their inbox and bound guest
+      // progress to an id that belongs to no one.
+      if (user.identities?.isEmpty ?? false) {
+        throw const AuthenticationFailure(duplicateEmailMessage);
       }
 
       return AuthRegistrationResult(
@@ -313,7 +327,7 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
     }
 
     if (message.contains('user already registered')) {
-      return 'E-mel ini telah didaftarkan.';
+      return duplicateEmailMessage;
     }
 
     if (message.contains('password should be at least') ||
