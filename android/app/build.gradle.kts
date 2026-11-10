@@ -65,3 +65,9 @@ kotlin {
 flutter {
     source = "../.."
 }
+
+dependencies {
+    // enableEdgeToEdge() in MainActivity (androidx.activity 1.8+). Play Console
+    // checks for this call to confirm edge-to-edge on every Android version.
+    implementation("androidx.activity:activity:1.10.1")
+}
