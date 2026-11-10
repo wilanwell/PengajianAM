@@ -1,0 +1,12 @@
+-- Display timestamps in Malaysian time (UTC+8) by default.
+--
+-- timestamptz stores an absolute instant; this only changes how new sessions
+-- (Table Editor, SQL editor, PostgREST JSON) render it, e.g. 11:15+08 instead
+-- of 03:15+00. Stored data is unchanged.
+--
+-- Server logic does not depend on this default: leaderboard periods already use
+-- 'Asia/Kuala_Lumpur' explicitly and practice-AI daily quotas use 'UTC'
+-- explicitly. pg_cron schedules follow cron.timezone, not this setting. The app
+-- parses the offset in every timestamp, so +08:00 values are read correctly.
+-- Existing pooled connections keep the old default until they reconnect.
+alter database postgres set timezone to 'Asia/Kuala_Lumpur';
