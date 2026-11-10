@@ -51,10 +51,15 @@ class _ProgressRepository implements UserProgressRepository {
     bestStreakDays: 9,
     weeklyAnsweredQuestions: const [1, 2, 3, 4, 5, 6, 7],
   );
+  int failuresLeft = 0;
   @override
   Future<UserProgress?> loadProgress() async {
     loads++;
     await pending?.future;
+    if (failuresLeft > 0) {
+      failuresLeft--;
+      throw StateError('Sambungan belum sedia');
+    }
     return progress;
   }
 
@@ -166,6 +171,7 @@ ProviderContainer _container(
     leaderboardRepositoryProvider.overrideWithValue(
       leaderboard ?? _Leaderboard(),
     ),
+    homeDashboardRetryDelayProvider.overrideWithValue(Duration.zero),
   ],
 );
 
@@ -175,6 +181,44 @@ Future<void> _reload(ProviderContainer container) async {
 }
 
 void main() {
+  test(
+    'a transient first-load failure is retried once without showing an error',
+    () async {
+      final repository = _ProgressRepository()..failuresLeft = 1;
+      final container = _container(repository, _semesterOne);
+      addTearDown(container.dispose);
+      final states = <HomeStatus>[];
+      container.listen(
+        homeControllerProvider,
+        (_, next) => states.add(next.status),
+      );
+      await container.read(homeControllerProvider.notifier).loadDashboard();
+      final home = container.read(homeControllerProvider);
+      expect(repository.loads, 2);
+      expect(home.status, HomeStatus.success);
+      expect(home.errorMessage, isNull);
+      expect(home.summary!.totalXp, 1820);
+      expect(states, isNot(contains(HomeStatus.failure)));
+    },
+  );
+
+  test('a failure that persists after the retry is still shown', () async {
+    final repository = _ProgressRepository()..failuresLeft = 2;
+    final container = _container(repository, _semesterOne);
+    addTearDown(container.dispose);
+    await container.read(homeControllerProvider.notifier).loadDashboard();
+    final home = container.read(homeControllerProvider);
+    expect(repository.loads, 2);
+    expect(home.status, HomeStatus.failure);
+    expect(
+      home.errorMessage,
+      'Dashboard tidak dapat dikemas kini. Semak sambungan dan cuba semula.',
+    );
+    // The manual retry then succeeds, as it did for the learner.
+    await container.read(homeControllerProvider.notifier).refreshDashboard();
+    expect(container.read(homeControllerProvider).status, HomeStatus.success);
+  });
+
   test(
     'leaving weekly leaderboard clears the old rank without hiding progress',
     () async {
