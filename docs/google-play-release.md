@@ -12,7 +12,11 @@ the learning data once after 1 s before showing an error. Also contains the
 `4faff22205f81f825e8720d364f2d2c0799042805e2a2e8a3d05cd6a12f5967f`
 (59,021,105 bytes); upload certificate matches, SDK 24/36, intent filters and
 permissions identical to 1.4.6 (13), bundled assets match source, AI pilot
-define kept. Not yet uploaded or verified on a physical device.
+define kept. Uploaded to Closed testing - Alpha as "1.4.7 (14) - Pembaikan
+Dashboard" (100%, ms-MY notes, no supported devices lost, 1.02 MB update),
+replacing 1.4.6 (13) while that was still in review, and sent for review on
+10 November 2026. Not yet verified on a physical device; Production still
+serves 1.4.5 (12).
 
 ## AndroidX edge-to-edge build — 1.4.6 (13), 10 November 2026
 
