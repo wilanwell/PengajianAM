@@ -16,7 +16,10 @@ removes them, so the recommendation may not clear completely.
 `ef97fa8e862e4a4a2af658c0b116b4db54de55fbed02fbae36a88f07d6252502`
 (59,016,120 bytes); upload certificate matches, SDK 24/36, intent filters and
 permissions identical to 1.4.5 (12), bundled assets match source, AI pilot
-define kept. Not yet uploaded or verified on a physical device.
+define kept. Uploaded to Closed testing - Alpha as "1.4.6 (13) - Skrin Penuh
+AndroidX" (100%, ms-MY notes, no supported devices lost, 338 KB update) and
+sent for review on 10 November 2026. Not yet verified on a physical device;
+Production still serves 1.4.5 (12).
 
 ## Edge-to-edge build — 1.4.5 (12), 9 November 2026
 
