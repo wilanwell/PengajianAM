@@ -1,5 +1,108 @@
 # Google Play release preparation
 
+## Dashboard sign-in fix — 1.4.7 (14), 10 November 2026
+
+Fixes the false "Dashboard tidak dapat dikemas kini" message that often appeared
+right after sign-in or app start until the learner tapped Cuba semula: a
+superseded progress load no longer leaves an empty profile, and Home retries
+the learning data once after 1 s before showing an error. Also contains the
+1.4.6 (13) AndroidX edge-to-edge change, which is still in Closed testing.
+
+606 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`4faff22205f81f825e8720d364f2d2c0799042805e2a2e8a3d05cd6a12f5967f`
+(59,021,105 bytes); upload certificate matches, SDK 24/36, intent filters and
+permissions identical to 1.4.6 (13), bundled assets match source, AI pilot
+define kept. Uploaded to Closed testing - Alpha as "1.4.7 (14) - Pembaikan
+Dashboard" (100%, ms-MY notes, no supported devices lost, 1.02 MB update),
+replacing 1.4.6 (13) while that was still in review, and sent for review on
+10 November 2026. Approved for Closed testing (available 10 Nov 09:45), then
+promoted to Production (Malaysia, 100% of 11 installs, same ms-MY notes, no
+supported devices lost) and sent for review on 10 November 2026. Not verified
+on a physical device before promotion. Live in Production on 10 November
+2026. Play Console then showed two recommendations: the original "Edge-to-edge
+may not display for all users" and "Your app uses deprecated APIs or
+parameters for edge-to-edge" (setStatusBarColor, setNavigationBarColor,
+LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES). The mapping shows every flagged
+location is inside AndroidX itself (androidx.activity.EdgeToEdgeApi23/26/28/
+29/35, called by enableEdgeToEdge()), not app code. Policy status: no issues.
+
+## AndroidX edge-to-edge build — 1.4.6 (13), 10 November 2026
+
+1.4.5 (12) went live in Production (Malaysia) on 10 November 2026, but Play
+Console still showed "Edge-to-edge may not display for all users". The dex
+showed no `androidx.activity.EdgeToEdge` call (Flutter's SystemUiMode.edgeToEdge
+uses WindowCompat instead), and the deprecated `Window.setStatusBarColor` /
+`setNavigationBarColor` references come from the Flutter embedding itself
+(`FlutterActivity.onCreate`, `PlatformPlugin`), not app code.
+MainActivity now extends FlutterFragmentActivity and calls `enableEdgeToEdge()`
+(androidx.activity 1.10.1). The Flutter-engine references remain until Flutter
+removes them, so the recommendation may not clear completely.
+
+602 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`ef97fa8e862e4a4a2af658c0b116b4db54de55fbed02fbae36a88f07d6252502`
+(59,016,120 bytes); upload certificate matches, SDK 24/36, intent filters and
+permissions identical to 1.4.5 (12), bundled assets match source, AI pilot
+define kept. Uploaded to Closed testing - Alpha as "1.4.6 (13) - Skrin Penuh
+AndroidX" (100%, ms-MY notes, no supported devices lost, 338 KB update) and
+sent for review on 10 November 2026. Not yet verified on a physical device;
+Production still serves 1.4.5 (12).
+
+## Edge-to-edge build — 1.4.5 (12), 9 November 2026
+
+Addresses the Play Console recommendation "Edge-to-edge may not display for all
+users" on production 1.4.4 (11): edge-to-edge on every Android version, both
+system bars transparent, status icons light over the primary app bar/splash and
+dark on login, callback and startup screens. 602 Flutter tests passed; analysis
+clean. Signed AAB SHA-256
+`786097c706a2b0e69232f498faf44db1fbc1b6771780dd9c94cd640dd0498493`
+(58,812,829 bytes); upload certificate matches 1.4.4 (11), SDK 24/36, bundled
+question and ABK assets match source, single-account AI pilot define kept.
+1.4.4 (11) went live in Production (Malaysia) on 9 November 2026.
+Uploaded to Closed testing - Alpha as "1.4.5 (12) - Paparan Skrin Penuh"
+(100%, ms-MY notes, no supported devices lost) and sent for review.
+Approved for Closed testing (available 10 Nov 01:11). Promoted to Production
+(Malaysia, 100% of 11 installs, same ms-MY notes, no supported devices lost)
+and sent for review on 10 November 2026. Not verified on a physical device
+before promotion.
+
+Build note: the first attempts failed when Windows ran out of memory (an 8 GB
+Gradle heap on an 8 GB machine, plus a separate Kotlin daemon). Gradle now uses
+a 3 GB heap and compiles Kotlin in-process; the build took 145 s.
+
+## Production submission — 1.4.4 (11), 7 November 2026
+
+1.4.4 (11) was approved for Closed testing (available 7 Nov 22:13). Production
+countries set to Malaysia only; the closed testing release was promoted to
+Production (full rollout, same ms-MY notes) and sent for Google review together
+with the country change. Status: "Changes in review". Not yet live on Play.
+
+## Label build — 1.4.4 (11), 7 November 2026
+
+Adds clearer Ringkasan Latihan labels ("Jawapan betul: ..." for wrong answers,
+"Jawapan anda betul." for correct ones; "Jawapan rujukan" removed). 598 Flutter
+tests passed on this code; analysis clean. Signed AAB SHA-256
+`8153a5cae2d0716e14ff8657d8bb61d86b68c87bf0d6d57384203169542035b3`
+(58,810,932 bytes); upload certificate matches 1.4.3 (10), SDK 24/36, bundled
+question and ABK assets match source, single-account AI pilot define kept.
+1.4.3 (10) was approved and published to Closed testing on 7 November 2026.
+Uploaded to Closed testing - Alpha as "1.4.4 (11) - Label Ringkasan Latihan"
+(100%, ms-MY notes, no supported devices lost) and sent for review on
+7 November 2026. Not yet verified on a physical device.
+
+## Hardening build — 1.4.3 (10), 7 November 2026
+
+Built from `chore/project-hardening` (PR #1): Latihan Peribadi catalog fix,
+5/10/15-question practice, Bahagian C selection count, installed-version label,
+route guard and error reporting. 598 Flutter tests passed; analysis clean.
+Signed AAB SHA-256
+`d88073ab77719a54f80ed865720d1a1db723e09ed1ed13f096ddc1fe651e08c7`; upload
+certificate matches 1.4.2 (9), SDK 24/36, 410 bundled questions and ABK assets
+match source, and the single-account `PRACTICE_AI_PILOT_USER_IDS` define is kept.
+
+Uploaded to Closed testing - Alpha as "1.4.3 (10) - Pengukuhan Aplikasi" (100%,
+ms-MY notes) and sent for Google review the same day; no supported devices lost.
+Not yet verified on a physical device. Production release not yet created.
+
 ## Pilot follow-up — 1.4.1 (8), 30 October 2026
 
 Fixes the false unavailable-analysis warning when an account has no ABK

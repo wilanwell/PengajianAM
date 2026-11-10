@@ -63,26 +63,44 @@ class UserProgressController extends Notifier<UserProgress> {
   }
 
   Future<void> _initializeInternal(int session, int initialization) async {
+    UserProgress? progress;
     try {
-      final progress = await _repository.loadProgress();
-      if (session != _sessionGeneration ||
-          initialization != _initializationGeneration) {
-        return;
-      }
-
-      if (progress == null) {
-        throw StateError('Progress pengguna tidak tersedia.');
-      }
-
-      state = progress;
+      progress = await _repository.loadProgress();
     } catch (error, stackTrace) {
       reportError(error, stackTrace);
       if (session == _sessionGeneration &&
           initialization == _initializationGeneration) {
         _initializationFuture = null;
       }
+      // A newer load supersedes this failure; its outcome is what counts.
+      if (session == _sessionGeneration &&
+          initialization != _initializationGeneration) {
+        return _awaitNewerInitialization();
+      }
       rethrow;
     }
+
+    // Account changed (reset/logout): drop the stale result.
+    if (session != _sessionGeneration) return;
+
+    // A newer forced load started while this one ran. Wait for it instead of
+    // returning with the state unchanged: callers read the state right after
+    // awaiting, and an untouched (empty) state looked like a missing profile.
+    if (initialization != _initializationGeneration) {
+      return _awaitNewerInitialization();
+    }
+
+    if (progress == null) {
+      _initializationFuture = null;
+      throw StateError('Progress pengguna tidak tersedia.');
+    }
+
+    state = progress;
+  }
+
+  Future<void> _awaitNewerInitialization() async {
+    final newer = _initializationFuture;
+    if (newer != null) await newer;
   }
 
   int calculateEarnedXp(QuizResult result) {

@@ -5,7 +5,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import 'app/app.dart';
 import 'app/app_startup.dart';
-import 'app/theme/app_colors.dart';
+import 'app/theme/app_theme.dart';
 import 'core/config/supabase_config.dart';
 import 'core/errors/error_reporter.dart';
 
@@ -13,14 +13,10 @@ void main() {
   WidgetsFlutterBinding.ensureInitialized();
   AppErrorReporting.install();
 
-  SystemChrome.setSystemUIOverlayStyle(
-    const SystemUiOverlayStyle(
-      systemNavigationBarColor: AppColors.surfaceMuted,
-      systemNavigationBarDividerColor: AppColors.border,
-      systemNavigationBarIconBrightness: Brightness.dark,
-      systemNavigationBarContrastEnforced: false,
-    ),
-  );
+  // Draw behind the system bars on every Android version, matching the
+  // behaviour Android 15+ enforces (Play Console edge-to-edge guidance).
+  SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+  SystemChrome.setSystemUIOverlayStyle(AppTheme.overlayOnLight);
 
   runApp(
     AppStartup(

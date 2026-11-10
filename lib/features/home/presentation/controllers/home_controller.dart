@@ -15,6 +15,15 @@ final homeControllerProvider = NotifierProvider<HomeController, HomeState>(
   HomeController.new,
 );
 
+/// Pause before the dashboard's single automatic retry.
+///
+/// The first load right after sign-in or app start is the most fragile (token
+/// refresh, network just resumed, several requests at once). One quiet retry
+/// recovers what the learner otherwise had to fix with "Cuba semula".
+final homeDashboardRetryDelayProvider = Provider<Duration>(
+  (ref) => const Duration(seconds: 1),
+);
+
 class HomeController extends Notifier<HomeState> {
   static const _semesterCoordinator = HomeSemesterCoordinator();
   int _generation = 0;
@@ -86,14 +95,15 @@ class HomeController extends Notifier<HomeState> {
     final rankingRevision = _weeklyRankingRevision;
     final rankingFuture = _fetchRanking(forceRefresh);
     try {
-      await Future.wait<void>([
-        ref
-            .read(userProgressControllerProvider.notifier)
-            .initialize(forceRefresh: forceRefresh),
-        ref
-            .read(topicsControllerProvider.notifier)
-            .loadTopics(forceRefresh: forceRefresh),
-      ]);
+      if (!await _loadLearningData(forceRefresh)) {
+        if (generation != _generation) return;
+        final delay = ref.read(homeDashboardRetryDelayProvider);
+        if (delay > Duration.zero) await Future<void>.delayed(delay);
+        if (generation != _generation) return;
+        // The retry's own failure (if any) falls through to the handling
+        // below, exactly as a single attempt did before.
+        await _loadLearningData(true, rethrowFailure: true);
+      }
       if (generation != _generation) return;
       final progress = ref.read(userProgressControllerProvider);
       if (progress.userId.isEmpty) throw StateError('Missing profile');
@@ -148,6 +158,29 @@ class HomeController extends Notifier<HomeState> {
           ? _latestWeeklyRanking!
           : ranking,
     );
+  }
+
+  /// Loads profile/progress and topics. Returns whether both are usable.
+  Future<bool> _loadLearningData(
+    bool forceRefresh, {
+    bool rethrowFailure = false,
+  }) async {
+    try {
+      await Future.wait<void>([
+        ref
+            .read(userProgressControllerProvider.notifier)
+            .initialize(forceRefresh: forceRefresh),
+        ref
+            .read(topicsControllerProvider.notifier)
+            .loadTopics(forceRefresh: forceRefresh),
+      ]);
+    } catch (error, stackTrace) {
+      if (rethrowFailure) rethrow;
+      reportError(error, stackTrace);
+      return false;
+    }
+    return ref.read(userProgressControllerProvider).userId.isNotEmpty &&
+        ref.read(topicsControllerProvider).status == TopicsStatus.success;
   }
 
   void _applyWeeklyRanking(LeaderboardState ranking) {

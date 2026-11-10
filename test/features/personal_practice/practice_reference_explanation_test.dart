@@ -171,6 +171,12 @@ void main() {
     (tester) async {
       await mount(tester);
       expect(find.text('Jawapan anda: $selected'), findsOneWidget);
+      expect(
+        find.text('Jawapan betul: ${q.correctAnswerText}'),
+        findsOneWidget,
+      );
+      expect(find.text('Mengapa jawapan betul itu sesuai?'), findsOneWidget);
+      expect(find.textContaining('rujukan'), findsNothing);
       expect(find.text('Mengapa pilihan anda kurang sesuai?'), findsOneWidget);
       expect(find.text('Petunjuk utama'), findsOneWidget);
       expect(find.text('Semak pemahaman'), findsOneWidget);
@@ -201,9 +207,13 @@ void main() {
   ) async {
     await mount(tester, correct: true);
     expect(find.text('Mengapa pilihan anda kurang sesuai?'), findsNothing);
-    await tester.scrollUntilVisible(find.text('Penerangan rujukan'), 200);
-    await tester.tap(find.text('Penerangan rujukan'));
+    // The answer is not repeated as a separate "correct answer" line.
+    expect(find.text('Jawapan anda betul.'), findsOneWidget);
+    expect(find.textContaining('Jawapan betul:'), findsNothing);
+    await tester.scrollUntilVisible(find.text('Penerangan'), 200);
+    await tester.tap(find.text('Penerangan'));
     await tester.pumpAndSettle();
+    expect(find.text('Mengapa jawapan anda betul?'), findsOneWidget);
     expect(find.text('Petunjuk utama'), findsOneWidget);
     expect(find.text('Mengapa pilihan anda kurang sesuai?'), findsNothing);
     expect(tester.takeException(), isNull);
