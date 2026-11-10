@@ -1,5 +1,23 @@
 # Google Play release preparation
 
+## AndroidX edge-to-edge build — 1.4.6 (13), 10 November 2026
+
+1.4.5 (12) went live in Production (Malaysia) on 10 November 2026, but Play
+Console still showed "Edge-to-edge may not display for all users". The dex
+showed no `androidx.activity.EdgeToEdge` call (Flutter's SystemUiMode.edgeToEdge
+uses WindowCompat instead), and the deprecated `Window.setStatusBarColor` /
+`setNavigationBarColor` references come from the Flutter embedding itself
+(`FlutterActivity.onCreate`, `PlatformPlugin`), not app code.
+MainActivity now extends FlutterFragmentActivity and calls `enableEdgeToEdge()`
+(androidx.activity 1.10.1). The Flutter-engine references remain until Flutter
+removes them, so the recommendation may not clear completely.
+
+602 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`ef97fa8e862e4a4a2af658c0b116b4db54de55fbed02fbae36a88f07d6252502`
+(59,016,120 bytes); upload certificate matches, SDK 24/36, intent filters and
+permissions identical to 1.4.5 (12), bundled assets match source, AI pilot
+define kept. Not yet uploaded or verified on a physical device.
+
 ## Edge-to-edge build — 1.4.5 (12), 9 November 2026
 
 Addresses the Play Console recommendation "Edge-to-edge may not display for all
