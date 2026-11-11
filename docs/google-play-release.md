@@ -36,8 +36,11 @@ bundle) on 11 November 2026. A new restricted OpenAI key (Chat completions
 request only, 90-day expiry, owned by the developer account) was created and
 saved by the owner as PRACTICE_AI_OPENAI_KEY (updated 11 Nov 12:21 UTC);
 PRACTICE_AI_PROVIDER=openai and PRACTICE_AI_ENABLED=true are unchanged (digests
-checked). Unauthenticated POST returns 401 `sign_in`. An in-app AI request by
-the pilot account has not yet been verified. Learners still on 1.4.7 no longer
+checked). Unauthenticated POST returns 401 `sign_in`. Verified on the phone with
+the Play build 1.4.8 (15) and the pilot account: a Selang kelas umur personal
+practice, wrong answer Graf bar piramid komponen on s2-01-q069-r2, consent,
+then two AI-selected cues from the directive shown with the reference
+explanation (screenshot kept outside the repository). Learners still on 1.4.7 no longer
 receive AI evidence (they see the offline reference explanation). Renew the key
 before it expires in February 2027.
 
