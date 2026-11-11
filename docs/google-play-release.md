@@ -1,5 +1,38 @@
 # Google Play release preparation
 
+## Exam-board-style content — 1.4.8 (15), 11 November 2026
+
+Question bank revised to exam-board style and expanded from 381 to 541 active
+questions (already live in Supabase for signed-in learners; this build brings
+the same bank to guest mode). Semester 2 media items use the one-sentence
+directive of real papers. Section C: 36 Semester 1 and 2 essay outlines
+rewritten around syllabus themes, and the essay bank is now read from
+`public.essays` (migration 20261111150000, applied) with a device copy and
+the bundled essays as fallback, so later essay changes need no app build.
+Personal practice ABK tags and reference notes cover the 140 new media items.
+The AI evidence catalogue was re-evaluated live (20/20 selections) and
+repackaged for the new bank.
+
+619 Flutter tests passed; analysis clean; 29 Supabase function tests passed.
+Signed AAB SHA-256
+`b636df5dd9e11f26efbcb342edd759e9109cdf69f986ae9d16a3aa1123a598cf`
+(59,067,611 bytes); upload certificate matches 1.4.7 (14); versionCode 15;
+bundled guest catalogue, ABK metadata, reference notes and AI catalogue match
+source; single-account AI pilot define kept. Verified on a physical phone
+before release: topic counts and essays load from Supabase (a debug build).
+
+Before or with rollout: deploy `practice-ai` from
+build/release-checks/practice-ai-pilot/index.ts (catalogue
+abk-ai-evidence-2026-11-11-v2) and save a new restricted
+PRACTICE_AI_OPENAI_KEY; the pilot key expired on 5 November 2026. Until then
+AI evidence is unavailable and the offline reference explanation is shown.
+Deploying the new catalogue before learners update stops AI evidence on 1.4.7.
+
+Play release notes (ms-MY):
+Soalan dikemas kini mengikut gaya peperiksaan sebenar dan ditambah kepada 541
+soalan. Arahan ABK kini satu ayat seperti kertas STPM. Latihan Bahagian C
+dengan tajuk esei baharu.
+
 ## Dashboard sign-in fix — 1.4.7 (14), 10 November 2026
 
 Fixes the false "Dashboard tidak dapat dikemas kini" message that often appeared
