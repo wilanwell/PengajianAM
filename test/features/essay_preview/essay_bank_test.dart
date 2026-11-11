@@ -7,8 +7,12 @@ import 'package:pengajian_am_stpm_objektif/features/essay_preview/essay_pilots.d
 import 'package:shared_preferences/shared_preferences.dart';
 
 List<Map<String, dynamic>> rowsFor(int semester) => [
-  for (final essay in essaysForSemester(semester))
-    {'id': essay.id, 'content': jsonDecode(jsonEncode(essay.toJson()))},
+  for (final (index, essay) in essaysForSemester(semester).indexed)
+    {
+      'id': essay.id,
+      'sort_order': index + 1,
+      'content': jsonDecode(jsonEncode(essay.toJson())),
+    },
 ];
 
 void main() {
@@ -88,11 +92,12 @@ void main() {
   group('EssayBankRepository', () {
     setUp(() => SharedPreferences.setMockInitialValues({}));
 
-    test('uses and saves the server bank', () async {
+    test('uses and saves the server bank in sort order', () async {
+      // Rows may arrive in any order; the bank shows them by sort_order.
       final server = rowsFor(2).reversed.toList();
       final repo = EssayBankRepository(fetchRows: (_) async => server);
       final essays = await repo.load(2);
-      expect(essays.map((e) => e.id), server.map((r) => r['id']));
+      expect(essays.map((e) => e.id), essaysForSemester(2).map((e) => e.id));
       final prefs = await SharedPreferences.getInstance();
       expect(prefs.getString(EssayBankRepository.cacheKey(2)), isNotNull);
     });

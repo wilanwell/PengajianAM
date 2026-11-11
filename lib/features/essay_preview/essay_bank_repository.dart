@@ -62,7 +62,12 @@ class EssayBankRepository {
       await prefs?.setString(
         cacheKey(semester),
         jsonEncode([
-          for (final row in rows) {'id': row['id'], 'content': row['content']},
+          for (final row in rows)
+            {
+              'id': row['id'],
+              'sort_order': row['sort_order'],
+              'content': row['content'],
+            },
         ]),
       );
       return essays;
@@ -72,16 +77,23 @@ class EssayBankRepository {
     }
   }
 
-  /// Rows arrive ordered by `sort_order`. Every row must be a gradable essay
-  /// of this semester's idea count; one bad row rejects the whole reply.
+  /// Essays are shown in `sort_order`, whatever order the rows arrive in.
+  /// Every row must be a gradable essay of this semester's idea count; one bad
+  /// row rejects the whole reply.
   static List<EssayPilot> parseRows(
     int semester,
     List<Map<String, dynamic>> rows,
   ) {
     final ideaCount = semester == 3 ? 4 : 5;
     final ids = <String>{};
+    final ordered = [...rows]
+      ..sort(
+        (a, b) => ((a['sort_order'] as num?) ?? 0).compareTo(
+          (b['sort_order'] as num?) ?? 0,
+        ),
+      );
     final essays = [
-      for (final row in rows)
+      for (final row in ordered)
         EssayPilot.fromJson(
           row['id'] as String,
           Map<String, dynamic>.from(row['content'] as Map),
@@ -101,9 +113,10 @@ final essayBankRepositoryProvider = Provider<EssayBankRepository>(
       final rows = await ref
           .read(supabaseClientProvider)
           .from('essays')
-          .select('id, content')
+          .select('id, sort_order, content')
           .eq('semester', semester)
-          .order('sort_order');
+          // postgrest orders descending unless told otherwise.
+          .order('sort_order', ascending: true);
       return List<Map<String, dynamic>>.from(rows);
     },
   ),
