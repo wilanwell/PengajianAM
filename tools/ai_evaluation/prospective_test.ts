@@ -1,5 +1,5 @@
 import { loadProspectiveCases } from "./prospective.ts";
-import { type Bank, loadCases } from "./reference.ts";
+import { type Bank, loadBank, loadCases } from "./reference.ts";
 import { type Explanation, makeRequest, MODELS } from "./groq.ts";
 import { referenceAnchoredExplanation } from "./reference_anchored.ts";
 
@@ -9,11 +9,7 @@ function assert(v: unknown): asserts v {
 }
 Deno.test("prospective set has twenty unique new cases across all seven concepts", async () => {
   const old = await loadCases();
-  const bank = JSON.parse(
-    await Deno.readTextFile(
-      new URL("../../content/semester2/question-bank.json", import.meta.url),
-    ),
-  ) as Bank;
+  const bank: Bank = await loadBank();
   const normalise = (s: string) =>
     s.toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   const bankTexts = new Set(

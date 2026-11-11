@@ -72,12 +72,43 @@ export function buildCase(
   };
 }
 
+/**
+ * The live Semester 2 media bank, as the app ships it: questions from the
+ * guest catalogue, decisive clues from the bundled reference notes, and the
+ * editorial ambiguity policy from the original bank.
+ */
+export async function loadBank(): Promise<Bank> {
+  const read = async (path: string) =>
+    JSON.parse(await Deno.readTextFile(new URL(path, import.meta.url)));
+  const catalog = await read("../../assets/guest/catalog.json");
+  const notes = await read(
+    "../../assets/personal_practice/abk_explanations.json",
+  );
+  const original = await read("../../content/semester2/question-bank.json");
+  const byId = new Map(
+    (catalog.questions as Array<Bank["questions"][number]>).map((
+      q,
+    ) => [q.id, q]),
+  );
+  const questions = Object.entries(
+    notes.questions as Record<string, { clue: string }>,
+  ).map(([id, note]) => {
+    const q = byId.get(id);
+    if (!q) throw new Error("Reference note without a live question: " + id);
+    return {
+      id,
+      questionText: q.questionText,
+      options: [...q.options],
+      correctOptionIndex: q.correctOptionIndex,
+      explanation: q.explanation,
+      decisiveClue: note.clue,
+    };
+  });
+  return { ambiguityPolicy: original.ambiguityPolicy, questions };
+}
+
 export async function loadCases(): Promise<ReferenceCase[]> {
-  const bank = JSON.parse(
-    await Deno.readTextFile(
-      new URL("../../content/semester2/question-bank.json", import.meta.url),
-    ),
-  ) as Bank;
+  const bank = await loadBank();
   const metadata = JSON.parse(
     await Deno.readTextFile(
       new URL(

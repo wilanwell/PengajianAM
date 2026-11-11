@@ -167,8 +167,12 @@ Deno.test("generation input preserves the current question while excluding routi
   const serialized = JSON.stringify(request);
   const input = JSON.parse(request.messages[1].content);
   assert(input.question === trips.questionText);
-  assert(trips.questionText.includes("perjalanan"));
-  assert(trips.questionText.includes("penumpang"));
+  // Media items use the one-sentence directive of real papers.
+  assert(
+    /^Sediakan (graf|carta) yang sesuai untuk menunjukkan /.test(
+      trips.questionText,
+    ),
+  );
   assert(
     !serialized.includes("source_examples") &&
       !serialized.includes("palong-timur"),
