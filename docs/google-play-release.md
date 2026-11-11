@@ -28,12 +28,18 @@ countries, same ms-MY notes, no supported devices lost) and sent for review on
 11 November 2026. Live in Production: "Available on Google Play", released
 11 Nov 17:55.
 
-Before or with rollout: deploy `practice-ai` from
+After Production approval, `practice-ai` was redeployed from
 build/release-checks/practice-ai-pilot/index.ts (catalogue
-abk-ai-evidence-2026-11-11-v2) and save a new restricted
-PRACTICE_AI_OPENAI_KEY; the pilot key expired on 5 November 2026. Until then
-AI evidence is unavailable and the offline reference explanation is shown.
-Deploying the new catalogue before learners update stops AI evidence on 1.4.7.
+abk-ai-evidence-2026-11-11-v2; live source SHA-256
+`3c41308f643e8bd9bb3776e9c9e27677706994ea08d5a8b3eb10a480de922e4c` equals the
+bundle) on 11 November 2026. A new restricted OpenAI key (Chat completions
+request only, 90-day expiry, owned by the developer account) was created and
+saved by the owner as PRACTICE_AI_OPENAI_KEY (updated 11 Nov 12:21 UTC);
+PRACTICE_AI_PROVIDER=openai and PRACTICE_AI_ENABLED=true are unchanged (digests
+checked). Unauthenticated POST returns 401 `sign_in`. An in-app AI request by
+the pilot account has not yet been verified. Learners still on 1.4.7 no longer
+receive AI evidence (they see the offline reference explanation). Renew the key
+before it expires in February 2027.
 
 Play release notes (ms-MY):
 Soalan dikemas kini mengikut gaya peperiksaan sebenar dan ditambah kepada 541
