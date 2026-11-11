@@ -212,16 +212,20 @@ void main() {
   }
 
   test(
-    'all 100 canonical questions have complete, matching editorial skill tags',
+    'all 140 canonical questions have complete, matching editorial skill tags',
     () {
-      expect(catalog.questions, hasLength(100));
+      expect(catalog.questions, hasLength(140));
       expect(catalog.concepts, hasLength(7));
       // Canonical = original bank with the 2026 review applied: retired
       // questions are replaced by revisions; calculation items are excluded.
       final source = loadJson('content/semester2/question-bank.json');
       final review = loadJson('content/semester2/semakan-2026.json');
       final metadata = loadJson('assets/personal_practice/abk_metadata.json');
-      final retired = Set<String>.from(review['retired'] as List);
+      final november = loadJson('content/semakan-2026-11.json');
+      final retired = {
+        ...(review['retired'] as List),
+        ...(november['retired'] as List),
+      };
       final excluded = Set<String>.from(
         metadata['excludedQuestionIds'] as List,
       );
@@ -229,9 +233,14 @@ void main() {
         for (final q in source['questions'])
           if (!retired.contains(q['id'])) q,
         for (final q in review['questions'])
-          if (q['topicId'] == 'topic-s2-01' && !excluded.contains(q['id'])) q,
+          if (q['topicId'] == 'topic-s2-01' &&
+              !excluded.contains(q['id']) &&
+              !retired.contains(q['id']))
+            q,
+        for (final q in november['questions'])
+          if (q['topicId'] == 'topic-s2-01') q,
       ];
-      expect(canonical, hasLength(100));
+      expect(canonical, hasLength(140));
       expect(excluded, hasLength(8));
       for (final q in canonical) {
         final live = catalog.questions[q['id']]!;
@@ -564,7 +573,8 @@ void main() {
           .where(
             (id) =>
                 catalog.questions[id]!.correctAnswerText ==
-                'Graf garis komponen',
+                    'Graf garis komponen' &&
+                catalog.questions[id]!.options.contains('Graf garis kompaun'),
           )
           .take(3)
           .toList();

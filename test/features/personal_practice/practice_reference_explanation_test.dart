@@ -21,10 +21,10 @@ void main() {
   const selected = 'Graf bar kompaun';
 
   test(
-    'all 100 bundled questions cover all 400 choices without network',
+    'all 140 bundled questions cover all 560 choices without network',
     () async {
       final packaged = await AbkPracticeCatalog.load();
-      expect(packaged.questions.length, 100);
+      expect(packaged.questions.length, 140);
       var wrong = 0, correct = 0;
       for (final question in packaged.questions.values) {
         for (final answer in question.options.reversed) {
@@ -41,8 +41,8 @@ void main() {
           }
         }
       }
-      expect(wrong, 300);
-      expect(correct, 100);
+      expect(wrong, 420);
+      expect(correct, 140);
     },
   );
 

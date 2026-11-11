@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "abk-2026-11-07-v2",
+  "contentVersion": "abk-2026-11-11-v3",
   "topicId": "topic-s2-01",
   "concepts": [
     {
@@ -115,405 +115,565 @@
     "s2-01-n08"
   ],
   "questions": {
-    "s2-01-q001-r2": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid_stack"
+    "s2-01-q012-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
     },
-    "s2-01-q002-r2": {
-      "conceptId": "parts",
-      "mediaKind": "area"
+    "s2-01-q023-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
     },
-    "s2-01-q003": {
-      "conceptId": "composition",
-      "mediaKind": "pies"
+    "s2-01-q036-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
     },
-    "s2-01-q004-r2": {
-      "conceptId": "change",
-      "mediaKind": "diverge"
+    "s2-01-q049-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
     },
-    "s2-01-q005": {
+    "s2-01-q062-r3": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q076-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q083-r2": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q087-r3": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-n09": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-n10": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-n11": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-n12": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-n13": {
+      "conceptId": "series",
+      "mediaKind": "bar"
+    },
+    "s2-01-q016-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q024-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q035-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q050-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q063-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q070-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q081-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q086-r2": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-n14": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-n15": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-n16": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-n17": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-n18": {
+      "conceptId": "series",
+      "mediaKind": "line"
+    },
+    "s2-01-q005-r2": {
       "conceptId": "parts",
       "mediaKind": "stack"
     },
-    "s2-01-q006": {
+    "s2-01-q029-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q038-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q058-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q067-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q074-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q078-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q090-r3": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q091-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q100-r2": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-n19": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-n20": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-n21": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-n22": {
+      "conceptId": "parts",
+      "mediaKind": "stack"
+    },
+    "s2-01-q002-r3": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q027-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q042-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q052-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q068-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q075-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q082-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q085-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q093-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q097-r2": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-n23": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-n24": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-n25": {
+      "conceptId": "parts",
+      "mediaKind": "area"
+    },
+    "s2-01-q004-r3": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q022-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q039-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q047-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q066-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-n26": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-n27": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-n28": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-n29": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-n30": {
+      "conceptId": "change",
+      "mediaKind": "diverge"
+    },
+    "s2-01-q015-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q021-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q034-r3": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q051-r3": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q060-r2": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-n31": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-n32": {
+      "conceptId": "change",
+      "mediaKind": "diverge_line"
+    },
+    "s2-01-q009-r3": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q018-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q045-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q057-r3": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q059-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q073-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q079-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q088-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q095-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q098-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-n33": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-n34": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-n35": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-n36": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid"
+    },
+    "s2-01-q001-r3": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q030-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q033-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q054-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q065-r2": {
+      "conceptId": "pairs",
+      "mediaKind": "pyramid_stack"
+    },
+    "s2-01-q013-r2": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q031-r2": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q041-r2": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q048-r2": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q069-r2": {
+      "conceptId": "age",
+      "mediaKind": "age"
+    },
+    "s2-01-q010-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q032-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q043-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q055-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q061-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q072-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q077-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q084-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q094-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q096-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-n37": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-n38": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-n39": {
+      "conceptId": "units",
+      "mediaKind": "combo"
+    },
+    "s2-01-q011-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q028-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q037-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q056-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q064-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q071-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q080-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q089-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q092-r3": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q099-r2": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-n40": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-n41": {
+      "conceptId": "units",
+      "mediaKind": "combo_stack"
+    },
+    "s2-01-q003-r2": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-q026-r2": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-q046-r2": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-n42": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-n43": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-n44": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-n45": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-n46": {
+      "conceptId": "composition",
+      "mediaKind": "pies"
+    },
+    "s2-01-q014-r2": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-q017-r2": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-q044-r2": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-n47": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-n48": {
+      "conceptId": "composition",
+      "mediaKind": "tier"
+    },
+    "s2-01-q006-r2": {
       "conceptId": "composition",
       "mediaKind": "pie"
     },
-    "s2-01-q007": {
+    "s2-01-q019-r2": {
+      "conceptId": "composition",
+      "mediaKind": "pie"
+    },
+    "s2-01-q040-r2": {
+      "conceptId": "composition",
+      "mediaKind": "pie"
+    },
+    "s2-01-q053-r2": {
+      "conceptId": "composition",
+      "mediaKind": "pie"
+    },
+    "s2-01-q007-r2": {
       "conceptId": "series",
       "mediaKind": "single_bar"
     },
-    "s2-01-q008": {
-      "conceptId": "series",
-      "mediaKind": "single_line"
-    },
-    "s2-01-q009-r2": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q010": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q011-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q012": {
-      "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q013": {
-      "conceptId": "age",
-      "mediaKind": "age"
-    },
-    "s2-01-q014": {
-      "conceptId": "composition",
-      "mediaKind": "tier"
-    },
-    "s2-01-q015": {
-      "conceptId": "change",
-      "mediaKind": "diverge_line"
-    },
-    "s2-01-q016": {
-      "conceptId": "series",
-      "mediaKind": "line"
-    },
-    "s2-01-q017": {
-      "conceptId": "composition",
-      "mediaKind": "tier"
-    },
-    "s2-01-q018": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q019": {
-      "conceptId": "composition",
-      "mediaKind": "pie"
-    },
-    "s2-01-q020": {
-      "conceptId": "series",
-      "mediaKind": "single_line"
-    },
-    "s2-01-q021": {
-      "conceptId": "change",
-      "mediaKind": "diverge_line"
-    },
-    "s2-01-q022": {
-      "conceptId": "change",
-      "mediaKind": "diverge"
-    },
-    "s2-01-q023": {
-      "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q024": {
-      "conceptId": "series",
-      "mediaKind": "line"
-    },
-    "s2-01-q025": {
+    "s2-01-q025-r2": {
       "conceptId": "series",
       "mediaKind": "single_bar"
     },
-    "s2-01-q026": {
-      "conceptId": "composition",
-      "mediaKind": "pies"
-    },
-    "s2-01-q027": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q028": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q029": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q030": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid_stack"
-    },
-    "s2-01-q031": {
-      "conceptId": "age",
-      "mediaKind": "age"
-    },
-    "s2-01-q032-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q033": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid_stack"
-    },
-    "s2-01-q034-r2": {
-      "conceptId": "change",
-      "mediaKind": "diverge_line"
-    },
-    "s2-01-q035": {
+    "s2-01-q008-r2": {
       "conceptId": "series",
-      "mediaKind": "line"
+      "mediaKind": "single_line"
     },
-    "s2-01-q036": {
+    "s2-01-q020-r2": {
       "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q037-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q038": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q039": {
-      "conceptId": "change",
-      "mediaKind": "diverge"
-    },
-    "s2-01-q040": {
-      "conceptId": "composition",
-      "mediaKind": "pie"
-    },
-    "s2-01-q041": {
-      "conceptId": "age",
-      "mediaKind": "age"
-    },
-    "s2-01-q042": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q043": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q044": {
-      "conceptId": "composition",
-      "mediaKind": "tier"
-    },
-    "s2-01-q045": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q046": {
-      "conceptId": "composition",
-      "mediaKind": "pies"
-    },
-    "s2-01-q047": {
-      "conceptId": "change",
-      "mediaKind": "diverge"
-    },
-    "s2-01-q048": {
-      "conceptId": "age",
-      "mediaKind": "age"
-    },
-    "s2-01-q049": {
-      "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q050": {
-      "conceptId": "series",
-      "mediaKind": "line"
-    },
-    "s2-01-q051-r2": {
-      "conceptId": "change",
-      "mediaKind": "diverge_line"
-    },
-    "s2-01-q052": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q053": {
-      "conceptId": "composition",
-      "mediaKind": "pie"
-    },
-    "s2-01-q054": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid_stack"
-    },
-    "s2-01-q055": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q056-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q057-r2": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q058": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q059": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q060": {
-      "conceptId": "change",
-      "mediaKind": "diverge_line"
-    },
-    "s2-01-q061-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q062-r2": {
-      "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q063": {
-      "conceptId": "series",
-      "mediaKind": "line"
-    },
-    "s2-01-q064": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q065": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid_stack"
-    },
-    "s2-01-q066": {
-      "conceptId": "change",
-      "mediaKind": "diverge"
-    },
-    "s2-01-q067": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q068": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q069": {
-      "conceptId": "age",
-      "mediaKind": "age"
-    },
-    "s2-01-q070": {
-      "conceptId": "series",
-      "mediaKind": "line"
-    },
-    "s2-01-q071-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q072": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q073": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q074": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q075": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q076": {
-      "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q077-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q078": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q079": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q080-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q081": {
-      "conceptId": "series",
-      "mediaKind": "line"
-    },
-    "s2-01-q082": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q083": {
-      "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q084-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q085": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q086": {
-      "conceptId": "series",
-      "mediaKind": "line"
-    },
-    "s2-01-q087-r2": {
-      "conceptId": "series",
-      "mediaKind": "bar"
-    },
-    "s2-01-q088": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q089-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q090-r2": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q091": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
-    },
-    "s2-01-q092-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q093": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q094": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q095": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q096-r2": {
-      "conceptId": "units",
-      "mediaKind": "combo"
-    },
-    "s2-01-q097": {
-      "conceptId": "parts",
-      "mediaKind": "area"
-    },
-    "s2-01-q098": {
-      "conceptId": "pairs",
-      "mediaKind": "pyramid"
-    },
-    "s2-01-q099": {
-      "conceptId": "units",
-      "mediaKind": "combo_stack"
-    },
-    "s2-01-q100": {
-      "conceptId": "parts",
-      "mediaKind": "stack"
+      "mediaKind": "single_line"
     }
   }
 }

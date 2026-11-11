@@ -72,7 +72,9 @@ void main() {
     book.items = catalog.questions.keys
         .where(
           (id) =>
-              catalog.questions[id]!.correctAnswerText == 'Graf garis komponen',
+              catalog.questions[id]!.correctAnswerText ==
+                  'Graf garis komponen' &&
+              catalog.questions[id]!.options.contains('Graf garis kompaun'),
         )
         .take(3)
         .map(

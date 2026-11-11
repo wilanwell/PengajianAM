@@ -98,7 +98,7 @@ class AbkPracticeCatalog {
       family[q.id] = conceptId;
     }
     if (questions.length != tags.length ||
-        questions.length != 100 ||
+        questions.length != 140 ||
         concepts.length != 7) {
       throw const FormatException('Katalog latihan ABK tidak lengkap.');
     }

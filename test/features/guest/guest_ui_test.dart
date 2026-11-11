@@ -287,7 +287,7 @@ void main() {
         final topics = container.read(topicsControllerProvider);
         expect(topics.selectedSemester, semester);
         expect(topics.semesterTopics, hasLength(semester == 2 ? 1 : 5));
-        expect(topics.totalQuestions, semester == 2 ? 108 : 104);
+        expect(topics.totalQuestions, semester == 2 ? 148 : 154);
         expect(find.textContaining('Mod Tetamu'), findsNothing);
         await capture(tester, 'guest-semester$semester-topics-ui');
         final essay = find.byKey(Key('semester-$semester-bahagian-c'));

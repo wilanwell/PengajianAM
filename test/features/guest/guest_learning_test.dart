@@ -59,7 +59,7 @@ void main() {
     'offline catalogue has all topics and valid original questions',
     () async {
       expect(await repo.fetchTopics(), hasLength(13));
-      expect(catalog['questions'], hasLength(381));
+      expect(catalog['questions'], hasLength(541));
       for (final q in catalog['questions']) {
         expect(q['options'], hasLength(4));
         expect(q['correctOptionIndex'], inInclusiveRange(0, 3));
@@ -326,7 +326,7 @@ void main() {
         expect(topics, hasLength(semester == 2 ? 1 : 5));
         expect(
           topics.fold<int>(0, (sum, t) => sum + t.questionCount),
-          semester == 2 ? 108 : 104,
+          semester == 2 ? 148 : 154,
         );
         final offline = <String, dynamic>{
           for (final q in catalog['questions']) q['id']: q,
@@ -338,7 +338,13 @@ void main() {
                   ).readAsStringSync(),
                 )
                 as Map<String, dynamic>;
-        final retired = (revision['retired'] as List).toSet();
+        final november =
+            jsonDecode(File('content/semakan-2026-11.json').readAsStringSync())
+                as Map<String, dynamic>;
+        final retired = {
+          ...(revision['retired'] as List),
+          ...(november['retired'] as List),
+        };
         expect(offline.keys.where(retired.contains), isEmpty);
         for (final q in [...source['questions'], ...revision['questions']]) {
           if ([
