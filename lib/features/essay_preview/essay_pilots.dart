@@ -92,6 +92,106 @@ class EssayPilot {
         : issues.map((message) => '• $message').join('\n');
   }
 
+  /// The server row's `content` payload. `id` lives on the row itself.
+  Map<String, Object?> toJson() => {
+    'schemaVersion': 1,
+    'title': title,
+    'prompt': prompt,
+    'pattern': pattern.name,
+    'focusChoices': focusChoices,
+    'correctFocus': correctFocus.toList()..sort(),
+    'focusReason': focusReason,
+    'groups': groups,
+    'patternReason': patternReason,
+    'cards': [
+      for (final card in cards)
+        card.reason == null
+            ? {'text': card.text, 'group': card.group, 'concept': card.concept}
+            : {'text': card.text, 'reason': card.reason},
+    ],
+    'requiredConcept': ?requiredConcept,
+    'ideaCount': ideaCount,
+  };
+
+  /// Builds an essay from server content and refuses anything the practice
+  /// flow cannot grade: an unknown pattern, out-of-range indexes, a missing
+  /// required idea or an outline that cannot be completed.
+  factory EssayPilot.fromJson(String id, Map<String, dynamic> json) {
+    Never invalid(String why) =>
+        throw FormatException('Esei $id tidak sah: $why.');
+    String text(Object? value, String field) =>
+        value is String && value.trim().isNotEmpty ? value : invalid(field);
+    List<String> texts(Object? value, String field) => value is List
+        ? [for (final item in value) text(item, field)]
+        : invalid(field);
+    if (id.trim().isEmpty || json['schemaVersion'] != 1) invalid('versi');
+    final pattern = EssayPattern.values.firstWhere(
+      (p) => p.name == json['pattern'],
+      orElse: () => invalid('pola'),
+    );
+    final focusChoices = texts(json['focusChoices'], 'fokus');
+    final groups = texts(json['groups'], 'kumpulan');
+    final rawFocus = json['correctFocus'];
+    final correctFocus = rawFocus is List
+        ? {
+            for (final i in rawFocus)
+              i is int && i >= 0 && i < focusChoices.length
+                  ? i
+                  : invalid('fokus betul'),
+          }
+        : invalid('fokus betul');
+    final ideaCount = json['ideaCount'] ?? 5;
+    final rawCards = json['cards'];
+    if (rawCards is! List) invalid('kad');
+    final cards = <Idea>[
+      for (final raw in rawCards)
+        if (raw is! Map)
+          invalid('kad')
+        else if (raw['reason'] != null)
+          distractor(text(raw['text'], 'kad'), text(raw['reason'], 'sebab'))
+        else
+          idea(
+            text(raw['text'], 'kad'),
+            raw['group'] is int &&
+                    (raw['group'] as int) >= 0 &&
+                    (raw['group'] as int) < groups.length
+                ? raw['group'] as int
+                : invalid('kumpulan kad'),
+            text(raw['concept'], 'konsep'),
+          ),
+    ];
+    final requiredConcept = json['requiredConcept'];
+    if (focusChoices.length != 4 ||
+        focusChoices.toSet().length != 4 ||
+        correctFocus.isEmpty ||
+        groups.length != (pattern == EssayPattern.single ? 1 : 2) ||
+        (ideaCount != 4 && ideaCount != 5) ||
+        (pattern == EssayPattern.given) != (requiredConcept is String) ||
+        (requiredConcept is String &&
+            !cards.any((c) => c.group == 0 && c.concept == requiredConcept))) {
+      invalid('struktur');
+    }
+    final essay = EssayPilot(
+      id,
+      text(json['title'], 'tajuk'),
+      text(json['prompt'], 'soalan'),
+      pattern,
+      List.unmodifiable(focusChoices),
+      Set.unmodifiable(correctFocus),
+      text(json['focusReason'], 'sebab fokus'),
+      List.unmodifiable(groups),
+      text(json['patternReason'], 'sebab agihan'),
+      List.unmodifiable(cards),
+      requiredConcept: requiredConcept as String?,
+      ideaCount: ideaCount as int,
+    );
+    final example = essay.exampleOutline();
+    if (example.length != ideaCount || essay.checkOutline(example) != null) {
+      invalid('rangka contoh');
+    }
+    return essay;
+  }
+
   Map<int, int> exampleOutline() {
     final quota = switch (pattern) {
       EssayPattern.single => [ideaCount],
@@ -112,134 +212,142 @@ class EssayPilot {
   }
 }
 
-final essayPilots = [
+final essayPilots = <EssayPilot>[
   EssayPilot(
-    'kejiranan',
-    'Kejiranan di bandar',
-    'Huraikan langkah yang boleh diambil oleh penduduk untuk mengukuhkan semangat kejiranan di kawasan perumahan bandar.',
+    's2-undangundang',
+    'Kedaulatan Undang-Undang',
+    'Prinsip Kedaulatan Undang-Undang dalam Rukun Negara menjamin keadilan kepada semua rakyat. Huraikan peranan rakyat Malaysia dalam menghayati prinsip tersebut.',
     EssayPattern.single,
     [
-      'Langkah pihak berkuasa tempatan',
-      'Langkah penduduk',
-      'Kesan terhadap keselamatan',
-      'Punca hubungan renggang',
+      'Peranan kerajaan',
+      'Peranan rakyat',
+      'Kepentingan prinsip kepada negara',
+      'Punca prinsip kurang dihayati',
     ],
     {1},
-    'Frasa “langkah yang boleh diambil oleh penduduk” menetapkan tindakan dan pihak yang perlu bertindak.',
-    ['Langkah penduduk'],
-    'Kelima-lima isi perlu menerangkan tindakan penduduk.',
+    'Frasa “peranan rakyat Malaysia” menetapkan pihak yang bertindak dan fokus tunggal.',
+    ['Peranan rakyat'],
+    'Kelima-lima isi perlu menerangkan peranan rakyat yang berbeza.',
     [
-      idea('Mengadakan gotong-royong bersama jiran.', 0, 'gotong'),
+      idea('Mematuhi peraturan jalan raya ketika memandu.', 0, 'jalan'),
       distractor(
-        'Penduduk lebih berasa selamat.',
-        'Ini kesan kepada penduduk.',
+        'Polis menguatkuasakan undang-undang dan menangkap penjenayah.',
+        'Pelakunya ialah polis, bukan rakyat.',
       ),
-      idea('Menziarahi jiran yang sakit atau ditimpa musibah.', 0, 'ziarah'),
-      idea('Membentuk rondaan sukarela kejiranan.', 0, 'rondaan'),
+      idea('Melaporkan kegiatan jenayah kepada pihak berkuasa.', 0, 'lapor'),
       idea(
-        'Membersihkan taman bersama-sama melalui gotong-royong.',
+        'Menyelesaikan pertikaian melalui saluran undang-undang.',
         0,
-        'gotong',
+        'saluran',
       ),
-      idea('Mewujudkan saluran komunikasi sesama jiran.', 0, 'komunikasi'),
+      idea('Tidak memandu melebihi had laju yang ditetapkan.', 0, 'jalan'),
+      idea('Membayar cukai dan saman mengikut tempoh.', 0, 'cukai'),
       distractor(
-        'Majlis bandaraya menyediakan dewan komuniti.',
-        'Pelakunya ialah majlis bandaraya.',
+        'Negara menjadi aman dan pelabur berasa yakin.',
+        'Ini kepentingan prinsip, bukan peranan rakyat.',
       ),
+      idea('Menghormati keputusan mahkamah.', 0, 'mahkamah'),
       idea(
-        'Menganjurkan rumah terbuka bersama jiran pelbagai kaum.',
+        'Tidak menyebarkan kandungan yang melanggar undang-undang di media sosial.',
         0,
-        'rumah-terbuka',
+        'media',
       ),
-      idea('Menubuhkan kumpulan bantuan kecemasan sesama jiran.', 0, 'bantuan'),
     ],
   ),
   EssayPilot(
-    'air',
-    'Penggunaan air di rumah',
-    'Huraikan bagaimana membaiki paip yang bocor dapat mengurangkan pembaziran air di rumah. Huraikan juga langkah lain yang boleh diambil oleh isi rumah untuk tujuan yang sama.',
+    's2-karbon',
+    'Mengurangkan pelepasan karbon',
+    'Penggunaan pengangkutan awam merupakan salah satu langkah mengurangkan pelepasan karbon di Malaysia. Selain penggunaan pengangkutan awam, jelaskan langkah lain untuk mengurangkan pelepasan karbon demi pembangunan lestari.',
     EssayPattern.given,
     [
-      'Punca kerosakan paip',
-      'Pembaikan paip bocor sebagai langkah yang diberi',
-      'Langkah lain oleh isi rumah',
-      'Kesan gangguan air',
+      'Punca pelepasan karbon',
+      'Pengangkutan awam sebagai isi yang diberi',
+      'Langkah lain mengurangkan karbon',
+      'Kesan pemanasan global',
     ],
     {1, 2},
-    'Ayat pertama meminta anda menghuraikan pembaikan paip. Ayat kedua meminta tindakan lain oleh pihak yang sama.',
+    'Soalan menyebut satu langkah, iaitu penggunaan pengangkutan awam, dan meminta langkah lain untuk tujuan yang sama.',
     ['Langkah yang diberi', 'Langkah lain'],
-    'Satu isi mesti menghuraikan pembaikan paip bocor. Empat isi lain perlu mengemukakan langkah berbeza.',
+    'Satu isi mesti menghuraikan penggunaan pengangkutan awam. Empat isi lain perlu mengemukakan langkah yang berbeza.',
     [
-      idea('Menggunakan air hujan untuk menyiram tanaman.', 1, 'hujan'),
+      idea('Memasang panel solar di bumbung rumah dan bangunan.', 1, 'solar'),
       idea(
-        'Membaiki paip bocor supaya air tidak terus mengalir keluar.',
+        'Menggalakkan rakyat menaiki MRT, LRT dan bas untuk mengurangkan kenderaan persendirian.',
         0,
-        'baiki',
+        'awam',
       ),
       distractor(
-        'Syarikat air menggantikan paip utama di jalan raya.',
-        'Langkah ini di bawah tanggungjawab syarikat air.',
+        'Kilang membakar bahan api fosil untuk menjana tenaga.',
+        'Ini punca pelepasan karbon.',
       ),
-      idea('Menutup pili ketika memberus gigi.', 1, 'pili'),
-      idea('Membasuh pakaian apabila muatan mesin mencukupi.', 1, 'muatan'),
-      idea('Menggunakan baldi untuk mencuci kenderaan.', 1, 'baldi'),
+      idea(
+        'Memberikan insentif kepada pembeli kenderaan elektrik.',
+        1,
+        'elektrik',
+      ),
+      idea('Menanam pokok untuk menyerap karbon dioksida.', 1, 'pokok'),
+      idea('Membina bangunan hijau yang cekap tenaga.', 1, 'bangunan'),
       distractor(
-        'Tekanan air yang tinggi boleh merosakkan sambungan paip.',
-        'Ini menerangkan punca kerosakan.',
+        'Suhu purata dunia terus meningkat.',
+        'Ini kesan pemanasan global.',
       ),
-      idea('Memasang alat penghad aliran pada pancuran mandi.', 1, 'aliran'),
+      idea(
+        'Mengitar semula sisa untuk mengurangkan pembakaran sampah.',
+        1,
+        'kitar',
+      ),
     ],
-    requiredConcept: 'baiki',
+    requiredConcept: 'awam',
   ),
   EssayPilot(
-    'kantin',
-    'Pembaziran makanan di kantin',
-    'Huraikan punca pembaziran makanan di kantin sekolah dan langkah yang boleh diambil oleh pengusaha kantin untuk mengurangkannya.',
+    's2-obesiti',
+    'Masalah obesiti',
+    'Kadar obesiti dalam kalangan rakyat Malaysia semakin membimbangkan. Bincangkan punca masalah obesiti dan langkah untuk mengatasinya.',
     EssayPattern.split,
     [
-      'Punca pembaziran makanan',
-      'Kesan terhadap murid',
-      'Langkah pengusaha kantin',
-      'Tindakan penguatkuasaan kementerian',
+      'Punca obesiti',
+      'Kesan obesiti',
+      'Langkah mengatasi obesiti',
+      'Rawatan di hospital',
     ],
     {0, 2},
-    'Soalan meminta “punca pembaziran” dan “langkah ... oleh pengusaha kantin”. Perhatikan siapa yang perlu bertindak.',
-    ['Punca', 'Langkah pengusaha'],
+    'Soalan meminta “punca masalah obesiti” dan “langkah untuk mengatasinya”. Kesan tidak diminta.',
+    ['Punca', 'Langkah'],
     'Soalan meminta dua fokus. Rangka latihan ini menerima dua punca dan tiga langkah atau tiga punca dan dua langkah.',
     [
       idea(
-        'Murid membeli lebih banyak makanan daripada yang diperlukan.',
+        'Gaya hidup kurang aktif kerana banyak masa dihabiskan dengan gajet.',
         0,
-        'beli',
-      ),
-      idea('Menawarkan pilihan saiz hidangan.', 1, 'saiz-pilihan'),
-      distractor(
-        'Kos pelupusan sisa makanan meningkat.',
-        'Ini kesan pembaziran.',
+        'aktif',
       ),
       idea(
-        'Saiz hidangan tetap terlalu besar bagi sesetengah murid.',
-        0,
-        'saiz-tetap',
-      ),
-      idea(
-        'Menggunakan prapesanan untuk menganggar permintaan.',
+        'Menjalankan kempen pemakanan sihat secara berterusan.',
         1,
-        'prapesan',
-      ),
-      idea(
-        'Pengusaha memasak berlebihan akibat anggaran kehadiran yang tersasar.',
-        0,
-        'lebihan',
+        'kempen',
       ),
       distractor(
-        'Kementerian menggubal peraturan pengurusan sisa.',
-        'Kehendak kedua menetapkan tindakan pengusaha kantin.',
+        'Risiko penyakit kencing manis dan jantung meningkat.',
+        'Ini kesan obesiti.',
       ),
       idea(
-        'Memasak secara berperingkat mengikut jualan semasa.',
+        'Pengambilan makanan dan minuman tinggi gula serta lemak.',
+        0,
+        'gula',
+      ),
+      idea('Mengenakan cukai ke atas minuman bergula.', 1, 'cukai'),
+      idea(
+        'Waktu kerja yang panjang menyebabkan orang ramai bergantung kepada makanan segera.',
+        0,
+        'segera',
+      ),
+      distractor(
+        'Hospital menambah bilangan katil wad.',
+        'Ini tindakan rawatan, bukan langkah mengatasi punca obesiti.',
+      ),
+      idea(
+        'Menyediakan lebih banyak kemudahan riadah di kawasan perumahan.',
         1,
-        'peringkat',
+        'riadah',
       ),
     ],
   ),

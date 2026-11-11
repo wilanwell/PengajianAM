@@ -270,7 +270,7 @@ void main() {
     await tester.ensureVisible(start);
     await tester.tap(start);
     await tester.pumpAndSettle();
-    expect(find.text('Penipuan dalam talian'), findsOneWidget);
+    expect(find.text('Integriti penjawat awam'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
   });
 
@@ -316,7 +316,7 @@ void main() {
         expect(
           find.text(
             semester == 2
-                ? 'Kejiranan di bandar'
+                ? 'Kedaulatan Undang-Undang'
                 : 'Kerjasama bencana serantau',
           ),
           findsOneWidget,
