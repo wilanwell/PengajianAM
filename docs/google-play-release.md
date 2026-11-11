@@ -20,6 +20,9 @@ Signed AAB SHA-256
 bundled guest catalogue, ABK metadata, reference notes and AI catalogue match
 source; single-account AI pilot define kept. Verified on a physical phone
 before release: topic counts and essays load from Supabase (a debug build).
+Uploaded to Closed testing - Alpha as "1.4.8 (15) - Soalan Gaya Peperiksaan"
+(100%, ms-MY notes below, no supported devices lost, 1.62 MB update) and sent
+for review on 11 November 2026. Production still serves 1.4.7 (14).
 
 Before or with rollout: deploy `practice-ai` from
 build/release-checks/practice-ai-pilot/index.ts (catalogue
