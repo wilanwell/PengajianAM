@@ -25,7 +25,8 @@ and sent for review on 12 November 2026. Approved for Closed testing
 untitled Production draft (the dropped AAB was rejected as a duplicate
 version code, so bundle 17 was added from the library): Malaysia, 100% of
 11 installs, same name and notes, no supported devices lost. Sent for review
-on 12 November 2026.
+on 12 November 2026; approved and available on Google Play (full roll-out)
+at 12 Nov 15:43.
 
 ## Sign-in fixes — 1.4.9 (16), 12 November 2026
 
