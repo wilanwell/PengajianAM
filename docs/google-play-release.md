@@ -1,5 +1,25 @@
 # Google Play release preparation
 
+## Sign-in fixes — 1.4.9 (16), 12 November 2026
+
+Auth logs showed 87 failed password sign-ins against 8 successful ones in a
+day: 32 sent an empty email and 29 were for unconfirmed accounts. This build:
+- signs in with the visible field text (autofill and some keyboards skipped
+  onChanged, so an empty email was sent);
+- offers "Hantar semula e-mel pengesahan" after an unconfirmed-email sign-in,
+  and mentions the Spam/Junk folder after registration;
+- requires 8-character passwords at sign-up (sign-in still accepts older
+  6-7 character passwords).
+The 12 November security fixes are server-side and already live.
+
+626 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`2bdc3242aa02c36dfd37237adcc06e4c12d5352ebbe63c19d1c7b83b9ae81b93`
+(59,092,032 bytes); upload certificate matches 1.4.8 (15); versionCode 16;
+SDK 24/36; intent filters and permissions identical to 1.4.8 (15); all bundled
+JSON assets match source (guest catalogue 13 topics, 541 questions, S1-01
+held); single-account AI pilot define kept. Not yet uploaded or verified on a
+physical device.
+
 ## Exam-board-style content — 1.4.8 (15), 11 November 2026
 
 Question bank revised to exam-board style and expanded from 381 to 541 active
