@@ -266,6 +266,24 @@ void main() {
     expect(find.text('Kata laluan'), findsOneWidget);
 
     expect(find.widgetWithText(FilledButton, 'Log Masuk'), findsOneWidget);
+
+    expect(
+      find.byKey(const Key('login-request-confirmation')),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('borang log masuk muat pada skrin telefon', (tester) async {
+    tester.view.physicalSize = const Size(360 * 3, 740 * 3);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+
+    await tester.pumpWidget(_buildTestApp());
+    await tester.pumpAndSettle();
+
+    expect(tester.takeException(), isNull);
+    expect(find.text('Tidak terima e-mel pengesahan?'), findsOneWidget);
+    expect(find.text('Lupa kata laluan?'), findsOneWidget);
   });
 
   testWidgets('membuka halaman pendaftaran', (tester) async {

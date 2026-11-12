@@ -62,6 +62,14 @@ class _LoginPageState extends ConsumerState<LoginPage> {
     controller.login();
   }
 
+  void _requestConfirmationEmail() {
+    FocusScope.of(context).unfocus();
+    final email = _emailController.text;
+    ref.read(loginControllerProvider.notifier)
+      ..emailChanged(email)
+      ..resendConfirmationEmail(email: email);
+  }
+
   Future<void> _completeLogin() async {
     if (_isCompletingLogin || !mounted) {
       return;
@@ -273,23 +281,50 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                                   }
                                 },
                               ),
-                              Align(
-                                alignment: Alignment.centerRight,
-                                child: TextButton(
-                                  onPressed:
-                                      loginState.isLoading || _isCompletingLogin
-                                      ? null
-                                      : () {
-                                          context.pushNamed(
-                                            RouteNames.forgotPassword,
-                                            queryParameters: {
-                                              'email': _emailController.text
-                                                  .trim(),
-                                            },
-                                          );
-                                        },
-                                  child: const Text('Lupa kata laluan?'),
-                                ),
+                              Wrap(
+                                alignment: WrapAlignment.spaceBetween,
+                                crossAxisAlignment: WrapCrossAlignment.center,
+                                children: [
+                                  // Always reachable: an expired link or a
+                                  // mistyped password must not leave a learner
+                                  // without a way to get a new confirmation.
+                                  if (!loginState.needsEmailConfirmation)
+                                    TextButton(
+                                      key: const Key(
+                                        'login-request-confirmation',
+                                      ),
+                                      onPressed:
+                                          loginState.isLoading ||
+                                              _isCompletingLogin ||
+                                              loginState.resendStatus ==
+                                                  ConfirmationResendStatus
+                                                      .sending
+                                          ? null
+                                          : _requestConfirmationEmail,
+                                      child: Text(
+                                        loginState.resendStatus ==
+                                                ConfirmationResendStatus.sending
+                                            ? 'Menghantar…'
+                                            : 'Tidak terima e-mel pengesahan?',
+                                      ),
+                                    ),
+                                  TextButton(
+                                    onPressed:
+                                        loginState.isLoading ||
+                                            _isCompletingLogin
+                                        ? null
+                                        : () {
+                                            context.pushNamed(
+                                              RouteNames.forgotPassword,
+                                              queryParameters: {
+                                                'email': _emailController.text
+                                                    .trim(),
+                                              },
+                                            );
+                                          },
+                                    child: const Text('Lupa kata laluan?'),
+                                  ),
+                                ],
                               ),
                               if (loginState.status == LoginStatus.failure &&
                                   loginState.errorMessage != null) ...[

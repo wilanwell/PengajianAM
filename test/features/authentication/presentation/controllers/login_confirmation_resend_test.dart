@@ -122,6 +122,51 @@ void main() {
     expect(c.read(loginControllerProvider).needsEmailConfirmation, isFalse);
   });
 
+  test('an expired link can get a new email without a password', () async {
+    final resender = _Resender();
+    final c = _container(
+      _Auth(const AuthenticationFailure('E-mel atau kata laluan tidak betul.')),
+      resender,
+    );
+    addTearDown(c.dispose);
+    final controller = c.read(loginControllerProvider.notifier);
+
+    await controller.resendConfirmationEmail(email: ' aina@example.com ');
+
+    final state = c.read(loginControllerProvider);
+    expect(resender.sent, ['aina@example.com']);
+    expect(state.resendStatus, ConfirmationResendStatus.sent);
+    expect(state.resendMessage, contains('Jika akaun aina@example.com'));
+  });
+
+  test('a mistyped password still allows asking for a new email', () async {
+    final resender = _Resender();
+    final c = _container(
+      _Auth(const AuthenticationFailure('E-mel atau kata laluan tidak betul.')),
+      resender,
+    );
+    addTearDown(c.dispose);
+    final controller = await _login(c, 'aina@example.com');
+
+    await controller.resendConfirmationEmail(email: 'aina@example.com');
+
+    expect(resender.sent, ['aina@example.com']);
+  });
+
+  test('asking without a valid email explains what to do', () async {
+    final resender = _Resender();
+    final c = _container(_Auth(const AuthenticationFailure('x')), resender);
+    addTearDown(c.dispose);
+    final controller = c.read(loginControllerProvider.notifier);
+
+    await controller.resendConfirmationEmail(email: 'aina');
+
+    final state = c.read(loginControllerProvider);
+    expect(resender.sent, isEmpty);
+    expect(state.resendStatus, ConfirmationResendStatus.failure);
+    expect(state.resendMessage, contains('Masukkan alamat e-mel'));
+  });
+
   test('sign-in sends exactly the email given at submit', () async {
     final auth = _Auth(const AuthenticationFailure('x'));
     final c = _container(auth, _Resender());
