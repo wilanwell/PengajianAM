@@ -17,8 +17,10 @@ The 12 November security fixes are server-side and already live.
 (59,092,032 bytes); upload certificate matches 1.4.8 (15); versionCode 16;
 SDK 24/36; intent filters and permissions identical to 1.4.8 (15); all bundled
 JSON assets match source (guest catalogue 13 topics, 541 questions, S1-01
-held); single-account AI pilot define kept. Not yet uploaded or verified on a
-physical device.
+held); single-account AI pilot define kept. Uploaded to Closed testing - Alpha
+as "1.4.9 (16) - Pembaikan Log Masuk" (100%, ms-MY notes, no supported devices
+lost, 1.42 MB update) and sent for review on 12 November 2026. Not yet
+verified on a physical device; Production still serves 1.4.8 (15).
 
 ## Exam-board-style content — 1.4.8 (15), 11 November 2026
 
