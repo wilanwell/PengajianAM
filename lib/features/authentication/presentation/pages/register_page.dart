@@ -252,7 +252,7 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
                             const SizedBox(height: AppSpacing.md),
                             AppTextField(
                               label: 'Kata laluan',
-                              hint: 'Minimum 6 aksara',
+                              hint: 'Minimum 8 aksara',
                               textInputAction: TextInputAction.next,
                               autofillHints: const [AutofillHints.newPassword],
                               enabled:
@@ -278,7 +278,7 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
                                       : Icons.visibility_outlined,
                                 ),
                               ),
-                              validator: AuthValidators.password,
+                              validator: AuthValidators.newPassword,
                               onChanged: registerController.passwordChanged,
                             ),
                             const SizedBox(height: AppSpacing.md),

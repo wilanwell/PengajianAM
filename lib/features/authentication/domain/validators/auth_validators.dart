@@ -53,6 +53,26 @@ abstract final class AuthValidators {
     return null;
   }
 
+  /// Minimum length for a password being created (sign-up). Matches the
+  /// Supabase Auth setting; the reset-password page applies the same rule.
+  /// Sign-in keeps [password] so older 6-7 character passwords still work.
+  static const int newPasswordMinLength = 8;
+
+  static String? newPassword(String? value) {
+    final password = value ?? '';
+
+    if (password.isEmpty) {
+      return 'Sila masukkan kata laluan.';
+    }
+
+    if (password.length < newPasswordMinLength) {
+      return 'Kata laluan mestilah sekurang-kurangnya '
+          '$newPasswordMinLength aksara.';
+    }
+
+    return null;
+  }
+
   static String? confirmPassword(String? value, String password) {
     final confirmPassword = value ?? '';
 

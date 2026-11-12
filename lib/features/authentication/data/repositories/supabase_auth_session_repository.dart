@@ -8,6 +8,7 @@ import '../../domain/entities/auth_registration_result.dart';
 import '../../domain/entities/auth_session.dart';
 import '../../domain/exceptions/authentication_failure.dart';
 import '../../domain/repositories/auth_session_repository.dart';
+import '../../domain/validators/auth_validators.dart';
 
 class SupabaseAuthSessionRepository implements AuthSessionRepository {
   const SupabaseAuthSessionRepository(this._client, this._requestExecutor);
@@ -334,7 +335,8 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
 
     if (message.contains('password should be at least') ||
         message.contains('password is too short')) {
-      return 'Kata laluan terlalu pendek.';
+      return 'Kata laluan terlalu pendek. Gunakan sekurang-kurangnya '
+          '${AuthValidators.newPasswordMinLength} aksara.';
     }
 
     if (message.contains('email rate limit exceeded')) {
