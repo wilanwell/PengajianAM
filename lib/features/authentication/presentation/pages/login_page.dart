@@ -32,8 +32,17 @@ class LoginPage extends ConsumerStatefulWidget {
 
 class _LoginPageState extends ConsumerState<LoginPage> {
   final _formKey = GlobalKey<FormState>();
+  final _emailController = TextEditingController();
+  final _passwordController = TextEditingController();
 
   bool _isCompletingLogin = false;
+
+  @override
+  void dispose() {
+    _emailController.dispose();
+    _passwordController.dispose();
+    super.dispose();
+  }
 
   void _submit() {
     FocusScope.of(context).unfocus();
@@ -44,7 +53,13 @@ class _LoginPageState extends ConsumerState<LoginPage> {
       return;
     }
 
-    ref.read(loginControllerProvider.notifier).login();
+    // Validation reads the visible field text, so sign in with exactly that
+    // text. Autofill and some keyboards fill a field without onChanged, which
+    // used to validate a visible email yet send an empty one.
+    final controller = ref.read(loginControllerProvider.notifier)
+      ..emailChanged(_emailController.text)
+      ..passwordChanged(_passwordController.text);
+    controller.login();
   }
 
   Future<void> _completeLogin() async {
@@ -207,6 +222,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                               ),
                               const SizedBox(height: AppSpacing.lg),
                               AppTextField(
+                                controller: _emailController,
                                 label: 'E-mel',
                                 hint: 'Masukkan e-mel anda',
                                 keyboardType: TextInputType.emailAddress,
@@ -221,6 +237,7 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                               ),
                               const SizedBox(height: AppSpacing.md),
                               AppTextField(
+                                controller: _passwordController,
                                 label: 'Kata laluan',
                                 hint: 'Masukkan kata laluan anda',
                                 textInputAction: TextInputAction.done,
@@ -266,7 +283,8 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                                           context.pushNamed(
                                             RouteNames.forgotPassword,
                                             queryParameters: {
-                                              'email': loginState.email.trim(),
+                                              'email': _emailController.text
+                                                  .trim(),
                                             },
                                           );
                                         },
@@ -299,6 +317,49 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                                         ),
                                       ),
                                     ],
+                                  ),
+                                ),
+                                if (loginState.needsEmailConfirmation) ...[
+                                  const SizedBox(height: AppSpacing.xs),
+                                  Align(
+                                    alignment: Alignment.centerLeft,
+                                    child: TextButton.icon(
+                                      key: const Key(
+                                        'login-resend-confirmation',
+                                      ),
+                                      onPressed:
+                                          loginState.resendStatus ==
+                                              ConfirmationResendStatus.sending
+                                          ? null
+                                          : loginController
+                                                .resendConfirmationEmail,
+                                      icon: const Icon(
+                                        Icons.mark_email_unread_outlined,
+                                      ),
+                                      label: Text(
+                                        loginState.resendStatus ==
+                                                ConfirmationResendStatus.sending
+                                            ? 'Menghantar…'
+                                            : 'Hantar semula e-mel pengesahan',
+                                      ),
+                                    ),
+                                  ),
+                                ],
+                                const SizedBox(height: AppSpacing.md),
+                              ],
+                              if (loginState.resendMessage != null) ...[
+                                Semantics(
+                                  liveRegion: true,
+                                  child: Text(
+                                    loginState.resendMessage!,
+                                    key: const Key('login-resend-message'),
+                                    style: textTheme.bodyMedium?.copyWith(
+                                      color:
+                                          loginState.resendStatus ==
+                                              ConfirmationResendStatus.sent
+                                          ? AppColors.success
+                                          : AppColors.error,
+                                    ),
                                   ),
                                 ),
                                 const SizedBox(height: AppSpacing.md),

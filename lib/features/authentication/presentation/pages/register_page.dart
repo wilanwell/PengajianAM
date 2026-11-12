@@ -79,7 +79,10 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
                 'dihantar ke:\n\n'
                 '${registrationState.email}\n\n'
                 'Buka e-mel tersebut dan sahkan '
-                'akaun sebelum log masuk.',
+                'akaun sebelum log masuk.\n\n'
+                'Tidak jumpa? Semak folder Spam atau Junk. '
+                'Anda juga boleh menghantar semula e-mel '
+                'pengesahan dari halaman log masuk.',
               ),
               actions: [
                 FilledButton(

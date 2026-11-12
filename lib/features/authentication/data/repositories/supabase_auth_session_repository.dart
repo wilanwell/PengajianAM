@@ -69,6 +69,9 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
     } on NetworkRequestTimeoutFailure catch (error) {
       throw AuthenticationFailure(error.message);
     } on AuthException catch (error) {
+      if (error.message.toLowerCase().contains('email not confirmed')) {
+        throw const EmailNotConfirmedFailure();
+      }
       throw AuthenticationFailure(_mapAuthErrorMessage(error.message));
     } catch (error, stackTrace) {
       reportError(error, stackTrace);
@@ -322,8 +325,7 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
     }
 
     if (message.contains('email not confirmed')) {
-      return 'E-mel belum disahkan. '
-          'Sila semak peti masuk e-mel anda.';
+      return const EmailNotConfirmedFailure().message;
     }
 
     if (message.contains('user already registered')) {
