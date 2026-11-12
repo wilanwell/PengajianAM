@@ -1,5 +1,20 @@
 # Google Play release preparation
 
+## Confirmation resend link — 1.4.11 (18), 13 November 2026
+
+The resend option only appeared after a correct password on an unconfirmed
+account, so learners with an expired link or a mistyped password had no way
+to get a new confirmation (one resend in a day of logs). The login page now
+always shows "Tidak terima e-mel pengesahan?", which needs only the email, and
+the expired-link message points to it. Server-side on 12 November: the Malay
+"Confirm sign up" template went live and 26 unconfirmed accounts were sent a
+new link.
+
+640 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`e6b4c3cab279e87cc68393cbfa9e28eac321106fb0d807f7f07947b1abf24376`
+(59,273,623 bytes); upload certificate matches 1.4.10 (17); versionCode 18;
+manifest identical to 1.4.10 (17) apart from the version. Not yet uploaded.
+
 ## Update prompts — 1.4.10 (17), 12 November 2026
 
 Learners now hear about new versions:
