@@ -20,7 +20,12 @@ SDK 24/36; permissions unchanged; manifest adds only the Play Core
 `PlayCoreDialogWrapperActivity` (not exported) and the Play services version
 meta-data. Uploaded to Closed testing - Alpha as "1.4.10 (17) - Notifikasi
 Kemas Kini" (100%, ms-MY notes, no supported devices lost, 1.89 MB update)
-and sent for review on 12 November 2026. Production still serves 1.4.9 (16).
+and sent for review on 12 November 2026. Approved for Closed testing
+(available 12 Nov 13:02), then released to Production by reusing the
+untitled Production draft (the dropped AAB was rejected as a duplicate
+version code, so bundle 17 was added from the library): Malaysia, 100% of
+11 installs, same name and notes, no supported devices lost. Sent for review
+on 12 November 2026.
 
 ## Sign-in fixes — 1.4.9 (16), 12 November 2026
 
