@@ -1,5 +1,27 @@
 # Google Play release preparation
 
+## Update prompts — 1.4.10 (17), 12 November 2026
+
+Learners now hear about new versions:
+- Google Play flexible in-app update at start and on resume (at most every
+  6 hours): "Versi baharu aplikasi tersedia" → background download →
+  "Mulakan semula" installs it. Works only for Play installs.
+- Server switch `public.app_release_policy` (migration
+  `20261112115107_app_release_policy`, live; readable by guests, not
+  writable by clients). A build below `min_supported_build` gets a blocking
+  "Kemas kini diperlukan" screen that opens Google Play. Starts at 1 (nobody
+  blocked); only builds 17+ read it. A missing table or network error never
+  blocks.
+
+636 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`7d1623691f4bbf03ee4795b44a88dd584504a060593cb782a0d01e06df822d5a`
+(59,260,769 bytes); upload certificate matches 1.4.9 (16); versionCode 17;
+SDK 24/36; permissions unchanged; manifest adds only the Play Core
+`PlayCoreDialogWrapperActivity` (not exported) and the Play services version
+meta-data. Uploaded to Closed testing - Alpha as "1.4.10 (17) - Notifikasi
+Kemas Kini" (100%, ms-MY notes, no supported devices lost, 1.89 MB update)
+and sent for review on 12 November 2026. Production still serves 1.4.9 (16).
+
 ## Sign-in fixes — 1.4.9 (16), 12 November 2026
 
 Auth logs showed 87 failed password sign-ins against 8 successful ones in a
