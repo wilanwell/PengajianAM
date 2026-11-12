@@ -13,7 +13,10 @@ new link.
 640 Flutter tests passed; analysis clean. Signed AAB SHA-256
 `e6b4c3cab279e87cc68393cbfa9e28eac321106fb0d807f7f07947b1abf24376`
 (59,273,623 bytes); upload certificate matches 1.4.10 (17); versionCode 18;
-manifest identical to 1.4.10 (17) apart from the version. Not yet uploaded.
+manifest identical to 1.4.10 (17) apart from the version. Uploaded to Closed
+testing - Alpha as "1.4.11 (18) - Pautan Pengesahan Baharu" (100%, ms-MY
+notes, no supported devices lost, 1.21 MB update) and sent for review on
+13 November 2026. Production still serves 1.4.10 (17).
 
 ## Update prompts — 1.4.10 (17), 12 November 2026
 
