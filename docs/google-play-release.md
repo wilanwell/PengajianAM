@@ -19,8 +19,11 @@ SDK 24/36; intent filters and permissions identical to 1.4.8 (15); all bundled
 JSON assets match source (guest catalogue 13 topics, 541 questions, S1-01
 held); single-account AI pilot define kept. Uploaded to Closed testing - Alpha
 as "1.4.9 (16) - Pembaikan Log Masuk" (100%, ms-MY notes, no supported devices
-lost, 1.42 MB update) and sent for review on 12 November 2026. Not yet
-verified on a physical device; Production still serves 1.4.8 (15).
+lost, 1.42 MB update) and sent for review on 12 November 2026. Approved for
+Closed testing (available 12 Nov 10:42), then promoted to Production
+(Malaysia, 100% of 11 installs, same notes, no supported devices lost); the
+owner sent it for review on 12 November 2026. Not verified on a physical
+device before promotion.
 
 ## Exam-board-style content — 1.4.8 (15), 11 November 2026
 
