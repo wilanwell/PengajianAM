@@ -1,4 +1,4 @@
--- Verifies 20261112090000_limit_ranked_xp_and_request_flooding.sql.
+-- Verifies 20261112085101_limit_ranked_xp_and_request_flooding.sql.
 -- Run AFTER the migration, in the SQL Editor. Everything is rolled back: no
 -- data is changed. Each row of the result should say PASS.
 begin;

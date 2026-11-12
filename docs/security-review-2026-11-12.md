@@ -11,9 +11,9 @@ queries and requests that must be refused.
 
 | # | Severity | Finding | Status |
 |---|---|---|---|
-| 1 | **High** (integrity) | Ranked XP could be farmed without limit: no pacing, daily or volume limit on quizzes, and answer keys are learnable (guest catalogue in the APK, quiz reviews). A script could own the leaderboard. | Patched in code, **not applied** — `20261112090000_limit_ranked_xp_and_request_flooding.sql` |
-| 2 | **Medium** (availability) | One account could flood the database: unlimited quiz sessions and up to 1,000 × 100-question guest imports per call, unlimited calls (free tier: 500 MB). | Patched in the same migration, **not applied** |
-| 3 | **Medium** (privacy) | Profile photos kept EXIF, including GPS coordinates (image_picker copies EXIF on Android); leaderboard viewers can download opted-in photos. 5 photos stored, 3 visible. | Patched in `profile-photo-upload`, **not deployed** |
+| 1 | **High** (integrity) | Ranked XP could be farmed without limit: no pacing, daily or volume limit on quizzes, and answer keys are learnable (guest catalogue in the APK, quiz reviews). A script could own the leaderboard. | **Fixed in production** — `20261112085101_limit_ranked_xp_and_request_flooding.sql` |
+| 2 | **Medium** (availability) | One account could flood the database: unlimited quiz sessions and up to 1,000 × 100-question guest imports per call, unlimited calls (free tier: 500 MB). | **Fixed in production** (same migration) |
+| 3 | **Medium** (privacy) | Profile photos kept EXIF, including GPS coordinates (image_picker copies EXIF on Android); leaderboard viewers can download opted-in photos. 5 photos stored, 3 visible. | **Fixed in production** — `profile-photo-upload` v6; 5 photos stored before the fix keep their metadata |
 | 4 | Low | Leaked-password protection is off and the minimum password length is 6. | Needs Supabase Pro / Auth settings |
 | 5 | Low | `android:allowBackup` defaults to true: the Supabase refresh token in SharedPreferences is included in Google backups (encrypted with the user's screen lock). Excluding it would also drop guest progress backups. | Accepted risk, documented |
 | 6 | Low | Legal pages and the HTTPS App Link use a subdomain on a third-party hosting platform. Losing it would break App Link verification; sign-in uses PKCE, so an intercepted link alone cannot sign in. | Recommend an owned domain |
@@ -66,12 +66,22 @@ EXIF holding just Orientation; PNG and WebP keep only rendering chunks
 - **Sign-up spike 10–11 Nov:** organic (confirmed accounts, Gmail and MOE
   pupil domains), not an attack.
 
-## To apply (owner)
+## Applied on 12 November 2026
 
-1. SQL Editor: run `supabase/migrations/20261112090000_limit_ranked_xp_and_request_flooding.sql`,
-   then `supabase/verification/ranked_xp_limits.sql` (rolled back; every row PASS).
-2. Deploy `profile-photo-upload` (it imports `_shared/strip-image-metadata.ts`).
-3. Ask the 5 learners with photos to re-upload, or replace their stored files,
-   so existing photos lose their metadata too.
-4. Auth settings: minimum password length 8; enable leaked-password
+1. Migration `20261112085101_limit_ranked_xp_and_request_flooding.sql`
+   applied. `supabase/verification/ranked_xp_limits.sql` (rolled back) passed
+   all five checks: bot pace earns 0 ranked XP, learner pace keeps full XP,
+   ranked XP stops at 4,000 per day, all triggers installed, the 61st session
+   in an hour is refused. No test rows remained afterwards.
+2. `profile-photo-upload` deployed as version 6 (single bundled file with the
+   shared metadata stripper). Smoke test: OPTIONS 200, GET 405, missing or
+   invalid token 401. A real signed-in upload has not been tested yet.
+
+## Still open (owner)
+
+1. The 5 photos stored before the fix may still carry metadata: ask their
+   owners to re-upload, or replace the stored files.
+2. Upload a phone photo with location turned on and confirm the stored copy
+   has no GPS.
+3. Auth settings: minimum password length 8; enable leaked-password
    protection when on Pro.
