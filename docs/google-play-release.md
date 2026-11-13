@@ -16,7 +16,15 @@ new link.
 manifest identical to 1.4.10 (17) apart from the version. Uploaded to Closed
 testing - Alpha as "1.4.11 (18) - Pautan Pengesahan Baharu" (100%, ms-MY
 notes, no supported devices lost, 1.21 MB update) and sent for review on
-13 November 2026. Production still serves 1.4.10 (17).
+13 November 2026. Approved for Closed testing (available 13 Nov 08:21), then
+promoted to Production (Malaysia, 100% of 110 installs, same name and notes,
+no supported devices lost) and sent for review on 13 November 2026.
+
+Play Console check, 13 November 2026: no policy issues. The 28-day ANR rate
+(0.81%, above the 0.47% threshold) is a single event on 1.4.7 (14) on an
+Itel A50 (Android 14), blocked inside the Flutter engine's
+`SurfaceCreated`, not app code. Bundle 14 (1.4.7) still accounts for most
+installs. Trader status must be declared by 1 February 2027.
 
 ## Update prompts — 1.4.10 (17), 12 November 2026
 
