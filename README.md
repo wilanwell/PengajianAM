@@ -1,110 +1,130 @@
-# Pengajian AM STPM Objektif
+<p align="center">
+  <img src="docs/assets/app-logo.png" alt="Pengajian AM STPM Objektif logo" width="120">
+</p>
 
-Aplikasi Android untuk latihan soalan objektif Pengajian Am STPM (Semester 1–3).
+<h1 align="center">Pengajian AM STPM Objektif</h1>
 
-- **Kuiz mengikut topik** dalam mod latihan dan mod peperiksaan, dengan markah
-  dan masa peperiksaan disahkan oleh pelayan.
-- **Buku Kesilapan** dan **Latihan Peribadi** untuk mengulang kaji jawapan yang salah.
-- **Latihan Bahagian C** untuk membina rangka esei.
-- **Analitik topik**, sejarah kuiz dan **leaderboard** pilihan (dengan persetujuan).
-- **Mod tetamu** yang boleh dipindahkan ke akaun selepas pendaftaran.
+<p align="center">
+  An Android app that helps Malaysian STPM students practise objective questions
+  for Pengajian Am (General Studies), Semesters 1–3.<br>
+  <em>Aplikasi Android untuk latihan soalan objektif Pengajian Am STPM.</em>
+</p>
 
-Dibina dengan Flutter, Riverpod, GoRouter dan Supabase (Auth, Postgres dengan RLS,
-Storage dan Edge Functions).
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.welljoel.pengajian_am_stpm_objektif"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google_Play-Live-34A853?logo=googleplay&logoColor=white"></a>
+  <a href="https://github.com/wilanwell/PengajianAM/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/wilanwell/PengajianAM/actions/workflows/ci.yml/badge.svg"></a>
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white">
+</p>
 
-## Struktur projek
+## Screenshots
 
-| Laluan | Kandungan |
+| Home | Topics | Quiz |
+|---|---|---|
+| <img src="release/google-play/graphics/screenshots/01-utama.png" width="220"> | <img src="release/google-play/graphics/screenshots/02-topik.png" width="220"> | <img src="release/google-play/graphics/screenshots/03-kuiz.png" width="220"> |
+| **Results** | **Mistake Book** | **Analytics** |
+| <img src="release/google-play/graphics/screenshots/04-keputusan.png" width="220"> | <img src="release/google-play/graphics/screenshots/05-buku-kesilapan.png" width="220"> | <img src="release/google-play/graphics/screenshots/06-analitik.png" width="220"> |
+
+## Features
+
+- **Topic quizzes** in practice and exam modes. Scores and exam time are
+  computed on the server, so they cannot be changed from the client.
+- **Mistake Book** and **Personal Practice** let learners revisit wrong answers.
+- **Section C practice** for building essay outlines.
+- **Topic analytics**, quiz history and an opt-in, privacy-preserving
+  **leaderboard**.
+- **Guest mode** that works offline. Progress moves into an account after sign-up.
+- Account deletion, privacy policy and Play Data Safety disclosures.
+
+## Tech stack
+
+| Layer | Technology |
 |---|---|
-| `lib/app` | Permulaan aplikasi, router, sesi dan tema |
-| `lib/core` | Konfigurasi, rangkaian, pelaporan ralat dan widget kongsi |
-| `lib/features/<ciri>` | Setiap ciri dibahagi kepada `data`, `domain` dan `presentation` |
-| `assets/` | Katalog soalan mod tetamu dan metadata Latihan Peribadi |
-| `supabase/migrations` | Skema pangkalan data; sumber kebenaran untuk produksi |
-| `supabase/functions` | Edge Functions (padam akaun, foto profil, penerangan AI) |
-| `test/` | Ujian unit dan widget |
+| App | Flutter, Dart, Riverpod, GoRouter |
+| Backend | Supabase: Auth (PKCE), Postgres with Row Level Security, Storage |
+| Server logic | Postgres functions and Deno Edge Functions (TypeScript) |
+| Quality | `flutter analyze`, `dart format`, unit and widget tests in GitHub Actions |
+| Release | Google Play (closed testing → production), signed release builds |
 
-## Pemeriksaan kualiti
+## Architecture
 
-```powershell
+```mermaid
+flowchart LR
+  App["Flutter app<br/>Riverpod · GoRouter"] -->|"PKCE auth, RPC"| DB[("Postgres + RLS")]
+  App -->|"photo upload, account deletion"| EF["Edge Functions<br/>(Deno)"]
+  EF --> DB
+  EF --> ST[("Storage<br/>private bucket")]
+  App -. "guest mode, offline" .-> Local[("Local storage")]
+```
+
+Each feature in `lib/features/<feature>` is split into `data`, `domain` and
+`presentation` layers. The database schema lives in versioned migrations and is
+the source of truth for production.
+
+## Engineering highlights
+
+- **Server-authoritative scoring.** A quiz starts without the answer key, and
+  scoring and elapsed time are computed in Postgres. Database triggers limit
+  ranked XP to stop leaderboard farming by scripts.
+- **Security review.** Includes RLS on every table, pinned `search_path` on
+  `SECURITY DEFINER` functions and EXIF/GPS stripping for profile photos. See
+  [docs/security-review-2026-11-12.md](docs/security-review-2026-11-12.md).
+- **Privacy by design.** Leaderboard entries use per-period pseudonyms
+  (`Pelajar-XXXX`), never a real name or user id.
+- **Guest-to-account migration.** Offline progress is imported once and
+  validated on the server, and it never awards ranked XP.
+- **Test suite.** 130+ test files and 50+ versioned database migrations, with CI on every
+  push and pull request.
+
+## Project structure
+
+| Path | Contents |
+|---|---|
+| `lib/app` | App start-up, router, session and theme |
+| `lib/core` | Configuration, networking, error reporting and shared widgets |
+| `lib/features/<feature>` | Feature modules (`data` / `domain` / `presentation`) |
+| `supabase/migrations` | Database schema, RLS policies and functions |
+| `supabase/functions` | Edge Functions (account deletion, profile photos, AI explanations) |
+| `test/` | Unit and widget tests |
+| `docs/` | Release process, design notes and legal pages |
+
+## Getting started
+
+Requirements: Flutter (stable) and an Android emulator or device.
+
+```bash
+flutter pub get
+flutter run
+```
+
+Quality checks (also run by CI):
+
+```bash
+dart format --output=none --set-exit-if-changed lib test
 flutter analyze
 flutter test
 ```
 
-Kedua-duanya dijalankan secara automatik oleh GitHub Actions
-(`.github/workflows/ci.yml`) bagi setiap push dan pull request.
+`config/supabase.json` holds only the project URL and the **public**
+publishable key. Never put a secret or service-role key there. Optional
+`--dart-define` values override it.
 
-## Run and build
+Release builds require an upload key in `android/key.properties`. Debug signing
+is never used as a fallback. See [the release checklist](docs/google-play-release.md).
 
-Standard launches and builds load the bundled public client configuration:
+## Further reading
 
-```powershell
-flutter run
-flutter build apk --release
-```
+- [Guest mode and Personal Practice](docs/guest-mode.md)
+- [AI explanation evaluation (developer tool, not shipped)](docs/ai-evaluation.md)
+- [Google Play release process](docs/google-play-release.md)
 
-In Android Studio, select the shared **Pengajian AM** run configuration. The
-existing `main.dart` run configuration is also configured locally. In VS Code,
-select **Pengajian AM** from Run and Debug.
+## Author
 
-Use an Android emulator for local debug runs while keeping the Play-installed
-app on the phone. Debug and Play signing certificates differ; use a deliberately
-separate development application ID before running both variants side by side.
+Built by **Welljoel Ali @ Walter** ([@wilanwell](https://github.com/wilanwell)).
+AI coding tools assisted development. I own the product design, technical
+decisions, testing and releases.
 
-`config/supabase.json` contains the project URL and public publishable key for
-the client app and is declared in `pubspec.yaml` as an application asset. Do not
-put a secret key or service-role key in this file. Optional `--dart-define`
-values override it when both a URL and publishable key are supplied. A partial
-override must match the bundled project. Startup failures display a retry
-screen and log the underlying error instead of leaving the launch screen blank.
+## License
 
-## Google Play releases
-
-Production builds require the upload key configured in `android/key.properties`;
-debug signing is never used as a release fallback. Follow
-[the release checklist](docs/google-play-release.md) for signing backups,
-backend deployment, automated and device tests, consent, Data Safety and public
-legal-page hosting before publishing.
-
-## Latihan Peribadi dan penilaian AI
-
-The **Latihan Peribadi** feature opens
-from Buku Kesilapan or Semester 2 quiz results. It analyses ABK skill tags, assembles five existing
-practice questions (5, 10 or 15) and retains per-owner local drafts/results. It is not a
-generative AI integration; the shipped feature works without an AI account or API request.
-See [guest learning](docs/guest-mode.md#personal-practice-prototype) for storage,
-transfer, reset and future AI boundaries. Rebuild editorial tags with
-`python tools/build_personal_practice_metadata.py`.
-
-The separate internal [Groq explanation evaluator](tools/ai_evaluation/README.txt)
-now includes 20 new synthetic prospective scenarios and 20 freshly generated
-regression cases. With the v8 prompt, reference renderer and spelling rules
-frozen before inference, Groq Free/120B returns all 40 responses. Assistant
-review accepts 19/20 final explanations in each suite. One reference contrast
-incorrectly describes counts as rates; an old signed-line case regresses when
-AI supplies an irrelevant self-check. The no-regression gate fails: HOLD for
-app integration. All 59 technical tests pass, separately from content quality.
-
-The earlier 20/20 reference+AI development result remains preserved in
-`build/release-checks/groq-abk-20-v8/report.html`. It was not raw-model accuracy
-or independent validation. The prospective report is
-`build/release-checks/groq-abk-prospective-v1/report.html`, with all 40 raw/final
-responses, preregistered criteria, prior self-checks and per-case findings.
-The same assistant authored/reviewed the new cases; teacher approval and broader
-repeated/new-case validation remain pending. This developer tool is not
-connected to the Android app and does not publish generated content.
-
-The first Gemini 3.8 Flash request returned HTTP 429 and stopped without retry;
-its frozen source/result remain under `build/release-checks/gemini-abk-comparison-v1/`.
-The user then explicitly approved a separate Free Gemini 3.5 Flash-Lite batch.
-All twenty original cases received HTTP 200. Assistant review accepts 18/20 raw
-and 19/20 final reference+AI explanations, versus 7/20 and 19/20 for the matching
-Groq cases. Case 20 was rejected for a self-check containing a question plus an
-instruction; the no-regression gate fails. All 80 technical tests pass. The
-report is `build/release-checks/gemini-abk-flash-lite-v1/report.html`.
-
-Only the original development cases were compared; Gemini has not yet been
-evaluated on the twenty new scenarios, and the known count/rate reference
-template error remains unfixed. Billing and app integration remain disabled.
-The first exposed key was revoked before use; only its approved replacement
-was used, and temporary credential files were removed after each process.
+© 2026 Welljoel Ali @ Walter. All rights reserved. The source is published for
+portfolio purposes only and may not be reused or redistributed without permission.

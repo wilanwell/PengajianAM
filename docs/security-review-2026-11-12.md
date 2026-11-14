@@ -3,9 +3,8 @@
 Scope: Supabase project (database grants, RLS, SECURITY DEFINER RPCs, storage,
 Auth, Edge Functions), the public API as an anonymous attacker, the Android
 app (configuration, secrets, local data, deep links) and personal-data
-handling. Production 1.4.7 (14); 85 accounts, mostly `gmail.com` and
-`moe-dl.edu.my` (school pupils). Testing was non-destructive: read-only
-queries and requests that must be refused.
+handling, against production 1.4.7 (14). Testing was non-destructive:
+read-only queries and requests that must be refused.
 
 ## Findings
 
@@ -13,7 +12,7 @@ queries and requests that must be refused.
 |---|---|---|---|
 | 1 | **High** (integrity) | Ranked XP could be farmed without limit: no pacing, daily or volume limit on quizzes, and answer keys are learnable (guest catalogue in the APK, quiz reviews). A script could own the leaderboard. | **Fixed in production** — `20261112085101_limit_ranked_xp_and_request_flooding.sql` |
 | 2 | **Medium** (availability) | One account could flood the database: unlimited quiz sessions and up to 1,000 × 100-question guest imports per call, unlimited calls (free tier: 500 MB). | **Fixed in production** (same migration) |
-| 3 | **Medium** (privacy) | Profile photos kept EXIF, including GPS coordinates (image_picker copies EXIF on Android); leaderboard viewers can download opted-in photos. 5 photos stored, 3 visible. | **Fixed in production** — `profile-photo-upload` v6; 5 photos stored before the fix keep their metadata |
+| 3 | **Medium** (privacy) | Profile photos kept EXIF, including GPS coordinates (image_picker copies EXIF on Android); leaderboard viewers can download opted-in photos. | **Fixed in production** — `profile-photo-upload` v6; photos stored before the fix keep their metadata |
 | 4 | Low | Leaked-password protection is off and the minimum password length is 6. | Needs Supabase Pro / Auth settings |
 | 5 | Low | `android:allowBackup` defaults to true: the Supabase refresh token in SharedPreferences is included in Google backups (encrypted with the user's screen lock). Excluding it would also drop guest progress backups. | Accepted risk, documented |
 | 6 | Low | Legal pages and the HTTPS App Link use a subdomain on a third-party hosting platform. Losing it would break App Link verification; sign-in uses PKCE, so an intercepted link alone cannot sign in. | Recommend an owned domain |
@@ -23,13 +22,13 @@ queries and requests that must be refused.
 A trigger on `public.quiz_attempts` limits ranked XP (`earned_xp`, the only
 source of weekly/monthly ranking): 0 when a standard quiz is finished faster
 than **2 s per question** (server-measured `elapsed_seconds`), and at most
-**4,000 per Malaysian day** (busiest real learner: 3,480). Attempts are always
+**4,000 per Malaysian day**, above the busiest observed learner. Attempts are always
 kept. Lifetime private XP shown on the profile is not changed by the cap.
 
 ### 2. Flooding — fix
 
-At most **60 quiz sessions per user per hour** (real peak: 2) and **2,000
-imported guest attempts per account** (real peak: 2).
+At most **60 quiz sessions per user per hour** and **2,000 imported guest
+attempts per account**, far above observed real use.
 
 ### 3. Photo metadata — fix
 
@@ -63,8 +62,7 @@ EXIF holding just Orientation; PNG and WebP keep only rendering chunks
   identities; 0 duplicates.
 - **App:** no secret keys, keystores or `.env` files in git; only the
   publishable key ships; no cleartext traffic; only `MainActivity` exported.
-- **Sign-up spike 10–11 Nov:** organic (confirmed accounts, Gmail and MOE
-  pupil domains), not an attack.
+- **Sign-up spike 10–11 Nov:** organic (confirmed accounts), not an attack.
 
 ## Applied on 12 November 2026
 
@@ -79,7 +77,7 @@ EXIF holding just Orientation; PNG and WebP keep only rendering chunks
 
 ## Still open (owner)
 
-1. The 5 photos stored before the fix may still carry metadata: ask their
+1. Photos stored before the fix may still carry metadata: ask their
    owners to re-upload, or replace the stored files.
 2. Upload a phone photo with location turned on and confirm the stored copy
    has no GPS.
