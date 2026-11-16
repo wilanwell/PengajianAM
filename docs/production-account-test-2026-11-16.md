@@ -8,10 +8,10 @@ Pengguna memilih ujian akaun/e-mel sebagai keutamaan selepas deployment. Kata la
 | --- | --- | --- |
 | Log masuk akaun yang dipilih pengguna | Dashboard akaun sebenar dimuatkan | Lulus; pengguna melengkapkan login dan dashboard akaun dilihat pada origin production |
 | Refresh sesi | Kekal pada akaun sama dengan kemajuan yang sama | Lulus; selepas reload penuh, identiti serta ringkasan kuiz/markah/XP/ranking kekal sama |
-| Log keluar dan log masuk semula | Sesi browser ditutup dan boleh diwujudkan semula | Log keluar lulus; login selepas reset belum diuji |
+| Log keluar dan log masuk semula | Sesi browser ditutup dan boleh diwujudkan semula | Log keluar diperhatikan; ujian reset/login selepas pembaikan disahkan pengguna berjaya |
 | Permintaan e-mel reset | Mesej penghantaran dan penerimaan e-mel sebenar disahkan | Lulus; UI menunjukkan penghantaran dan pengguna menerima pautan |
-| Pautan reset | Kembali kepada origin production dan membuka borang reset | Gagal pada aliran asal; pengguna membuka e-mel dalam browser/aplikasi berlainan daripada browser peminta |
-| Tukar kata laluan dan log masuk semula | Pengguna menyelesaikan borang dan boleh log masuk semula | Belum diuji |
+| Pautan reset | Kembali kepada origin production dan membuka borang reset | Lulus berdasarkan pengesahan pengguna selepas pembaikan; kegagalan aliran asal direkodkan di bawah |
+| Tukar kata laluan dan log masuk semula | Pengguna menyelesaikan borang dan boleh log masuk semula | Pengguna mengesahkan ujian reset/login sudah berjaya; langkah dalam browser luaran tidak diperhatikan secara langsung |
 | Pendaftaran serta pengesahan e-mel | Akaun ujian baharu disahkan melalui pautan production | Belum diuji; memerlukan alamat ujian milik pengguna |
 
 ## Susulan 17 November 2026: reset merentas browser
@@ -26,7 +26,9 @@ Build `cc798afe1c2db3c3d862` diterbitkan pada 17 November 2026 kepada alias prod
 
 Regresi browser production: tab asal yang masih mempunyai worker terdahulu membuka callback dengan proof rekaan tidak sah. DOM mengesahkan bootstrap serta `main.dart.js` mempunyai query `auth_entry=2`, token dibersihkan daripada address bar, dan halaman login menunjukkan mesej khusus "Pautan reset belum dapat disahkan..." daripada kod baharu. Tiada borang reset dibuka untuk proof tidak sah. Bukti: `tmp/production-recovery-invalid.jpg`, `tmp/recovery-template-saved.jpg`, `tmp/vercel-live-verification.json`.
 
-Borang Lupa Kata Laluan dibuka semula untuk pengguna meminta e-mel baharu. Kejayaan pertukaran kata laluan sebenar belum disahkan. Jika callback memaparkan tab lain masih aktif, tutup tab aplikasi asal sebelum memilih Cuba semula. Jangan refresh callback sebelum selesai diproses.
+Borang Lupa Kata Laluan dibuka semula untuk pengguna meminta e-mel baharu. Selepas diminta menguji pautan melalui browser/aplikasi e-mel, menetapkan kata laluan sendiri dan mencuba login, pengguna menjawab "Sekarang sudah okey" pada 17 November 2026. Aliran reset ditandakan berjaya berdasarkan pengesahan pengguna; browser luaran dan langkah kata laluan tidak diperhatikan secara langsung. Tiada kata laluan atau pautan sebenar dikumpulkan.
+
+Jika callback memaparkan tab lain masih aktif, tutup tab aplikasi asal sebelum memilih Cuba semula. Jangan refresh callback sebelum selesai diproses.
 
 Auto-deploy GitHub belum diaktifkan. Sumber committed masih berbeza daripada checkout yang membina PWA live: versi `1.5.0+19`, ABK dan beberapa perubahan leaderboard belum dikomit. Perkara ini perlu diselaraskan sebelum auto-deploy production.
 
