@@ -17,11 +17,10 @@ abstract interface class AuthCallbackService {
 }
 
 class SupabaseAuthCallbackService implements AuthCallbackService {
-  const SupabaseAuthCallbackService(this.client, {Uri? webOrigin})
-    : _webOrigin = webOrigin;
+  const SupabaseAuthCallbackService(this.client, {this.webOrigin});
   final SupabaseClient client;
-  final Uri? _webOrigin;
-  Uri? get _origin => _webOrigin ?? browserOrigin;
+  final Uri? webOrigin;
+  Uri? get _origin => webOrigin ?? browserOrigin;
 
   static const loginResult = AuthCallbackResult(
     AuthCallbackDestination.login,

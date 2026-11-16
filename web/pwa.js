@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const listeners = new Set();
-  const state = { ready: false, preparing: false, updateAvailable: false, canInstall: false, installed: window.matchMedia('(display-mode: standalone)').matches, error: null };
+  const state = { ready: false, preparing: false, updateAvailable: false, canInstall: false, installed: window.matchMedia('(display-mode: standalone)').matches, tabActive: false, tabBlocked: false, error: null };
   let registration;
   let installPrompt;
   let reloadRequested = false;
@@ -13,6 +13,23 @@
     Object.assign(state, patch);
     for (const listener of listeners) listener();
   };
+  let claimingTab = false;
+  function claimTab() {
+    if (state.tabActive || claimingTab) return;
+    if (!navigator.locks) {
+      emit({ tabBlocked: true, error: 'Gunakan browser terkini untuk menyimpan kemajuan dengan selamat.' });
+      return;
+    }
+    claimingTab = true;
+    // Hold the lock for this document's lifetime. The browser releases it on
+    // close/reload; a second tab must not mount auth or learning controllers.
+    void navigator.locks.request('pa-active-learning-tab-v1', { ifAvailable: true }, async (lock) => {
+      claimingTab = false;
+      if (!lock) { emit({ tabBlocked: true }); return; }
+      emit({ tabActive: true, tabBlocked: false });
+      await new Promise(() => {});
+    }).catch(() => { claimingTab = false; emit({ tabBlocked: true }); });
+  }
   const message = (worker, type) => new Promise((resolve, reject) => {
     if (!worker) { resolve({ ready: false }); return; }
     const channel = new MessageChannel();
@@ -94,6 +111,7 @@
       }
     },
     async retryOffline() {
+      claimTab();
       emit({ error: null, preparing: true });
       if (!registration) { await start(); return; }
       try { await registration.update(); await refreshStatus(); }
@@ -112,5 +130,6 @@
   window.addEventListener('appinstalled', () => emit({ installed: true, canInstall: false }));
   window.addEventListener('online', () => void refreshStatus());
   window.addEventListener('pageshow', () => void refreshStatus());
+  claimTab();
   void start();
 })();

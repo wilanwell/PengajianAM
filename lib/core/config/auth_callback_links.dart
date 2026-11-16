@@ -3,6 +3,10 @@ abstract final class AuthCallbackLinks {
   static const scheme = 'com.welljoel.pengajianam';
   static const confirmationUrl = 'https://$host/email-confirmed';
 
+  static String confirmationRedirect(Uri? webOrigin) => webOrigin == null
+      ? confirmationUrl
+      : webCallback(webOrigin, recovery: false).toString();
+
   static bool _validWebOrigin(Uri origin) =>
       origin.host.isNotEmpty &&
       origin.userInfo.isEmpty &&

@@ -1,10 +1,10 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../../../core/config/auth_callback_links.dart';
-import '../../../../core/platform/browser_bridge.dart';
 import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
+import '../../../../core/platform/browser_bridge.dart';
 import '../../domain/entities/auth_registration_result.dart';
 import '../../domain/entities/auth_session.dart';
 import '../../domain/exceptions/authentication_failure.dart';
@@ -15,15 +15,14 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
   const SupabaseAuthSessionRepository(
     this._client,
     this._requestExecutor, {
-    Uri? webOrigin,
-  }) : _webOrigin = webOrigin;
+    this.webOrigin,
+  });
 
-  final Uri? _webOrigin;
-  Uri? get _origin => _webOrigin ?? browserOrigin;
+  final Uri? webOrigin;
+  Uri? get _origin => webOrigin ?? browserOrigin;
 
-  String get _confirmationRedirect => _origin == null
-      ? emailConfirmationRedirectUrl
-      : AuthCallbackLinks.webCallback(_origin!, recovery: false).toString();
+  String get _confirmationRedirect =>
+      AuthCallbackLinks.confirmationRedirect(_origin);
 
   String get _recoveryRedirect => _origin == null
       ? _passwordRecoveryRedirectUrl

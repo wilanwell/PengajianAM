@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:pengajian_am_stpm_objektif/core/network/domain/services/network_request_executor.dart';
 import 'package:pengajian_am_stpm_objektif/features/authentication/data/repositories/supabase_auth_session_repository.dart';
+import 'package:pengajian_am_stpm_objektif/features/authentication/data/services/email_confirmation_resender.dart';
 import 'package:pengajian_am_stpm_objektif/features/authentication/domain/exceptions/authentication_failure.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -112,6 +113,20 @@ void main() {
     expect(
       requestUri.queryParameters['redirect_to'],
       'http://localhost:8787/auth/callback?flow=recovery',
+    );
+  });
+
+  test('resending web confirmation keeps its browser callback', () async {
+    final resender = SupabaseEmailConfirmationResender(
+      client,
+      const NetworkRequestExecutor(),
+      webOrigin: Uri.parse('http://localhost:8787'),
+    );
+    await resender.resend(email: ' AINA@EXAMPLE.COM ');
+    expect(requestUri.path, '/auth/v1/resend');
+    expect(
+      requestUri.queryParameters['redirect_to'],
+      'http://localhost:8787/auth/callback?flow=confirmation',
     );
   });
 

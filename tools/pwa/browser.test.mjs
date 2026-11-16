@@ -3,7 +3,7 @@ import vm from 'node:vm';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-async function runtime(href) {
+async function runtime(href, { tabAvailable = true } = {}) {
   const replacements = [];
   const window = {
     location: { href, origin: new URL(href).origin },
@@ -12,7 +12,8 @@ async function runtime(href) {
     matchMedia: () => ({ matches: false }),
   };
   const navigator = {
-    locks: { request: async (_name, action) => action() },
+    locks: { request: async (_name, options, action) =>
+      action ? action(tabAvailable ? {} : null) : options() },
   };
   vm.runInNewContext(await readFile(new URL('../../web/pwa.js', import.meta.url), 'utf8'), {
     window, navigator, URL, Set, Promise, JSON, console,
@@ -42,4 +43,11 @@ test('guest transaction uses a browser lock and propagates storage failure', asy
   const { api } = await runtime('https://learn.example/');
   assert.equal(await api.withGuestLock(async () => 'saved'), 'saved');
   await assert.rejects(api.withGuestLock(async () => { throw new Error('quota'); }), /quota/);
+});
+
+test('a second app tab cannot edit learning records concurrently', async () => {
+  const { api } = await runtime('https://learn.example/', { tabAvailable: false });
+  const state = JSON.parse(api.stateJson());
+  assert.equal(state.tabActive, false);
+  assert.equal(state.tabBlocked, true);
 });

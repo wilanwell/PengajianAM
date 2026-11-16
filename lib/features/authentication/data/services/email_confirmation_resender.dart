@@ -1,13 +1,14 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../../../core/config/auth_callback_links.dart';
 import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
 import '../../../../core/network/presentation/providers/network_request_executor_provider.dart';
+import '../../../../core/platform/browser_bridge.dart';
 import '../../../../core/services/supabase_client_provider.dart';
 import '../../domain/exceptions/authentication_failure.dart';
-import '../repositories/supabase_auth_session_repository.dart';
 
 final emailConfirmationResenderProvider = Provider<EmailConfirmationResender>((
   ref,
@@ -27,10 +28,15 @@ abstract interface class EmailConfirmationResender {
 }
 
 class SupabaseEmailConfirmationResender implements EmailConfirmationResender {
-  const SupabaseEmailConfirmationResender(this._client, this._requestExecutor);
+  const SupabaseEmailConfirmationResender(
+    this._client,
+    this._requestExecutor, {
+    this.webOrigin,
+  });
 
   final SupabaseClient _client;
   final NetworkRequestExecutor _requestExecutor;
+  final Uri? webOrigin;
 
   @override
   Future<void> resend({required String email}) async {
@@ -43,8 +49,9 @@ class SupabaseEmailConfirmationResender implements EmailConfirmationResender {
         request: () => _client.auth.resend(
           type: OtpType.signup,
           email: normalizedEmail,
-          emailRedirectTo:
-              SupabaseAuthSessionRepository.emailConfirmationRedirectUrl,
+          emailRedirectTo: AuthCallbackLinks.confirmationRedirect(
+            webOrigin ?? browserOrigin,
+          ),
         ),
       );
     } on NetworkRequestTimeoutFailure catch (error) {
