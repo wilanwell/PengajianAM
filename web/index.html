@@ -58,6 +58,16 @@
     <p id="startup-message">Menyediakan aplikasi…</p>
   </div>
   <noscript>Aktifkan JavaScript untuk menggunakan aplikasi latihan ini.</noscript>
-  <script src="flutter_bootstrap.js" async onerror="window.paStartupFailed()"></script>
+  <script id="flutter-entry">
+    const entry = document.createElement('script');
+    // The callback shell is network-only. Bypass an older worker's cached
+    // runtime too, without activating an update during another tab's quiz.
+    entry.src = window.paBrowser?.initialAuthUrl
+      ? 'flutter_bootstrap.js?auth_entry=2'
+      : 'flutter_bootstrap.js';
+    entry.async = true;
+    entry.onerror = () => window.paStartupFailed();
+    document.body.appendChild(entry);
+  </script>
 </body>
 </html>

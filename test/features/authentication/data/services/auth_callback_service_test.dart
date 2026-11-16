@@ -28,6 +28,8 @@ void main() {
   late _Storage storage;
   late List<({Uri uri, Map<String, dynamic> body})> requests;
   var rejectUser = false;
+  var emptyRecoverySession = false;
+  late Set<String> usedRecoveryHashes;
   final confirmation = Uri.parse(AuthCallbackLinks.confirmationUrl);
 
   Map<String, dynamic> user({bool confirmed = true}) => {
@@ -58,6 +60,8 @@ void main() {
   setUp(() async {
     requests = [];
     rejectUser = false;
+    emptyRecoverySession = false;
+    usedRecoveryHashes = {};
     server = await HttpServer.bind(InternetAddress.loopbackIPv4, 0);
     server.listen((request) async {
       final rawBody = await utf8.decoder.bind(request).join();
@@ -68,7 +72,21 @@ void main() {
             : jsonDecode(rawBody) as Map<String, dynamic>,
       ));
       Object response;
-      if (request.uri.path.endsWith('/token')) {
+      if (request.uri.path.endsWith('/verify')) {
+        final body = requests.last.body;
+        final hash = body['token_hash'] as String?;
+        if (body['type'] != 'recovery' ||
+            hash == null ||
+            !usedRecoveryHashes.add(hash)) {
+          request.response.statusCode = 403;
+          response = {
+            'msg': 'Token has expired or is invalid',
+            'error_code': 'otp_expired',
+          };
+        } else {
+          response = emptyRecoverySession ? {'user': user()} : session();
+        }
+      } else if (request.uri.path.endsWith('/token')) {
         response = session();
       } else if (request.uri.path.endsWith('/user')) {
         if (rejectUser) {
@@ -157,6 +175,109 @@ void main() {
     expect(result.destination, AuthCallbackDestination.resetPassword);
     expect(requests.where((r) => r.uri.path.endsWith('/token')).length, 1);
   });
+
+  test(
+    'web email recovery hash works in a browser without the PKCE verifier',
+    () async {
+      service = SupabaseAuthCallbackService(
+        client,
+        webOrigin: Uri.parse('https://learn.example'),
+      );
+      expect(storage.values, isEmpty);
+      final result = await service.resolve(
+        Uri.parse(
+          'https://learn.example/auth/callback?flow=recovery#token_hash=test-recovery-hash&type=recovery',
+        ),
+      );
+      expect(result.destination, AuthCallbackDestination.resetPassword);
+      expect(requests.single.uri.path, '/auth/v1/verify');
+      expect(requests.single.body['token_hash'], 'test-recovery-hash');
+      expect(requests.single.body['type'], 'recovery');
+      expect(requests.single.body.containsKey('code_verifier'), isFalse);
+      expect(requests.single.body.containsKey('email'), isFalse);
+      expect(client.auth.currentUser?.id, 'callback-user');
+    },
+  );
+
+  test('a consumed recovery hash never reuses an old session to reset', () async {
+    service = SupabaseAuthCallbackService(
+      client,
+      webOrigin: Uri.parse('https://learn.example'),
+    );
+    final uri = Uri.parse(
+      'https://learn.example/auth/callback?flow=recovery#token_hash=single-use-hash&type=recovery',
+    );
+    expect(
+      (await service.resolve(uri)).destination,
+      AuthCallbackDestination.resetPassword,
+    );
+    final reused = await service.resolve(uri);
+    expect(reused.destination, AuthCallbackDestination.login);
+    expect(reused.message, contains('Lupa kata laluan'));
+  });
+
+  test(
+    'recovery verification without a returned session cannot open reset',
+    () async {
+      service = SupabaseAuthCallbackService(
+        client,
+        webOrigin: Uri.parse('https://learn.example'),
+      );
+      await client.auth.setInitialSession(jsonEncode(session()));
+      emptyRecoverySession = true;
+      final result = await service.resolve(
+        Uri.parse(
+          'https://learn.example/auth/callback?flow=recovery#token_hash=test-hash&type=recovery',
+        ),
+      );
+      expect(result.destination, AuthCallbackDestination.login);
+      expect(result.message, contains('Lupa kata laluan'));
+    },
+  );
+
+  test(
+    'web hash recovery rejects mixed credentials or wrong intent before network',
+    () async {
+      service = SupabaseAuthCallbackService(
+        client,
+        webOrigin: Uri.parse('https://learn.example'),
+      );
+      for (final suffix in [
+        '?flow=confirmation#token_hash=hash&type=recovery',
+        '?flow=recovery#token_hash=hash&type=email',
+        '?flow=recovery#token_hash=&type=recovery',
+        '?flow=recovery&code=code#token_hash=hash&type=recovery',
+        '?flow=recovery#token_hash=hash&type=recovery&access_token=token',
+      ]) {
+        expect(
+          (await service.resolve(
+            Uri.parse('https://learn.example/auth/callback$suffix'),
+          )).destination,
+          AuthCallbackDestination.login,
+          reason: suffix,
+        );
+      }
+      expect(requests, isEmpty);
+    },
+  );
+
+  test(
+    'old web recovery code missing verifier gives reset-specific guidance',
+    () async {
+      service = SupabaseAuthCallbackService(
+        client,
+        webOrigin: Uri.parse('https://learn.example'),
+      );
+      final result = await service.resolve(
+        Uri.parse(
+          'https://learn.example/auth/callback?flow=recovery&code=old-email-code',
+        ),
+      );
+      expect(result.destination, AuthCallbackDestination.login);
+      expect(result.message, contains('Lupa kata laluan'));
+      expect(requests, isEmpty);
+    },
+  );
 
   test(
     'web callback rejects foreign origins before any network request',

@@ -144,6 +144,8 @@ test('private data, callback requests and unexpected asset queries are never cac
     'https://db.supabase.co/rest/v1/profiles',
     `${origin}/api/private`,
     `${origin}/auth/callback?code=private-code`,
+    `${origin}/flutter_bootstrap.js?auth_entry=2`,
+    `${origin}/main.dart.js?auth_entry=2`,
     `${origin}/main.dart.js?access_token=private-token`,
     `${origin}/storage/profile.jpg`,
   ]) {

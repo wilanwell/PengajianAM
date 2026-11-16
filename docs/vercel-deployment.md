@@ -48,6 +48,10 @@ Deployment berjaya pada 16 November 2026:
 
 Deployment ini dihantar melalui CLI. Auto-deploy daripada GitHub belum disambungkan. Untuk perubahan Flutter/aset, bina semula, sediakan pakej dan deploy dengan arahan di atas. Data dinamik kekal di backend Supabase sedia ada.
 
+### Susulan reset PWA — 17 November 2026
+
+Build `cc798afe1c2db3c3d862` diterbitkan sebagai `https://pengajian-am-stpm-b93z1x0kn-pengajian-am-stpm.vercel.app` dan alias production dikemas kini. Semakan awam mengesahkan semua 46 aset SHA-256, routing, MIME serta header. 708 ujian Flutter, 25 ujian Node dan analyzer lulus. Callback kini menyokong proof recovery e-mel merentas browser dan memintas runtime cache lama khusus pada entrypoint authentication. Selepas deployment, template `supabase/templates/recovery.html` disimpan dalam Supabase; subject, Site URL, redirect allowlist dan pautan Android dikekalkan. Butiran serta status ujian pengguna: `docs/production-account-test-2026-11-16.md`.
+
 Penghantaran e-mel pengesahan/reset sebenar dan pemasangan iPhone masih perlu diuji pada domain production menggunakan akaun/peranti pengguna. Sesi localhost tidak berpindah secara automatik ke domain baharu; log masuk semula apabila diperlukan.
 
 Rujukan: https://vercel.com/docs/cli/deploy dan https://vercel.com/docs/build-output-api/configuration

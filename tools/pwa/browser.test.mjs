@@ -39,6 +39,16 @@ test('ordinary learning links are not rewritten or mistaken for auth', async () 
   assert.equal(JSON.parse(api.stateJson()).ready, false);
 });
 
+test('recovery token hash is captured privately and removed from the address bar', async () => {
+  const href = 'https://learn.example/auth/callback?flow=recovery#token_hash=private-hash&type=recovery';
+  const { api, replacements } = await runtime(href);
+  assert.equal(api.initialAuthUrl, href);
+  assert.deepEqual(replacements, ['/#/auth/callback']);
+  assert.equal(api.stateJson().includes('private-hash'), false);
+  api.clearAuthUrl();
+  assert.equal(api.initialAuthUrl, null);
+});
+
 test('refreshing a scrubbed callback routes safely instead of leaving a spinner', async () => {
   const { api } = await runtime('https://learn.example/#/auth/callback');
   assert.equal(new URL(api.initialAuthUrl).searchParams.get('error_code'), 'callback_lost');
@@ -55,4 +65,29 @@ test('a second app tab cannot edit learning records concurrently', async () => {
   const state = JSON.parse(api.stateJson());
   assert.equal(state.tabActive, false);
   assert.equal(state.tabBlocked, true);
+});
+
+test('callback loads fresh bootstrap and Dart entrypoint despite an old worker', async () => {
+  const html = await readFile(new URL('../../web/index.html', import.meta.url), 'utf8');
+  const entry = html.match(/<script id="flutter-entry">([\s\S]*?)<\/script>/)?.[1];
+  assert.ok(entry, 'shell must choose its entrypoint before Flutter starts');
+  const bootstrap = (await readFile(new URL('../../web/flutter_bootstrap.js', import.meta.url), 'utf8'))
+    .replace('{{flutter_js}}', '').replace('{{flutter_build_config}}', '');
+  for (const callback of [false, true]) {
+    const scripts = [];
+    let startupFailed = false;
+    const window = { paBrowser: { initialAuthUrl: callback ? 'captured' : null }, addEventListener() {}, paStartupFailed() { startupFailed = true; } };
+    const document = { baseURI: 'https://learn.example/', createElement: () => ({}), body: { appendChild: (script) => scripts.push(script) } };
+    vm.runInNewContext(entry, { window, document });
+    const scriptUrl = new URL(scripts[0].src, document.baseURI);
+    assert.equal(scriptUrl.pathname, '/flutter_bootstrap.js');
+    assert.equal(scriptUrl.searchParams.has('auth_entry'), callback);
+    scripts[0].onerror();
+    assert.equal(startupFailed, true);
+    const _flutter = { buildConfig: { builds: [{ mainJsPath: 'main.dart.js' }] }, loader: { load: async () => {} } };
+    vm.runInNewContext(bootstrap, { window, document, _flutter, URL });
+    const mainUrl = new URL(_flutter.buildConfig.builds[0].mainJsPath, document.baseURI);
+    assert.equal(mainUrl.pathname, '/main.dart.js');
+    assert.equal(mainUrl.searchParams.has('auth_entry'), callback);
+  }
 });

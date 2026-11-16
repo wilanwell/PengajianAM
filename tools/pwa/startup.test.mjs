@@ -20,7 +20,7 @@ test('shell catches missing bootstrap and main scripts before Flutter can report
   vm.runInNewContext(guard, { window, document, setTimeout() {}, clearTimeout() {} });
   handlers.get('error')({ target: { tagName: 'SCRIPT', src: 'main.dart.js' } });
   assert.match(message.textContent, /Sambungkan Internet/);
-  assert.match(html, /flutter_bootstrap\.js[^>]+onerror=/);
+  assert.match(html, /entry\.onerror\s*=\s*\(\)\s*=>\s*window\.paStartupFailed\(\)/);
 });
 
 test('engine startup failures reach the shell and font resources use the local origin', async () => {

@@ -27,9 +27,19 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
     message: 'Jika e-mel sudah disahkan, sila log masuk untuk meneruskan.',
   );
 
+  static const _recoveryFailure = AuthCallbackResult(
+    AuthCallbackDestination.login,
+    message:
+        'Pautan reset belum dapat disahkan. Buka Lupa kata laluan '
+        'untuk meminta pautan reset baharu.',
+  );
+
   @override
   Future<AuthCallbackResult> resolve(Uri uri) async {
     if (!AuthCallbackLinks.accepts(uri, webOrigin: _origin)) return loginResult;
+    final webRecovery =
+        _origin != null &&
+        AuthCallbackLinks.isRecovery(uri, webOrigin: _origin);
     try {
       final parameters = {
         ...uri.queryParameters,
@@ -48,6 +58,7 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
         'error_code',
         'error_description',
       ].any(parameters.containsKey)) {
+        if (webRecovery) return _recoveryFailure;
         return const AuthCallbackResult(
           AuthCallbackDestination.login,
           message:
@@ -56,6 +67,29 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
               'dan tekan "Tidak terima e-mel pengesahan?" untuk pautan '
               'baharu.',
         );
+      }
+
+      if (parameters.containsKey('token_hash')) {
+        // The server verifies the one-use recovery proof from the email.
+        // Unlike a PKCE code, this proof does not need browser-local storage.
+        final tokenHash = parameters['token_hash'];
+        if (!webRecovery ||
+            parameters['type'] != 'recovery' ||
+            tokenHash == null ||
+            tokenHash.isEmpty ||
+            const [
+              'code',
+              'access_token',
+              'refresh_token',
+            ].any(parameters.containsKey)) {
+          return _recoveryFailure;
+        }
+        final response = await client.auth
+            .verifyOTP(type: OtpType.recovery, tokenHash: tokenHash)
+            .timeout(const Duration(seconds: 15));
+        final session = response.session;
+        if (session == null || session.isExpired) return _recoveryFailure;
+        return const AuthCallbackResult(AuthCallbackDestination.resetPassword);
       }
 
       final hasCredentials =
@@ -93,7 +127,7 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
       // A plain "Open app" link must not create a session or permit password
       // recovery. Validate an existing session before opening the dashboard.
       if (AuthCallbackLinks.isRecovery(uri, webOrigin: _origin)) {
-        return loginResult;
+        return webRecovery ? _recoveryFailure : loginResult;
       }
       final session = client.auth.currentSession;
       if (session == null) return loginResult;
@@ -113,6 +147,6 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
       // Includes a missing PKCE verifier when the link opens on another device,
       // expired codes and offline requests. Never log callback credentials.
     }
-    return loginResult;
+    return webRecovery ? _recoveryFailure : loginResult;
   }
 }

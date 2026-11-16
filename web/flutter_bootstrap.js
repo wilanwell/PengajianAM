@@ -1,6 +1,12 @@
 {{flutter_js}}
 {{flutter_build_config}}
 
+if (window.paBrowser?.initialAuthUrl) {
+  for (const build of _flutter.buildConfig.builds) {
+    if (build.mainJsPath) build.mainJsPath += '?auth_entry=2';
+  }
+}
+
 window.addEventListener('flutter-first-frame', () => {
   clearTimeout(window.paStartupWatchdog);
   document.getElementById('startup')?.remove();

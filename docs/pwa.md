@@ -42,7 +42,11 @@ Tambahkan kedua-dua URL tepat ini secara additive pada **Supabase → Authentica
 
 Semak template pengesahan/recovery menggunakan redirect yang dihantar (contohnya `ConfirmationURL` yang disediakan Supabase atau konfigurasi `RedirectTo` yang sesuai), bukan memaksa semua pengguna kembali ke Site URL Android/legal.
 
-`pwa.js` menangkap callback awal, kemudian membersihkan query/fragment daripada address bar sebelum Flutter dimulakan. Auto-detection SDK kekal dimatikan; satu listener aplikasi melakukan pertukaran callback. Origin lain, path yang salah dan callback tidak sah ditolak. PKCE yang dibuka dalam browser/peranti berlainan mungkin tiada verifier; pengguna akan mendapat laluan log masuk yang selamat.
+`pwa.js` menangkap callback awal, kemudian membersihkan query/fragment daripada address bar sebelum Flutter dimulakan. Auto-detection SDK kekal dimatikan; satu listener aplikasi melakukan pertukaran callback. Origin lain, path yang salah dan callback tidak sah ditolak.
+
+Reset web menggunakan `supabase/templates/recovery.html`: pautan e-mel membawa `TokenHash` sekali guna dalam fragment ke callback recovery yang tepat. Aplikasi memanggil `verifyOTP(type: OtpType.recovery, tokenHash: ...)` dan hanya membuka borang reset apabila respons mempunyai sesi sah. Ini menyokong pautan yang dibuka dalam browser berlainan tanpa verifier PKCE asal. Token tidak dimasukkan ke log, route Flutter atau cache. Pautan lama berasaskan PKCE masih memerlukan browser asal; minta e-mel baharu selepas perubahan template. Pautan Android mengekalkan `ConfirmationURL`.
+
+Shell callback sentiasa dimuatkan melalui network. Untuk mengelakkan runtime lama daripada service worker terdahulu, callback memuatkan bootstrap dan Dart entrypoint dengan query `auth_entry=2`; worker lama dan baharu tidak memintas URL yang mempunyai query. Sumber latihan biasa terus menggunakan cache offline. Ini tidak memaksa kemas kini tab kuiz lain.
 
 Build hanya mengandungi publishable key untuk client. Service worker hanya menyimpan aset statik yang disenaraikan oleh build: tiada respons API, token, callback atau foto profil peribadi dicache olehnya. Sesi auth browser masih diurus storan SDK biasa dan berasingan daripada Cache Storage service worker.
 
