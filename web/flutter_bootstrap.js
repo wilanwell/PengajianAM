@@ -2,16 +2,21 @@
 {{flutter_build_config}}
 
 window.addEventListener('flutter-first-frame', () => {
+  clearTimeout(window.paStartupWatchdog);
   document.getElementById('startup')?.remove();
 }, { once: true });
 
+const flutterConfig = {
+  canvasKitBaseUrl: new URL('canvaskit/', document.baseURI).href,
+  fontFallbackBaseUrl: new URL('fonts/', document.baseURI).href,
+};
+
 _flutter.loader.load({
-  config: { canvasKitBaseUrl: 'canvaskit/' },
-}).catch(() => {
-  const message = document.getElementById('startup-message');
-  if (message) message.textContent = 'Aplikasi belum dapat dimuatkan. Sambungkan Internet dan cuba semula.';
-  const button = document.createElement('button');
-  button.textContent = 'Cuba semula';
-  button.onclick = () => window.location.reload();
-  document.getElementById('startup')?.appendChild(button);
-});
+  config: flutterConfig,
+  onEntrypointLoaded: async (initializer) => {
+    try {
+      const runner = await initializer.initializeEngine(flutterConfig);
+      await runner.runApp();
+    } catch (_) { window.paStartupFailed(); }
+  },
+}).catch(() => window.paStartupFailed());

@@ -267,10 +267,7 @@ void main() {
 
     expect(find.widgetWithText(FilledButton, 'Log Masuk'), findsOneWidget);
 
-    expect(
-      find.byKey(const Key('login-request-confirmation')),
-      findsOneWidget,
-    );
+    expect(find.byKey(const Key('login-request-confirmation')), findsOneWidget);
   });
 
   testWidgets('borang log masuk muat pada skrin telefon', (tester) async {

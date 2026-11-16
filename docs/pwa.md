@@ -14,13 +14,14 @@ node tools/serve_pwa.mjs
 
 Buka **http://localhost:8787/**. Kekalkan origin dan port ini semasa mencuba supaya sesi serta kemajuan browser yang sama digunakan. `127.0.0.1` dan port lain mempunyai storan berasingan.
 
-Build biasa `flutter build web` tidak menggantikan skrip PWA: skrip di atas menjana senarai aset dan versi cache daripada keluaran sebenar. Bootstrap menggunakan CanvasKit tempatan; build mematikan CDN dan service worker caching Flutter. Pilihan SDK `--pwa-strategy=none` deprecated tetapi masih digunakan oleh SDK terkunci ini. Semak semula apabila menaik taraf Flutter.
+Build biasa `flutter build web` tidak menggantikan skrip PWA: skrip di atas menjana senarai aset, SHA-256 setiap fail dan versi cache daripada keluaran sebenar. Bootstrap menggunakan CanvasKit dan Roboto tempatan; build mematikan CDN, semakan percubaan Wasm dan service worker caching Flutter. Pilihan SDK `--pwa-strategy=none` deprecated tetapi masih digunakan oleh SDK terkunci ini. Semak semula apabila menaik taraf Flutter. Font Roboto dibundel bersama lesen dalam `web/fonts/`.
 
 Preview hanya mendengar pada loopback komputer. Ia menyajikan `/auth/callback` sebagai app shell, menghantar MIME `.wasm` yang betul dan memulangkan 404 sebenar untuk fail tiada. Jangan dedahkan server pembangunan ini sebagai production server.
 
 ## Offline, pemasangan dan tab
 
 - Tunggu label **Latihan tetamu sedia offline** sebelum menutup sambungan Internet. Cache mesti mengandungi semua aset wajib; kegagalan muat turun atau storan tidak menandakan aplikasi sedia offline.
+- Integrity setiap fail diperiksa ketika dimuat turun. Respons HTML yang salah atau fail keluaran berlainan ditolak. **Cuba semula** membaiki aset cache yang hilang pada keluaran sama; jika pelayan sudah mempunyai keluaran baharu, gunakan **Kemas kini**.
 - Guest mode menggunakan soalan terbina. Login, leaderboard dan fungsi pelayan memerlukan Internet. Lawatan pertama tanpa Internet tidak boleh memuat turun aplikasi.
 - **Pasang** ditawarkan apabila browser menyediakan install prompt. Ikon **Cara memasang** memberi panduan menu browser dan Kongsi → Tambah ke Skrin Utama untuk iPhone/iPad. Sokongan pemasangan sebenar perlu diuji pada peranti sasaran.
 - Satu tab aplikasi aktif dibenarkan bagi setiap origin. Tab kedua meminta pengguna menutup tab pertama dan memilih **Cuba semula**. Web Locks dilepaskan browser apabila tab ditutup/reload. Ini melindungi semua latihan setempat, termasuk esei dan ABK, daripada penulisan silang tab.

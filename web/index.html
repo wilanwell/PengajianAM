@@ -24,7 +24,32 @@
     #startup button { margin: 16px auto 0; padding: 10px 20px; border: 0; border-radius: 12px; background: #092e5d; color: white; cursor: pointer; font: inherit; }
   </style>
   <!-- Capture and scrub auth credentials before the Flutter router loads. -->
-  <script src="pwa.js"></script>
+  <script id="startup-guard">
+    window.paStartupFailed = () => {
+      window.paStartupError = true;
+      const shell = document.getElementById('startup');
+      if (!shell) return;
+      document.getElementById('startup-message').textContent =
+        'Aplikasi belum dapat dimuatkan. Sambungkan Internet dan cuba semula.';
+      if (!document.getElementById('startup-retry')) {
+        const button = document.createElement('button');
+        button.id = 'startup-retry';
+        button.textContent = 'Cuba semula';
+        button.onclick = () => window.location.reload();
+        shell.appendChild(button);
+      }
+    };
+    window.addEventListener('error', (event) => {
+      if (event.target?.tagName === 'SCRIPT' || event.target === window) window.paStartupFailed();
+    }, true);
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.paStartupError) window.paStartupFailed();
+    });
+    window.paStartupWatchdog = setTimeout(() => {
+      if (document.getElementById('startup')) window.paStartupFailed();
+    }, 45000);
+  </script>
+  <script src="pwa.js" onerror="window.paStartupFailed()"></script>
 </head>
 <body>
   <div id="startup" role="status" aria-live="polite">
@@ -33,6 +58,6 @@
     <p id="startup-message">Menyediakan aplikasi…</p>
   </div>
   <noscript>Aktifkan JavaScript untuk menggunakan aplikasi latihan ini.</noscript>
-  <script src="flutter_bootstrap.js" async></script>
+  <script src="flutter_bootstrap.js" async onerror="window.paStartupFailed()"></script>
 </body>
 </html>

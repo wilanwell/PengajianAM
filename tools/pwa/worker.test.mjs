@@ -2,6 +2,7 @@ import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 
 const origin = 'https://learn.example';
 const assets = ['index.html', 'main.dart.js', 'assets/guest/catalog.json'];
@@ -11,12 +12,17 @@ async function worker({ failAsset, windows = 1 } = {}) {
   const stores = new Map();
   const calls = [];
   let skipped = 0;
+  const corrupt = new Set();
   const key = (request) => typeof request === 'string' ? request : request.url;
   const network = async (request) => {
     const url = key(request);
     calls.push(url);
     if (url.endsWith(failAsset ?? '__no_failure__')) return new Response('', { status: 404 });
-    return new Response(url.endsWith('index.html') ? '<html>shell</html>' : 'asset');
+    const body = corrupt.has(url) ? '<html>wrong build</html>' : url.endsWith('index.html') ? '<html>shell</html>' : 'asset';
+    if (request.integrity && request.integrity !== `sha256-${createHash('sha256').update(body).digest('base64')}`) {
+      throw new Error('integrity mismatch');
+    }
+    return new Response(body);
   };
   const caches = {
     has: async (name) => stores.has(name),
@@ -49,10 +55,14 @@ async function worker({ failAsset, windows = 1 } = {}) {
   };
   const source = (await readFile(new URL('../../web/pwa-worker.js', import.meta.url), 'utf8'))
     .replace('__PWA_BUILD__', JSON.stringify('test-build'))
-    .replace('__PWA_ASSETS__', JSON.stringify(assets));
+    .replace('__PWA_ASSETS__', JSON.stringify(assets))
+    .replace('__PWA_INTEGRITY__', JSON.stringify(Object.fromEntries(assets.map((name) => [
+      name, `sha256-${createHash('sha256').update(name === 'index.html' ? '<html>shell</html>' : 'asset').digest('base64')}`,
+    ]))));
   vm.runInNewContext(source, { self, caches, fetch: network, Request, Response, URL, console });
   return {
     stores, calls,
+    corruptAsset: (name) => corrupt.add(`${origin}/${name}`),
     get skipped() { return skipped; },
     async event(name) {
       let promise;
@@ -101,6 +111,30 @@ test('evicted cache entries invalidate offline readiness', async () => {
   await w.event('install');
   [...w.stores.values()][0].delete(`${origin}/main.dart.js`);
   assert.equal((await w.message('PWA_STATUS')).ready, false);
+});
+
+test('retry repairs an evicted asset without requiring a different build', async () => {
+  const w = await worker();
+  await w.event('install');
+  [...w.stores.values()][0].delete(`${origin}/main.dart.js`);
+  assert.equal((await w.message('PWA_STATUS')).ready, false);
+  assert.equal((await w.message('PWA_REPAIR')).ready, true);
+  assert.equal(await (await w.request(`${origin}/main.dart.js`)).text(), 'asset');
+});
+
+test('HTTP 200 HTML fallback or changed release cannot become a ready cache', async () => {
+  const w = await worker();
+  w.corruptAsset('main.dart.js');
+  await assert.rejects(w.event('install'), /integrity mismatch/);
+  assert.equal((await w.message('PWA_STATUS')).ready, false);
+});
+
+test('repair refuses new-release bytes in an older active cache', async () => {
+  const w = await worker();
+  await w.event('install');
+  [...w.stores.values()][0].delete(`${origin}/main.dart.js`);
+  w.corruptAsset('main.dart.js');
+  assert.equal((await w.message('PWA_REPAIR')).ready, false);
 });
 
 test('private data, callback requests and unexpected asset queries are never cached', async () => {

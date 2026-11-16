@@ -6,7 +6,11 @@
   let installPrompt;
   let reloadRequested = false;
   const current = new URL(window.location.href);
-  const initialAuthUrl = current.pathname === '/auth/callback' ? current.href : null;
+  const initialAuthUrl = current.pathname === '/auth/callback'
+    ? current.href
+    : current.hash.split('?')[0] === '#/auth/callback'
+      ? `${current.origin}/auth/callback?error_code=callback_lost`
+      : null;
   if (initialAuthUrl) window.history.replaceState(null, '', '/#/auth/callback');
 
   const emit = (patch) => {
@@ -30,10 +34,10 @@
       await new Promise(() => {});
     }).catch(() => { claimingTab = false; emit({ tabBlocked: true }); });
   }
-  const message = (worker, type) => new Promise((resolve, reject) => {
+  const message = (worker, type, timeout = 15000) => new Promise((resolve, reject) => {
     if (!worker) { resolve({ ready: false }); return; }
     const channel = new MessageChannel();
-    const timer = setTimeout(() => { channel.port1.close(); reject(new Error('Worker timeout')); }, 15000);
+    const timer = setTimeout(() => { channel.port1.close(); reject(new Error('Worker timeout')); }, timeout);
     channel.port1.onmessage = (event) => {
       clearTimeout(timer);
       channel.port1.close();
@@ -114,7 +118,14 @@
       claimTab();
       emit({ error: null, preparing: true });
       if (!registration) { await start(); return; }
-      try { await registration.update(); await refreshStatus(); }
+      try {
+        await registration.update();
+        if (!state.ready && registration.active && !registration.waiting) {
+          const repaired = await message(registration.active, 'PWA_REPAIR', 120000);
+          if (!repaired.ready) throw new Error('Offline repair incomplete');
+        }
+        await refreshStatus();
+      }
       catch (_) { emit({ preparing: false, error: 'Muat turun offline gagal. Sambungkan Internet dan cuba semula.' }); }
     },
     async withGuestLock(action) {

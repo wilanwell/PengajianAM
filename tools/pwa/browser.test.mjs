@@ -39,6 +39,11 @@ test('ordinary learning links are not rewritten or mistaken for auth', async () 
   assert.equal(JSON.parse(api.stateJson()).ready, false);
 });
 
+test('refreshing a scrubbed callback routes safely instead of leaving a spinner', async () => {
+  const { api } = await runtime('https://learn.example/#/auth/callback');
+  assert.equal(new URL(api.initialAuthUrl).searchParams.get('error_code'), 'callback_lost');
+});
+
 test('guest transaction uses a browser lock and propagates storage failure', async () => {
   const { api } = await runtime('https://learn.example/');
   assert.equal(await api.withGuestLock(async () => 'saved'), 'saved');

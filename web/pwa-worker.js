@@ -1,11 +1,25 @@
 /* Build placeholders are replaced by tools/build_pwa.mjs. */
 const BUILD = __PWA_BUILD__;
 const ASSETS = __PWA_ASSETS__;
+const INTEGRITY = __PWA_INTEGRITY__;
 const CACHE = `pa-pwa-${BUILD}`;
 const scope = self.registration.scope;
 const assetUrls = ASSETS.map((asset) => new URL(asset, scope).href);
 const allowed = new Set(assetUrls);
 const shell = new URL('index.html', scope).href;
+
+const assetRequest = (asset) => new Request(new URL(asset, scope).href, {
+  cache: 'reload',
+  integrity: INTEGRITY[asset],
+});
+
+async function repairCache() {
+  const cache = await caches.open(CACHE);
+  const keys = new Set((await cache.keys()).map((request) => request.url));
+  const missing = ASSETS.filter((asset) => !keys.has(new URL(asset, scope).href));
+  if (missing.length) await cache.addAll(missing.map(assetRequest));
+  return offlineReady();
+}
 
 async function offlineReady() {
   if (!await caches.has(CACHE)) return false;
@@ -18,7 +32,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     try {
       const cache = await caches.open(CACHE);
-      await cache.addAll(assetUrls.map((url) => new Request(url, { cache: 'reload' })));
+      await cache.addAll(ASSETS.map(assetRequest));
     } catch (error) {
       await caches.delete(CACHE);
       throw error;
@@ -59,6 +73,11 @@ self.addEventListener('message', (event) => {
   const reply = (value) => event.ports?.[0]?.postMessage(value);
   if (event.data?.type === 'PWA_STATUS') {
     event.waitUntil((async () => reply({ ready: await offlineReady(), build: BUILD }))());
+  } else if (event.data?.type === 'PWA_REPAIR') {
+    event.waitUntil((async () => {
+      try { reply({ ready: await repairCache(), build: BUILD }); }
+      catch (_) { reply({ ready: false, build: BUILD }); }
+    })());
   } else if (event.data?.type === 'PWA_ACTIVATE') {
     event.waitUntil((async () => {
       const tabs = (await self.clients.matchAll({ type: 'window', includeUncontrolled: true }))

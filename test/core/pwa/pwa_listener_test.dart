@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:go_router/go_router.dart';
 import 'package:pengajian_am_stpm_objektif/core/pwa/pwa_listener.dart';
 import 'package:pengajian_am_stpm_objektif/core/pwa/pwa_status.dart';
 
@@ -97,6 +98,57 @@ void main() {
     expect(find.text('Latihan'), findsNothing);
     expect(find.text('Aplikasi sedang dibuka di tab lain'), findsOneWidget);
     expect(find.text('Cuba semula'), findsOneWidget);
+  });
+
+  testWidgets('dialogs work above the real router Navigator', (tester) async {
+    final router = GoRouter(
+      routes: [
+        GoRoute(
+          path: '/',
+          builder: (_, _) => const Scaffold(body: Text('Latihan')),
+        ),
+      ],
+    );
+    addTearDown(router.dispose);
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          pwaEnabledProvider.overrideWithValue(true),
+          pwaStatusProvider.overrideWith(
+            (ref) => Stream.value(
+              const PwaStatus(ready: true, updateAvailable: true),
+            ),
+          ),
+          pwaActionsProvider.overrideWithValue(
+            PwaActions(
+              update: () async {
+                updates++;
+              },
+            ),
+          ),
+        ],
+        child: MaterialApp.router(
+          routerConfig: router,
+          builder: (_, child) => PwaListener(
+            navigatorKey: router.routerDelegate.navigatorKey,
+            child: child!,
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Cara memasang'));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(find.text('Pasang pada peranti'), findsOneWidget);
+    await tester.tap(find.text('Faham'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Kemas kini'));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.widgetWithText(FilledButton, 'Muat semula'));
+    await tester.pumpAndSettle();
+    expect(updates, 1);
   });
 
   for (final width in [360.0, 768.0, 1280.0]) {

@@ -185,6 +185,40 @@ void main() {
       expect(requests, isEmpty);
     },
   );
+  test(
+    'refreshing a scrubbed web callback gives actionable login guidance',
+    () async {
+      service = SupabaseAuthCallbackService(
+        client,
+        webOrigin: Uri.parse('http://localhost:8787'),
+      );
+      final result = await service.resolve(
+        Uri.parse(
+          'http://localhost:8787/auth/callback?error_code=callback_lost',
+        ),
+      );
+      expect(result.destination, AuthCallbackDestination.login);
+      expect(result.message, contains('Buka semula pautan'));
+      expect(requests, isEmpty);
+    },
+  );
+
+  test(
+    'native reset URL cannot turn a signup exchange into recovery',
+    () async {
+      await client.auth.signUp(
+        email: 'test@example.com',
+        password: 'test-password-only',
+      );
+      final result = await service.resolve(
+        Uri.parse(
+          'com.welljoel.pengajianam://reset-password/?code=signup-code',
+        ),
+      );
+      expect(result.destination, AuthCallbackDestination.login);
+    },
+  );
+
   test('recovery PKCE opens reset password instead of dashboard', () async {
     await client.auth.resetPasswordForEmail('test@example.com');
     final result = await service.resolve(

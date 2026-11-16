@@ -35,6 +35,14 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
         ...uri.queryParameters,
         ...Uri.splitQueryString(uri.fragment),
       };
+      if (parameters['error_code'] == 'callback_lost') {
+        return const AuthCallbackResult(
+          AuthCallbackDestination.login,
+          message:
+              'Buka semula pautan dalam e-mel anda, atau minta pautan '
+              'pengesahan/reset baharu pada halaman log masuk.',
+        );
+      }
       if ([
         'error',
         'error_code',
@@ -70,6 +78,7 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
         if (AuthCallbackLinks.isRecovery(uri, webOrigin: _origin)) {
           // A successful PKCE exchange consumes the verifier; the dedicated
           // recovery callback supplies the flow when the SDK omits redirectType.
+          if (_origin == null) return loginResult;
           return const AuthCallbackResult(
             AuthCallbackDestination.resetPassword,
           );

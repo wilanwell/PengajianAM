@@ -5,12 +5,16 @@ import 'pwa_status.dart';
 
 /// Browser-only shell. Native layouts and Play updates retain their own flow.
 class PwaListener extends ConsumerWidget {
-  const PwaListener({required this.child, super.key});
+  const PwaListener({required this.child, this.navigatorKey, super.key});
   final Widget child;
+  final GlobalKey<NavigatorState>? navigatorKey;
+
+  BuildContext _dialogContext(BuildContext context) =>
+      navigatorKey?.currentState?.overlay?.context ?? context;
 
   Future<void> _confirmUpdate(BuildContext context, PwaActions actions) async {
     final confirmed = await showDialog<bool>(
-      context: context,
+      context: _dialogContext(context),
       builder: (context) => AlertDialog(
         title: const Text('Muat semula aplikasi?'),
         content: const Text(
@@ -33,7 +37,7 @@ class PwaListener extends ConsumerWidget {
 
   void _installHelp(BuildContext context) {
     showDialog<void>(
-      context: context,
+      context: _dialogContext(context),
       builder: (context) => AlertDialog(
         title: const Text('Pasang pada peranti'),
         content: const Text(
@@ -166,10 +170,10 @@ class PwaListener extends ConsumerWidget {
                         child: const Text('Pasang'),
                       )
                     else
-                      IconButton(
-                        tooltip: 'Cara memasang',
+                      TextButton.icon(
                         onPressed: () => _installHelp(context),
                         icon: const Icon(Icons.install_mobile, size: 20),
+                        label: const Text('Cara memasang'),
                       ),
                 ],
               ),

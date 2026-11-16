@@ -43,6 +43,7 @@ class App extends ConsumerWidget {
        */
       builder: (context, child) {
         return PwaListener(
+          navigatorKey: router.routerDelegate.navigatorKey,
           child: AuthCallbackNavigationListener(
             child: NetworkStatusBannerListener(
               scaffoldMessengerKey: rootScaffoldMessengerKey,
