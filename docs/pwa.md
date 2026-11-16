@@ -1,6 +1,6 @@
 # Flutter Web / PWA
 
-PWA berkongsi aplikasi Flutter dan backend Android sedia ada. Fasa ini menyediakan build release dan preview setempat; belum diterbitkan pada domain awam.
+PWA berkongsi aplikasi Flutter dan backend Android sedia ada. Versi awam tersedia di **https://pengajian-am-stpm.vercel.app**. Arahan deployment dan bukti semakan ada dalam [vercel-deployment.md](vercel-deployment.md); preview setempat masih boleh digunakan untuk pembangunan.
 
 ## Bina dan buka
 
