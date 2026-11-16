@@ -142,6 +142,38 @@ void main() {
     expect(exchange.body['code_verifier'], isNotEmpty);
     expect(storage.values, isEmpty);
   });
+
+  test('web PKCE recovery exchanges on its own origin', () async {
+    service = SupabaseAuthCallbackService(
+      client,
+      webOrigin: Uri.parse('http://localhost:8787'),
+    );
+    await client.auth.resetPasswordForEmail('test@example.com');
+    final result = await service.resolve(
+      Uri.parse(
+        'http://localhost:8787/auth/callback?flow=recovery&code=test-code',
+      ),
+    );
+    expect(result.destination, AuthCallbackDestination.resetPassword);
+    expect(requests.where((r) => r.uri.path.endsWith('/token')).length, 1);
+  });
+
+  test(
+    'web callback rejects foreign origins before any network request',
+    () async {
+      service = SupabaseAuthCallbackService(
+        client,
+        webOrigin: Uri.parse('http://localhost:8787'),
+      );
+      final result = await service.resolve(
+        Uri.parse(
+          'https://evil.example/auth/callback?flow=recovery&code=test-code',
+        ),
+      );
+      expect(result.destination, AuthCallbackDestination.login);
+      expect(requests, isEmpty);
+    },
+  );
   test(
     'missing verifier on another device goes to login, even with old session',
     () async {

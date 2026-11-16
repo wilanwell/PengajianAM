@@ -93,6 +93,28 @@ void main() {
     expect(requestBody['email'], 'aina@example.com');
   });
 
+  test('web signup and recovery stay on their browser origin', () async {
+    repository = SupabaseAuthSessionRepository(
+      client,
+      const NetworkRequestExecutor(),
+      webOrigin: Uri.parse('http://localhost:8787'),
+    );
+    await repository.signUp(
+      displayName: 'Aina',
+      email: 'aina@example.com',
+      password: 'test-password-only',
+    );
+    expect(
+      requestUri.queryParameters['redirect_to'],
+      'http://localhost:8787/auth/callback?flow=confirmation',
+    );
+    await repository.sendPasswordResetEmail(email: 'aina@example.com');
+    expect(
+      requestUri.queryParameters['redirect_to'],
+      'http://localhost:8787/auth/callback?flow=recovery',
+    );
+  });
+
   test('a new email creates an account with its email identity', () async {
     signupExtra = {
       'identities': [

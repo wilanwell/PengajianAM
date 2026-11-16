@@ -10,9 +10,13 @@ import 'package:pengajian_am_stpm_objektif/features/app_update/presentation/app_
 class _FakeRepository implements AppReleasePolicyRepository {
   _FakeRepository(this.policy);
   AppReleasePolicy? policy;
+  int loads = 0;
 
   @override
-  Future<AppReleasePolicy?> load() async => policy;
+  Future<AppReleasePolicy?> load() async {
+    loads++;
+    return policy;
+  }
 }
 
 class _FakeGateway implements PlayUpdateGateway {
@@ -46,9 +50,11 @@ ProviderContainer _container({
   required _FakeRepository repository,
   required _FakeGateway gateway,
   int build = 16,
+  bool androidUpdates = true,
 }) {
   final container = ProviderContainer(
     overrides: [
+      androidUpdatesEnabledProvider.overrideWithValue(androidUpdates),
       appReleasePolicyRepositoryProvider.overrideWithValue(repository),
       playUpdateGatewayProvider.overrideWithValue(gateway),
       currentAppBuildProvider.overrideWithValue(() async => build),
@@ -74,6 +80,28 @@ void main() {
   });
 
   group('AppUpdateController', () {
+    test('web never reads Android policy or opens Google Play', () async {
+      final repository = _FakeRepository(
+        const AppReleasePolicy(minSupportedBuild: 999),
+      );
+      final gateway = _FakeGateway()..offer = PlayUpdateOffer.flexible;
+      final container = _container(
+        repository: repository,
+        gateway: gateway,
+        androidUpdates: false,
+      );
+      final controller = container.read(appUpdateControllerProvider.notifier);
+      await controller.check();
+      await controller.updateNow();
+      expect(repository.loads, 0);
+      expect(gateway.storeOpened, 0);
+      expect(gateway.immediate, 0);
+      expect(
+        container.read(appUpdateControllerProvider).status,
+        AppUpdateStatus.idle,
+      );
+    });
+
     test('blocks when the build is below the server minimum', () async {
       final gateway = _FakeGateway()..offer = PlayUpdateOffer.flexible;
       final container = _container(

@@ -2,6 +2,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../../../core/config/auth_callback_links.dart';
 import '../../../../core/errors/error_reporter.dart';
+import '../../../../core/platform/browser_bridge.dart';
 
 enum AuthCallbackDestination { home, login, resetPassword }
 
@@ -16,8 +17,11 @@ abstract interface class AuthCallbackService {
 }
 
 class SupabaseAuthCallbackService implements AuthCallbackService {
-  const SupabaseAuthCallbackService(this.client);
+  const SupabaseAuthCallbackService(this.client, {Uri? webOrigin})
+    : _webOrigin = webOrigin;
   final SupabaseClient client;
+  final Uri? _webOrigin;
+  Uri? get _origin => _webOrigin ?? browserOrigin;
 
   static const loginResult = AuthCallbackResult(
     AuthCallbackDestination.login,
@@ -26,7 +30,7 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
 
   @override
   Future<AuthCallbackResult> resolve(Uri uri) async {
-    if (!AuthCallbackLinks.accepts(uri)) return loginResult;
+    if (!AuthCallbackLinks.accepts(uri, webOrigin: _origin)) return loginResult;
     try {
       final parameters = {
         ...uri.queryParameters,
@@ -64,7 +68,13 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
             AuthCallbackDestination.resetPassword,
           );
         }
-        if (AuthCallbackLinks.isRecovery(uri)) return loginResult;
+        if (AuthCallbackLinks.isRecovery(uri, webOrigin: _origin)) {
+          // A successful PKCE exchange consumes the verifier; the dedicated
+          // recovery callback supplies the flow when the SDK omits redirectType.
+          return const AuthCallbackResult(
+            AuthCallbackDestination.resetPassword,
+          );
+        }
         if (!response.session.isExpired &&
             response.session.user.emailConfirmedAt != null) {
           return const AuthCallbackResult(AuthCallbackDestination.home);
@@ -74,7 +84,9 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
 
       // A plain "Open app" link must not create a session or permit password
       // recovery. Validate an existing session before opening the dashboard.
-      if (AuthCallbackLinks.isRecovery(uri)) return loginResult;
+      if (AuthCallbackLinks.isRecovery(uri, webOrigin: _origin)) {
+        return loginResult;
+      }
       final session = client.auth.currentSession;
       if (session == null) return loginResult;
       if (session.isExpired) {
@@ -87,8 +99,9 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
           user.user?.emailConfirmedAt != null) {
         return const AuthCallbackResult(AuthCallbackDestination.home);
       }
-    } catch (error, stackTrace) {
-      reportError(error, stackTrace);
+    } catch (_, stackTrace) {
+      // SDK errors can include the callback URL. Never report credentials.
+      reportError(StateError('Authentication callback failed.'), stackTrace);
       // Includes a missing PKCE verifier when the link opens on another device,
       // expired codes and offline requests. Never log callback credentials.
     }

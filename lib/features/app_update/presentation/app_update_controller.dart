@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
@@ -5,6 +6,10 @@ import '../../../core/errors/error_reporter.dart';
 import '../../../core/services/supabase_client_provider.dart';
 import '../data/app_release_policy_repository.dart';
 import '../data/play_update_gateway.dart';
+
+final androidUpdatesEnabledProvider = Provider<bool>(
+  (ref) => !kIsWeb && defaultTargetPlatform == TargetPlatform.android,
+);
 
 final appReleasePolicyRepositoryProvider = Provider<AppReleasePolicyRepository>(
   (ref) => SupabaseAppReleasePolicyRepository(ref.read(supabaseClientProvider)),
@@ -57,7 +62,8 @@ class AppUpdateController extends Notifier<AppUpdateState> {
   /// Checks the server minimum first, then Google Play. Any failure leaves the
   /// app usable: an update check must never lock learners out by mistake.
   Future<void> check() async {
-    if (_checking ||
+    if (!ref.read(androidUpdatesEnabledProvider) ||
+        _checking ||
         state.status == AppUpdateStatus.downloading ||
         state.status == AppUpdateStatus.readyToInstall) {
       return;
@@ -90,6 +96,7 @@ class AppUpdateController extends Notifier<AppUpdateState> {
 
   /// "Kemas kini" on the flexible prompt: download in the background.
   Future<void> startUpdate() async {
+    if (!ref.read(androidUpdatesEnabledProvider)) return;
     if (state.status != AppUpdateStatus.available) return;
     state = const AppUpdateState(status: AppUpdateStatus.downloading);
     final downloaded = await ref
@@ -104,6 +111,7 @@ class AppUpdateController extends Notifier<AppUpdateState> {
 
   /// "Mulakan semula": install the downloaded update.
   Future<void> install() async {
+    if (!ref.read(androidUpdatesEnabledProvider)) return;
     if (state.status != AppUpdateStatus.readyToInstall) return;
     try {
       await ref.read(playUpdateGatewayProvider).completeFlexibleUpdate();
@@ -114,6 +122,7 @@ class AppUpdateController extends Notifier<AppUpdateState> {
 
   /// Button on the required-update screen.
   Future<void> updateNow() async {
+    if (!ref.read(androidUpdatesEnabledProvider)) return;
     final gateway = ref.read(playUpdateGatewayProvider);
     if (!await gateway.performImmediateUpdate()) {
       await gateway.openStorePage();

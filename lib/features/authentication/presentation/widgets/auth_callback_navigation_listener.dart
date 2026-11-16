@@ -9,6 +9,7 @@ import '../../../../app/router/route_names.dart';
 import '../../../../app/session/app_authenticated_session_controller.dart';
 import '../../../../core/config/auth_callback_links.dart';
 import '../../../../core/errors/error_reporter.dart';
+import '../../../../core/platform/browser_bridge.dart';
 import '../../../../core/services/supabase_client_provider.dart';
 import '../../data/services/auth_callback_service.dart';
 import '../controllers/auth_session_controller.dart';
@@ -20,11 +21,17 @@ final authCallbackServiceProvider = Provider<AuthCallbackService>((ref) {
 final authCallbackInitialLinkProvider = Provider<Future<Uri?> Function()>((
   ref,
 ) {
-  return () => AppLinks().getInitialLink();
+  return browserOrigin == null
+      ? () => AppLinks().getInitialLink()
+      : () async => initialAuthUri;
 });
 
+final authCallbackOriginProvider = Provider<Uri?>((ref) => browserOrigin);
+
 final authCallbackLinkStreamProvider = Provider<Stream<Uri>>((ref) {
-  return AppLinks().uriLinkStream;
+  return browserOrigin == null
+      ? AppLinks().uriLinkStream
+      : const Stream.empty();
 });
 
 /// Handles cold and warm links without putting tokens in router URLs or logs.
@@ -68,7 +75,15 @@ class _AuthCallbackNavigationListenerState
   }
 
   void _enqueue(Uri uri) {
-    if (!mounted || !AuthCallbackLinks.accepts(uri) || uri == _lastUri) return;
+    if (!mounted ||
+        !AuthCallbackLinks.accepts(
+          uri,
+          webOrigin: ref.read(authCallbackOriginProvider),
+        ) ||
+        uri == _lastUri) {
+      return;
+    }
+    clearAuthUri();
     _lastUri = uri;
     final requestId = ++_requestId;
     // Serialize exchanges so an older request cannot overwrite a newer session.
