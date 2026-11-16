@@ -1,0 +1,58 @@
+# Flutter Web / PWA
+
+PWA berkongsi aplikasi Flutter dan backend Android sedia ada. Fasa ini menyediakan build release dan preview setempat; belum diterbitkan pada domain awam.
+
+## Bina dan buka
+
+Keperluan: Flutter **3.44.4**, Dart **3.12.2**, Node.js **20 atau lebih baharu**.
+
+```powershell
+flutter pub get
+node tools/build_pwa.mjs
+node tools/serve_pwa.mjs
+```
+
+Buka **http://localhost:8787/**. Kekalkan origin dan port ini semasa mencuba supaya sesi serta kemajuan browser yang sama digunakan. `127.0.0.1` dan port lain mempunyai storan berasingan.
+
+Build biasa `flutter build web` tidak menggantikan skrip PWA: skrip di atas menjana senarai aset dan versi cache daripada keluaran sebenar. Bootstrap menggunakan CanvasKit tempatan; build mematikan CDN dan service worker caching Flutter. Pilihan SDK `--pwa-strategy=none` deprecated tetapi masih digunakan oleh SDK terkunci ini. Semak semula apabila menaik taraf Flutter.
+
+Preview hanya mendengar pada loopback komputer. Ia menyajikan `/auth/callback` sebagai app shell, menghantar MIME `.wasm` yang betul dan memulangkan 404 sebenar untuk fail tiada. Jangan dedahkan server pembangunan ini sebagai production server.
+
+## Offline, pemasangan dan tab
+
+- Tunggu label **Latihan tetamu sedia offline** sebelum menutup sambungan Internet. Cache mesti mengandungi semua aset wajib; kegagalan muat turun atau storan tidak menandakan aplikasi sedia offline.
+- Guest mode menggunakan soalan terbina. Login, leaderboard dan fungsi pelayan memerlukan Internet. Lawatan pertama tanpa Internet tidak boleh memuat turun aplikasi.
+- **Pasang** ditawarkan apabila browser menyediakan install prompt. Ikon **Cara memasang** memberi panduan menu browser dan Kongsi → Tambah ke Skrin Utama untuk iPhone/iPad. Sokongan pemasangan sebenar perlu diuji pada peranti sasaran.
+- Satu tab aplikasi aktif dibenarkan bagi setiap origin. Tab kedua meminta pengguna menutup tab pertama dan memilih **Cuba semula**. Web Locks dilepaskan browser apabila tab ditutup/reload. Ini melindungi semua latihan setempat, termasuk esei dan ABK, daripada penulisan silang tab.
+- Transaksi journal guest turut menggunakan Web Lock dan memuat semula preferences. Browser yang tidak menyokong Web Locks meminta pengguna menggunakan browser terkini; tiada fallback penulisan yang berisiko menimpa data.
+- Kemas kini baru menunggu; pengguna memilih **Kemas kini**, kemudian mengesahkan **Muat semula** selepas menyimpan latihan. Tab lain perlu ditutup sebelum worker diaktifkan. Tiada reload automatik ketika menjawab.
+- Storan browser boleh dibersihkan atau kehabisan ruang. Kemajuan guest tidak berpindah secara automatik daripada pemasangan Android ke browser.
+
+## Callback akaun
+
+Android mengekalkan pautan HTTPS legal dan custom scheme asal. Pada web, signup/pengesahan menggunakan:
+
+```text
+http://localhost:8787/auth/callback?flow=confirmation
+http://localhost:8787/auth/callback?flow=recovery
+```
+
+Tambahkan kedua-dua URL tepat ini secara additive pada **Supabase → Authentication → URL Configuration → Redirect URLs** sebelum ujian e-mel sebenar. Kekalkan Site URL dan semua redirect Android sedia ada. Untuk QA pada `127.0.0.1`, senaraikan origin itu secara berasingan jika menguji aliran e-mel di situ. Untuk production, gunakan URL HTTPS tepat pada domain akhir, tanpa wildcard luas.
+
+Semak template pengesahan/recovery menggunakan redirect yang dihantar (contohnya `ConfirmationURL` yang disediakan Supabase atau konfigurasi `RedirectTo` yang sesuai), bukan memaksa semua pengguna kembali ke Site URL Android/legal.
+
+`pwa.js` menangkap callback awal, kemudian membersihkan query/fragment daripada address bar sebelum Flutter dimulakan. Auto-detection SDK kekal dimatikan; satu listener aplikasi melakukan pertukaran callback. Origin lain, path yang salah dan callback tidak sah ditolak. PKCE yang dibuka dalam browser/peranti berlainan mungkin tiada verifier; pengguna akan mendapat laluan log masuk yang selamat.
+
+Build hanya mengandungi publishable key untuk client. Service worker hanya menyimpan aset statik yang disenaraikan oleh build: tiada respons API, token, callback atau foto profil peribadi dicache olehnya. Sesi auth browser masih diurus storan SDK biasa dan berasingan daripada Cache Storage service worker.
+
+## Semakan
+
+```powershell
+node --test tools/pwa/*.test.mjs
+flutter analyze --no-pub
+flutter test --no-pub
+node tools/build_pwa.mjs
+flutter build apk --debug --no-pub
+```
+
+CI menjalankan ujian Node dan build PWA bersama semakan Flutter sedia ada. Status pengesahan browser, offline, Android dan batas aliran e-mel direkod selepas pemeriksaan pelaksanaan; jangan menganggap ujian mock mengesahkan penghantaran e-mel sebenar.
