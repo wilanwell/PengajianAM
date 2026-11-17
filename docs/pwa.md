@@ -18,6 +18,12 @@ Build biasa `flutter build web` tidak menggantikan skrip PWA: skrip di atas menj
 
 Preview hanya mendengar pada loopback komputer. Ia menyajikan `/auth/callback` sebagai app shell, menghantar MIME `.wasm` yang betul dan memulangkan 404 sebenar untuk fail tiada. Jangan dedahkan server pembangunan ini sebagai production server.
 
+## Splash PWA
+
+PWA menggunakan satu splash aplikasi: `SplashPage` biru sedia ada. Shell HTML tidak lagi memaparkan logo/tajuk/loading berasingan. Warna latar HTML dan manifest ialah `#123a72`, sepadan `AppColors.primary`; semasa Flutter menginisialisasi servis dan menunggu kunci tab, latar biru kosong dikekalkan sehingga splash asal dipaparkan. Ini mengelakkan urutan splash putih kemudian biru. Ralat startup masih membuka mesej dan butang retry; paparan tab bertindih juga dikekalkan. Paparan loading Android tidak diubah.
+
+Pemasangan PWA boleh turut memaparkan launch screen yang dijana browser/OS menggunakan manifest. Warna launch screen itu kini biru; kemas kini metadata pemasangan bergantung pada browser/peranti. Uji cold launch selepas build baharu diaktifkan melalui **Kemas kini → Muat semula**.
+
 ## Offline, pemasangan dan tab
 
 - Tunggu label **Latihan tetamu sedia offline** sebelum menutup sambungan Internet. Cache mesti mengandungi semua aset wajib; kegagalan muat turun atau storan tidak menandakan aplikasi sedia offline.

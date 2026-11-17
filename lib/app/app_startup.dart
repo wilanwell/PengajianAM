@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -55,6 +56,12 @@ class _AppStartupState extends State<AppStartup> {
         if (snapshot.connectionState == ConnectionState.done &&
             !snapshot.hasError) {
           return widget.child;
+        }
+
+        // Keep the web shell's blue background until the existing SplashPage
+        // can render. A separate loading screen would show a second splash.
+        if (kIsWeb && !snapshot.hasError) {
+          return const ColoredBox(color: AppColors.primary);
         }
 
         return MaterialApp(

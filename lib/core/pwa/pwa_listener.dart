@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../app/theme/app_colors.dart';
 import 'pwa_status.dart';
 
 /// Browser-only shell. Native layouts and Play updates retain their own flow.
@@ -61,6 +62,10 @@ class PwaListener extends ConsumerWidget {
         ref.watch(pwaStatusProvider).value ??
         const PwaStatus(preparing: true, tabActive: false);
     final actions = ref.watch(pwaActionsProvider);
+    if (!status.tabActive && !status.tabBlocked) {
+      // Wait for the browser's tab lock on the same blue startup background.
+      return const ColoredBox(color: AppColors.primary);
+    }
     if (!status.tabActive) {
       return Material(
         child: Center(

@@ -52,6 +52,12 @@ Deployment ini dihantar melalui CLI. Auto-deploy daripada GitHub belum disambung
 
 Build `cc798afe1c2db3c3d862` diterbitkan sebagai `https://pengajian-am-stpm-b93z1x0kn-pengajian-am-stpm.vercel.app` dan alias production dikemas kini. Semakan awam mengesahkan semua 46 aset SHA-256, routing, MIME serta header. 708 ujian Flutter, 25 ujian Node dan analyzer lulus. Callback kini menyokong proof recovery e-mel merentas browser dan memintas runtime cache lama khusus pada entrypoint authentication. Selepas deployment, template `supabase/templates/recovery.html` disimpan dalam Supabase; subject, Site URL, redirect allowlist dan pautan Android dikekalkan. Butiran serta status ujian pengguna: `docs/production-account-test-2026-11-16.md`.
 
+### Splash tunggal — 17 November 2026
+
+Build `a3ddcec42c090943c696` diterbitkan sebagai `https://pengajian-am-stpm-esm6nrveh-pengajian-am-stpm.vercel.app` dan alias production dikemas kini. Splash putih shell HTML dibuang; HTML/manifest serta loading awal Flutter/PWA menggunakan biru `#123a72`. SplashPage asal dikekalkan. Error startup dan penghadang tab bersaing masih tersedia. 20 ujian Flutter berkaitan startup/router/PWA, 25 ujian Node serta analyzer lulus. Semua 46 aset production sepadan SHA-256 dan semakan routing/header lulus.
+
+Browser: penahanan bootstrap pada server loopback mengesahkan latar biru tanpa kandungan splash tambahan (`tmp/pwa-single-splash-background.jpg`). Pada tab production yang mempunyai cache lama, splash putih masih muncul sebelum memilih **Kemas kini → Muat semula**. Selepas aktivasi, pembukaan root memperlihatkan latar biru, diikuti splash biru asal dengan logo/tagline dan kemudian login. Bukti: `tmp/production-splash-frame-5.jpg`. DOM mengesahkan warna `rgb(18, 58, 114)` dan panel startup dikeluarkan selepas Flutter bermula. Cold launch pemasangan PWA pada telefon belum diperhatikan; metadata launch screen browser/OS mungkin masih memerlukan kemas kini.
+
 Penghantaran e-mel pengesahan/reset sebenar dan pemasangan iPhone masih perlu diuji pada domain production menggunakan akaun/peranti pengguna. Sesi localhost tidak berpindah secara automatik ke domain baharu; log masuk semula apabila diperlukan.
 
 Rujukan: https://vercel.com/docs/cli/deploy dan https://vercel.com/docs/build-output-api/configuration
