@@ -110,7 +110,7 @@ class PwaListener extends ConsumerWidget {
     final label =
         status.error ??
         (status.ready
-            ? 'Latihan tetamu sedia offline'
+            ? null
             : status.preparing
             ? 'Menyediakan latihan offline…'
             : 'Latihan offline belum tersedia');
@@ -137,26 +137,25 @@ class PwaListener extends ConsumerWidget {
                 crossAxisAlignment: WrapCrossAlignment.center,
                 alignment: WrapAlignment.center,
                 children: [
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Icon(
-                        status.error != null
-                            ? Icons.info_outline
-                            : status.ready
-                            ? Icons.offline_pin_outlined
-                            : Icons.cloud_download_outlined,
-                        size: 18,
-                      ),
-                      const SizedBox(width: 8),
-                      Flexible(
-                        child: Text(
-                          label,
-                          style: Theme.of(context).textTheme.bodySmall,
+                  if (label != null)
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(
+                          status.error != null
+                              ? Icons.info_outline
+                              : Icons.cloud_download_outlined,
+                          size: 18,
                         ),
-                      ),
-                    ],
-                  ),
+                        const SizedBox(width: 8),
+                        Flexible(
+                          child: Text(
+                            label,
+                            style: Theme.of(context).textTheme.bodySmall,
+                          ),
+                        ),
+                      ],
+                    ),
                   if (status.error != null ||
                       (!status.ready && !status.preparing))
                     TextButton(

@@ -36,7 +36,7 @@ Rujukan metadata pemasangan: [Google web.dev — manifest updates](https://web.d
 
 ## Offline, pemasangan dan tab
 
-- Tunggu label **Latihan tetamu sedia offline** sebelum menutup sambungan Internet. Cache mesti mengandungi semua aset wajib; kegagalan muat turun atau storan tidak menandakan aplikasi sedia offline.
+- Worker mengesahkan cache mengandungi semua aset wajib sebelum menandakan latihan tetamu sedia offline. Status kejayaan tidak dipaparkan pada footer; status penyediaan, kegagalan dan tindakan retry kekal tersedia. Kegagalan muat turun atau storan tidak menandakan aplikasi sedia offline.
 - Integrity setiap fail diperiksa ketika dimuat turun. Respons HTML yang salah atau fail keluaran berlainan ditolak. **Cuba semula** membaiki aset cache yang hilang pada keluaran sama; jika pelayan sudah mempunyai keluaran baharu, gunakan **Kemas kini**.
 - Guest mode menggunakan soalan terbina. Login, leaderboard dan fungsi pelayan memerlukan Internet. Lawatan pertama tanpa Internet tidak boleh memuat turun aplikasi.
 - **Pasang** ditawarkan apabila browser menyediakan install prompt. Ikon **Cara memasang** memberi panduan menu browser dan Kongsi → Tambah ke Skrin Utama untuk iPhone/iPad. Sokongan pemasangan sebenar perlu diuji pada peranti sasaran.

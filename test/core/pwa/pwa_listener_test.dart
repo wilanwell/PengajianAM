@@ -53,7 +53,7 @@ void main() {
     tester,
   ) async {
     await mount(tester, const PwaStatus(ready: true, canInstall: true));
-    expect(find.text('Latihan tetamu sedia offline'), findsOneWidget);
+    expect(find.text('Latihan tetamu sedia offline'), findsNothing);
     expect(find.text('Latihan'), findsOneWidget);
     await tester.tap(find.text('Pasang'));
     await tester.pumpAndSettle();

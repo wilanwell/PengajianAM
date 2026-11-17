@@ -64,6 +64,12 @@ Build `e28ab2128308296c3903` diterbitkan sebagai `https://pengajian-am-stpm-81d3
 
 Semua 51 aset production sepadan SHA-256; routing/header dan 25 ujian Node lulus. Tiada perubahan kod Flutter dalam susulan branding ini. Semakan HTTP metadata/sizes/title dan kesamaan bytes lulus (`tmp/pwa-live-branding-verification.json`). Bukti visual: `tmp/playstore-branding-reference.jpg` serta `tmp/production-playstore-icon.jpg`. Pemasangan sebenar pada Home Screen Android/iPhone belum diperhatikan. Metadata OS dikemas kini mengikut keupayaan browser dan berasingan daripada service worker; jangan padam data setempat untuk memaksa perubahan.
 
+### Footer tanpa teks kejayaan offline — 17 November 2026
+
+Build `0386621bffef94a0b3ab` diterbitkan sebagai `https://pengajian-am-stpm-fkrmuavwf-pengajian-am-stpm.vercel.app` dan alias production dikemas kini. Teks "Latihan tetamu sedia offline" serta ikon status kejayaannya tidak lagi dipaparkan pada footer. Logik cache/offline, mesej kegagalan, retry, pemasangan dan pengesahan kemas kini dikekalkan. Sembilan ujian widget PWA lulus; analyzer tiada isu. Bundle keluaran disahkan tidak lagi mengandungi teks yang dibuang.
+
+Semua 51 aset production disahkan sepadan SHA-256 dan semakan routing/header lulus. Selepas memilih Kemas kini → Muat semula pada tab production, footer hanya menunjukkan Cara memasang tanpa teks/ikon kejayaan offline. Bukti: `tmp/production-footer-without-offline-label.jpg`.
+
 Penghantaran e-mel pengesahan/reset sebenar dan pemasangan iPhone masih perlu diuji pada domain production menggunakan akaun/peranti pengguna. Sesi localhost tidak berpindah secara automatik ke domain baharu; log masuk semula apabila diperlukan.
 
 Rujukan: https://vercel.com/docs/cli/deploy dan https://vercel.com/docs/build-output-api/configuration
