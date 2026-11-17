@@ -58,6 +58,12 @@ Build `a3ddcec42c090943c696` diterbitkan sebagai `https://pengajian-am-stpm-esm6
 
 Browser: penahanan bootstrap pada server loopback mengesahkan latar biru tanpa kandungan splash tambahan (`tmp/pwa-single-splash-background.jpg`). Pada tab production yang mempunyai cache lama, splash putih masih muncul sebelum memilih **Kemas kini → Muat semula**. Selepas aktivasi, pembukaan root memperlihatkan latar biru, diikuti splash biru asal dengan logo/tagline dan kemudian login. Bukti: `tmp/production-splash-frame-5.jpg`. DOM mengesahkan warna `rgb(18, 58, 114)` dan panel startup dikeluarkan selepas Flutter bermula. Cold launch pemasangan PWA pada telefon belum diperhatikan; metadata launch screen browser/OS mungkin masih memerlukan kemas kini.
 
+### Identiti pemasangan sepadan Play Store — 17 November 2026
+
+Build `e28ab2128308296c3903` diterbitkan sebagai `https://pengajian-am-stpm-81d31wo2l-pengajian-am-stpm.vercel.app` dan alias production dikemas kini. Listing Google Play sebenar diperiksa melalui browser: nama **Pengajian AM STPM Objektif**, ikon PA putih/emas berlatar biru gelap. Manifest name/short_name dan Apple title disamakan dengan nama Android/listing; ikon 512px production disahkan byte-for-byte sama dengan aset release Play Store. Ikon 192px, Apple 180px, favicon 48px dan maskable dieksport daripada artwork sama; maskable diberi ruang selamat. URL ikon lama juga dikemas kini; URL ikon baharu digunakan dalam metadata untuk pengesanan perubahan.
+
+Semua 51 aset production sepadan SHA-256; routing/header dan 25 ujian Node lulus. Tiada perubahan kod Flutter dalam susulan branding ini. Semakan HTTP metadata/sizes/title dan kesamaan bytes lulus (`tmp/pwa-live-branding-verification.json`). Bukti visual: `tmp/playstore-branding-reference.jpg` serta `tmp/production-playstore-icon.jpg`. Pemasangan sebenar pada Home Screen Android/iPhone belum diperhatikan. Metadata OS dikemas kini mengikut keupayaan browser dan berasingan daripada service worker; jangan padam data setempat untuk memaksa perubahan.
+
 Penghantaran e-mel pengesahan/reset sebenar dan pemasangan iPhone masih perlu diuji pada domain production menggunakan akaun/peranti pengguna. Sesi localhost tidak berpindah secara automatik ke domain baharu; log masuk semula apabila diperlukan.
 
 Rujukan: https://vercel.com/docs/cli/deploy dan https://vercel.com/docs/build-output-api/configuration

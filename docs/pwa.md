@@ -24,6 +24,16 @@ PWA menggunakan satu splash aplikasi: `SplashPage` biru sedia ada. Shell HTML ti
 
 Pemasangan PWA boleh turut memaparkan launch screen yang dijana browser/OS menggunakan manifest. Warna launch screen itu kini biru; kemas kini metadata pemasangan bergantung pada browser/peranti. Uji cold launch selepas build baharu diaktifkan melalui **Kemas kini → Muat semula**.
 
+## Nama dan ikon pemasangan
+
+`name`, `short_name`, tajuk HTML dan `apple-mobile-web-app-title` menggunakan nama rasmi **Pengajian AM STPM Objektif**, sepadan Android manifest serta listing Play Store yang diperiksa pada 17 November 2026. Launcher mungkin memendekkan teks mengikut ruang yang tersedia.
+
+Ikon biasa 512px (`web/icons/app-icon-512.png`) ialah salinan tepat `release/google-play/graphics/app-icon-512.png` (SHA-256 `7f876c8a57560dc26171ae6f67e89aff14a78284e8479fac7659a3027d6794bf`). Ikon 192px, Apple touch 180px dan favicon 48px dieksport daripada aset sama. Versi maskable mengekalkan artwork yang sama dengan ruang selamat di sekelilingnya supaya nib/buku tidak terpotong oleh bentuk launcher. Semua latar ikon biru gelap; tiada logo putih lama digunakan untuk pemasangan.
+
+Manifest dan HTML merujuk URL ikon baharu supaya browser boleh mengesan perubahan branding. URL ikon lama turut mengandungi artwork baharu bagi keserasian pemasangan terdahulu. `id`, scope dan start URL dikekalkan supaya identiti aplikasi/storan tidak berubah. Kemas kini service worker dan metadata pemasangan dikendalikan berasingan oleh browser; semak nama/ikon pada pemasangan baharu serta pemasangan sedia ada selepas browser menerima metadata terkini. Jangan padam data browser untuk memaksa perubahan ikon kerana kemajuan guest tersimpan di situ.
+
+Rujukan metadata pemasangan: [Google web.dev — manifest updates](https://web.dev/articles/manifest-updates) dan [PWA update](https://web.dev/learn/pwa/update). Pemasangan yang berupa shortcut dan sesetengah platform mungkin memerlukan penambahan semula ke Home Screen; jangan anggap butang kemas kini service worker turut menggantikan metadata ikon OS dengan segera.
+
 ## Offline, pemasangan dan tab
 
 - Tunggu label **Latihan tetamu sedia offline** sebelum menutup sambungan Internet. Cache mesti mengandungi semua aset wajib; kegagalan muat turun atau storan tidak menandakan aplikasi sedia offline.
