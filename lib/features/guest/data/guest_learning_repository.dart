@@ -47,13 +47,19 @@ class GuestLearningRepository
         TopicAnalyticsRepository,
         LeaderboardRepository,
         LeaderboardPreferenceRepository {
-  GuestLearningRepository(this.store, {Future<Map<String, dynamic>>? catalog})
-    : _catalog =
-          catalog ??
-          rootBundle
-              .loadString('assets/guest/catalog.json')
-              .then((raw) => jsonDecode(raw) as Map<String, dynamic>);
+  GuestLearningRepository(
+    this.store, {
+    Future<Map<String, dynamic>>? catalog,
+    this.awardLocalXp = true,
+    this.reviewableQuestionIds,
+  }) : _catalog =
+           catalog ??
+           rootBundle
+               .loadString('assets/guest/catalog.json')
+               .then((raw) => jsonDecode(raw) as Map<String, dynamic>);
   final GuestLearningStore store;
+  final bool awardLocalXp;
+  final Future<Set<String>> Function(String topicId)? reviewableQuestionIds;
   final Future<Map<String, dynamic>> _catalog;
   List<QuizAttempt> _attempts(
     Map<String, dynamic> data, {
@@ -128,16 +134,21 @@ class GuestLearningRepository
     QuizSessionSource source,
   ) async {
     final catalog = await _catalog;
+    final permittedReviewIds = source == QuizSessionSource.mistakeReview
+        ? await reviewableQuestionIds?.call(topicId)
+        : null;
     return store.writeLearning((data) {
       var questions = _questions(
         catalog,
       ).where((q) => q.topicId == topicId).toList();
       if (source == QuizSessionSource.mistakeReview) {
-        final errors = _mistakes(
-          _attempts(data),
-          topicId,
-          questions.map((q) => q.id).toSet(),
-        ).where((q) => q.isReviewable).map((q) => q.questionId).toSet();
+        final errors =
+            permittedReviewIds ??
+            _mistakes(
+              _attempts(data),
+              topicId,
+              questions.map((q) => q.id).toSet(),
+            ).where((q) => q.isReviewable).map((q) => q.questionId).toSet();
         questions = questions.where((q) => errors.contains(q.id)).toList();
       }
       if (count < 1 || count > questions.length) {
@@ -261,7 +272,7 @@ class GuestLearningRepository
       final correct = questions
           .where((q) => q.isCorrect(selectedAnswers[q.id]))
           .length;
-      final xp = sessionSource == QuizSessionSource.standard
+      final xp = awardLocalXp && sessionSource == QuizSessionSource.standard
           ? correct * 10 +
                 (selectedAnswers.length == questions.length ? 20 : 0) +
                 (correct == questions.length ? 50 : 0)
