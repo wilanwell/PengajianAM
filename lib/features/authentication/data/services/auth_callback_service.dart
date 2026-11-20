@@ -62,10 +62,8 @@ class SupabaseAuthCallbackService implements AuthCallbackService {
         return const AuthCallbackResult(
           AuthCallbackDestination.login,
           message:
-              'Pautan tamat tempoh atau tidak sah. Jika e-mel sudah '
-              'disahkan, cuba log masuk. Jika belum, masukkan e-mel anda '
-              'dan tekan "Tidak terima e-mel pengesahan?" untuk pautan '
-              'baharu.',
+              'Pautan tamat tempoh atau tidak sah. Jika belum disahkan, '
+              'tekan "Tidak terima e-mel pengesahan?" di bawah.',
         );
       }
 
