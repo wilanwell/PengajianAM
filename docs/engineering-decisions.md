@@ -1,4 +1,4 @@
-# Engineering decisions and critical thinking
+# Engineering decisions
 
 Pengajian AM STPM Objektif combines revision workflows with concerns about result integrity, interrupted work, account ownership and content quality. This note explains the reasoning behind the design and links it to source files, regression tests and dated reviews.
 

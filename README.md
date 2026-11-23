@@ -18,7 +18,7 @@ ABK practice asks students to distinguish data structures, units and suitable vi
 
 The content review checks ambiguity, syllabus fit and guessing cues. These features are intended to support reasoning; measured improvements in learning outcomes have not been established.
 
-## Engineering decisions
+## Design decisions
 
 | Concern | Design response | Trade-off |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ The content review checks ambiguity, syllabus fit and guessing cues. These featu
 | Question quality | Review units, competing interpretations and statement-combination patterns | Balanced answer letters and large banks alone do not establish quality |
 | AI assistance | Retain reference review and restrict the pilot to evidence selection | Internal evaluation scores do not establish accuracy on arbitrary new questions |
 
-Read the [engineering decisions and critical-thinking analysis](docs/engineering-decisions.md) for the failure cases, rationale and links to source, tests and dated reviews.
+Read the [engineering decisions](docs/engineering-decisions.md) for the failure cases, rationale and links to source, tests and dated reviews.
 
 ## Technology
 
