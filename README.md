@@ -1,6 +1,8 @@
 # Pengajian AM STPM Objektif
 
-An Android revision app for STPM Pengajian Am, covering Semesters 1–3. Students can practise objective questions by topic, review mistakes and work on essay outlines.
+An Android revision app for Malaysian STPM Pengajian Am, covering Semesters 1–3. Its workflow connects topic practice, mistake review and targeted exercises.
+
+The engineering work focuses on trustworthy quiz results, recovery after interruptions, account ownership and careful evaluation of learning content.
 
 ## Features
 
@@ -9,6 +11,26 @@ An Android revision app for STPM Pengajian Am, covering Semesters 1–3. Student
 - Section C practice for developing essay outlines.
 - Topic analytics, quiz history and an optional leaderboard with user consent.
 - Guest learning that can be transferred to an account after registration.
+
+## Learning approach
+
+ABK practice asks students to distinguish data structures, units and suitable visual media. Personal Practice uses recorded mistakes to suggest focused revision with existing questions. Section C practice helps students identify essay requirements and organize an outline.
+
+The content review checks ambiguity, syllabus fit and guessing cues. These features are intended to support reasoning; measured improvements in learning outcomes have not been established.
+
+## Engineering decisions
+
+| Concern | Design response | Trade-off |
+| --- | --- | --- |
+| Trustworthy results | Submit selected answers for server validation; keep client timing outside the submission payload | Server-backed results require a valid session and a successful request |
+| Interrupted quizzes | Serialize owner-scoped draft saves and validate restored sessions | Device-local recovery depends on readable storage and session compatibility |
+| Guest-to-account transfer | Recalculate imported results and retain durable receipts for retries | Guest work earns personal progress, with zero competitive XP |
+| Question quality | Review units, competing interpretations and statement-combination patterns | Balanced answer letters and large banks alone do not establish quality |
+| AI assistance | Retain reference review and restrict the pilot to evidence selection | Internal evaluation scores do not establish accuracy on arbitrary new questions |
+
+Read the [engineering decisions and critical-thinking analysis](docs/engineering-decisions.md) for the failure cases, rationale and links to source, tests and dated reviews.
+
+## Technology
 
 The app uses Flutter, Riverpod, GoRouter and Supabase: Authentication, PostgreSQL with Row Level Security, Storage and Edge Functions.
 
