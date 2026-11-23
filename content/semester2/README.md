@@ -1,39 +1,45 @@
-# Semester 2 — Alih Bentuk Komunikasi: Kenal Pasti Graf
+<a id="semester-2--alih-bentuk-komunikasi-kenal-pasti-graf"></a>
 
-100 soalan objektif asal, disediakan pada 26 Oktober 2026. Setiap item mempunyai arahan bergaya Bahagian B, empat pilihan, jawapan dan penerangan. Ini latihan mengenal pasti media, bukan soalan rasmi MPM, salinan kertas peperiksaan atau pengganti latihan membina graf penuh. Situasi, tarikh dan angka latihan tidak didakwa sebagai statistik rasmi.
+# Semester 2 — Alih Bentuk Komunikasi: identifying graphs
 
-- `question-bank.txt`: semua soalan dan skema untuk semakan manusia.
-- `question-bank.json`: kandungan, kunci jawapan dan rujukan pola setiap item.
-- `validation.json`: pemeriksaan struktur, liputan dan imbangan jawapan.
-- `research-notes.md`: kaedah penyelidikan, rujukan serta batas pemilihan media.
+100 original multiple-choice questions, prepared on 26 October 2026. Each item includes instructions in the style of Section B, four options, an answer and an explanation. This is practice in identifying visual media, rather than official MPM questions, copied examination papers or a substitute for constructing complete graphs. The practice scenarios, dates and figures are not presented as official statistics.
 
-Semua maklumat struktur yang diperlukan dinyatakan dalam arahan; pelajar tidak perlu meneka petikan yang tidak disertakan. Frasa “Antara pilihan berikut” digunakan kerana sesetengah arahan boleh menerima media alternatif. Pilihan setara yang sah tidak dijadikan pengalih perhatian.
+- `question-bank.txt`: all questions and answer guidance for human review.
+- `question-bank.json`: content, answer keys and pattern references for each item.
+- `validation.json`: checks of structure, coverage and answer balance.
+- `research-notes.md`: research methods, references and limitations of media selection.
 
-## Liputan
+The instructions state all necessary structural information; students do not need to infer an omitted passage. The phrase “Antara pilihan berikut” is used because some instructions may allow alternative media. Valid equivalent options are not used as distractors.
 
-| Jenis media | Soalan |
+<a id="liputan"></a>
+
+## Coverage
+
+| Media type | Questions |
 |---|---:|
-| Bar mudah / garis tunggal | 2 / 2 |
-| Bar kompaun / garis kompaun | 8 / 8 |
-| Bar komponen / garis komponen | 10 / 10 |
-| Gabungan bar kompaun dan garis | 10 |
-| Gabungan bar komponen dan garis | 10 |
-| Bar piramid kompaun / komponen | 10 / 5 |
-| Histogram piramid | 5 |
-| Bar memesong / garis memesong | 5 / 5 |
-| Pai mudah / berbanding / bertingkat | 4 / 3 / 3 |
-| **Jumlah** | **100** |
+| Simple bar / single line | 2 / 2 |
+| Grouped bar / multiple line | 8 / 8 |
+| Stacked bar / stacked line | 10 / 10 |
+| Combined grouped bar and line | 10 |
+| Combined stacked bar and line | 10 |
+| Grouped / stacked pyramid bar | 10 / 5 |
+| Pyramid histogram | 5 |
+| Diverging bar / diverging line | 5 / 5 |
+| Simple / comparative / nested pie | 4 / 3 / 3 |
+| **Total** | **100** |
 
-Jawapan asal A–D masing-masing 25; aplikasi mengacak pilihan apabila sesuai. Metadata rujukan disimpan bersama sumber kandungan. Kunci jawapan akaun berdaftar dimuatkan ke skema `private`, mengikut kontrak kuiz sedia ada.
+The original answers A–D each occur 25 times; the app shuffles options where appropriate. Reference metadata is stored with the source content. Answer keys for registered accounts are loaded into the `private` schema under the existing quiz contract.
 
-Semester semasa dalam profil tetap maklumat pengguna. Penambahan topik ini tidak menukar profil, sejarah, XP atau kemajuan semester lain. Katalog tetamu ialah aset luar talian; telefon memerlukan binaan aplikasi baharu untuk menerima tambahan kandungan tersebut.
+The current semester in a profile remains user information. Adding this topic does not change profiles, history, XP or progress in other semesters. The guest catalogue is an offline asset; phones require a new app build to receive this content addition.
 
-## Status penyepaduan
+<a id="status-penyepaduan"></a>
 
-Diimport ke projek Supabase `lsgthdkglziuzitkmcyn` pada 26 Oktober 2026: 1 topik, 100 soalan aktif dan 100 kunci jawapan peribadi. Import berulang tidak menambah pendua. Cap kandungan Semester 1/3 serta kiraan 28 sejarah kuiz dan 270 respons sedia ada kekal selepas import. Import manual SQL Editor ini tidak mendaftarkan rekod dalam sejarah migrasi CLI.
+## Integration status
 
-Ujian transaksi pelayan meliputi 4 kombinasi 10/20 soalan × latihan/peperiksaan, 60 respons, penskoran pilihan teracak, penerangan dan penulisan sejarah. Semua aktiviti sintetik dibatalkan dan ketiadaannya disahkan semula. 55 ujian Flutter tetamu/topik turut lulus, termasuk keserasian katalog, kuiz, jurnal pemindahan dan navigasi Semester 2/3. Ini ujian automatik, bukan ujian versi baharu pada telefon.
+Imported into Supabase project `lsgthdkglziuzitkmcyn` on 26 October 2026: 1 topic, 100 active questions and 100 private answer keys. Repeated imports do not create duplicates. Semester 1/3 content hashes and the existing counts of 28 quiz history records and 270 responses remained unchanged after import. This manual SQL Editor import did not register an entry in the CLI migration history.
 
-Katalog sumber kini 13 topik/340 soalan. Semua 12 topik/240 soalan dalam katalog sebelumnya dikekalkan tepat mengikut ID dan kandungan. Bukti import dan keputusan pelayan berada di `supabase/verification/semester2/`; log Flutter di `build/release-checks/semester2-guest-tests.log`.
+Server transaction tests covered 4 combinations of 10/20 questions × practice/exam modes, 60 responses, scoring with shuffled options, explanations and history writes. All synthetic activity was rolled back, and its absence was checked again. A further 55 Flutter guest/topic tests passed, including catalogue compatibility, quizzes, transfer journals and Semester 2/3 navigation. These were automated tests, rather than tests of the new version on a phone.
 
-Susulan: AAB **1.2.0 (5)** sudah dibina, disahkan kandungan/tandatangannya dan dihantar ke Closed testing Alpha pada 26 Oktober 2026. Semua 508 ujian Flutter lulus. Google Play memaparkan **Changes in review**, dengan quick checks masih berjalan. Kemas kini belum tersedia untuk telefon pada semakan ini. Lihat `docs/google-play-release.md` dan `build/release-checks/release-1.2.0-5-status.json`.
+The source catalogue now contains 13 topics/340 questions. All 12 topics/240 questions from the previous catalogue were preserved with identical IDs and content. Import evidence and server results are in `supabase/verification/semester2/`; Flutter logs are in `build/release-checks/semester2-guest-tests.log`.
+
+Follow-up: AAB **1.2.0 (5)** was built, its content and signature verified, and it was submitted to Closed testing Alpha on 26 October 2026. All 508 Flutter tests passed. Google Play displayed **Changes in review**, with quick checks still running. The update was not yet available on phones at the time of this check. See `docs/google-play-release.md` and `build/release-checks/release-1.2.0-5-status.json`.

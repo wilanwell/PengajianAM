@@ -1,4 +1,6 @@
-# Pengajian Am Semester 3: original objective practice
+<a id="pengajian-am-semester-3-original-objective-practice"></a>
+
+# Pengajian Am Semester 3: original multiple-choice practice
 
 The requested bank contains 100 original Malay questions, grouped into five app
 topics with 20 questions each. These app groupings support the existing 10- and
@@ -46,5 +48,6 @@ The source guest catalogue has since been expanded to include these 100 items
 by `tools/build_guest_catalog.py`; the installed Play build still requires an
 update before guests can see them. Existing Semester 1 IDs/options/keys are
 preserved. Follow-up release 1.2.0 (5) now bundles Semester 1/2/3 and has been
-submitted to Closed testing Alpha on 26 October 2026. Google quick checks/review
-are pending; see `docs/google-play-release.md` for the current submission record.
+submitted to Closed testing Alpha on 26 October 2026. Google quick checks and review
+were pending at the time of submission; see `docs/google-play-release.md` for the current submission record.
+
