@@ -6,6 +6,7 @@ import csv
 import hashlib
 import html
 import json
+import os
 import statistics
 from pathlib import Path
 
@@ -27,7 +28,8 @@ entries = read(OUT/'entries.json')
 completion = read(OUT/'completion.json')
 assert completion['dispatches'] == len(results) == len(cases) == len(entries) == 60
 assert not completion['stopped'] and completion['credentialFileRemoved']
-assert not Path('C:/Users/acera/.codex/tmp/openai-abk/evaluation.key').exists()
+key_file = os.environ.get('ABK_EVAL_KEY_FILE')
+assert not key_file or not Path(key_file).exists()
 assert sha(BASE/'cases.json') == read(OUT/'preregistration.json')['casesSha256']
 
 # Manually reviewed against full question, answer pair and the fixed contrast.

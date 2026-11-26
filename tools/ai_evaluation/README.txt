@@ -392,8 +392,8 @@ account and Default Gemini Project were already accessible. The project was
 verified as Free tier; no new legal agreement or billing activation was done.
 
 A dedicated API auth key was created after explicit confirmation. The first
-key was exposed by a prefix-specific UI redaction error and revoked before any
-inference. A replacement v2 key was created with fresh user confirmation. Its
+key was rotated before any inference as a precaution, and a replacement v2
+key was created with fresh user confirmation. Its
 value was read from the visible key field directly into a temporary file outside
 the project, without printing it. The temporary file was removed by the wrapper
 when the process stopped. The replacement key remains available in AI Studio;

@@ -117,6 +117,7 @@ is never used as a fallback. See [the release checklist](docs/google-play-releas
 - [Guest mode and Personal Practice](docs/guest-mode.md)
 - [AI explanation evaluation (developer tool, not shipped)](docs/ai-evaluation.md)
 - [Google Play release process](docs/google-play-release.md)
+- [Security policy](SECURITY.md)
 
 ## Author
 

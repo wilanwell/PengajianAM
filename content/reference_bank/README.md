@@ -6,7 +6,7 @@ Untuk mencari PDF terpilih daripada Telegram Web, gunakan indeks `private/review
 
 Kohort permulaan: **2026**, dengan **Semester 2 / ABK dahulu**, kemudian Semester 1 dan 3. Ini keputusan susunan kerja berdasarkan persetujuan pengguna, bukan penetapan susunan rasmi peperiksaan. Tetapan dan batas pengesahan berada dalam `profile.json`.
 
-Skill peribadi dipasang di `C:/Users/acera/.codex/skills/stpm-pengajian-am/SKILL.md`. Contoh arahan: `Gunakan $stpm-pengajian-am untuk analisis bahan rujukan Semester 2 dan sediakan draf soalan berserta skema cadangan.`
+Skill peribadi dipasang di `~/.codex/skills/stpm-pengajian-am/SKILL.md`. Contoh arahan: `Gunakan $stpm-pengajian-am untuk analisis bahan rujukan Semester 2 dan sediakan draf soalan berserta skema cadangan.`
 
 ## Menggubal soalan berpandukan MPM
 
@@ -31,7 +31,7 @@ Pilihan pengguna mulai 2 November 2026: kecualikan **Videos**, **Video messages*
 
 Dalam Telegram Desktop, buka kumpulan/saluran yang dipilih → menu `…` → `Export chat history`. Pilih **Machine-readable JSON**, sertakan fail dan gambar soalan/skema yang diperlukan, serta semak had saiz supaya lampiran tidak tertinggal. Simpan seluruh folder eksport bersama `result.json` dan subfolder media. Pilih bahan Pengajian Am yang anda berhak gunakan; asingkan perbualan peribadi yang tidak berkaitan.
 
-Lokasi cadangan: `C:/Users/acera/Documents/PengajianAm/content/reference_bank/private/telegram/`. Anda sendiri mengendalikan log masuk Telegram. Eksport tidak memerlukan pemberian kata laluan, OTP atau fail sesi kepada pembantu.
+Lokasi cadangan: `content/reference_bank/private/telegram/`. Anda sendiri mengendalikan log masuk Telegram. Eksport tidak memerlukan pemberian kata laluan, OTP atau fail sesi kepada pembantu.
 
 Gunakan folder sumber berasingan bagi setiap chat. Telegram boleh menulis terus ke folder pilihan; pastikan tiada eksport chat lain di dalamnya. Alat import menginventori keseluruhan folder tersebut, termasuk subfolder. Jika `private/telegram/` sudah mengandungi satu eksport, gunakan folder saudara seperti `private/telegram-cnm/` untuk eksport berikutnya.
 
