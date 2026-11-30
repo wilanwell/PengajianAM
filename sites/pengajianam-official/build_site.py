@@ -1,6 +1,6 @@
 """Build the public, static Cloudflare Pages site. No credentials or app data."""
 from pathlib import Path
-import re, html, shutil, hashlib, json
+import re, html, shutil, hashlib, json, base64
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -15,7 +15,7 @@ for name in ['01-utama', '03-kuiz', '05-buku-kesilapan', '06-analitik']:
 APP = 'Pengajian AM STPM Objektif'
 MAIL = 'joelwelljoelwaltervia@gmail.com'
 PLAY = 'https://play.google.com/store/apps/details?id=com.welljoel.pengajian_am_stpm_objektif'
-OLD_CALLBACK = 'https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed'
+CALLBACK = 'https://pengajianam-stpm.pages.dev/email-confirmed'
 
 def header():
     return '''<a class="skip-link" href="#main">Langkau ke kandungan</a>
@@ -78,16 +78,27 @@ legal('terms-of-use.html', 'Terma Penggunaan', 'Terma penggunaan aplikasi Pengaj
 
 page('404.html', 'Halaman tidak ditemui', 'Kembali ke halaman utama Pengajian AM STPM Objektif.', '<section class="wrap not-found"><p class="eyebrow">404</p><h1>Halaman tidak ditemui.</h1><p>Pautan ini mungkin tidak lagi tersedia. Anda boleh kembali ke Utama atau hubungi kami untuk bantuan.</p><a class="button button-primary" href="/">Kembali ke Utama</a></section>')
 
-# If someone follows a confirmation path on the new domain, use a fixed,
-# trusted destination. 307 retains query parameters; browsers retain fragments.
-(DIST / '_redirects').write_text(f'/email-confirmed {OLD_CALLBACK} 307\n/email-confirmed/ {OLD_CALLBACK} 307\n/privacy /privacy-policy 301\n/terms /terms-of-use 301\n', encoding='utf-8')
+# Keep the reviewed credential-scrubbing and app handoff logic. The callback
+# loads its own stylesheet so the official site's styling remains independent.
+callback = (OLD / 'email-confirmed.html').read_text(encoding='utf-8')
+callback = callback.replace('https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed', CALLBACK)
+callback = callback.replace('/assets/app-logo.png', '/assets/logo.png')
+callback = callback.replace('href="/styles.css"', 'href="/confirmation.css"')
+(DIST / 'email-confirmed.html').write_text(callback, encoding='utf-8')
+shutil.copyfile(OLD / 'email-confirmed.js', DIST / 'email-confirmed.js')
+shutil.copyfile(OLD / 'styles.css', DIST / 'confirmation.css')
+(DIST / '.well-known').mkdir(exist_ok=True)
+shutil.copyfile(OLD / '.well-known/assetlinks.json', DIST / '.well-known/assetlinks.json')
+initial_script = re.search(r'<script>([\s\S]*?)</script>', callback).group(1)
+script_hash = base64.b64encode(hashlib.sha256(initial_script.encode()).digest()).decode()
+(DIST / '_redirects').write_text('/privacy /privacy-policy 301\n/terms /terms-of-use 301\n', encoding='utf-8')
 (DIST / '_headers').write_text("""/*
-  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self' 'sha256-SCRIPT_HASH'; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
   Referrer-Policy: no-referrer
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-""", encoding='utf-8')
+""".replace('SCRIPT_HASH', script_hash), encoding='utf-8')
 (DIST / 'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /email-confirmed\n', encoding='utf-8')
 baseline = {name: hashlib.sha256((OLD / name).read_bytes()).hexdigest() for name in ['email-confirmed.html', 'email-confirmed.js', '.well-known/assetlinks.json']}
 (HERE / 'existing-auth-baseline.json').write_text(json.dumps(baseline, indent=2) + '\n', encoding='utf-8')

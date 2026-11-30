@@ -2,6 +2,29 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:pengajian_am_stpm_objektif/core/config/auth_callback_links.dart';
 
 void main() {
+  test('native confirmation uses Cloudflare and accepts legacy emails', () {
+    expect(
+      AuthCallbackLinks.confirmationUrl,
+      'https://pengajianam-stpm.pages.dev/email-confirmed',
+    );
+    for (final host in [AuthCallbackLinks.host, AuthCallbackLinks.legacyHost]) {
+      expect(
+        AuthCallbackLinks.accepts(
+          Uri.parse('https://$host/email-confirmed?code=test'),
+        ),
+        isTrue,
+      );
+      for (final bad in [
+        'https://$host.evil.example/email-confirmed',
+        'http://$host/email-confirmed',
+        'https://$host:444/email-confirmed',
+        'https://user@$host/email-confirmed',
+        'https://$host/other',
+      ]) {
+        expect(AuthCallbackLinks.accepts(Uri.parse(bad)), isFalse, reason: bad);
+      }
+    }
+  });
   final origin = Uri.parse('http://localhost:8787');
 
   test('web redirects preserve origin and distinguish recovery', () {

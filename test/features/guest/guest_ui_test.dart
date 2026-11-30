@@ -165,24 +165,30 @@ void main() {
     });
   }
 
-  testWidgets('cold confirmation without session overrides restored guest home', (
-    tester,
-  ) async {
-    await tester.runAsync(() => store.setActive(true));
-    initialLink = Uri.parse(
-      'https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed',
-    );
-    await mount(tester);
-    await tester.pump(const Duration(seconds: 2));
-    await tester.pumpAndSettle();
-    expect(
-      container.read(appRouterProvider).routeInformationProvider.value.uri.path,
-      RoutePaths.login,
-    );
-    expect(find.text('Cuba tanpa akaun'), findsOneWidget);
-    expect(tester.takeException(), isNull);
-    await tester.pumpWidget(const SizedBox());
-  });
+  testWidgets(
+    'cold confirmation without session overrides restored guest home',
+    (tester) async {
+      await tester.runAsync(() => store.setActive(true));
+      initialLink = Uri.parse(
+        'https://pengajianam-stpm.pages.dev/email-confirmed',
+      );
+      await mount(tester);
+      await tester.pump(const Duration(seconds: 2));
+      await tester.pumpAndSettle();
+      expect(
+        container
+            .read(appRouterProvider)
+            .routeInformationProvider
+            .value
+            .uri
+            .path,
+        RoutePaths.login,
+      );
+      expect(find.text('Cuba tanpa akaun'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox());
+    },
+  );
 
   testWidgets(
     'login to guest dashboard needs no credentials or backend identity',

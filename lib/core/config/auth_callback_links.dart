@@ -1,5 +1,8 @@
 abstract final class AuthCallbackLinks {
-  static const host = 'pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site';
+  static const host = 'pengajianam-stpm.pages.dev';
+  // Retain incoming links from emails sent before the domain migration.
+  static const legacyHost =
+      'pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site';
   static const scheme = 'com.welljoel.pengajianam';
   static const confirmationUrl = 'https://$host/email-confirmed';
 
@@ -34,7 +37,9 @@ abstract final class AuthCallbackLinks {
 
   static bool isConfirmation(Uri uri) {
     if (uri.userInfo.isNotEmpty) return false;
-    if (uri.scheme == 'https' && uri.host == host && uri.port == 443) {
+    if (uri.scheme == 'https' &&
+        (uri.host == host || uri.host == legacyHost) &&
+        uri.port == 443) {
       return uri.path == '/email-confirmed' || uri.path == '/email-confirmed/';
     }
     return uri.scheme == scheme &&

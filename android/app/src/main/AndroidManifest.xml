@@ -37,6 +37,14 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="https"
+                    android:host="pengajianam-stpm.pages.dev"
+                    android:pathPrefix="/email-confirmed" />
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https"
                     android:host="pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site"
                     android:pathPrefix="/email-confirmed" />
             </intent-filter>

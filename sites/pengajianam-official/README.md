@@ -20,7 +20,23 @@ Upload `cloudflare-pages.zip` as a new Production deployment inside the existing
 
 `build_site.py` imports the existing privacy/deletion wording and extracts all 13 terms sections from the native app. Styling is shared across all pages. App screenshots are demonstrations with sample data, labeled accordingly; they do not claim to depict the latest version. The homepage correctly describes Closed testing rather than general public availability. Update that status after the app actually launches.
 
-## Email confirmation stays on the existing verified domain
+## Callback migration prepared — 25 November 2026
+
+Local source now serves `/email-confirmed` directly on Cloudflare, with the
+reviewed credential-scrubbing/app handoff script, its own stylesheet, a matching
+CSP script hash, and the existing Play signing association at
+`/.well-known/assetlinks.json`. The old site has not been modified.
+
+Deployment and hosted Supabase changes are **pending**, not verified live.
+After deploying and passing `verify_live.ps1`, add the exact URL
+`https://pengajianam-stpm.pages.dev/email-confirmed` to hosted Auth redirect URLs
+and set it as Site URL. Preserve existing redirect URLs, including recovery and
+web callbacks. Release the updated Android app (new host plus legacy incoming
+host), then test fresh confirmation, resend, no-session fallback and guest
+progress transfer on a Play-installed phone. Keep the old site/allowlist for
+older app releases and emails already sent. Do not retire it during migration.
+
+## Historical configuration before migration
 
 Do **not** delete the old site or replace Supabase's Site URL merely because the legal website moved. Existing app releases declare that host in their Android App Links and signup redirect configuration:
 
