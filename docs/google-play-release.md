@@ -1,5 +1,133 @@
 # Google Play release preparation
 
+## Confirmation resend link — 1.4.11 (18), 13 November 2026
+
+The resend option only appeared after a correct password on an unconfirmed
+account, so learners with an expired link or a mistyped password had no way
+to get a new confirmation (one resend in a day of logs). The login page now
+always shows "Tidak terima e-mel pengesahan?", which needs only the email, and
+the expired-link message points to it. Server-side on 12 November: the Malay
+"Confirm sign up" template went live and 26 unconfirmed accounts were sent a
+new link.
+
+640 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`e6b4c3cab279e87cc68393cbfa9e28eac321106fb0d807f7f07947b1abf24376`
+(59,273,623 bytes); upload certificate matches 1.4.10 (17); versionCode 18;
+manifest identical to 1.4.10 (17) apart from the version. Uploaded to Closed
+testing - Alpha as "1.4.11 (18) - Pautan Pengesahan Baharu" (100%, ms-MY
+notes, no supported devices lost, 1.21 MB update) and sent for review on
+13 November 2026. Approved for Closed testing (available 13 Nov 08:21), then
+promoted to Production (Malaysia, 100% of 110 installs, same name and notes,
+no supported devices lost) and sent for review on 13 November 2026.
+
+Play Console check, 13 November 2026: no policy issues. The 28-day ANR rate
+(0.81%, above the 0.47% threshold) is a single event on 1.4.7 (14) on an
+Itel A50 (Android 14), blocked inside the Flutter engine's
+`SurfaceCreated`, not app code. Bundle 14 (1.4.7) still accounts for most
+installs. Trader status must be declared by 1 February 2027.
+
+## Update prompts — 1.4.10 (17), 12 November 2026
+
+Learners now hear about new versions:
+- Google Play flexible in-app update at start and on resume (at most every
+  6 hours): "Versi baharu aplikasi tersedia" → background download →
+  "Mulakan semula" installs it. Works only for Play installs.
+- Server switch `public.app_release_policy` (migration
+  `20261112115107_app_release_policy`, live; readable by guests, not
+  writable by clients). A build below `min_supported_build` gets a blocking
+  "Kemas kini diperlukan" screen that opens Google Play. Starts at 1 (nobody
+  blocked); only builds 17+ read it. A missing table or network error never
+  blocks.
+
+636 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`7d1623691f4bbf03ee4795b44a88dd584504a060593cb782a0d01e06df822d5a`
+(59,260,769 bytes); upload certificate matches 1.4.9 (16); versionCode 17;
+SDK 24/36; permissions unchanged; manifest adds only the Play Core
+`PlayCoreDialogWrapperActivity` (not exported) and the Play services version
+meta-data. Uploaded to Closed testing - Alpha as "1.4.10 (17) - Notifikasi
+Kemas Kini" (100%, ms-MY notes, no supported devices lost, 1.89 MB update)
+and sent for review on 12 November 2026. Approved for Closed testing
+(available 12 Nov 13:02), then released to Production by reusing the
+untitled Production draft (the dropped AAB was rejected as a duplicate
+version code, so bundle 17 was added from the library): Malaysia, 100% of
+11 installs, same name and notes, no supported devices lost. Sent for review
+on 12 November 2026; approved and available on Google Play (full roll-out)
+at 12 Nov 15:43.
+
+## Sign-in fixes — 1.4.9 (16), 12 November 2026
+
+Auth logs showed 87 failed password sign-ins against 8 successful ones in a
+day: 32 sent an empty email and 29 were for unconfirmed accounts. This build:
+- signs in with the visible field text (autofill and some keyboards skipped
+  onChanged, so an empty email was sent);
+- offers "Hantar semula e-mel pengesahan" after an unconfirmed-email sign-in,
+  and mentions the Spam/Junk folder after registration;
+- requires 8-character passwords at sign-up (sign-in still accepts older
+  6-7 character passwords).
+The 12 November security fixes are server-side and already live.
+
+626 Flutter tests passed; analysis clean. Signed AAB SHA-256
+`2bdc3242aa02c36dfd37237adcc06e4c12d5352ebbe63c19d1c7b83b9ae81b93`
+(59,092,032 bytes); upload certificate matches 1.4.8 (15); versionCode 16;
+SDK 24/36; intent filters and permissions identical to 1.4.8 (15); all bundled
+JSON assets match source (guest catalogue 13 topics, 541 questions, S1-01
+held); single-account AI pilot define kept. Uploaded to Closed testing - Alpha
+as "1.4.9 (16) - Pembaikan Log Masuk" (100%, ms-MY notes, no supported devices
+lost, 1.42 MB update) and sent for review on 12 November 2026. Approved for
+Closed testing (available 12 Nov 10:42), then promoted to Production
+(Malaysia, 100% of 11 installs, same notes, no supported devices lost); the
+owner sent it for review on 12 November 2026. Not verified on a physical
+device before promotion.
+
+## Exam-board-style content — 1.4.8 (15), 11 November 2026
+
+Question bank revised to exam-board style and expanded from 381 to 541 active
+questions (already live in Supabase for signed-in learners; this build brings
+the same bank to guest mode). Semester 2 media items use the one-sentence
+directive of real papers. Section C: 36 Semester 1 and 2 essay outlines
+rewritten around syllabus themes, and the essay bank is now read from
+`public.essays` (migration 20261111150000, applied) with a device copy and
+the bundled essays as fallback, so later essay changes need no app build.
+Personal practice ABK tags and reference notes cover the 140 new media items.
+The AI evidence catalogue was re-evaluated live (20/20 selections) and
+repackaged for the new bank.
+
+619 Flutter tests passed; analysis clean; 29 Supabase function tests passed.
+Signed AAB SHA-256
+`b636df5dd9e11f26efbcb342edd759e9109cdf69f986ae9d16a3aa1123a598cf`
+(59,067,611 bytes); upload certificate matches 1.4.7 (14); versionCode 15;
+bundled guest catalogue, ABK metadata, reference notes and AI catalogue match
+source; single-account AI pilot define kept. Verified on a physical phone
+before release: topic counts and essays load from Supabase (a debug build).
+Uploaded to Closed testing - Alpha as "1.4.8 (15) - Soalan Gaya Peperiksaan"
+(100%, ms-MY notes below, no supported devices lost, 1.62 MB update) and sent
+for review on 11 November 2026. Approved for Closed testing (available 11 Nov
+17:06), then promoted to Production (100% of 11 installs, all targeted
+countries, same ms-MY notes, no supported devices lost) and sent for review on
+11 November 2026. Live in Production: "Available on Google Play", released
+11 Nov 17:55.
+
+After Production approval, `practice-ai` was redeployed from
+build/release-checks/practice-ai-pilot/index.ts (catalogue
+abk-ai-evidence-2026-11-11-v2; live source SHA-256
+`3c41308f643e8bd9bb3776e9c9e27677706994ea08d5a8b3eb10a480de922e4c` equals the
+bundle) on 11 November 2026. A new restricted OpenAI key (Chat completions
+request only, 90-day expiry, owned by the developer account) was created and
+saved by the owner as PRACTICE_AI_OPENAI_KEY (updated 11 Nov 12:21 UTC);
+PRACTICE_AI_PROVIDER=openai and PRACTICE_AI_ENABLED=true are unchanged (digests
+checked). Unauthenticated POST returns 401 `sign_in`. Verified on the phone with
+the Play build 1.4.8 (15) and the pilot account: a Selang kelas umur personal
+practice, wrong answer Graf bar piramid komponen on s2-01-q069-r2, consent,
+then two AI-selected cues from the directive shown with the reference
+explanation (screenshot kept outside the repository). Learners still on 1.4.7 no longer
+receive AI evidence (they see the offline reference explanation). Renew the key
+before it expires in February 2027.
+
+Play release notes (ms-MY):
+Soalan dikemas kini mengikut gaya peperiksaan sebenar dan ditambah kepada 541
+soalan. Arahan ABK kini satu ayat seperti kertas STPM. Latihan Bahagian C
+dengan tajuk esei baharu.
+
 ## Dashboard sign-in fix — 1.4.7 (14), 10 November 2026
 
 Fixes the false "Dashboard tidak dapat dikemas kini" message that often appeared

@@ -27,9 +27,12 @@ void main() {
     catalog = jsonDecode(File('assets/guest/catalog.json').readAsStringSync());
     repo = GuestLearningRepository(store, catalog: Future.value(catalog));
   });
-  Future<String> complete({bool wrong = false}) async {
+  Future<String> complete({
+    bool wrong = false,
+    String topicId = 'topic-s1-02',
+  }) async {
     final session = await repo.startQuiz(
-      topicId: 'topic-s1-01',
+      topicId: topicId,
       mode: QuizMode.practice,
       questionCount: 2,
     );
@@ -55,8 +58,8 @@ void main() {
   test(
     'offline catalogue has all topics and valid original questions',
     () async {
-      expect(await repo.fetchTopics(), hasLength(14));
-      expect(catalog['questions'], hasLength(410));
+      expect(await repo.fetchTopics(), hasLength(13));
+      expect(catalog['questions'], hasLength(541));
       for (final q in catalog['questions']) {
         expect(q['options'], hasLength(4));
         expect(q['correctOptionIndex'], inInclusiveRange(0, 3));
@@ -149,7 +152,7 @@ void main() {
     repo = reopen();
     expect((await repo.fetchMistakeBook()).needsReviewCount, 2);
     final review = await repo.startMistakeReview(
-      topicId: 'topic-s1-01',
+      topicId: 'topic-s1-02',
       questionCount: 2,
     );
     final answers = <String, int>{
@@ -186,7 +189,7 @@ void main() {
   });
   test('invalid answers cannot create an attempt', () async {
     final session = await repo.startQuiz(
-      topicId: 'topic-s1-01',
+      topicId: 'topic-s1-02',
       mode: QuizMode.practice,
       questionCount: 2,
     );
@@ -215,7 +218,7 @@ void main() {
     final after = (await reopen().loadProgress())!;
     expect(after.semesterLabel, 'Semester 2');
     expect(after.totalXp, before.totalXp);
-    expect((await repo.fetchTopics()).length, 14);
+    expect((await repo.fetchTopics()).length, 13);
   });
   test(
     'signup binds journal to one account and survives confirmation wait',
@@ -323,7 +326,7 @@ void main() {
         expect(topics, hasLength(semester == 2 ? 1 : 5));
         expect(
           topics.fold<int>(0, (sum, t) => sum + t.questionCount),
-          semester == 2 ? 108 : 104,
+          semester == 2 ? 148 : 154,
         );
         final offline = <String, dynamic>{
           for (final q in catalog['questions']) q['id']: q,
@@ -335,7 +338,13 @@ void main() {
                   ).readAsStringSync(),
                 )
                 as Map<String, dynamic>;
-        final retired = (revision['retired'] as List).toSet();
+        final november =
+            jsonDecode(File('content/semakan-2026-11.json').readAsStringSync())
+                as Map<String, dynamic>;
+        final retired = {
+          ...(revision['retired'] as List),
+          ...(november['retired'] as List),
+        };
         expect(offline.keys.where(retired.contains), isEmpty);
         for (final q in [...source['questions'], ...revision['questions']]) {
           if ([
@@ -477,6 +486,38 @@ void main() {
         (await upgraded.fetchTopics()).where((t) => t.semester == 3),
         hasLength(5),
       );
+    },
+  );
+
+  test(
+    'learning on a topic later held back survives the catalogue update',
+    () async {
+      // S1-01 Kemahiran Insaniah is held back; guests may already have
+      // attempts and mistakes on it from an older catalogue.
+      final held = jsonDecode(
+        File('test/fixtures/held_topic_s1_01.json').readAsStringSync(),
+      );
+      final legacy = <String, dynamic>{
+        'schemaVersion': 1,
+        'topics': [...held['topics'], ...catalog['topics']],
+        'questions': [...held['questions'], ...catalog['questions']],
+      };
+      final current = catalog;
+      catalog = legacy;
+      repo = GuestLearningRepository(store, catalog: Future.value(legacy));
+      await complete(wrong: true, topicId: 'topic-s1-01');
+      final before = (await repo.loadProgress())!;
+
+      catalog = current;
+      final upgraded = reopen();
+      final after = (await upgraded.loadProgress())!;
+      expect(after.totalXp, before.totalXp);
+      expect(after.completedQuizzes, before.completedQuizzes);
+      expect((await upgraded.fetchHistory()).totalCount, 1);
+      await upgraded.fetchMistakeBook();
+      final topics = await upgraded.fetchTopics();
+      expect(topics.map((t) => t.id), isNot(contains('topic-s1-01')));
+      expect(topics, hasLength(13));
     },
   );
 }

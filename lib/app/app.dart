@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../core/network/presentation/widgets/network_status_banner_listener.dart';
+import '../core/pwa/pwa_listener.dart';
+import '../features/app_update/presentation/app_update_listener.dart';
 import '../features/authentication/presentation/widgets/auth_callback_navigation_listener.dart';
 import 'router/app_router.dart';
 import 'theme/app_theme.dart';
@@ -32,17 +34,24 @@ class App extends ConsumerWidget {
       routerConfig: router,
 
       /*
-       * Builder membalut keseluruhan kandungan
-       * router dengan dua global listener:
+       * Shell PWA mengawal akses tab sebelum listener akaun dan router
+       * dipasang. Android menggunakan child terus tanpa shell browser.
        *
        * 1. Auth callback navigation (e-mel disahkan, reset kata laluan)
        * 2. Network status banner
+       * 3. Android app updates
        */
       builder: (context, child) {
-        return AuthCallbackNavigationListener(
-          child: NetworkStatusBannerListener(
-            scaffoldMessengerKey: rootScaffoldMessengerKey,
-            child: child ?? const SizedBox.shrink(),
+        return PwaListener(
+          navigatorKey: router.routerDelegate.navigatorKey,
+          child: AuthCallbackNavigationListener(
+            child: NetworkStatusBannerListener(
+              scaffoldMessengerKey: rootScaffoldMessengerKey,
+              child: AppUpdateListener(
+                scaffoldMessengerKey: rootScaffoldMessengerKey,
+                child: child ?? const SizedBox.shrink(),
+              ),
+            ),
           ),
         );
       },

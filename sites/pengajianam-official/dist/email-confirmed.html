@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Pengesahan E-mel | Pengajian AM STPM Objektif</title>
+  <!-- Clear URL credentials before subresources load. Bearer tokens are never
+       forwarded. A PKCE code can only be exchanged by the original app. -->
+  <script>
+    (() => {
+      const query = new URLSearchParams(window.location.search);
+      const fragment = new URLSearchParams(window.location.hash.slice(1));
+      const hasError = ['error', 'error_code', 'error_description'].some(
+        key => query.has(key) || fragment.has(key)
+      );
+      const code = fragment.get('error_code') || query.get('error_code');
+      const returned = query.has('code') || fragment.has('code') ||
+        (fragment.has('access_token') && fragment.has('refresh_token'));
+      const state = hasError ? (code === 'otp_expired' ? 'expired' : 'error') :
+        returned ? 'complete' : 'instructions';
+      window.history.replaceState(null, '', window.location.pathname);
+      document.documentElement.dataset.confirmationState = state;
+      const appUrl = new URL('com.welljoel.pengajianam://email-confirmed/');
+      const authCode = query.get('code') || fragment.get('code');
+      if (!hasError && authCode && authCode.length <= 4096) {
+        appUrl.searchParams.set('code', authCode);
+      }
+      const fallback = 'https://pengajianam-stpm.pages.dev/email-confirmed';
+      const intent = 'intent://email-confirmed/' + appUrl.search +
+        '#Intent;scheme=com.welljoel.pengajianam;' +
+        'package=com.welljoel.pengajian_am_stpm_objektif;' +
+        'S.browser_fallback_url=' + encodeURIComponent(fallback) + ';end';
+      document.addEventListener('DOMContentLoaded', () => {
+        document.getElementById('open-app').href =
+          /Android/i.test(navigator.userAgent) ? intent : appUrl.toString();
+      }, { once: true });
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <link rel="stylesheet" href="/confirmation.css">
+  <script src="/email-confirmed.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Langkau ke kandungan utama</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Halaman utama Pengajian AM STPM Objektif">
+        <img class="brand-mark" src="/assets/logo.png" alt="Logo rasmi Pengajian AM STPM Objektif" width="48" height="48">
+        <span class="brand-text">Pengajian AM STPM Objektif</span>
+      </a>
+    </div>
+  </header>
+  <main id="main-content" class="article-container">
+    <section class="page-header">
+      <p class="eyebrow">Akaun pengguna</p>
+      <h1 id="confirmation-title">Pengesahan e-mel</h1>
+      <p id="confirmation-message" role="status">Buka pautan pengesahan daripada e-mel pendaftaran anda. Selepas itu, kembali ke aplikasi dan log masuk.</p>
+    </section>
+    <section class="article-section">
+      <h2>Teruskan dalam aplikasi</h2>
+      <p><a id="open-app" class="button button-primary" href="com.welljoel.pengajianam://email-confirmed/">Buka aplikasi</a></p>
+      <p>Aplikasi akan membuka Utama jika sesi log masuk tersedia, atau Log Masuk jika anda perlu log masuk dahulu.</p>
+      <ol>
+        <li>Tekan <strong>Buka aplikasi</strong> pada telefon Android anda.</li>
+        <li>Jika halaman <strong>Log Masuk</strong> dipaparkan, gunakan e-mel dan kata laluan yang didaftarkan.</li>
+      </ol>
+      <p id="confirmation-help">Jika e-mel sudah disahkan, anda boleh terus log masuk. Tidak perlu mencipta akaun sekali lagi.</p>
+      <p>Jika aplikasi belum dipasang atau butang di atas tidak berfungsi, <a href="https://play.google.com/store/apps/details?id=com.welljoel.pengajian_am_stpm_objektif">pasang atau kemas kini melalui Google Play</a>, kemudian log masuk.</p>
+      <p>Perlukan bantuan? <a href="mailto:joelwelljoelwaltervia@gmail.com">Hubungi sokongan</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

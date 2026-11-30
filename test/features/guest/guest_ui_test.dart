@@ -165,24 +165,30 @@ void main() {
     });
   }
 
-  testWidgets('cold confirmation without session overrides restored guest home', (
-    tester,
-  ) async {
-    await tester.runAsync(() => store.setActive(true));
-    initialLink = Uri.parse(
-      'https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed',
-    );
-    await mount(tester);
-    await tester.pump(const Duration(seconds: 2));
-    await tester.pumpAndSettle();
-    expect(
-      container.read(appRouterProvider).routeInformationProvider.value.uri.path,
-      RoutePaths.login,
-    );
-    expect(find.text('Cuba tanpa akaun'), findsOneWidget);
-    expect(tester.takeException(), isNull);
-    await tester.pumpWidget(const SizedBox());
-  });
+  testWidgets(
+    'cold confirmation without session overrides restored guest home',
+    (tester) async {
+      await tester.runAsync(() => store.setActive(true));
+      initialLink = Uri.parse(
+        'https://pengajianam-stpm.pages.dev/email-confirmed',
+      );
+      await mount(tester);
+      await tester.pump(const Duration(seconds: 2));
+      await tester.pumpAndSettle();
+      expect(
+        container
+            .read(appRouterProvider)
+            .routeInformationProvider
+            .value
+            .uri
+            .path,
+        RoutePaths.login,
+      );
+      expect(find.text('Cuba tanpa akaun'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+      await tester.pumpWidget(const SizedBox());
+    },
+  );
 
   testWidgets(
     'login to guest dashboard needs no credentials or backend identity',
@@ -270,7 +276,7 @@ void main() {
     await tester.ensureVisible(start);
     await tester.tap(start);
     await tester.pumpAndSettle();
-    expect(find.text('Penipuan dalam talian'), findsOneWidget);
+    expect(find.text('Integriti penjawat awam'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
   });
 
@@ -287,7 +293,7 @@ void main() {
         final topics = container.read(topicsControllerProvider);
         expect(topics.selectedSemester, semester);
         expect(topics.semesterTopics, hasLength(semester == 2 ? 1 : 5));
-        expect(topics.totalQuestions, semester == 2 ? 108 : 104);
+        expect(topics.totalQuestions, semester == 2 ? 148 : 154);
         expect(find.textContaining('Mod Tetamu'), findsNothing);
         await capture(tester, 'guest-semester$semester-topics-ui');
         final essay = find.byKey(Key('semester-$semester-bahagian-c'));
@@ -316,7 +322,7 @@ void main() {
         expect(
           find.text(
             semester == 2
-                ? 'Kejiranan di bandar'
+                ? 'Kedaulatan Undang-Undang'
                 : 'Kerjasama bencana serantau',
           ),
           findsOneWidget,

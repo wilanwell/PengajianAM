@@ -4,13 +4,29 @@ import '../../../../core/config/auth_callback_links.dart';
 import '../../../../core/errors/error_reporter.dart';
 import '../../../../core/network/domain/exceptions/network_request_timeout_failure.dart';
 import '../../../../core/network/domain/services/network_request_executor.dart';
+import '../../../../core/platform/browser_bridge.dart';
 import '../../domain/entities/auth_registration_result.dart';
 import '../../domain/entities/auth_session.dart';
 import '../../domain/exceptions/authentication_failure.dart';
 import '../../domain/repositories/auth_session_repository.dart';
+import '../../domain/validators/auth_validators.dart';
 
 class SupabaseAuthSessionRepository implements AuthSessionRepository {
-  const SupabaseAuthSessionRepository(this._client, this._requestExecutor);
+  const SupabaseAuthSessionRepository(
+    this._client,
+    this._requestExecutor, {
+    this.webOrigin,
+  });
+
+  final Uri? webOrigin;
+  Uri? get _origin => webOrigin ?? browserOrigin;
+
+  String get _confirmationRedirect =>
+      AuthCallbackLinks.confirmationRedirect(_origin);
+
+  String get _recoveryRedirect => _origin == null
+      ? _passwordRecoveryRedirectUrl
+      : AuthCallbackLinks.webCallback(_origin!, recovery: true).toString();
 
   // Verified Android App Link, with an HTTPS fallback for older installations.
   static const String emailConfirmationRedirectUrl =
@@ -19,6 +35,11 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
   static const String _passwordRecoveryRedirectUrl =
       'com.welljoel.pengajianam://'
       'reset-password/';
+
+  /// One email, one account: shown when sign-up meets an existing account.
+  static const String duplicateEmailMessage =
+      'E-mel ini telah didaftarkan. Sila log masuk, atau gunakan '
+      '"Lupa kata laluan" jika anda terlupa kata laluan.';
 
   final SupabaseClient _client;
   final NetworkRequestExecutor _requestExecutor;
@@ -64,6 +85,9 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
     } on NetworkRequestTimeoutFailure catch (error) {
       throw AuthenticationFailure(error.message);
     } on AuthException catch (error) {
+      if (error.message.toLowerCase().contains('email not confirmed')) {
+        throw const EmailNotConfirmedFailure();
+      }
       throw AuthenticationFailure(_mapAuthErrorMessage(error.message));
     } catch (error, stackTrace) {
       reportError(error, stackTrace);
@@ -89,7 +113,7 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
             email: normalizedEmail,
             password: password,
             data: {'display_name': displayName.trim()},
-            emailRedirectTo: emailConfirmationRedirectUrl,
+            emailRedirectTo: _confirmationRedirect,
           );
         },
       );
@@ -98,6 +122,15 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
 
       if (user == null) {
         throw const AuthenticationFailure('Akaun tidak dapat dicipta.');
+      }
+
+      // With email confirmation on, Supabase answers a sign-up for an email
+      // that already has an account with a stand-in user that has no
+      // identities, instead of an error. No account is created; treating it
+      // as success told the learner to check their inbox and bound guest
+      // progress to an id that belongs to no one.
+      if (user.identities?.isEmpty ?? false) {
+        throw const AuthenticationFailure(duplicateEmailMessage);
       }
 
       return AuthRegistrationResult(
@@ -133,7 +166,7 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
         request: () {
           return _client.auth.resetPasswordForEmail(
             normalizedEmail,
-            redirectTo: _passwordRecoveryRedirectUrl,
+            redirectTo: _recoveryRedirect,
           );
         },
       );
@@ -308,17 +341,17 @@ class SupabaseAuthSessionRepository implements AuthSessionRepository {
     }
 
     if (message.contains('email not confirmed')) {
-      return 'E-mel belum disahkan. '
-          'Sila semak peti masuk e-mel anda.';
+      return const EmailNotConfirmedFailure().message;
     }
 
     if (message.contains('user already registered')) {
-      return 'E-mel ini telah didaftarkan.';
+      return duplicateEmailMessage;
     }
 
     if (message.contains('password should be at least') ||
         message.contains('password is too short')) {
-      return 'Kata laluan terlalu pendek.';
+      return 'Kata laluan terlalu pendek. Gunakan sekurang-kurangnya '
+          '${AuthValidators.newPasswordMinLength} aksara.';
     }
 
     if (message.contains('email rate limit exceeded')) {

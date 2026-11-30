@@ -79,7 +79,10 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
                 'dihantar ke:\n\n'
                 '${registrationState.email}\n\n'
                 'Buka e-mel tersebut dan sahkan '
-                'akaun sebelum log masuk.',
+                'akaun sebelum log masuk.\n\n'
+                'Tidak jumpa? Semak folder Spam atau Junk. '
+                'Anda juga boleh menghantar semula e-mel '
+                'pengesahan dari halaman log masuk.',
               ),
               actions: [
                 FilledButton(
@@ -249,7 +252,7 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
                             const SizedBox(height: AppSpacing.md),
                             AppTextField(
                               label: 'Kata laluan',
-                              hint: 'Minimum 6 aksara',
+                              hint: 'Minimum 8 aksara',
                               textInputAction: TextInputAction.next,
                               autofillHints: const [AutofillHints.newPassword],
                               enabled:
@@ -275,7 +278,7 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
                                       : Icons.visibility_outlined,
                                 ),
                               ),
-                              validator: AuthValidators.password,
+                              validator: AuthValidators.newPassword,
                               onChanged: registerController.passwordChanged,
                             ),
                             const SizedBox(height: AppSpacing.md),

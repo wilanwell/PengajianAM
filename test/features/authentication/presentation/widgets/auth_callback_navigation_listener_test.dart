@@ -66,7 +66,11 @@ void main() {
   late _Service service;
   late _AuthRepository repository;
   late GoRouter router;
-  Future<void> mount(WidgetTester tester, {Uri? initial}) async {
+  Future<void> mount(
+    WidgetTester tester, {
+    Uri? initial,
+    Uri? webOrigin,
+  }) async {
     links = StreamController<Uri>.broadcast();
     service = _Service();
     repository = _AuthRepository();
@@ -106,6 +110,7 @@ void main() {
           appRouterProvider.overrideWithValue(router),
           authSessionRepositoryProvider.overrideWithValue(repository),
           authCallbackServiceProvider.overrideWithValue(service),
+          authCallbackOriginProvider.overrideWithValue(webOrigin),
           authCallbackInitialLinkProvider.overrideWithValue(
             () async => initial,
           ),
@@ -147,6 +152,23 @@ void main() {
     links.add(link);
     await tester.pumpAndSettle();
     expect(find.text('Log Masuk Sila log masuk.'), findsOneWidget);
+  });
+  testWidgets('captured browser callback is exchanged once before navigation', (
+    tester,
+  ) async {
+    final uri = Uri.parse(
+      'http://localhost:8787/auth/callback?flow=confirmation&code=test-only',
+    );
+    await mount(
+      tester,
+      initial: uri,
+      webOrigin: Uri.parse('http://localhost:8787'),
+    );
+    links.add(uri);
+    await tester.pumpAndSettle();
+    expect(service.calls, 1);
+    expect(find.text('Dashboard'), findsOneWidget);
+    expect(router.routeInformationProvider.value.uri.toString(), '/home');
   });
   testWidgets('initial/stream duplicate exchanges only once', (tester) async {
     await mount(tester, initial: link);

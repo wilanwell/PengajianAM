@@ -8,7 +8,7 @@ To find selected PDFs from Telegram Web, use the `private/reviewed-web-pdfs.json
 
 Initial cohort: **2026**, starting with **Semester 2 / ABK**, followed by Semesters 1 and 3. This work order was agreed with the user; it does not define the official examination sequence. Settings and verification limits are in `profile.json`.
 
-The personal skill is installed at `C:/Users/acera/.codex/skills/stpm-pengajian-am/SKILL.md`. Example instruction: `Use $stpm-pengajian-am to analyse Semester 2 reference materials and prepare draft questions with proposed answer guidance.`
+The personal skill is installed at `~/.codex/skills/stpm-pengajian-am/SKILL.md`. Example instruction: `Use $stpm-pengajian-am to analyse Semester 2 reference materials and prepare draft questions with proposed answer guidance.`
 
 <a id="menggubal-soalan-berpandukan-mpm"></a>
 
@@ -40,7 +40,7 @@ User preference from 2 November 2026: exclude **Videos**, **Video messages** and
 
 In Telegram Desktop, open the selected group/channel → `…` menu → `Export chat history`. Choose **Machine-readable JSON**, include the required question/answer-scheme files and photos, and check the size limit so that attachments are not omitted. Save the entire export folder with `result.json` and its media subfolders. Choose Pengajian Am material you are entitled to use; separate unrelated private conversations.
 
-Suggested location: `C:/Users/acera/Documents/PengajianAm/content/reference_bank/private/telegram/`. You handle Telegram login yourself. Exporting does not require sharing passwords, OTPs or session files with the assistant.
+Suggested location: `content/reference_bank/private/telegram/`. You handle Telegram login yourself. Exporting does not require sharing passwords, OTPs or session files with the assistant.
 
 Use a separate source folder for each chat. Telegram can write directly into the selected folder; ensure that it does not contain another chat export. The import tool inventories the entire folder, including subfolders. If `private/telegram/` already contains one export, use a sibling folder such as `private/telegram-cnm/` for the next export.
 

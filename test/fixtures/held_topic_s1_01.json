@@ -1,0 +1,420 @@
+{
+  "topics": [
+    {
+      "id": "topic-s1-01",
+      "code": "S1-01",
+      "semester": 1,
+      "title": "Kemahiran Insaniah",
+      "description": "Kemahiran mencari maklumat, menganalisis data, menyelesaikan masalah dan membuat keputusan.",
+      "sortOrder": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1-01-q01",
+      "topicId": "topic-s1-01",
+      "questionText": "Apakah tindakan paling wajar apabila menerima maklumat tular yang belum disahkan?",
+      "options": [
+        "Menyebarkannya dengan segera kepada orang lain",
+        "Menyemak sumber rasmi dan membandingkannya dengan sumber lain",
+        "Menerimanya sebagai benar jika dihantar oleh kenalan",
+        "Menilainya berdasarkan jumlah komen dalam media sosial"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Maklumat yang belum disahkan perlu diperiksa melalui sumber rasmi dan dibandingkan dengan sumber lain sebelum dipercayai atau disebarkan."
+    },
+    {
+      "id": "s1-01-q02",
+      "topicId": "topic-s1-01",
+      "questionText": "Yang manakah merupakan sumber primer dalam sesuatu penyelidikan?",
+      "options": [
+        "Artikel yang meringkaskan beberapa kajian terdahulu",
+        "Buku teks yang menerangkan sesuatu konsep",
+        "Transkrip temu bual asal dengan responden",
+        "Laman sesawang yang mengulas laporan kerajaan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Transkrip temu bual asal ialah sumber primer kerana maklumat diperoleh secara langsung daripada responden."
+    },
+    {
+      "id": "s1-01-q03",
+      "topicId": "topic-s1-01",
+      "questionText": "Apakah perbezaan paling tepat antara data dengan maklumat?",
+      "options": [
+        "Data telah ditafsirkan manakala maklumat masih mentah",
+        "Data ialah fakta mentah manakala maklumat ialah data yang telah diproses",
+        "Data dan maklumat mempunyai maksud yang sama",
+        "Maklumat hanya terdiri daripada angka manakala data terdiri daripada ayat"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Data ialah fakta atau angka mentah. Data yang disusun, dianalisis dan diberikan konteks menjadi maklumat yang bermakna."
+    },
+    {
+      "id": "s1-01-q05",
+      "topicId": "topic-s1-01",
+      "questionText": "Yang manakah merupakan petunjuk paling jelas bahawa sesuatu laporan mungkin berat sebelah?",
+      "options": [
+        "Menggunakan bahasa emotif dan hanya mengemukakan satu sudut pandangan",
+        "Menerangkan batasan data yang digunakan",
+        "Menyertakan bukti bagi setiap hujah",
+        "Membandingkan pandangan daripada beberapa pihak"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Bahasa emotif dan pemaparan satu sudut pandangan sahaja boleh menunjukkan kecenderungan atau berat sebelah."
+    },
+    {
+      "id": "s1-01-q06",
+      "topicId": "topic-s1-01",
+      "questionText": "Dua laporan menunjukkan angka pengangguran yang berbeza bagi tempoh yang sama. Apakah tindakan analisis yang paling sesuai?",
+      "options": [
+        "Memilih laporan yang menunjukkan angka lebih rendah",
+        "Mengambil purata kedua-dua angka tanpa semakan",
+        "Menyemak definisi, kaedah pengumpulan data dan tempoh rujukan",
+        "Menolak kedua-dua laporan kerana mempunyai angka yang berbeza"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Perbezaan angka boleh berpunca daripada definisi, kaedah, sampel atau tempoh rujukan yang berlainan. Faktor tersebut perlu disemak terlebih dahulu."
+    },
+    {
+      "id": "s1-01-q07",
+      "topicId": "topic-s1-01",
+      "questionText": "Kaedah manakah paling sesuai untuk meningkatkan kebolehpercayaan hasil kaji selidik?",
+      "options": [
+        "Memilih responden yang mudah dihubungi sahaja",
+        "Menggunakan soalan yang mempengaruhi jawapan responden",
+        "Mengambil sampel yang sangat kecil daripada satu kumpulan",
+        "Menggunakan sampel yang mewakili populasi dan soalan yang neutral"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Sampel yang mewakili populasi dan soalan yang neutral dapat mengurangkan bias serta meningkatkan kebolehpercayaan hasil kaji selidik."
+    },
+    {
+      "id": "s1-01-q08",
+      "topicId": "topic-s1-01",
+      "questionText": "Satu nilai dalam set data jauh lebih tinggi daripada nilai lain. Apakah tindakan paling wajar terhadap nilai tersebut?",
+      "options": [
+        "Memadamkannya dengan serta-merta",
+        "Menyiasat punca dan mengesahkan ketepatan nilai tersebut",
+        "Menggantikannya dengan nilai purata",
+        "Menganggap keseluruhan set data tidak boleh digunakan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Nilai luar biasa tidak semestinya salah. Puncanya perlu disiasat dan ketepatannya disahkan sebelum dikekalkan atau dikeluarkan."
+    },
+    {
+      "id": "s1-01-q09",
+      "topicId": "topic-s1-01",
+      "questionText": "Satu kajian mendapati pelajar yang tidur lebih lama memperoleh markah lebih tinggi. Apakah kesimpulan yang paling tepat?",
+      "options": [
+        "Tidur lebih lama pasti menyebabkan markah tinggi",
+        "Markah tinggi menyebabkan pelajar tidur lebih lama",
+        "Hubungan tersebut belum membuktikan sebab dan akibat",
+        "Semua faktor lain tidak mempengaruhi pencapaian pelajar"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Hubungan antara dua pemboleh ubah tidak semestinya membuktikan sebab dan akibat kerana mungkin terdapat faktor lain yang mempengaruhi kedua-duanya."
+    },
+    {
+      "id": "s1-01-q10",
+      "topicId": "topic-s1-01",
+      "questionText": "Yang manakah menunjukkan penggunaan pemikiran kritis?",
+      "options": [
+        "Menilai bukti, andaian dan alasan sebelum menerima sesuatu kesimpulan",
+        "Menerima pandangan majoriti tanpa membuat semakan",
+        "Menggunakan pengalaman sendiri sebagai satu-satunya bukti",
+        "Menolak pandangan yang bercanggah dengan kepercayaan sendiri"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Pemikiran kritis melibatkan penilaian bukti, andaian, alasan dan kesimpulan secara rasional sebelum sesuatu pandangan diterima."
+    },
+    {
+      "id": "s1-01-q11",
+      "topicId": "topic-s1-01",
+      "questionText": "Apakah kaedah paling sesuai untuk menghasilkan pelbagai cadangan penyelesaian pada peringkat awal?",
+      "options": [
+        "Memilih penyelesaian pertama yang dicadangkan",
+        "Menolak cadangan yang kelihatan sukar dilaksanakan",
+        "Menghadkan perbincangan kepada pendapat ketua kumpulan",
+        "Menjalankan sumbang saran tanpa menilai idea terlebih dahulu"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Sumbang saran menggalakkan penghasilan banyak idea terlebih dahulu. Penilaian dibuat selepas proses menjana idea selesai."
+    },
+    {
+      "id": "s1-01-q12",
+      "topicId": "topic-s1-01",
+      "questionText": "Pilih urutan proses penyelesaian masalah yang paling sesuai.",
+      "options": [
+        "Memilih penyelesaian, mengenal pasti masalah, melaksanakan tindakan dan mencari punca",
+        "Mengenal pasti masalah, menganalisis punca, menjana alternatif, memilih penyelesaian dan menilai hasil",
+        "Melaksanakan tindakan, menilai hasil, mengenal pasti masalah dan menjana alternatif",
+        "Menilai hasil, memilih penyelesaian, menganalisis punca dan mengenal pasti masalah"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "Proses yang sistematik bermula dengan mengenal pasti masalah, diikuti analisis punca, penjanaan alternatif, pemilihan penyelesaian dan penilaian hasil."
+    },
+    {
+      "id": "s1-01-q13",
+      "topicId": "topic-s1-01",
+      "questionText": "Sebuah sekolah mendapati penghantaran tugasan pelajar sering lewat. Apakah langkah terbaik untuk mengenal pasti punca sebenar masalah?",
+      "options": [
+        "Menganggap semua pelajar tidak berdisiplin",
+        "Menambah hukuman tanpa mendapatkan maklumat lanjut",
+        "Mengumpul bukti dan meneliti faktor yang menyebabkan kelewatan",
+        "Mengurangkan jumlah tugasan tanpa menilai masalah"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Punca sebenar perlu dikenal pasti berdasarkan bukti seperti beban tugasan, tempoh yang diberikan, akses kemudahan dan pengurusan masa pelajar."
+    },
+    {
+      "id": "s1-01-q14",
+      "topicId": "topic-s1-01",
+      "questionText": "Apakah asas paling penting dalam membandingkan beberapa alternatif sebelum membuat keputusan?",
+      "options": [
+        "Populariti setiap alternatif dalam kalangan rakan",
+        "Kriteria objektif, risiko dan kesan setiap alternatif",
+        "Keutamaan individu yang paling berpengaruh",
+        "Alternatif yang paling cepat dicadangkan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Alternatif perlu dibandingkan menggunakan kriteria objektif serta penilaian terhadap risiko, kesan dan kebolehlaksanaan."
+    },
+    {
+      "id": "s1-01-q16",
+      "topicId": "topic-s1-01",
+      "questionText": "Apakah tujuan utama analisis kos dan faedah dalam pembuatan keputusan?",
+      "options": [
+        "Menghapuskan semua risiko daripada sesuatu keputusan",
+        "Memastikan keputusan yang dibuat diterima oleh semua pihak",
+        "Memilih alternatif yang memerlukan kos paling rendah sahaja",
+        "Membandingkan sumber yang digunakan dengan manfaat yang dijangka"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Analisis kos dan faedah menilai sama ada manfaat yang dijangka setimpal dengan sumber, masa dan perbelanjaan yang diperlukan."
+    },
+    {
+      "id": "s1-01-q17",
+      "topicId": "topic-s1-01",
+      "questionText": "Apakah tindakan paling sesuai apabila keputusan perlu dibuat dalam keadaan maklumat yang tidak lengkap?",
+      "options": [
+        "Menangguhkan semua tindakan tanpa had masa",
+        "Membuat keputusan secara rawak",
+        "Menggunakan maklumat terbaik yang ada serta menyediakan pelan kontingensi",
+        "Mengabaikan semua risiko yang belum dikenal pasti"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Dalam keadaan tidak pasti, keputusan boleh dibuat menggunakan bukti terbaik yang ada sambil menyediakan tindakan alternatif sekiranya keadaan berubah."
+    },
+    {
+      "id": "s1-01-q18",
+      "topicId": "topic-s1-01",
+      "questionText": "Bagaimanakah risiko pemikiran kelompok dapat dikurangkan dalam perbincangan?",
+      "options": [
+        "Memastikan semua ahli bersetuju dengan ketua",
+        "Menggalakkan pandangan berbeza dan penilaian secara bebas",
+        "Mengelakkan perbincangan tentang kelemahan cadangan",
+        "Membuat keputusan sebelum semua ahli memberikan pandangan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Pandangan berbeza dan penilaian bebas membantu ahli kumpulan mengesan kelemahan cadangan dan mengelakkan persetujuan tanpa penilaian."
+    },
+    {
+      "id": "s1-01-q19",
+      "topicId": "topic-s1-01",
+      "questionText": "Yang manakah menunjukkan penggunaan maklumat secara beretika?",
+      "options": [
+        "Menyatakan sumber dan tidak mengubah data untuk menyokong kesimpulan",
+        "Menyalin maklumat tanpa memberikan pengiktirafan",
+        "Memilih data yang hanya menyokong pendapat sendiri",
+        "Mengubah angka supaya hasil kelihatan lebih meyakinkan"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Penggunaan maklumat secara beretika memerlukan sumber dinyatakan dan data dilaporkan dengan tepat tanpa dimanipulasi."
+    },
+    {
+      "id": "s1-01-q20",
+      "topicId": "topic-s1-01",
+      "questionText": "Sebuah pihak berkuasa tempatan ingin mengurangkan kesesakan lalu lintas. Apakah pendekatan paling sistematik?",
+      "options": [
+        "Melaksanakan cadangan yang paling popular tanpa mengumpul data",
+        "Menambah jalan raya tanpa mempertimbangkan pilihan lain",
+        "Meniru tindakan bandar lain tanpa menilai keadaan tempatan",
+        "Menganalisis data trafik, mengenal pasti punca, membandingkan alternatif dan memantau hasil"
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Pendekatan sistematik menggunakan data untuk mengenal pasti punca, menilai beberapa alternatif, melaksanakan tindakan dan memantau keberkesanannya."
+    },
+    {
+      "id": "s1-01-q04-r2",
+      "topicId": "topic-s1-01",
+      "questionText": "Antara berikut, yang manakah perlu dipertimbangkan untuk menilai kebolehpercayaan sesuatu sumber?\n\nI Bilangan perkongsian dalam media sosial\nII Tarikh penerbitan\nIII Populariti penyampai semata-mata\nIV Kewibawaan penulis",
+      "options": [
+        "II dan IV",
+        "III dan IV",
+        "II dan III",
+        "I dan III"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 0,
+      "explanation": "II dan IV tepat. Kewibawaan penulis dan tarikh sumber boleh dinilai. Populariti dan bilangan perkongsian tidak mengesahkan ketepatan."
+    },
+    {
+      "id": "s1-01-q15-r2",
+      "topicId": "topic-s1-01",
+      "questionText": "Yang manakah merupakan ciri pembuatan keputusan yang baik?\n\nI Mempertimbangkan kesan terhadap pihak berkepentingan\nII Bergantung sepenuhnya pada tanggapan pertama\nIII Berdasarkan bukti yang relevan\nIV Membandingkan beberapa alternatif",
+      "options": [
+        "I, II dan IV",
+        "I, III dan IV",
+        "I, II dan III",
+        "II, III dan IV"
+      ],
+      "shuffleOptions": false,
+      "correctOptionIndex": 1,
+      "explanation": "I, III dan IV tepat. Keputusan yang baik menggunakan bukti, membandingkan alternatif dan mempertimbangkan kesan kepada pihak berkepentingan. Tanggapan pertama sahaja tidak mencukupi."
+    },
+    {
+      "id": "J26-S1-01",
+      "topicId": "topic-s1-01",
+      "questionText": "Seorang pelajar mengetahui nama komponen tangki air. Apakah maksud kemahiran insaniah dalam konteks menyelesaikan masalah bekalan air di sekolahnya?",
+      "options": [
+        "Pengetahuan tentang nama komponen tangki mengikut urutan.",
+        "Keupayaan mengingat kapasiti tangki yang tertera pada label.",
+        "Keupayaan menggunakan pertimbangan dan bekerjasama untuk memilih tindakan.",
+        "Pengetahuan tentang istilah teknikal dalam manual tangki."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Kemahiran insaniah terserlah apabila pelajar menggunakan pertimbangan dan bekerjasama untuk mencapai keputusan. Tiga pilihan lain menunjukkan pengetahuan tentang tangki."
+    },
+    {
+      "id": "J26-S1-02",
+      "topicId": "topic-s1-01",
+      "questionText": "Seorang calon mahir menilai bukti semasa menyelesaikan masalah di kelas. Bukti manakah menunjukkan bahawa kemahiran itu dapat digunakan dalam situasi lain?",
+      "options": [
+        "Dia menyemak alasan yang bercanggah sebelum memilih tapak projek komuniti.",
+        "Dia menyenaraikan semula contoh yang diberikan oleh guru di kelas.",
+        "Dia memperoleh markah penuh bagi hafalan istilah dalam nota.",
+        "Dia mengulangi keputusan terdahulu apabila maklumat baharu diterima."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "Penilaian bukti digunakan pada tugas dan konteks baharu. Inilah ciri kemahiran yang boleh dipindahkan antara situasi."
+    },
+    {
+      "id": "J26-S1-03",
+      "topicId": "topic-s1-01",
+      "questionText": "Salmah menyusun rekod aduan mengikut punca. Wei menggunakan dapatan itu untuk memilih satu tindakan dalam had peruntukan. Apakah pasangan kemahiran utama mereka mengikut urutan?",
+      "options": [
+        "Mencari maklumat dan menjana idea.",
+        "Membuat keputusan dan menganalisis data.",
+        "Menilai keputusan dan mencari maklumat.",
+        "Menganalisis data dan membuat keputusan."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 3,
+      "explanation": "Salmah mengolah rekod untuk mengesan pola. Wei memilih tindakan berdasarkan dapatan dan kekangan."
+    },
+    {
+      "id": "J26-S1-04",
+      "topicId": "topic-s1-01",
+      "questionText": "Dua murid sedang mengkaji sisa makanan di kantin. Aktiviti manakah merupakan peringkat mencari data?",
+      "options": [
+        "Membandingkan purata sisa bagi dua waktu rehat.",
+        "Mendapatkan rekod timbangan harian daripada pengusaha kantin.",
+        "Menafsir perbezaan antara hari Isnin dengan hari Jumaat.",
+        "Memilih kaedah yang akan diuji untuk mengurangkan sisa."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Mendapatkan rekod menghasilkan bahan yang akan dianalisis. Perbandingan dan tafsiran berlaku sesudah data diperoleh."
+    },
+    {
+      "id": "J26-S1-15",
+      "topicId": "topic-s1-01",
+      "questionText": "Persatuan mempunyai RM600. Projek mesti melibatkan sekurang-kurangnya 60 pelajar. Dalam had itu, persatuan mahu melibatkan peserta paling ramai. Projek manakah patut dipilih berdasarkan anggaran latihan ini?",
+      "options": [
+        "P: RM540 untuk 65 pelajar.",
+        "Q: RM610 untuk 95 pelajar.",
+        "R: RM590 untuk 80 pelajar.",
+        "S: RM400 untuk 55 pelajar."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "P dan R memenuhi kedua-dua syarat. R melibatkan 80 peserta berbanding 65. Q melebihi belanjawan dan S di bawah bilangan minimum."
+    },
+    {
+      "id": "J26-S1-16",
+      "topicId": "topic-s1-01",
+      "questionText": "Pasukan perlu memilih lokasi bengkel yang boleh diakses pengguna kerusi roda dan tersedia pada Sabtu. Jika kedua-dua syarat dipenuhi, sewa terendah diberi keutamaan. Lokasi manakah memenuhi keputusan itu?",
+      "options": [
+        "M: akses sesuai, Sabtu, RM140.",
+        "N: akses sesuai, Ahad, RM100.",
+        "P: akses bertangga sahaja, Sabtu, RM90.",
+        "Q: akses sesuai, Sabtu, RM180."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 0,
+      "explanation": "M dan Q melepasi dua syarat wajib. Sewa M lebih rendah daripada Q. Angka ialah data latihan."
+    },
+    {
+      "id": "J26-S1-23",
+      "topicId": "topic-s1-01",
+      "questionText": "Sebuah pasukan mula-mula menjana beberapa reka bentuk bekas kitar semula. Kemudian pasukan menguji andaian bahawa satu reka bentuk paling tahan. Apakah pasangan jenis pemikiran yang paling menonjol?",
+      "options": [
+        "Kritis diikuti kreatif.",
+        "Analitis diikuti kreatif.",
+        "Kreatif diikuti kritis.",
+        "Kritis diikuti inovatif."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 2,
+      "explanation": "Menjana pelbagai kemungkinan menunjukkan pemikiran kreatif. Menilai andaian melalui ujian menunjukkan pemikiran kritis."
+    },
+    {
+      "id": "J26-S1-25",
+      "topicId": "topic-s1-01",
+      "questionText": "Pemeriksaan mendapati 30 daripada 300 lampu di kawasan P rosak dan 24 daripada 120 lampu di kawasan Q rosak. Kawasan manakah mempunyai peratus lampu rosak lebih tinggi?",
+      "options": [
+        "P, kerana bilangan lampu rosaknya lebih besar.",
+        "Q, kerana peratus lampu rosaknya 20% berbanding 10% di P.",
+        "P, kerana peratus lampu rosaknya 20% berbanding 10% di Q.",
+        "Kedua-duanya sama kerana perbezaan bilangan lampu rosak hanya enam."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "Peratus di P ialah 30/300 atau 10%, manakala di Q ialah 24/120 atau 20%. Data ini direka untuk latihan."
+    },
+    {
+      "id": "J26-S1-26",
+      "topicId": "topic-s1-01",
+      "questionText": "Sebuah persatuan mesti memilih satu cadangan yang mengambil masa tidak lebih empat minggu dan melibatkan sekurang-kurangnya 40 orang. Jika lebih daripada satu cadangan layak, kos paling rendah dipilih. Cadangan manakah dipilih?",
+      "options": [
+        "A: tiga minggu, 45 orang, RM800.",
+        "B: empat minggu, 60 orang, RM700.",
+        "C: lima minggu, 70 orang, RM500.",
+        "D: dua minggu, 35 orang, RM400."
+      ],
+      "shuffleOptions": true,
+      "correctOptionIndex": 1,
+      "explanation": "A dan B memenuhi kedua-dua syarat. Kos B lebih rendah daripada A. Angka ini ialah data latihan."
+    }
+  ]
+}

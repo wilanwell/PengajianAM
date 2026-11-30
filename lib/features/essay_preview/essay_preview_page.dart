@@ -21,9 +21,17 @@ const _assisted = 'Tepat selepas petunjuk';
 const _shown = 'Pembetulan diberikan';
 
 class EssayPracticePage extends StatefulWidget {
-  const EssayPracticePage({super.key, required this.owner, this.semester = 2});
+  const EssayPracticePage({
+    super.key,
+    required this.owner,
+    this.semester = 2,
+    this.essays,
+  });
   final String owner;
   final int semester;
+
+  /// Essays from the server bank; the bundled essays when null.
+  final List<EssayPilot>? essays;
 
   @override
   State<EssayPracticePage> createState() => _EssayPracticePageState();
@@ -31,7 +39,8 @@ class EssayPracticePage extends StatefulWidget {
 
 class _EssayPracticePageState extends State<EssayPracticePage> {
   late Future<Map<String, int>> progress = _readProgress();
-  List<EssayPilot> get essays => essaysForSemester(widget.semester);
+  List<EssayPilot> get essays =>
+      widget.essays ?? essaysForSemester(widget.semester);
 
   Future<Map<String, int>> _readProgress() async {
     final prefs = await SharedPreferences.getInstance();

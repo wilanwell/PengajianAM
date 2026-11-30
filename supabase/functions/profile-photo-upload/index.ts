@@ -1,5 +1,6 @@
 import { createClient } from 'npm:@supabase/supabase-js@2.118.0'
 import { readProjectKey } from '../_shared/project-key.ts'
+import { stripImageMetadata } from '../_shared/strip-image-metadata.ts'
 
 const headers = {
   'Access-Control-Allow-Origin': '*',
@@ -46,11 +47,15 @@ export async function handlePhotoUpload(request: Request): Promise<Response> {
     && new TextDecoder().decode(bytes.slice(8,12)) === 'WEBP'
   const extension = jpg ? 'jpg' : png ? 'png' : webp ? 'webp' : null
   if (!extension || contentType !== ({jpg:'image/jpeg',png:'image/png',webp:'image/webp'}[extension])) return reply(415)
+  // Leaderboard viewers can download this photo: never store GPS location or
+  // device metadata. Unparseable files are rejected rather than stored as is.
+  let clean: Uint8Array
+  try { clean = stripImageMetadata(bytes, extension) } catch { return reply(415) }
   try {
     const reservation = await admin.rpc('reserve_profile_photo', {p_user_id:data.user.id,p_extension:extension})
     if (reservation.error || typeof reservation.data !== 'string') return reply(409)
     const path = reservation.data
-    const upload = await admin.storage.from('profile-photos-v2').upload(path, bytes, {contentType,cacheControl:'300',upsert:false})
+    const upload = await admin.storage.from('profile-photos-v2').upload(path, clean, {contentType,cacheControl:'300',upsert:false})
     if (upload.error) return reply(503)
     const finish = await admin.rpc('finish_profile_photo_upload', {p_user_id:data.user.id,p_name:path})
     if (finish.error) return reply(503)

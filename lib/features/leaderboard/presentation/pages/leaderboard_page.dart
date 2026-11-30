@@ -24,6 +24,18 @@ import '../widgets/leaderboard_podium.dart';
 import '../widgets/leaderboard_rank_tile.dart';
 import 'community_safety_page.dart';
 
+/// "Dikemas kini pada HH:MM" in the learner's local time.
+///
+/// The server's `generatedAt` is an absolute (UTC) instant; formatting it
+/// without converting showed the UTC clock (e.g. 03:15 for 11:15 in Malaysia).
+String leaderboardLastUpdatedLabel(DateTime? lastUpdated) {
+  final value = lastUpdated?.toLocal();
+  if (value == null) return 'Belum dikemas kini';
+  final hours = value.hour.toString().padLeft(2, '0');
+  final minutes = value.minute.toString().padLeft(2, '0');
+  return 'Dikemas kini pada $hours:$minutes';
+}
+
 class LeaderboardPage extends ConsumerStatefulWidget {
   const LeaderboardPage({super.key});
 
@@ -336,20 +348,8 @@ class _LeaderboardContent extends StatelessWidget {
 
   final Future<void> Function() onRefresh;
 
-  String get _lastUpdatedLabel {
-    final value = state.lastUpdated;
-
-    if (value == null) {
-      return 'Belum dikemas kini';
-    }
-
-    final hours = value.hour.toString().padLeft(2, '0');
-
-    final minutes = value.minute.toString().padLeft(2, '0');
-
-    return 'Dikemas kini pada '
-        '$hours:$minutes';
-  }
+  String get _lastUpdatedLabel =>
+      leaderboardLastUpdatedLabel(state.lastUpdated);
 
   @override
   Widget build(BuildContext context) {

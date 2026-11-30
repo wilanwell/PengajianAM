@@ -8,7 +8,8 @@ import type { ReferenceCase } from "./reference.ts";
 
 const OUT = "build/release-checks/openai-abk-evidence-v1";
 const BASE = "build/release-checks/gemini-abk-evidence-v1";
-const KEY = "C:/Users/acera/.codex/tmp/openai-abk/evaluation.key";
+const KEY = Deno.env.get("ABK_EVAL_KEY_FILE") ?? "";
+if (!KEY) throw new Error("Set ABK_EVAL_KEY_FILE to a key file outside the repository.");
 const digest = async (text: string) =>
   Array.from(
     new Uint8Array(

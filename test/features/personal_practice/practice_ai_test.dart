@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -8,6 +9,7 @@ import 'package:pengajian_am_stpm_objektif/features/authentication/domain/reposi
 import 'package:pengajian_am_stpm_objektif/features/authentication/presentation/controllers/auth_session_controller.dart';
 import 'package:pengajian_am_stpm_objektif/features/personal_practice/data/practice_ai_service.dart';
 import 'package:pengajian_am_stpm_objektif/features/personal_practice/presentation/practice_ai_panel.dart';
+import 'package:pengajian_am_stpm_objektif/features/quiz/domain/entities/quiz_question.dart';
 import 'personal_practice_test.dart' show loadCatalog, loadJson;
 
 class _Auth extends Fake implements AuthSessionRepository {
@@ -33,7 +35,23 @@ void main() {
     data['entries'] as List,
   );
   final entry = (server['entries'] as List).first as Map;
-  final q = loadCatalog().questions[entry['questionId']]!;
+  // Evaluated entries keep the exact question they were judged on, even after
+  // the bank revises that question, so build it from the entry itself.
+  final input = jsonDecode(entry['input'] as String) as Map<String, dynamic>;
+  final entryOptions = List<String>.from(input['options'] as List);
+  final q =
+      loadCatalog().questions[entry['questionId']] ??
+      QuizQuestion.fromJson({
+        'id': entry['questionId'],
+        'topicId': 'topic-s2-01',
+        'questionText': entry['questionText'],
+        'options': entryOptions,
+        'shuffleOptions': true,
+        'correctOptionIndex': entryOptions.indexOf(
+          entry['correctAnswer'] as String,
+        ),
+        'explanation': 'Rujukan',
+      });
   final selected = entry['selectedAnswer'] as String;
   final quotes = (entry['choices'] as List)
       .take(2)

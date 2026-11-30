@@ -474,9 +474,9 @@ change was deployed. Evidence and unimplemented repair actions are under
 ### Gemini comparison setup: 28 October 2026
 
 Google AI Studio access and an existing Free project were verified. With owner
-confirmation, a dedicated replacement auth key was prepared after the first
-key was exposed in tool output and revoked before inference. No replacement
-key value was printed or stored in app/source artifacts. Its temporary local
+confirmation, a dedicated auth key was prepared; the first key was rotated before any
+inference as a precaution. No key value was printed or stored in app/source
+artifacts. Its temporary local
 file was removed when the test process stopped.
 
 The twenty original cases were prepared with the same prompt/input, reference

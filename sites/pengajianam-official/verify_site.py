@@ -1,7 +1,7 @@
 """Content, navigation and unchanged-auth checks for the official site."""
 from pathlib import Path
 from html.parser import HTMLParser
-import re, json, hashlib, zipfile
+import re, json, hashlib, zipfile, base64
 from urllib.parse import urlsplit, unquote
 
 HERE = Path(__file__).resolve().parent
@@ -51,11 +51,19 @@ checks.append('terms-of-use.html: all 13 in-app sections included')
 for name,expected in json.loads((HERE/'existing-auth-baseline.json').read_text()).items():
     assert hashlib.sha256((OLD/name).read_bytes()).hexdigest()==expected, name
 checks.append('Old email confirmation HTML, JS and verified App Links certificates unchanged')
+callback = (DIST/'email-confirmed.html').read_text(encoding='utf-8')
+assert 'chatgpt.site' not in callback
+assert '/email-confirmed' not in (DIST/'_redirects').read_text()
+initial = re.search(r'<script>([\s\S]*?)</script>', callback).group(1)
+digest = base64.b64encode(hashlib.sha256(initial.encode()).digest()).decode()
+assert "'sha256-" + digest + "'" in (DIST/'_headers').read_text()
+assert (DIST/'.well-known/assetlinks.json').read_bytes() == (OLD/'.well-known/assetlinks.json').read_bytes()
+checks.append('New callback has Cloudflare fallback, matching script CSP hash and Play certificate association')
 with zipfile.ZipFile(HERE/'cloudflare-pages.zip','w',zipfile.ZIP_DEFLATED) as z:
     for p in sorted(DIST.rglob('*')):
         if p.is_file(): z.write(p,p.relative_to(DIST).as_posix())
     assert 'index.html' in z.namelist()
-    assert all(not p.startswith('.') and not p.endswith('.py') for p in z.namelist())
+    assert all((not p.startswith('.') or p == '.well-known/assetlinks.json') and not p.endswith('.py') for p in z.namelist())
 checks.append('Cloudflare upload ZIP contains only public site assets, rooted at index.html')
 (HERE/'verification.json').write_text(json.dumps({'checks':checks,'status':'passed'},indent=2)+'\n')
 print('\n'.join(checks))

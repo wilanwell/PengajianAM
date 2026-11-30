@@ -13,6 +13,7 @@ import '../../features/authentication/presentation/pages/login_page.dart';
 import '../../features/authentication/presentation/pages/register_page.dart';
 import '../../features/authentication/presentation/pages/reset_password_page.dart';
 import '../../features/authentication/presentation/pages/splash_page.dart';
+import '../../features/essay_preview/essay_bank_repository.dart';
 import '../../features/essay_preview/essay_preview_page.dart';
 import '../../features/guest/presentation/guest_account_page.dart';
 import '../../features/guest/presentation/guest_providers.dart';
@@ -78,11 +79,25 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             builder: (context, ref, _) => ref
                 .watch(personalPracticeOwnerProvider)
                 .when(
-                  data: (owner) => EssayPracticePage(
-                    key: ValueKey((owner, semester)),
-                    owner: owner,
-                    semester: semester,
-                  ),
+                  data: (owner) => ref
+                      .watch(essayBankProvider(semester))
+                      .when(
+                        data: (essays) => EssayPracticePage(
+                          key: ValueKey((owner, semester)),
+                          owner: owner,
+                          semester: semester,
+                          essays: essays,
+                        ),
+                        loading: () => const Scaffold(
+                          body: Center(child: CircularProgressIndicator()),
+                        ),
+                        // load() always falls back to the bundled essays.
+                        error: (_, _) => EssayPracticePage(
+                          key: ValueKey((owner, semester)),
+                          owner: owner,
+                          semester: semester,
+                        ),
+                      ),
                   loading: () => const Scaffold(
                     body: Center(child: CircularProgressIndicator()),
                   ),

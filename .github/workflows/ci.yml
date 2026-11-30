@@ -39,6 +39,16 @@ jobs:
       - name: Test
         run: flutter test
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Test PWA cache and preview server
+        run: node --test tools/pwa/*.test.mjs
+
+      - name: Build offline PWA
+        run: node tools/build_pwa.mjs
+
   edge-functions:
     name: Edge Functions check and test
     runs-on: ubuntu-latest

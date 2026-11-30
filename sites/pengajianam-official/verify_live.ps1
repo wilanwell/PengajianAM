@@ -21,10 +21,20 @@ try {
         $response.Dispose()
     }
     $response = $client.GetAsync($baseUrl+'/email-confirmed?code=synthetic-route-check&verification=1').GetAwaiter().GetResult()
-    $expectedTarget = $oldUrl+'/email-confirmed?code=synthetic-route-check&verification=1'
-    if ([int]$response.StatusCode -ne 307 -or $response.Headers.Location.AbsoluteUri -ne $expectedTarget) { throw "Callback redirect mismatch: $($response.StatusCode) $($response.Headers.Location)" }
-    $results.Add(@{check='Fixed callback redirect retains synthetic query'; status='passed'; target=$expectedTarget})
+    if ([int]$response.StatusCode -ne 200) { throw 'New callback must return HTML directly' }
+    $body = $response.Content.ReadAsStringAsync().GetAwaiter().GetResult()
+    if ($body -match 'chatgpt.site' -or $body -notmatch 'id="open-app"') { throw 'Incorrect new callback HTML' }
+    $results.Add(@{check='Cloudflare callback served directly with owned app fallback'; status='passed'})
     $response.Dispose()
+    foreach ($path in @('/email-confirmed.js', '/confirmation.css', '/.well-known/assetlinks.json')) {
+        $response = $client.GetAsync($baseUrl+$path).GetAwaiter().GetResult()
+        if ([int]$response.StatusCode -ne 200) { throw "New auth resource failed: $path" }
+        $local = [System.IO.File]::ReadAllBytes((Join-Path $PSScriptRoot ('dist'+$path)))
+        $remote = $response.Content.ReadAsByteArrayAsync().GetAwaiter().GetResult()
+        if ([Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($remote)) -ne [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($local))) { throw "New auth resource differs: $path" }
+        $results.Add(@{url=$baseUrl+$path; status=200})
+        $response.Dispose()
+    }
     foreach ($path in @('/email-confirmed', '/email-confirmed.js', '/.well-known/assetlinks.json')) {
         $response = $client.GetAsync($oldUrl+$path).GetAwaiter().GetResult()
         if ([int]$response.StatusCode -ne 200) { throw "Old auth resource failed: $path" }

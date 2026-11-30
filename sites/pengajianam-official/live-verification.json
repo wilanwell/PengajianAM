@@ -1,71 +1,82 @@
 {
   "checks": [
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/"
+      "url": "https://pengajianam-stpm.pages.dev/",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/privacy-policy"
+      "url": "https://pengajianam-stpm.pages.dev/privacy-policy",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/terms-of-use"
+      "url": "https://pengajianam-stpm.pages.dev/terms-of-use",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/delete-account"
+      "url": "https://pengajianam-stpm.pages.dev/delete-account",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/styles.css"
+      "url": "https://pengajianam-stpm.pages.dev/styles.css",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/assets/logo.png"
+      "url": "https://pengajianam-stpm.pages.dev/assets/logo.png",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/assets/01-utama.png"
+      "url": "https://pengajianam-stpm.pages.dev/assets/01-utama.png",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/assets/03-kuiz.png"
+      "url": "https://pengajianam-stpm.pages.dev/assets/03-kuiz.png",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/assets/05-buku-kesilapan.png"
+      "url": "https://pengajianam-stpm.pages.dev/assets/05-buku-kesilapan.png",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/assets/06-analitik.png"
+      "url": "https://pengajianam-stpm.pages.dev/assets/06-analitik.png",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm.pages.dev/robots.txt"
+      "url": "https://pengajianam-stpm.pages.dev/robots.txt",
+      "status": 200
     },
     {
-      "status": 404,
-      "url": "https://pengajianam-stpm.pages.dev/page-that-does-not-exist"
+      "url": "https://pengajianam-stpm.pages.dev/page-that-does-not-exist",
+      "status": 404
     },
     {
-      "check": "Fixed callback redirect retains synthetic query",
-      "status": "passed",
-      "target": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed?code=synthetic-route-check&verification=1"
+      "check": "Cloudflare callback served directly with owned app fallback",
+      "status": "passed"
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed"
+      "url": "https://pengajianam-stpm.pages.dev/email-confirmed.js",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed.js"
+      "url": "https://pengajianam-stpm.pages.dev/confirmation.css",
+      "status": 200
     },
     {
-      "status": 200,
-      "url": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/.well-known/assetlinks.json"
+      "url": "https://pengajianam-stpm.pages.dev/.well-known/assetlinks.json",
+      "status": 200
+    },
+    {
+      "url": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed",
+      "status": 200
+    },
+    {
+      "url": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/email-confirmed.js",
+      "status": 200
+    },
+    {
+      "url": "https://pengajianam-stpm-legal.navy-rhea-0804.chatgpt.site/.well-known/assetlinks.json",
+      "status": 200
     }
   ],
-  "base": "https://pengajianam-stpm.pages.dev",
-  "status": "passed"
+  "status": "passed",
+  "base": "https://pengajianam-stpm.pages.dev"
 }

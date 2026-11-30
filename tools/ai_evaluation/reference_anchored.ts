@@ -18,6 +18,10 @@ function contrast(c: ReferenceCase): string {
     if (picked === "Carta pai berbanding") {
       return "Tugasan meminta perbandingan satu siri nilai antara kategori, bukan paparan komposisi bagi beberapa keseluruhan.";
     }
+    // Added 2026-11-11 for the one-sentence media bank; teacher review pending.
+    if (picked === "Graf bar komponen") {
+      return "Tugasan meminta satu nilai bagi setiap kategori, bukan bahagian yang ditindan untuk membina satu jumlah.";
+    }
   }
   if (
     c.conceptId === "parts" &&

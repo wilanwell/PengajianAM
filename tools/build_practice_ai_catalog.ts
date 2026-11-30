@@ -1,24 +1,28 @@
+// Packages the AI evidence catalogue from a completed live evaluation.
+// Only pairs that the run tested, unchanged, and that returned a valid
+// selection are packaged. No API calls.
+//
+// Run: deno run --allow-read --allow-write=supabase/functions/practice-ai,assets/personal_practice tools/build_practice_ai_catalog.ts
 import { loadCases } from "./ai_evaluation/reference.ts";
 import {
   evidenceChoices,
   makeEvidenceRequest,
 } from "./ai_evaluation/evidence_selection.ts";
-const cases = await loadCases();
-const baseline = JSON.parse(
-  await Deno.readTextFile(
-    "build/release-checks/gemini-abk-evidence-v1/cases.json",
-  ),
+
+const RUN = "build/release-checks/openai-abk-evidence-v2";
+const VERSION = "abk-ai-evidence-2026-11-11-v2";
+const read = async (name: string) =>
+  JSON.parse(await Deno.readTextFile(`${RUN}/${name}.json`));
+const tested = await read("entries") as Array<Record<string, unknown>>;
+const { records } = await read("results") as {
+  records: Array<{ questionId: string; outcome: string }>;
+};
+const passed = new Set(
+  records.filter((r) => r.outcome === "selected").map((r) => r.questionId),
 );
-const entries = cases.map((c) => {
-  const tested = baseline.find((v: { id: string }) => v.id === c.id);
-  if (
-    !tested ||
-    ["questionText", "correctAnswer", "selectedAnswer"].some((k) =>
-      tested[k] !== c[k as keyof typeof c]
-    )
-  ) throw new Error("Untested content: " + c.id);
-  const request = makeEvidenceRequest(c, "openai/gpt-oss-120b");
-  return {
+const entries = (await loadCases()).flatMap((c) => {
+  const request = makeEvidenceRequest(c, "gpt-6-luna");
+  const entry = {
     questionId: c.questionId,
     selectedAnswer: c.selectedAnswer,
     questionText: c.questionText,
@@ -28,9 +32,14 @@ const entries = cases.map((c) => {
     choices: evidenceChoices(c),
     schema: request.response_format.schema,
   };
+  const run = tested.find((t) => t.questionId === c.questionId);
+  if (!run || JSON.stringify(run) !== JSON.stringify(entry)) {
+    throw new Error("Untested or changed content: " + c.id);
+  }
+  return passed.has(c.questionId) ? [entry] : [];
 });
-const catalog = { version: "abk-ai-evidence-2026-10-29-v1", entries };
-await Deno.mkdir("supabase/functions/practice-ai", { recursive: true });
+if (entries.length === 0) throw new Error("No case passed the live run.");
+const catalog = { version: VERSION, entries };
 await Deno.writeTextFile(
   "supabase/functions/practice-ai/catalog.json",
   JSON.stringify(catalog, null, 2) + "\n",
@@ -39,7 +48,7 @@ await Deno.writeTextFile(
   "assets/personal_practice/abk_ai_catalog.json",
   JSON.stringify(
     {
-      version: catalog.version,
+      version: VERSION,
       entries: entries.map((
         { questionId, selectedAnswer, questionText, correctAnswer },
       ) => ({ questionId, selectedAnswer, questionText, correctAnswer })),
@@ -49,5 +58,5 @@ await Deno.writeTextFile(
   ) + "\n",
 );
 console.log(
-  `${entries.length} previously evaluated question/answer pairs packaged; no API calls.`,
+  `${entries.length} of ${tested.length} live-tested pairs packaged; no API calls.`,
 );

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.welljoel.pengajian_am_stpm_objektif",
+      "sha256_cert_fingerprints": [
+        "CF:F6:4C:0D:5D:DB:1A:73:B3:E5:C8:47:F2:4A:E9:A6:70:A7:75:07:74:1F:9D:E5:63:F7:A0:D0:4C:AA:D7:58"
+      ]
+    }
+  }
+]

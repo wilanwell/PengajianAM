@@ -58,6 +58,18 @@ node_modules/
 *.jks
 *.keystore
 
+# Secrets and credentials must never be committed, anywhere in the tree.
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.p12
+*.key
+google-services.json
+service-account*.json
+supabase/.temp/
+
 # Any optional local AI evaluation credentials must remain untracked.
 /tools/ai_evaluation/.env*
 /tools/ai_evaluation/*.env

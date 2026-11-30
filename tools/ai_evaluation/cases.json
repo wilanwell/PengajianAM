@@ -1,122 +1,122 @@
 [
   {
     "id": "abk-eval-01",
-    "questionId": "s2-01-q007",
-    "selectedAnswer": "Graf bar kompaun",
-    "reviewFocus": "Satu siri bagi kategori diskret; jangan menganggap beberapa kategori sebagai beberapa siri."
+    "questionId": "s2-01-q007-r2",
+    "selectedAnswer": "Graf bar komponen",
+    "reviewFocus": "Arahan meminta satu siri nilai sahaja (“bilangan pelawat … pada setiap bulan”) tanpa pengelasan, tanpa jumlah dan tanpa kata kunci garis. Terangkan mengapa graf bar komponen tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-02",
-    "questionId": "s2-01-q025",
+    "questionId": "s2-01-q025-r2",
     "selectedAnswer": "Carta pai berbanding",
-    "reviewFocus": "Kadar negeri mempunyai penyebut berasingan; bukan komposisi satu keseluruhan."
+    "reviewFocus": "Arahan meminta satu siri nilai sahaja (“bilangan kes … yang dilaporkan”) tanpa pengelasan, tanpa jumlah dan tanpa kata kunci garis. Terangkan mengapa carta pai berbanding tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-03",
-    "questionId": "s2-01-q002",
+    "questionId": "s2-01-q002-r3",
     "selectedAnswer": "Graf garis kompaun",
-    "reviewFocus": "Bezakan siri berasingan dengan bahagian yang membina jumlah."
+    "reviewFocus": "Frasa “aliran jumlah” menggabungkan kata kunci garis dengan jumlah. Terangkan mengapa graf garis kompaun tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-04",
-    "questionId": "s2-01-q091",
+    "questionId": "s2-01-n19",
     "selectedAnswer": "Graf bar kompaun",
-    "reviewFocus": "Jumlah dan pecahan RM juta; kekalkan nilai mutlak."
+    "reviewFocus": "Kata kunci “jumlah penyertaan … mengikut jenis program” menunjukkan bahagian-bahagian yang membentuk satu jumlah bagi setiap tempoh. Terangkan mengapa graf bar kompaun tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-05",
-    "questionId": "s2-01-q010",
+    "questionId": "s2-01-q010-r2",
     "selectedAnswer": "Graf gabungan bar komponen dan garis",
-    "reviewFocus": "Bar dibandingkan berasingan dan ukuran kedua berlainan unit."
+    "reviewFocus": "Arahan mengandungi dua perkara dengan unit berlainan yang dihubungkan oleh “dan aliran”. Terangkan mengapa graf gabungan bar komponen dan garis tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-06",
-    "questionId": "s2-01-q077",
-    "selectedAnswer": "Graf bar mudah (tunggal)",
-    "reviewFocus": "Dua mod penghantaran dan kos seunit; satu bar sahaja tidak mencukupi."
+    "questionId": "s2-01-q032-r3",
+    "selectedAnswer": "Graf gabungan bar komponen dan garis",
+    "reviewFocus": "Arahan mengandungi dua perkara dengan unit berlainan yang dihubungkan oleh “dan pola”. Terangkan mengapa graf gabungan bar komponen dan garis tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-07",
-    "questionId": "s2-01-q001",
+    "questionId": "s2-01-q001-r3",
     "selectedAnswer": "Graf bar piramid kompaun",
-    "reviewFocus": "Dua kumpulan berpasangan dengan jumlah serta pecahan."
+    "reviewFocus": "Pasangan “pelajar lelaki dan pelajar perempuan” ialah pemboleh ubah berpasangan pada dua sisi paksi tengah. Terangkan mengapa graf bar piramid kompaun tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-08",
-    "questionId": "s2-01-q018",
+    "questionId": "s2-01-n33",
     "selectedAnswer": "Graf bar piramid komponen",
-    "reviewFocus": "Siri kursus dibandingkan berasingan, bukan ditindankan."
+    "reviewFocus": "Pasangan “usahawan lelaki dan usahawan wanita” ialah pemboleh ubah berpasangan yang diletakkan pada dua sisi paksi tengah. Terangkan mengapa graf bar piramid komponen tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-09",
-    "questionId": "s2-01-q013",
+    "questionId": "s2-01-q031-r2",
     "selectedAnswer": "Graf bar piramid komponen",
-    "reviewFocus": "Kelas umur berurutan sama lebar; bezakan kategori diskret."
+    "reviewFocus": "Pasangan “lelaki dan perempuan” mengikut kumpulan umur yang berturutan membentuk piramid umur. Terangkan mengapa graf bar piramid komponen tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-10",
-    "questionId": "s2-01-q031",
+    "questionId": "s2-01-q048-r2",
     "selectedAnswer": "Graf bar piramid komponen",
-    "reviewFocus": "Petunjuk selang umur, bukan perkataan jantina sahaja."
+    "reviewFocus": "Pasangan “lelaki dan perempuan” mengikut kumpulan umur yang berturutan membentuk piramid umur. Terangkan mengapa graf bar piramid komponen tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-11",
-    "questionId": "s2-01-q004",
+    "questionId": "s2-01-q004-r3",
     "selectedAnswer": "Graf bar kompaun",
-    "reviewFocus": "Perubahan positif/negatif memerlukan aras sifar yang bermakna."
+    "reviewFocus": "Frasa “peratus perubahan … antara tahun 2022 dengan tahun 2023” menghasilkan nilai positif dan negatif yang diukur dari garis sifar. Terangkan mengapa graf bar kompaun tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-12",
-    "questionId": "s2-01-q034",
+    "questionId": "s2-01-n32",
     "selectedAnswer": "Graf garis kompaun",
-    "reviewFocus": "Siri masa melintasi sifar; bukan garis kompaun kadar biasa."
+    "reviewFocus": "Frasa “trend kadar pertumbuhan” menggabungkan kata kunci garis dengan kadar yang boleh bernilai positif atau negatif. Terangkan mengapa graf garis kompaun tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-13",
-    "questionId": "s2-01-q003",
+    "questionId": "s2-01-q003-r2",
     "selectedAnswer": "Carta pai bertingkat (tong/silinder)",
-    "reviewFocus": "Dua keseluruhan berbeza masa, bukan dua pengelasan keseluruhan sama."
+    "reviewFocus": "Frasa “perbandingan … pada tahun 2018 dan tahun 2023” melibatkan dua masa atau dua kumpulan yang masing-masing mempunyai jumlah besar sendiri, maka dua pai diperlukan, iaitu carta pai berbanding. Terangkan mengapa carta pai bertingkat (tong/silinder) tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-14",
-    "questionId": "s2-01-q014",
+    "questionId": "s2-01-q014-r2",
     "selectedAnswer": "Carta pai berbanding",
-    "reviewFocus": "Dua pengelasan terhadap populasi dan masa yang sama."
+    "reviewFocus": "Frasa “mengikut negara asal dan mengikut sektor pekerjaan” ialah dua pengelasan bagi jumlah yang sama pada satu masa, maka media yang paling sesuai ialah carta pai bertingkat. Terangkan mengapa carta pai berbanding tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-15",
-    "questionId": "s2-01-q005",
+    "questionId": "s2-01-q005-r2",
     "selectedAnswer": "Graf bar kompaun",
-    "reviewFocus": "Setiap bahagian melengkapi jumlah keseluruhan."
+    "reviewFocus": "Kata kunci “jumlah … mengikut kumpulan etnik” menunjukkan bahagian-bahagian yang membentuk satu jumlah bagi setiap tempoh. Terangkan mengapa graf bar kompaun tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-16",
-    "questionId": "s2-01-q011",
+    "questionId": "s2-01-q011-r3",
     "selectedAnswer": "Graf gabungan bar kompaun dan garis",
-    "reviewFocus": "Bar mengekalkan jumlah serta bahagian; ukuran kedua berbeza unit."
+    "reviewFocus": "Arahan mengandungi dua perkara dengan unit berlainan yang dihubungkan oleh “dan aliran”. Terangkan mengapa graf gabungan bar kompaun dan garis tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-17",
-    "questionId": "s2-01-q009",
+    "questionId": "s2-01-q009-r3",
     "selectedAnswer": "Graf bar piramid komponen",
-    "reviewFocus": "Perbandingan berasingan bagi dua kumpulan pada siri kategori/tempoh."
+    "reviewFocus": "Pasangan “pekerja lelaki dan pekerja perempuan” ialah pemboleh ubah berpasangan yang diletakkan pada dua sisi paksi tengah. Terangkan mengapa graf bar piramid komponen tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-18",
-    "questionId": "s2-01-q041",
+    "questionId": "s2-01-q069-r2",
     "selectedAnswer": "Graf bar piramid komponen",
-    "reviewFocus": "Bezakan selang umur daripada pecahan kategori biasa."
+    "reviewFocus": "Pasangan “lelaki dan perempuan” mengikut kumpulan umur yang berturutan membentuk piramid umur. Terangkan mengapa graf bar piramid komponen tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-19",
-    "questionId": "s2-01-q022",
+    "questionId": "s2-01-q022-r2",
     "selectedAnswer": "Graf bar komponen",
-    "reviewFocus": "Perubahan bertanda tidak boleh ditambah sebagai komposisi positif."
+    "reviewFocus": "Frasa “kadar perubahan … antara tahun 2022 dengan tahun 2023” menghasilkan nilai positif dan negatif yang diukur dari garis sifar. Terangkan mengapa graf bar komponen tidak sepadan dengan kehendak arahan."
   },
   {
     "id": "abk-eval-20",
-    "questionId": "s2-01-q019",
+    "questionId": "s2-01-q006-r2",
     "selectedAnswer": "Carta pai berbanding",
-    "reviewFocus": "Satu keseluruhan lengkap bagi satu masa, bukannya dua keseluruhan."
+    "reviewFocus": "Frasa “peratus sumbangan setiap sektor … pada tahun 2023” ialah satu pengelasan sahaja pada satu masa, maka carta pai mudah memadai. Terangkan mengapa carta pai berbanding tidak sepadan dengan kehendak arahan."
   }
 ]

@@ -98,3 +98,7 @@ Separate [developer evaluation notes](tools/ai_evaluation/README.txt) document G
 Production builds require the upload key configured in `android/key.properties`; debug signing is not a release fallback. Follow the [release checklist](docs/google-play-release.md) for signing backups, backend deployment, automated and device tests, consent, Data Safety and public legal pages.
 
 Release notes record the status observed at the time. Check Play Console for the current review and rollout status before publishing.
+
+## Security
+
+See the [security policy](SECURITY.md) for how to report a vulnerability and how secrets, database access and personal data are handled.
