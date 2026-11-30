@@ -92,12 +92,12 @@ Future<void> _open(
 
 void main() {
   setUpAll(() async {
-    final sdk = Platform.environment['FLUTTER_ROOT']!;
+    // Fonts live in the repository so layout does not depend on the SDK cache.
     for (final family in ['Roboto', 'Ahem']) {
       final font = FontLoader(family)
         ..addFont(
           File(
-            '$sdk/bin/cache/artifacts/material_fonts/roboto-regular.ttf',
+            'test/fonts/roboto-regular.ttf',
           ).readAsBytes().then(ByteData.sublistView),
         );
       await font.load();
@@ -105,7 +105,7 @@ void main() {
     final icons = FontLoader('MaterialIcons')
       ..addFont(
         File(
-          '$sdk/bin/cache/artifacts/material_fonts/materialicons-regular.otf',
+          'test/fonts/materialicons-regular.otf',
         ).readAsBytes().then(ByteData.sublistView),
       );
     await icons.load();
