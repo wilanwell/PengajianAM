@@ -1,47 +1,57 @@
-# Nota penyelidikan dan semakan editorial
+<a id="nota-penyelidikan-dan-semakan-editorial"></a>
 
-Tarikh semakan: 26 Oktober 2026. Rujukan digunakan untuk mengenal pasti struktur tugasan dan jenis media, kemudian situasi latihan baharu ditulis. Soalan/petikan/skema penuh pihak ketiga tidak disalin.
+# Research notes and editorial review
 
-## Sumber utama
+Review date: 26 October 2026. References were used to identify task structures and media types, after which new practice scenarios were written. Complete third-party questions, passages and answer schemes were not copied.
 
-Sukatan MPM dimurnikan bagi kohort 2026, hlm bercetak 18–19, menempatkan penukaran teks linear kepada media bukan linear dalam Alih Bentuk Komunikasi. Laporan pemeriksa digunakan untuk menguji tafsiran arahan terhadap media yang benar-benar diterima.
+<a id="sumber-utama"></a>
 
-| Sumber | Lokasi dan dapatan yang digunakan |
+## Primary sources
+
+The revised MPM syllabus for the 2026 cohort, printed pp. 18–19, places the conversion of linear text into non-linear media under Alih Bentuk Komunikasi. Examiners' reports were used to check interpretations of instructions against the media actually accepted.
+
+| Source | Location and findings used |
 |---|---|
-| [Sukatan MPM](https://www.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2) | Skop ABK: jadual, graf dan carta; penukaran maklumat linear kepada bukan linear. |
-| [MPM 2013](https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2013?download=40:laporan-peperiksaan-stpm-penggal-2) | Bahagian B5: alternatif bar/garis komponen. |
-| [MPM 2014](https://portal.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2014?download=44:laporan-peperiksaan-stpm-penggal-2) | B5–6: jumlah dengan pecahan; perbandingan pasangan dimohon/diluluskan. |
-| [MPM 2015](https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2015?download=30:laporan-peperiksaan-stpm-penggal-2) | Hlm 85–86, B5–6: bar piramid kompaun dan pai bertingkat. |
-| [MPM 2016](https://www.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2016?download=25:laporan-peperiksaan-stpm-penggal-2) | Hlm 94, B5–6: pai berbanding dan bar piramid/cermin. |
-| [MPM 2019](https://portal.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2019?download=207:900-pengajian-am) | Semester 2 hlm 10: bar/garis komponen dan perbandingan komposisi dua masa. |
-| [MPM 2021](https://mpmweb.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2021?download=307:900-pengajian-am-laporan-peperiksaan) | Semester 2 hlm 10–11: gabungan kuantiti berkomponen dengan satu garis pendapatan; alternatif kompaun. |
-| [MPM 2022](https://portal.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2022?download=334:900-pengajian-am) | Semester 2 hlm 10–11: garis kompaun dan alternatif bar kompaun walaupun arahan menyebut pola perubahan. |
+| [MPM syllabus](https://www.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2) | ABK scope: tables, graphs and charts; conversion of linear information into non-linear information. |
+| [MPM 2013](https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2013?download=40:laporan-peperiksaan-stpm-penggal-2) | Section B5: stacked bar/line alternatives. |
+| [MPM 2014](https://portal.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2014?download=44:laporan-peperiksaan-stpm-penggal-2) | B5–6: totals with breakdowns; comparison of applied/approved pairs. |
+| [MPM 2015](https://www.mpm.edu.my/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2015?download=30:laporan-peperiksaan-stpm-penggal-2) | Pp. 85–86, B5–6: grouped pyramid bar and nested pie. |
+| [MPM 2016](https://www.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2016?download=25:laporan-peperiksaan-stpm-penggal-2) | P. 94, B5–6: comparative pie and pyramid/mirror bar. |
+| [MPM 2019](https://portal.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2019?download=207:900-pengajian-am) | Semester 2, p. 10: stacked bar/line and comparison of composition at two points in time. |
+| [MPM 2021](https://mpmweb.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2021?download=307:900-pengajian-am-laporan-peperiksaan) | Semester 2, pp. 10–11: combined component quantities with a single income line; grouped alternatives. |
+| [MPM 2022](https://portal.mpm.edu.my/en/sumber/penerbitan/laporan-peperiksaan-stpm-dan-muet/2022?download=334:900-pengajian-am) | Semester 2, pp. 10–11: multiple line and a grouped bar alternative, even though the instructions refer to patterns of change. |
 
-## Kertas percubaan dan panduan tambahan
+<a id="kertas-percubaan-dan-panduan-tambahan"></a>
 
-Salinan awam ini membantu mengenal pasti variasi arahan; ia tidak diberi taraf sumber rasmi MPM.
+## Trial papers and supplementary guidance
 
-- [Melaka 2024 Set 2](https://www.scribd.com/document/761807450/PA-Melaka-2024-Set-2), B5–6: siri pertumbuhan bertanda dan gabungan dua unit.
-- [KTE Forest Heights Seremban 2023](https://www.scribd.com/document/747228853/Trial-Sem-2-Ktefhs-2023-Skema), B5–6: perubahan peratus positif/negatif serta gabungan.
-- [SMK Penanti 2021 dalam koleksi](https://anyflip.com/cstsd/ktvb/basic/151-192), hlm koleksi 153–155: histogram piramid dan pai tong/silinder.
-- [Seminar Khas PA2 2024](https://www.scribd.com/document/783241569/SEMINAR-KHAS-PENGAJIAN-AM-2-2024): pengelasan media dan pengecualian petunjuk kata kunci.
-- [Panduan pemilihan media](https://id.scribd.com/document/54431964/Pengajian-Am-Kertas-2-Bahagian-D): istilah piramid kompaun/komponen.
-- [Panduan penerbit N&L](https://anyflip.com/nnszl/grse/basic): selang kelas sama lebar bagi histogram berbanding kategori diskret.
+These publicly available copies helped identify variations in instructions; they are not treated as official MPM sources.
 
-## Kaedah pembinaan item
+- [Melaka 2024 Set 2](https://www.scribd.com/document/761807450/PA-Melaka-2024-Set-2), B5–6: signed growth series and combinations of two units.
+- [KTE Forest Heights Seremban 2023](https://www.scribd.com/document/747228853/Trial-Sem-2-Ktefhs-2023-Skema), B5–6: positive/negative percentage changes and combined media.
+- [SMK Penanti 2021 in a collection](https://anyflip.com/cstsd/ktvb/basic/151-192), collection pp. 153–155: pyramid histogram and barrel/cylindrical pie.
+- [Seminar Khas PA2 2024](https://www.scribd.com/document/783241569/SEMINAR-KHAS-PENGAJIAN-AM-2-2024): media classification and exceptions to keyword cues.
+- [Media selection guide](https://id.scribd.com/document/54431964/Pengajian-Am-Kertas-2-Bahagian-D): grouped/stacked pyramid terminology.
+- [N&L publisher guide](https://anyflip.com/nnszl/grse/basic): equal-width histogram class intervals compared with discrete categories.
 
-1. Kenal pasti ukuran dan unit, kategori, masa, pasangan kumpulan serta sama ada jumlah dan pecahannya diperlukan.
-2. Tulis situasi asal dengan struktur yang cukup dalam arahan, tanpa memerlukan petikan ghaib.
-3. Bezakan kompaun dengan komponen secara eksplisit. Bagi komponen, bahagian mesti boleh ditambah dan tidak bertindih.
-4. Bezakan dua keseluruhan untuk pai berbanding daripada dua pengelasan terhadap keseluruhan yang sama untuk pai bertingkat.
-5. Bezakan kadar biasa daripada kadar perubahan bertanda, dan kategori diskret daripada selang umur seragam.
-6. Pilih satu jawapan yang sah dalam empat pilihan. Elakkan pilihan bar/garis yang setara sebagai jawapan salah. Simpan padanan alternatif dalam metadata `acceptedMediaKeys` untuk semakan automatik.
-7. Sertakan alasan khusus bagi setiap item, selain penerangan keluarga graf. Seimbangkan kedudukan jawapan dan campurkan keluarga graf sepanjang set.
+<a id="kaedah-pembinaan-item"></a>
 
-## Batas tafsiran
+## Item development method
 
-“Jumlah” sahaja tidak mewajibkan komponen: satu jumlah tahunan tanpa pecahan memerlukan satu siri sahaja. “Peratus” sahaja tidak menentukan pai: kadar negeri dengan penyebut berlainan bukan bahagian satu jumlah 100%. “Pola perubahan” tidak semestinya menjadikan bar salah, sebagaimana alternatif diterima MPM 2022. Jantina sahaja juga tidak menentukan jenis piramid; struktur kategori, masa dan selang kelas perlu dibaca.
+1. Identify measures and units, categories, time, paired groups, and whether totals and their breakdowns are required.
+2. Write an original scenario with sufficient structure in the instructions, without relying on an absent passage.
+3. Distinguish grouped media from stacked media explicitly. For stacked media, components must be additive and non-overlapping.
+4. Distinguish two separate wholes in comparative pie charts from two classifications of the same whole in nested pie charts.
+5. Distinguish ordinary rates from signed rates of change, and discrete categories from uniform age intervals.
+6. Select one valid answer among the four options. Avoid using equivalent bar/line options as incorrect answers. Store alternative matches in the `acceptedMediaKeys` metadata for automated review.
+7. Include an item-specific rationale alongside the explanation of the graph family. Balance answer positions and mix graph families throughout the set.
 
-Jenis media dalam petikan sebenar boleh dipengaruhi jadual dan skema khusus. Bank ini mengajar pemilihan antara pilihan yang diberikan, bukan mendakwa satu media sentiasa satu-satunya cara sah untuk menggambarkan data.
+<a id="batas-tafsiran"></a>
 
-Contoh struktur yang diminta pengguna — pekerja mengikut jantina, sektor ekonomi dan dua tahun, dengan nilai sektor dibandingkan berasingan — diadaptasi menjadi item bar piramid kompaun. Jika tugas sebenar turut meminta jumlah jantina berserta pecahan sektor yang membinanya, tafsiran komponen perlu disemak pula.
+## Interpretation limits
+
+“Jumlah” alone does not require stacked media: a single annual total without a breakdown needs only one series. “Peratus” alone does not determine a pie chart: state-level rates with different denominators are not parts of one 100% total. “Pola perubahan” does not necessarily make a bar chart incorrect, as shown by the alternatives accepted in MPM 2022. Gender alone does not determine the pyramid type either; the category structure, time and class intervals must be considered.
+
+The media type for an actual passage may depend on its table and specific answer scheme. This bank teaches selection among the options provided; it does not claim that one medium is always the only valid way to represent the data.
+
+The structure requested by the user—workers by gender, economic sector and two years, with sector values compared separately—was adapted into a grouped pyramid bar item. If the actual task also requires gender totals with their component sector breakdowns, the stacked interpretation needs to be reviewed instead.

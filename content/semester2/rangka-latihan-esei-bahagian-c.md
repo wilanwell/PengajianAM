@@ -1,52 +1,68 @@
-# Cadangan latihan merangka esei Bahagian C
+<a id="cadangan-latihan-merangka-esei-bahagian-c"></a>
 
-## Latihan Semester 2 dalam aplikasi
+# Proposed Section C essay planning practice
 
-Tiga esei disediakan: **Kejiranan di bandar** (5+0), **Penggunaan air di rumah** (1+4) dan **Pembaziran makanan di kantin** (2+3 atau 3+2). Setiap sesi menyimpan kemajuan pada peranti dan membezakan jawapan tepat pada cubaan pertama, jawapan selepas petunjuk dan pembetulan yang diberikan. Kunci ini ialah cadangan editorial bagi tiga latihan asal.
+<a id="latihan-semester-2-dalam-aplikasi"></a>
 
-Buka **Topik Pembelajaran → Semester 2 → Bahagian C · Latihan merangka esei**. Sebelum menjawab, pelajar membaca arahan dan menekan **Mula latihan**. Aplikasi memberikan satu esei secara automatik. Setiap tugasan menyediakan maksimum dua percubaan. Selepas percubaan salah pertama, pelajar mendapat petunjuk; selepas percubaan salah kedua, pembetulan dipaparkan. Untuk mencuba modul secara berasingan, jalankan `flutter run -t tools/essay_preview/main.dart`.
+## Semester 2 practice in the app
 
-Cadangan untuk Semester 2. Modul menilai kebolehan merancang lima isi. Kertas contoh MPM 900/2, Bahagian C, halaman bercetak 52, meminta calon memilih satu esei, menulis 300 hingga 350 patah perkataan dan mengemukakan lima idea. Soalan 6 meminta punca dan langkah. [Sukatan dan kertas contoh rasmi MPM](https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2)
+Three essays are provided: **Kejiranan di bandar** (5+0), **Penggunaan air di rumah** (1+4) and **Pembaziran makanan di kantin** (2+3 or 3+2). Each session saves progress on the device and distinguishes correct first attempts, answers after hints, and supplied corrections. These keys are editorial proposals for the three original exercises.
 
-## Aliran yang dicadangkan
+Open **Topik Pembelajaran → Semester 2 → Bahagian C · Latihan merangka esei**. Before answering, students read the instructions and press **Mula latihan**. The app assigns one essay automatically. Each task allows a maximum of two attempts. After the first incorrect attempt, students receive a hint; after the second incorrect attempt, a correction appears. To try the module separately, run `flutter run -t tools/essay_preview/main.dart`.
 
-Satu menu **Bahagian C → Latihan merangka esei**. Satu sesi memaparkan satu soalan esei asal yang kekal kelihatan sepanjang tiga langkah. Pelajar boleh menukar pilihan sebelum menekan **Semak**.
+This proposal is for Semester 2. The module assesses the ability to plan five points. The MPM 900/2 sample paper, Section C, printed page 52, asks candidates to choose one essay, write 300 to 350 words and present five ideas. Question 6 asks for causes and measures. [Official MPM syllabus and sample papers](https://portal.mpm.edu.my/stpm/sukatan-pelajaran-peperiksaan-stpm-yang-dimurnikan/category/900-pengajian-am-2)
 
-| Langkah | Interaksi | Maklum balas selepas Semak |
+<a id="aliran-yang-dicadangkan"></a>
+
+## Proposed flow
+
+One menu: **Bahagian C → Latihan merangka esei**. A session displays one original essay question, which remains visible throughout the three steps. Students can change their selections before pressing **Semak**.
+
+| Step | Interaction | Feedback after pressing Semak |
 |---|---|---|
-| 1. Kenal pasti kehendak | Tandakan semua fokus yang diminta. Pilihan menyebut fokus bersama isu atau pihak, misalnya punca gangguan bekalan di sesebuah kawasan. | Tunjukkan frasa dalam soalan yang membuktikan setiap fokus dan bezakan maklumat latar daripada arahan. |
-| 2. Pilih agihan lima isi | Pilih satu pola yang sesuai dengan rangka latihan. Jika kedua-dua susunan dibenarkan, paparkan satu pilihan gabungan **2+3 atau 3+2**. | Terangkan apa yang diwakili oleh setiap angka mengikut urutan fokus. Jika stem menetapkan satu idea wajib, tunjukkan idea itu. |
-| 3. Bina rangka isi | Pelajar pilih dan kumpulkan kad isi mengikut fokus sehingga terbentuk lima idea berlainan. Sediakan juga pilihan yang tersasar atau bertindih. | Terima semua rangka yang memenuhi kehendak dan agihan yang dibenarkan. Nyatakan sebab khusus bagi setiap kesilapan serta beza idea baharu dengan contoh bagi idea yang sama. |
+| 1. Identify the requirements | Select every focus requested. Options name the focus together with the issue or responsible party, such as causes of supply disruptions in an area. | Highlight the wording in the question that establishes each focus, and distinguish background information from instructions. |
+| 2. Choose an allocation of five points | Choose a pattern that fits the practice outline. If both arrangements are allowed, show one combined option, **2+3 or 3+2**. | Explain what each number represents in the order of the focuses. If the stem specifies one mandatory idea, identify it. |
+| 3. Build the outline | Students select and group point cards by focus until they have five distinct ideas. Include options that are off topic or overlap. | Accept every outline that meets the requirements and permitted allocation. Give a specific reason for each error and distinguish a new idea from an example of the same idea. |
 
-Gunakan maklum balas selepas setiap langkah dalam latihan berpandu. Selepas percubaan pertama yang silap, beri petunjuk dan peluang mencuba semula. Bezakan jawapan bebas daripada jawapan selepas bantuan. Jika pelajar masih tersilap, tunjukkan pembetulan supaya mereka dapat meneruskan langkah seterusnya. Dalam mod kendiri kelak, tunjukkan maklum balas selepas ketiga-tiga langkah. Latihan khusus mengikut kemahiran boleh menggunakan koleksi esei yang sama untuk ulang kaji.
+In guided practice, provide feedback after each step. After an incorrect first attempt, offer a hint and another attempt. Distinguish unaided answers from answers after assistance. If students are still incorrect, show the correction so they can continue to the next step. In a future independent mode, show feedback after all three steps. Practice targeting specific skills can reuse the same essay collection for revision.
 
-## Cara menentukan pola
+<a id="cara-menentukan-pola"></a>
 
-| Pilihan pelajar | Cara menguncinya untuk sesuatu item |
+## Determining the pattern
+
+| Student choice | How to establish the key for an item |
 |---|---|
-| 5+0 | Semua lima idea menjawab satu fokus. |
-| 1+4 | Dalam contoh bank yang disemak, satu idea telah ditetapkan dan calon perlu mengemukakan empat idea lain. Nyatakan idea wajib dan mengapa ayat itu lebih daripada sekadar latar. |
-| 2+3 atau 3+2 | Dua fokus perlu dijawab. Nyatakan dalam rekod item agihan yang diterima. Bilangan isi untuk setiap fokus boleh fleksibel apabila panduan item membenarkannya. |
+| 5+0 | All five ideas address one focus. |
+| 1+4 | In the reviewed bank examples, one idea is specified and candidates must provide four other ideas. Identify the mandatory idea and explain why that sentence is more than background information. |
+| 2+3 or 3+2 | Two focuses must be addressed. Record the accepted allocations for the item. The number of points for each focus can be flexible when the item guidance allows it. |
 
-Angka ialah ringkasan rancangan isi. Dalam bahan percubaan terdapat juga bentuk lain, misalnya 1+2+2. Jika stem menyokong lebih daripada satu pola, terima pola yang sah atau perjelas stem sebelum publish. Untuk versi pertama, pilih stem yang jelas sesuai dengan tiga pola sasaran.
+The numbers summarise the point allocation. Trial materials also contain other patterns, such as 1+2+2. If the stem supports more than one pattern, accept the valid patterns or clarify the stem before publication. For the first version, choose stems that clearly fit the three target patterns.
 
-## Contoh satu sesi
+<a id="contoh-satu-sesi"></a>
 
-**Soalan asal latihan:** *Huraikan punca pembaziran makanan di kantin sekolah dan langkah yang boleh diambil oleh pengusaha kantin untuk mengurangkannya.*
+## Example session
 
-1. **Kehendak.** Pilihan kad ialah *punca pembaziran*, *kesan kepada murid*, *langkah pengusaha kantin* dan *tindakan penguatkuasaan kementerian*. Dua pilihan yang tepat ialah punca pembaziran dan langkah pengusaha. Jika pelajar memilih tindakan kementerian, maklum balas merujuk kepada frasa *oleh pengusaha kantin*.
-2. **Agihan.** Untuk item latihan ini, terima dua punca dan tiga langkah atau tiga punca dan dua langkah. Letakkan kedua-duanya dalam satu pilihan.
-3. **Isi.** Sediakan sekurang-kurangnya tiga idea berlainan untuk setiap fokus supaya kedua-dua agihan benar-benar boleh dibina. Contoh punca ialah murid membeli melebihi keperluan, saiz hidangan tetap yang terlalu besar, dan lebihan masakan akibat anggaran kehadiran yang tersasar. Contoh langkah ialah menawarkan pilihan saiz hidangan, menggunakan prapesanan untuk menganggar permintaan, dan memasak secara berperingkat. Pilihan *kos pelupusan sisa meningkat* menerangkan kesan. Pilihan *kementerian menggubal peraturan baharu* mencadangkan tindakan pihak lain. Kedua-duanya boleh digunakan untuk menguji sama ada pelajar membaca kehendak dengan tepat.
+**Original practice question:** *Huraikan punca pembaziran makanan di kantin sekolah dan langkah yang boleh diambil oleh pengusaha kantin untuk mengurangkannya.*
 
-Rangka contoh ialah dua punca (pembelian berlebihan dan hidangan terlalu besar) serta tiga langkah (pilihan saiz, prapesanan dan masakan berperingkat). Rangka tiga punca dan dua langkah juga diterima. Markah latihan hendaklah dipaparkan mengikut kemahiran; modul ini belum menilai huraian, contoh, bahasa atau mutu esei penuh.
+1. **Requirements.** The card options are *punca pembaziran*, *kesan kepada murid*, *langkah pengusaha kantin* and *tindakan penguatkuasaan kementerian*. The two correct choices are *punca pembaziran* and *langkah pengusaha*. If students select ministry action, the feedback refers to the phrase *oleh pengusaha kantin*.
+2. **Allocation.** For this practice item, accept two causes and three measures, or three causes and two measures. Combine both arrangements into one option.
+3. **Points.** Provide at least three distinct ideas for each focus so that both allocations can actually be constructed. Example causes are *murid membeli melebihi keperluan*, *saiz hidangan tetap yang terlalu besar*, and *lebihan masakan akibat anggaran kehadiran yang tersasar*. Example measures are *menawarkan pilihan saiz hidangan*, *menggunakan prapesanan untuk menganggar permintaan*, and *memasak secara berperingkat*. The option *kos pelupusan sisa meningkat* describes an effect. The option *kementerian menggubal peraturan baharu* proposes action by another party. Both can test whether students have read the requirements accurately.
 
-## Pelaksanaan yang dicadangkan
+The example outline contains two causes (*pembelian berlebihan* and *hidangan terlalu besar*) and three measures (*pilihan saiz*, *prapesanan* and *masakan berperingkat*). An outline with three causes and two measures is also accepted. Practice scores should be shown by skill; the module does not yet assess elaboration, examples, language or the quality of a complete essay.
 
-Model kuiz objektif menggunakan satu indeks jawapan betul. Dalam modul esei, setiap rekod mengandungi soalan, fokus, agihan yang diterima, idea wajib (jika ada) dan kad isi. Aplikasi menilai pilihan selepas pelajar menekan **Semak** dan membezakan idea mengikut fokus supaya dua parafrasa isi yang sama tidak dikira dua kali. Tugasan semasa, percubaan dan maklum balas disimpan supaya pelajar boleh menyambung semula latihan. Bagi set tambahan, semak soalan, rangka yang diterima dan alasan bagi pilihan yang salah sebelum memasukkannya ke dalam aplikasi.
+<a id="pelaksanaan-yang-dicadangkan"></a>
 
-## Asas daripada bank rujukan
+## Proposed implementation
 
-- Cikgu Laila, mesej 507, analisis percubaan Semester 2 oleh Cikgu Faezz, halaman PDF 1–3. Halaman 1 membezakan *kepentingan* dan *cabaran*. Halaman 2 menunjukkan contoh satu fokus serta contoh satu idea diberi. Halaman 3 turut menggunakan 1+2+2. [Bahan bank](<../reference_bank/private/telegram-selective-2026-11-02/laila/selected-files/507__ANALISIS_ISU_ESEI_PENGGAL_2_2021_BERDASARKAN_TRIAL_SELURUH_MALAYSIA.pdf>)
-- Kelas Maya, mesej 34820, analisis tema dan fokus Semester 2, halaman PDF 1. Jadual membezakan tema daripada fokus dan menunjukkan bahawa pihak yang dinamakan dalam soalan turut menentukan skop jawapan. [Bahan bank](<../reference_bank/private/telegram-selective-2026-11-02/kelas-maya/selected-files/34820__ANALISIS Tema dan Fokus Soalan Esei PA Sem 2 2013-2021.pdf>)
+The multiple-choice quiz model uses one correct-answer index. In the essay module, each record contains a question, focuses, accepted allocations, a mandatory idea (if any) and point cards. The app evaluates selections after students press **Semak** and distinguishes ideas by focus so that two paraphrases of the same point are not counted twice. The current task, attempts and feedback are saved so that students can resume practice. For additional sets, review the questions, accepted outlines and reasons for incorrect options before adding them to the app.
 
-Analisis guru ini membantu merangka latihan. Setiap kunci agihan yang bakal diterbitkan perlu disemak khusus bagi item berkenaan.
+<a id="asas-daripada-bank-rujukan"></a>
+
+## Basis in the reference bank
+
+- Cikgu Laila, message 507, Semester 2 trial analysis by Cikgu Faezz, PDF pages 1–3. Page 1 distinguishes *kepentingan* from *cabaran*. Page 2 provides examples of a single focus and one supplied idea. Page 3 also uses 1+2+2. [Bank material](<../reference_bank/private/telegram-selective-2026-11-02/laila/selected-files/507__ANALISIS_ISU_ESEI_PENGGAL_2_2021_BERDASARKAN_TRIAL_SELURUH_MALAYSIA.pdf>)
+- Kelas Maya, message 34820, Semester 2 theme and focus analysis, PDF page 1. The table distinguishes themes from focuses and shows that the party named in a question also determines the answer's scope. [Bank material](<../reference_bank/private/telegram-selective-2026-11-02/kelas-maya/selected-files/34820__ANALISIS Tema dan Fokus Soalan Esei PA Sem 2 2013-2021.pdf>)
+
+The two bank links above point to local-only evidence under Git-ignored `private/` folders. They are unavailable on GitHub and in fresh clones.
+
+These teachers' analyses help shape the exercises. Each allocation key intended for publication needs a review specific to that item.

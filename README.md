@@ -1,131 +1,104 @@
-<p align="center">
-  <img src="docs/assets/app-logo.png" alt="Pengajian AM STPM Objektif logo" width="120">
-</p>
+# Pengajian AM STPM Objektif
 
-<h1 align="center">Pengajian AM STPM Objektif</h1>
+An Android revision app for Malaysian STPM Pengajian Am, covering Semesters 1–3. Its workflow connects topic practice, mistake review and targeted exercises.
 
-<p align="center">
-  An Android app that helps Malaysian STPM students practise objective questions
-  for Pengajian Am (General Studies), Semesters 1–3.<br>
-  <em>Aplikasi Android untuk latihan soalan objektif Pengajian Am STPM.</em>
-</p>
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.welljoel.pengajian_am_stpm_objektif"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google_Play-Live-34A853?logo=googleplay&logoColor=white"></a>
-  <a href="https://github.com/wilanwell/PengajianAM/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/wilanwell/PengajianAM/actions/workflows/ci.yml/badge.svg"></a>
-  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white">
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white">
-</p>
-
-## Screenshots
-
-| Home | Topics | Quiz |
-|---|---|---|
-| <img src="release/google-play/graphics/screenshots/01-utama.png" width="220"> | <img src="release/google-play/graphics/screenshots/02-topik.png" width="220"> | <img src="release/google-play/graphics/screenshots/03-kuiz.png" width="220"> |
-| **Results** | **Mistake Book** | **Analytics** |
-| <img src="release/google-play/graphics/screenshots/04-keputusan.png" width="220"> | <img src="release/google-play/graphics/screenshots/05-buku-kesilapan.png" width="220"> | <img src="release/google-play/graphics/screenshots/06-analitik.png" width="220"> |
+The engineering work focuses on trustworthy quiz results, recovery after interruptions, account ownership and careful evaluation of learning content.
 
 ## Features
 
-- **Topic quizzes** in practice and exam modes. Scores and exam time are
-  computed on the server, so they cannot be changed from the client.
-- **Mistake Book** and **Personal Practice** let learners revisit wrong answers.
-- **Section C practice** for building essay outlines.
-- **Topic analytics**, quiz history and an opt-in, privacy-preserving
-  **leaderboard**.
-- **Guest mode** that works offline. Progress moves into an account after sign-up.
-- Account deletion, privacy policy and Play Data Safety disclosures.
+- Topic quizzes in practice and exam modes, with server-validated scores and exam timing.
+- A Mistake Book (**Buku Kesilapan**) and Personal Practice (**Latihan Peribadi**) for reviewing incorrect answers.
+- Section C practice for developing essay outlines.
+- Topic analytics, quiz history and an optional leaderboard with user consent.
+- Guest learning that can be transferred to an account after registration.
 
-## Tech stack
+## Learning approach
 
-| Layer | Technology |
-|---|---|
-| App | Flutter, Dart, Riverpod, GoRouter |
-| Backend | Supabase: Auth (PKCE), Postgres with Row Level Security, Storage |
-| Server logic | Postgres functions and Deno Edge Functions (TypeScript) |
-| Quality | `flutter analyze`, `dart format`, unit and widget tests in GitHub Actions |
-| Release | Google Play (closed testing → production), signed release builds |
+ABK practice asks students to distinguish data structures, units and suitable visual media. Personal Practice uses recorded mistakes to suggest focused revision with existing questions. Section C practice helps students identify essay requirements and organize an outline.
 
-## Architecture
+The content review checks ambiguity, syllabus fit and guessing cues. These features are intended to support reasoning; measured improvements in learning outcomes have not been established.
 
-```mermaid
-flowchart LR
-  App["Flutter app<br/>Riverpod · GoRouter"] -->|"PKCE auth, RPC"| DB[("Postgres + RLS")]
-  App -->|"photo upload, account deletion"| EF["Edge Functions<br/>(Deno)"]
-  EF --> DB
-  EF --> ST[("Storage<br/>private bucket")]
-  App -. "guest mode, offline" .-> Local[("Local storage")]
-```
+## Design decisions
 
-Each feature in `lib/features/<feature>` is split into `data`, `domain` and
-`presentation` layers. The database schema lives in versioned migrations and is
-the source of truth for production.
+| Concern | Design response | Trade-off |
+| --- | --- | --- |
+| Trustworthy results | Submit selected answers for server validation; keep client timing outside the submission payload | Server-backed results require a valid session and a successful request |
+| Interrupted quizzes | Serialize owner-scoped draft saves and validate restored sessions | Device-local recovery depends on readable storage and session compatibility |
+| Guest-to-account transfer | Recalculate imported results and retain durable receipts for retries | Guest work earns personal progress, with zero competitive XP |
+| Question quality | Review units, competing interpretations and statement-combination patterns | Balanced answer letters and large banks alone do not establish quality |
+| AI assistance | Retain reference review and restrict the pilot to evidence selection | Internal evaluation scores do not establish accuracy on arbitrary new questions |
 
-## Engineering highlights
+Read the [engineering decisions](docs/engineering-decisions.md) for the failure cases, rationale and links to source, tests and dated reviews.
 
-- **Server-authoritative scoring.** A quiz starts without the answer key, and
-  scoring and elapsed time are computed in Postgres. Database triggers limit
-  ranked XP to stop leaderboard farming by scripts.
-- **Security review.** Includes RLS on every table, pinned `search_path` on
-  `SECURITY DEFINER` functions and EXIF/GPS stripping for profile photos. See
-  [docs/security-review-2026-11-12.md](docs/security-review-2026-11-12.md).
-- **Privacy by design.** Leaderboard entries use per-period pseudonyms
-  (`Pelajar-XXXX`), never a real name or user id.
-- **Guest-to-account migration.** Offline progress is imported once and
-  validated on the server, and it never awards ranked XP.
-- **Test suite.** 130+ test files and 50+ versioned database migrations, with CI on every
-  push and pull request.
+## Technology
+
+The app uses Flutter, Riverpod, GoRouter and Supabase: Authentication, PostgreSQL with Row Level Security, Storage and Edge Functions.
+
+<a id="struktur-projek"></a>
 
 ## Project structure
 
-| Path | Contents |
-|---|---|
-| `lib/app` | App start-up, router, session and theme |
+| Path | Purpose |
+| --- | --- |
+| `lib/app` | App startup, routing, sessions and theme |
 | `lib/core` | Configuration, networking, error reporting and shared widgets |
-| `lib/features/<feature>` | Feature modules (`data` / `domain` / `presentation`) |
-| `supabase/migrations` | Database schema, RLS policies and functions |
-| `supabase/functions` | Edge Functions (account deletion, profile photos, AI explanations) |
+| `lib/features/<feature>` | Feature modules split into `data`, `domain` and `presentation` |
+| `assets/` | Guest question catalog and Personal Practice metadata |
+| `supabase/migrations` | Versioned database schema and production migration source |
+| `supabase/functions` | Edge Functions for account deletion, profile photos and the AI evidence pilot |
 | `test/` | Unit and widget tests |
-| `docs/` | Release process, design notes and legal pages |
 
-## Getting started
+## Run and build
 
-Requirements: Flutter (stable) and an Android emulator or device.
+From the repository root:
 
-```bash
+```powershell
 flutter pub get
 flutter run
+flutter build apk --release
 ```
 
-Quality checks (also run by CI):
+In Android Studio, select the shared **Pengajian AM** run configuration. In VS Code, select **Pengajian AM** from Run and Debug.
 
-```bash
-dart format --output=none --set-exit-if-changed lib test
+Standard launches load the bundled public client configuration from `config/supabase.json`, which is declared as an application asset in `pubspec.yaml`. It contains the project URL and public publishable key. Never put a secret key or service-role key in this file.
+
+Optional `--dart-define` values override the bundled configuration when both a URL and publishable key are supplied. A partial override must match the bundled project. Startup failures show a retry screen and log the underlying error.
+
+Use an Android emulator for debug runs while keeping the Play-installed app on the phone. Debug and Play signing certificates differ. Running both variants side by side requires a separate development application ID.
+
+<a id="pemeriksaan-kualiti"></a>
+
+## Quality checks
+
+```powershell
 flutter analyze
 flutter test
 ```
 
-`config/supabase.json` holds only the project URL and the **public**
-publishable key. Never put a secret or service-role key there. Optional
-`--dart-define` values override it.
+[GitHub Actions](.github/workflows/ci.yml) runs formatting, analysis and Flutter tests for pushes to `main` and pull requests. It also type-checks and tests the Edge Functions.
 
-Release builds require an upload key in `android/key.properties`. Debug signing
-is never used as a fallback. See [the release checklist](docs/google-play-release.md).
+<a id="latihan-peribadi-dan-penilaian-ai"></a>
 
-## Further reading
+## Personal Practice and AI evaluation
 
-- [Guest mode and Personal Practice](docs/guest-mode.md)
-- [AI explanation evaluation (developer tool, not shipped)](docs/ai-evaluation.md)
-- [Google Play release process](docs/google-play-release.md)
-- [Security policy](SECURITY.md)
+Personal Practice opens from the Mistake Book or Semester 2 quiz results. It uses ABK skill tags to assemble short sessions from existing questions and stores drafts and results separately for each owner. The base practice flow does not require a generative AI request. See [guest learning and Personal Practice](docs/guest-mode.md#personal-practice-prototype) for storage, transfer and reset behavior.
 
-## Author
+Rebuild the editorial metadata with:
 
-Built by **Welljoel Ali @ Walter** ([@wilanwell](https://github.com/wilanwell)).
-AI coding tools assisted development. I own the product design, technical
-decisions, testing and releases.
+```powershell
+python tools/build_personal_practice_metadata.py
+```
 
-## License
+The repository also contains a restricted [AI evidence-selection pilot](supabase/functions/practice-ai/README.txt). It selects verbatim fragments from eligible questions; it does not generate questions or factual explanations. Ordinary builds omit pilot controls unless `PRACTICE_AI_PILOT_USER_IDS` is supplied, and the server independently authorizes requests. The pilot notes record dated deployment and device observations, rather than establishing its current live availability.
 
-© 2026 Welljoel Ali @ Walter. All rights reserved. The source is published for
-portfolio purposes only and may not be reused or redistributed without permission.
+Separate [developer evaluation notes](tools/ai_evaluation/README.txt) document Groq and Gemini experiments, reference rendering, rejected outputs and regression gates. Those historical scores come from internal assistant review and do not establish independent accuracy or teacher approval. Local reports under `build/release-checks/` are ignored build artifacts and may be unavailable in a fresh clone.
+
+## Google Play releases
+
+Production builds require the upload key configured in `android/key.properties`; debug signing is not a release fallback. Follow the [release checklist](docs/google-play-release.md) for signing backups, backend deployment, automated and device tests, consent, Data Safety and public legal pages.
+
+Release notes record the status observed at the time. Check Play Console for the current review and rollout status before publishing.
+
+## Security
+
+See the [security policy](SECURITY.md) for how to report a vulnerability and how secrets, database access and personal data are handled.
