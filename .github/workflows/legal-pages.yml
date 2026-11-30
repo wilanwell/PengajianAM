@@ -22,7 +22,7 @@ jobs:
           mkdir public-legal
           cp docs/index.html docs/privacy-policy.html docs/delete-account.html docs/styles.css public-legal/
           cp -R docs/assets public-legal/assets
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: public-legal
       - id: deployment
